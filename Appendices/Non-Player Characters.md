@@ -1,172 +1,172 @@
-# Companions
+# Společníci
 
-# Death House
-### Rosavalda "Rose" Durst
-**Roleplaying Information**
-***Resonance.*** Rose should inspire sympathy for her insecurities and fears, endearment for her dedication to Thorn, and gratitude for her earnest efforts to aid the players.
+# Dům smrti
+### Rosavalda „Rose“ Durst
+**Pro hraní role**
+***Vyznění.*** Rose by měla vzbuzovat soucit se svou nejistotou a strachy, náklonnost svou oddaností Thornovi a vděčnost za své upřímné snahy hráčům pomoci.
 
-***Emotions.*** Rose most often feels apprehensive, curious, defiant, or bold.
+***Emoce.*** Rose nejčastěji cítí obavy, zvědavost, vzdor nebo odvahu.
 
-***Motivations.*** Rose wants to keep Thorn safe and comforted, and to allow their spirits to finally find peace.
+***Motivace.*** Rose chce, aby byl Thorn v bezpečí a v klidu, a aby jejich duše konečně našly pokoj.
 
-***Inspirations.*** When playing Rose, channel Eleven (*Stranger Things*), Matilda (*Matilda*), and Lucy Pevensie (*The Chronicles of Narnia*). 
+***Inspirace.*** Při hraní Rose se inspirujte postavami Eleven (*Stranger Things*), Matilda (*Matilda*) a Lucy Pevensie (*The Chronicles of Narnia*). 
 
-**Character Information**
-***Persona.*** To the world, Rose is Thorn's fiercest protector. To those she trusts, Rose is a lost, fearful, and traumatized young girl.
+**O postavě**
+***Tvář.*** Pro svět je Rose Thornovou nejzarputilejší ochránkyní. Pro ty, kterým důvěřuje, je ztracenou, ustrašenou a traumatizovanou holčičkou.
 
-***Morale.*** In a fight, Rose would plead for peace, but flee with Thorn if that proved impossible.
+***Morálka.*** V boji by Rose prosila o mír, a kdyby to nebylo možné, s Thornem by utekla.
 
-***Relationships.*** Rose is Thorn Durst's older sister, Walter Durst's half-sibling, and the eldest child of Elisabeth and Gustav Durst.
-### Thornboldt "Thorn" Durst
-**Roleplaying Information**
-***Resonance.*** Thorn should inspire sympathy for his shyness and fear, and endearment for his childlike joy.
+***Vztahy.*** Rose je starší sestra Thorna Dursta, nevlastní sourozenec Waltera Dursta a nejstarší dítě Elisabeth a Gustava Durstových.
+### Thornboldt „Thorn“ Durst
+**Pro hraní role**
+***Vyznění.*** Thorn by měl vzbuzovat soucit se svou plachostí a strachem a náklonnost svou dětskou radostí.
 
-***Emotions.*** Thorn most often feels uncomfortable, joyous, anxious, or terrified.
+***Emoce.*** Thorn nejčastěji cítí nepohodlí, radost, úzkost nebo hrůzu.
 
-***Motivations.*** Thorn wants to keep close to Rose and find toys to play with.
+***Motivace.*** Thorn chce být blízko Rose a najít si hračky na hraní.
 
-***Inspirations.*** When playing Thorn, channel Neville Longbottom (*Harry Potter*) and Piglet (*Winnie the Pooh*).
+***Inspirace.*** Při hraní Thorna se inspirujte postavami Neville Longbottom (*Harry Potter*) a Prasátko (*Winnie the Pooh*).
 
-**Character Information**
-***Persona.*** To the world, Thorn is a frightened young boy who clings to his sister. To those he trusts, Thorn is  a quietly observant and insightful child.
+**O postavě**
+***Tvář.*** Pro svět je Thorn vystrašený chlapeček, který se drží své sestry. Pro ty, kterým důvěřuje, je tiše pozorným a vnímavým dítětem.
 
-***Morale.*** In a fight, Thorn would cower and cry, pleading for Rose to rescue him.
+***Morálka.*** V boji by se Thorn krčil a plakal a prosil Rose, aby ho zachránila.
 
-***Relationships.*** Thorn is Rose Durst's younger brother, Walter Durst's half-sibling, and the youngest child of Elisabeth and Gustav Durst.
-# Village of Barovia
+***Vztahy.*** Thorn je mladší bratr Rose Durst, nevlastní sourozenec Waltera Dursta a nejmladší dítě Elisabeth a Gustava Durstových.
+# Vesnice Barovie
 ### Ismark Kolyanovich
-**Roleplaying Information**
-***Resonance.*** Ismark should inspire flattery with his genuine interest and empathy for the players, sympathy for his guilt and desperation, endearment for his anxiety to step beyond his ancestor's shadow, and gratitude for his friendliness and aid.
+**Pro hraní role**
+***Vyznění.*** Ismark by měl hráčům lichotit svým upřímným zájmem a empatií, vzbuzovat soucit se svou vinou a zoufalstvím, náklonnost svou úzkostnou touhou vystoupit ze stínu svého předka a vděčnost za svou přátelskost a pomoc.
 
-***Emotions.*** Ismark most often feels concerned, guilty, friendly, melancholy, defiant, hopeful, desperate, and grateful.
+***Emoce.*** Ismark nejčastěji cítí starost, vinu, přátelskost, melancholii, vzdor, naději, zoufalství a vděčnost.
 
-***Motivations.*** Ismark wants to keep his village and Ireena safe, keep his father's memory alive, and one day match his ancestor's legacy.
+***Motivace.*** Ismark chce ochránit svou vesnici a Ireenu, udržet živou památku svého otce a jednoho dne se vyrovnat odkazu svého předka.
 
-***Inspirations.*** When playing Ismark, channel Jon Snow (*Game of Thrones*), Faramir (*Lord of the Rings*), and Trevor Belmont (*Castlevania*).
+***Inspirace.*** Při hraní Ismarka se inspirujte postavami Jon Snow (*Game of Thrones*), Faramir (*Lord of the Rings*) a Trevor Belmont (*Castlevania*).
 
-**Character Information**
-***Persona.*** To the world, Ismark is a courageous, reliable, and compassionate leader. To those he trusts, Ismark is a self-doubting, struggling warrior desperate to keep his loved ones safe. Deep down, Ismark worries that he will never live up to his ancestor's deeds—and fears that he has already irreparably failed.
+**O postavě**
+***Tvář.*** Pro svět je Ismark odvážný, spolehlivý a soucitný vůdce. Pro ty, kterým důvěřuje, je válečníkem, který pochybuje o sobě, zápasí se svým osudem a zoufale se snaží ochránit své blízké. V hloubi duše se Ismark bojí, že se nikdy nevyrovná činům svého předka – a že už nenapravitelně selhal.
 
-***Morale.*** In a fight, Ismark would first seek to mediate the parties' conflict, but would gladly draw his sword—and even fight to the death—if he believed that he was fighting for something or someone worth protecting.
+***Morálka.*** V boji by se Ismark nejprve snažil spor stran urovnat, ale ochotně by tasil meč – a bojoval by třeba až do smrti –, kdyby věřil, že bojuje za něco či někoho, koho stojí za to chránit.
 
-***Relationships.*** Ismark is the adoptive brother of Ireena Kolyana, and the great-grandson of Ismark the Great.
+***Vztahy.*** Ismark je nevlastní bratr Ireeny Kolyana a pravnuk Ismarka Velikého.
 ### Ireena Kolyana
-**Roleplaying Information**
-***Resonance.*** Ireena should inspire flattery with her genuine interest in the players' goals and interests, sympathy for her sense of guilt and fear of Strahd, endearment for her determination to continue moving forward, and gratitude for her efforts to help the players succeed.
+**Pro hraní role**
+***Vyznění.*** Ireena by měla hráčům lichotit svým upřímným zájmem o jejich cíle a zájmy, vzbuzovat soucit se svým pocitem viny a strachem ze Strahda, náklonnost svým odhodláním jít dál a vděčnost za své snahy pomoci hráčům uspět.
 
-***Emotions.*** Ireena most often feels curious, thoughtful, melancholy, guilty, stubborn, joyful, determined, defiant, and anxious.
+***Emoce.*** Ireena nejčastěji cítí zvědavost, zamyšlení, melancholii, vinu, umíněnost, radost, odhodlání, vzdor a úzkost.
 
-***Motivations.*** Ireena wants to keep her fellow Barovians and Ismark safe, honor her parents' memory, learn new stories, and one day explore distant lands.
+***Motivace.*** Ireena chce ochránit své barovské krajany a Ismarka, ctít památku svých rodičů, poznávat nové příběhy a jednoho dne prozkoumat vzdálené země.
 
-***Inspirations.*** When playing Ireena, channel Belle (Beauty and the Beast), Elizabeth Swann (Pirates of the Caribbean), Eowyn (Lord of the Rings), Hermione Granger (Harry Potter), and Katniss Everdeen (The Hunger Games).
+***Inspirace.*** Při hraní Ireeny se inspirujte postavami Belle (Beauty and the Beast), Elizabeth Swann (Pirates of the Caribbean), Eowyn (Lord of the Rings), Hermione Granger (Harry Potter) a Katniss Everdeen (The Hunger Games).
 
-**Character Information**
-***Persona.*** To the world, Ireena is a compassionate, curious, yet stubborn young noblewoman. To those she trusts, Ireena is an anxious, yet determined young woman who dreams of freedom and adventure. Deep down, Ireena wonders whether giving herself up to Strahd would be the best way to protect those she loves.
+**O postavě**
+***Tvář.*** Pro svět je Ireena soucitná, zvídavá, a přesto umíněná mladá šlechtična. Pro ty, kterým důvěřuje, je úzkostnou, ale odhodlanou mladou ženou, která sní o svobodě a dobrodružství. V hloubi duše Ireena přemítá, zda by nejlepším způsobem, jak ochránit ty, které miluje, nebylo vydat se Strahdovi.
 
-***Morale.*** In a fight, Ireena will always turn to words before a sword. If necessary to defend herself, though, she'll draw her rapier—reluctantly, if protecting herself, and proudly, if protecting another.
+***Morálka.*** V boji Ireena vždy sáhne po slovech dřív než po meči. Bude-li se však muset bránit, tasí svůj rapír – neochotně, chrání-li sebe, a hrdě, chrání-li druhé.
 
-***Relationships.*** Ireena is the (knowing) adopted sister of Ismark Kolyanovich, the (unknowing) sister of Izek Strazni, and the (unknowing) reincarnation of Tatyana Federovna.
+***Vztahy.*** Ireena je (vědomě) adoptovaná sestra Ismarka Kolyanoviche, (nevědomě) sestra Izeka Strazniho a (nevědomě) převtělení Taťány Federovny.
 
-> [!info]+ **Ireena Joins the Party**
+> [!info]+ **Ireena se přidává k družině**
 >
-> Ireena has the statistics of an **expert sidekick (Tasha's Cauldron of Everything, p. 142)**, using the base stat block of a **noble**, and carries a light crossbow (+3 to hit, range 80/320 ft., one target. _Hit:_ 5 (1d8 + 1) piercing damage). She also has the <span class="citation">Healer (Player's Handbook, p. 167)</span> feat, and begins with two *healer's kits*.
+> Ireena má statistiky pomocníka-experta (**expert sidekick (Tasha's Cauldron of Everything, p. 142)**), přičemž jako základní statistiky používá šlechtice (**noble**), a nese lehkou kuši (+3 k zásahu, dostřel 80/320 stop, jeden cíl. _Zásah:_ 5 (1d8 + 1) bodného (piercing) zranění). Má také odbornost <span class="citation">Healer (Player's Handbook, p. 167)</span> a začíná se dvěma *healer's kits*.
 >
-> Ireena's starting level is the same as the average level of the party at the time she first joins them. She begins with additional proficiencies in History, Investigation, Medicine, Perception, and Stealth, and proficiency in Dexterity saving throws. When she first joins the party at 3rd level, she has 25 (5d8) hit points.
+> Ireenina počáteční úroveň je stejná jako průměrná úroveň družiny v době, kdy se k ní poprvé přidá. Začíná s dalšími zdatnostmi v History, Investigation, Medicine, Perception a Stealth a se zdatností v záchranných hodech na Dexterity. Když se k družině poprvé přidá na 3. úrovni, má 25 (5d8) hit pointů.
 >
-> Ireena also gains a level whenever the party does, whether or not she accompanied them, ending the adventure at 10th level. (See <span class="citation">Tasha’s Cauldron of Everything, p. 142</span> for more information about how to run and level sidekicks.)
+> Ireena také získá úroveň pokaždé, když ji získá družina, ať ji doprovázela, nebo ne, a dobrodružství končí na 10. úrovni. (Více o tom, jak hrát pomocníky a zvyšovat jim úroveň, viz <span class="citation">Tasha’s Cauldron of Everything, p. 142</span>.)
 >
-> By default, Ireena chooses the following sidekick options as she gains levels:
+> Ve výchozím stavu si Ireena se získáváním úrovní volí tyto možnosti pomocníka:
 >
-> - **3rd Level.** Ireena gains expertise in the Insight and Medicine skills.
-> - **4th Level.** Ireena’s Dexterity score increases by 2 to 14.
-> - **8th Level.** Ireena’s Dexterity score increases by 2 to 16.
-> - **10th Level.** Ireena’s Dexterity score increases by 2 to 18.
+> - **3. úroveň.** Ireena získá expertízu v dovednostech Insight a Medicine.
+> - **4. úroveň.** Ireenina hodnota Dexterity se zvýší o 2 na 14.
+> - **8. úroveň.** Ireenina hodnota Dexterity se zvýší o 2 na 16.
+> - **10. úroveň.** Ireenina hodnota Dexterity se zvýší o 2 na 18.
 >
-> None of Strahd's servants or monsters—regardless of their intelligence, and least of all Strahd himself—ever attack Ireena.
+> Žádný ze Strahdových služebníků ani netvorů – bez ohledu na jejich inteligenci, a už vůbec ne sám Strahd – na Ireenu nikdy nezaútočí.
 ### Parriwimple
-**Roleplaying Information**
-***Resonance.*** Parriwimple should inspire sympathy for the loss of his parents, endearment for his childlike mannerisms and optimistic perseverance, and flattery for his fascination with the players’ exotic weapons and clothes.
+**Pro hraní role**
+***Vyznění.*** Parriwimple by měl vzbuzovat soucit se ztrátou svých rodičů, náklonnost svými dětskými způsoby a optimistickou vytrvalostí a lichotit hráčům svou fascinací jejich exotickými zbraněmi a oděvy.
 
-***Emotions.*** Parriwimple most often feels curiosity, hope, wonder, melancholy, and confusion.
+***Emoce.*** Parriwimple nejčastěji cítí zvědavost, naději, úžas, melancholii a zmatek.
 
-***Motivations.*** Parriwimple wants to help his friends and neighbors, take care of his Uncle Bildrath, and honor his late parents’ memories.
+***Motivace.*** Parriwimple chce pomáhat svým přátelům a sousedům, starat se o strýčka Bildratha a ctít památku svých zesnulých rodičů.
 
-***Inspirations.*** When playing Parriwimple, channel Lenny Small (Of Mice and Men) and Forrest Gump (Forrest Gump).
+***Inspirace.*** Při hraní Parriwimpla se inspirujte postavami Lenny Small (Of Mice and Men) a Forrest Gump (Forrest Gump).
 
-**Character Information**
-***Persona.*** To the world, Parriwimple is a cheerful, simple-minded young man. To those he trusts, Parriwimple is a thoughtful, insightful, yet grieving orphan, desperate to move past his parents’ deaths by proving useful to others.
+**O postavě**
+***Tvář.*** Pro svět je Parriwimple veselý, prostoduchý mladík. Pro ty, kterým důvěřuje, je přemýšlivým, vnímavým, a přesto truchlícím sirotkem, který se zoufale snaží překonat smrt svých rodičů tím, že bude užitečný druhým.
 
-***Morale.*** In a fight, Parriwimple would hold up his hands and plead for peace. If ignored, however, he would swiftly use his strength to restrain any combatants—with righteous fury if defending his uncle Bildrath.
+***Morálka.*** V boji by Parriwimple zvedl ruce a prosil o mír. Pokud by ho však nikdo neposlouchal, rychle by svou silou zkrotil všechny bojující – se spravedlivým hněvem, kdyby bránil strýčka Bildratha.
 
-***Relationships.*** Parriwimple is an orphan and the nephew of the general-store owner Bildrath Cantemir.
-### Father Donavich
-**Roleplaying Information**
-***Resonance.*** Donavich should inspire sympathy for his sorrow and fears, pity for his separation from the Morninglord, endearment for his kindness and hospitality, and discomfort for his zealous condemnation of Doru’s undead nature.
+***Vztahy.*** Parriwimple je sirotek a synovec majitele smíšeného zboží Bildratha Cantemira.
+### Otec Donavich
+**Pro hraní role**
+***Vyznění.*** Donavich by měl vzbuzovat soucit se svým žalem a strachy, lítost nad svým odloučením od Jitřního pána, náklonnost svou laskavostí a pohostinností a nepohodlí svým horlivým odsuzováním Doruovy nemrtvé podstaty.
 
-***Emotions.*** In his current state, Donavich most often feels grief, guilt, exhaustion, compassion, and obsession. If reconciled with Doru, he most often feels hope, relief, gratitude, confusion, fear, and shame.
+***Emoce.*** Ve svém současném stavu Donavich nejčastěji cítí žal, vinu, vyčerpání, soucit a posedlost. Pokud se usmíří s Doruem, nejčastěji cítí naději, úlevu, vděčnost, zmatek, strach a stud.
 
-***Motivations.*** Father Donavich wants to free his son from Strahd’s clutches—at any cost.
+***Motivace.*** Otec Donavich chce vysvobodit svého syna ze Strahdových spárů – za jakoukoli cenu.
 
-***Inspirations.*** When playing Father Donavich, channel Eddard Stark (Game of Thrones), Walter White (Breaking Bad), and Boromir (The Lord of the Rings).
+***Inspirace.*** Při hraní otce Donaviche se inspirujte postavami Eddard Stark (Game of Thrones), Walter White (Breaking Bad) a Boromir (The Lord of the Rings).
 
-**Character Information**
-***Persona.*** To the world, Father Donavich is a grieving, yet zealous father. To those he trusts, Donavich is a broken man adrift in the world, lost and confused without guidance or purpose.
+**O postavě**
+***Tvář.*** Pro svět je otec Donavich truchlící, a přesto horlivý otec. Pro ty, kterým důvěřuje, je zlomeným mužem, který se bez vedení a smyslu ztraceně a zmateně potácí světem.
 
-***Morale.*** In a fight, Father Donavich would ordinarily fight to defend his people and church. In his current state, however, he would immediately surrender, too wracked with guilt to even defend his own life.
+***Morálka.*** V boji by otec Donavich za normálních okolností bojoval na obranu svého lidu a kostela. Ve svém současném stavu by se však okamžitě vzdal, příliš sužovaný vinou, než aby bránil i vlastní život.
 
-***Relationships.*** Father Donavich is Doru’s father and the priest of the Barovian church.
+***Vztahy.*** Otec Donavich je Doruův otec a kněz barovského kostela.
 ### Doru
-**Roleplaying Information**
-***Resonance.*** Doru should inspire sympathy for his struggles against his vampiric nature, mild discomfort with his occasionally inhuman mannerisms, and endearment for his clear dedication to his father and Gertruda.
+**Pro hraní role**
+***Vyznění.*** Doru by měl vzbuzovat soucit se svým zápasem s upíří podstatou, mírné nepohodlí svými občas nelidskými způsoby a náklonnost svou zjevnou oddaností otci a Gertrudě.
 
-***Emotions.*** Doru most often feels grief, guilt, shame, desperation, resignation, and hope.
+***Emoce.*** Doru nejčastěji cítí žal, vinu, stud, zoufalství, rezignaci a naději.
 
-***Motivations.*** Doru wants to reconcile with his father and ensure Gertruda's safety.
+***Motivace.*** Doru se chce usmířit se svým otcem a zajistit Gertrudě bezpečí.
 
-***Inspirations.*** When playing Doru, channel Theon Grejoy (Game of Thrones), Zuko (Avatar: The Last Airbender), Jesse Pinkman (Breaking Bad), and Steve Harrington (Stranger Things).
+***Inspirace.*** Při hraní Dorua se inspirujte postavami Theon Grejoy (Game of Thrones), Zuko (Avatar: The Last Airbender), Jesse Pinkman (Breaking Bad) a Steve Harrington (Stranger Things).
 
-**Character Information**
-***Persona.*** To the world, Doru is a monstrous, bloodthirsty vampire spawn. To those he trusts, Doru is a broken, guilty man who is desperate to avoid hurting those he loves.
+**O postavě**
+***Tvář.*** Pro svět je Doru zrůdný, krvežíznivý upíří zplozenec. Pro ty, kterým důvěřuje, je zlomeným mužem plným viny, který se zoufale snaží neublížit těm, které miluje.
 
-***Morale.*** In a fight, Doru would seek to flee to avoid hurting anyone—but if his father or Gertruda were endangered, he would fight savagely to protect them.
+***Morálka.*** V boji by se Doru snažil uprchnout, aby nikomu neublížil – ale kdyby byl v nebezpečí jeho otec nebo Gertruda, bojoval by divoce, aby je ochránil.
 
-***Relationships.*** Doru is Father Donavich's son, Escher's former friend, and Gertruda's betrothed.
-# Tser Pool Encampment
+***Vztahy.*** Doru je syn otce Donaviche, bývalý přítel Eschera a Gertrudin snoubenec.
+# Tábor u Tserského jezírka
 #### Madam Eva
-**Roleplaying Information**
-***Resonance.*** Madam Eva should inspire discomfort with her intimate knowledge of the players’ pasts, gratitude for her dedication to the players’ journey, and reassurance with her confident predictions.
+**Pro hraní role**
+***Vyznění.*** Madam Eva by měla vzbuzovat nepohodlí svou důvěrnou znalostí minulosti hráčů, vděčnost za svou oddanost jejich cestě a uklidnění svými sebejistými předpověďmi.
 
-***Emotions.*** Madam Eva's most frequent emotions are amusement, solemnity, concern, and contemplation.
+***Emoce.*** Madam Eva nejčastěji cítí pobavení, vážnost, starost a zamyšlení.
 
-***Motivations.*** Madam Eva wants to see the land of Barovia healed and freed from Strahd's corruption.
+***Motivace.*** Madam Eva chce, aby byla barovská země uzdravena a osvobozena od Strahdovy zkaženosti.
 
-***Inspirations.*** When playing Madam Eva, channel The Ancient One (Doctor Strange) and the Fates (Hercules).
+***Inspirace.*** Při hraní madam Evy se inspirujte postavami The Ancient One (Doctor Strange) a Sudičky (Hercules).
 
-**Character Information**
-***Persona.*** To the world, Madam Eva appears as a wise, yet maddened crone who speaks in prophecies and riddles. To those she trusts, she appears as a kind, yet frustratingly opaque and stubborn old woman.
+**O postavě**
+***Tvář.*** Pro svět je madam Eva moudrá, a přesto pomatená stařena, která mluví v proroctvích a hádankách. Pro ty, kterým důvěřuje, je laskavou, ale k zbláznění neprůhlednou a umíněnou stařenkou.
 
-***Morale.*** In a fight, Madam Eva would calmly insist that her opponent cease their attacks, then—if her Vistani aides prove unable to stop her assailant—weaken them with the harm spell before demanding their surrender.
+***Morálka.*** V boji by madam Eva klidně trvala na tom, aby její protivník přestal útočit, a pak – pokud by ho její vistanští pomocníci nedokázali zastavit – by ho oslabila kouzlem *harm* a teprve potom by žádala, aby se vzdal.
 
-***Relationships.*** Madam Eva alone knows that she is an avatar of the Seeker.
-# Castle Ravenloft
+***Vztahy.*** Jen madam Eva sama ví, že je avatarem Hledačky.
+# Hrad Ravenloft
 ## Volenta Popofsky
-**Roleplaying Information**
-***Resonance.*** Volenta should inspire revulsion with her obsession with pain and gore, discomfort with her sadistic and psychotic personality, and a strange sort of flattery with her flirtatious—if eccentric—attitude.
+**Pro hraní role**
+***Vyznění.*** Volenta by měla vzbuzovat odpor svou posedlostí bolestí a krví, nepohodlí svou sadistickou a psychopatickou povahou a zvláštní druh polichocení svým koketním – byť výstředním – chováním.
 
-***Emotions.*** Volenta most often feels amused, curious, irritated, bored, fascinated, enraged, and gleeful.
+***Emoce.*** Volenta nejčastěji cítí pobavení, zvědavost, podráždění, nudu, fascinaci, vztek a škodolibou radost.
 
-***Motivations.*** Volenta wants to impress Strahd and earn her place as foremost among his brides, to satisfy her frequent sadistic urges, and to find novel ways to cause suffering and pain through tinkering and innovation.
+***Motivace.*** Volenta chce zapůsobit na Strahda a vydobýt si místo první mezi jeho nevěstami, ukojit své časté sadistické choutky a vymýšlet nové způsoby, jak kutěním a vynalézavostí působit utrpení a bolest.
 
-***Inspirations.*** When playing Volenta, channel Jinx (*Arcane*), Ty Lee (*Avatar: The Last Airbender*), and Harley Quinn (*Batman*).
+***Inspirace.*** Při hraní Volenty se inspirujte postavami Jinx (*Arcane*), Ty Lee (*Avatar: The Last Airbender*) a Harley Quinn (*Batman*).
 
-**Character Information**
+**O postavě**
 
-***Persona.*** To strangers, Volenta is a manic, impulsive, and trigger-happy sadist with a flair for invention and innovation.
+***Tvář.*** Pro cizince je Volenta šílená, impulzivní a zbrklá sadistka se smyslem pro vynalézání a novátorství.
 
-***Morale.*** In a fight, Volenta would gleefully relish the opportunity to test her custom-made weapons on hostile subjects—and, when pushed far enough, to tear those subjects apart with her bare hands and teeth.
+***Morálka.*** V boji by si Volenta škodolibě vychutnávala příležitost vyzkoušet své na míru vyrobené zbraně na nepřátelských subjektech – a pokud by byla zatlačena dost daleko, roztrhala by je holýma rukama a zuby.
 
-***Relationships.*** Volenta is fanatically loyal to Strahd von Zarovich, and views his other brides and consorts—especially Anastrasya, Ludmilla, and Escher—with deep resentment, jealousy, and suspicion.
-#### First Encounter
+***Vztahy.*** Volenta je fanaticky oddaná Strahdovi von Zarovichovi a na jeho ostatní nevěsty a družky – zejména Anastrasju, Ludmillu a Eschera – pohlíží s hlubokou nevolí, žárlivostí a podezřením.
+#### První setkání
 
 <div class="statblock">
 <h2>Volenta, First Form</h2>
@@ -288,7 +288,7 @@
 <p><strong><em>Abscond.</em></strong> In response to escaping a grapple, Volenta uses her <strong><em>leap</em></strong> feature.
 </div>
 
-#### Second Encounter
+#### Druhé setkání
 
 
 <div class="statblock">
@@ -413,23 +413,23 @@
 </div>
 
 ## Ludmilla Vilisevic
-**Roleplaying Information**
-***Resonance.*** Ludmilla should inspire irritation with her refusal to let the players provoke her (and her evident inability to feel anger), discomfort with her detached and analytical personality, and anger for her condescension and intricate insults.
+**Pro hraní role**
+***Vyznění.*** Ludmilla by měla vzbuzovat podráždění tím, že se nenechá hráči vyprovokovat (a zjevně není schopna cítit hněv), nepohodlí svou odtažitou a analytickou povahou a hněv svou blahosklonností a propracovanými urážkami.
 
-***Emotions.*** Ludmilla most often feels intrigued, annoyed, thoughtful, or (mildly) amused.
+***Emoce.*** Ludmilla nejčastěji cítí zaujetí, rozladění, zamyšlení nebo (mírné) pobavení.
 
-***Motivations.*** Ludmilla wants to conquer the secrets of magic and impress Strahd sufficiently to become his arcane advisor, as Khazan once was.
+***Motivace.*** Ludmilla chce ovládnout tajemství magie a zapůsobit na Strahda natolik, aby se stala jeho arkánní rádkyní, jako kdysi Khazan.
 
-***Inspirations.*** When playing Ludmilla, channel Severus Snape (*Harry Potter*), Sherlock Holmes (*Sherlock*), and Dr. Gregory House (*House*).
+***Inspirace.*** Při hraní Ludmilly se inspirujte postavami Severus Snape (*Harry Potter*), Sherlock Holmes (*Sherlock*) a Dr. Gregory House (*House*).
 
-**Character Information**
-***Persona.*** To the world, Ludmilla is an ambitious, detached, and sociopathic mage, dedicated to attaining knowledge and power at all costs.
+**O postavě**
+***Tvář.*** Pro svět je Ludmilla ctižádostivá, odtažitá a sociopatická mágyně, oddaná získání vědění a moci za každou cenu.
 
-***Morale.*** In a fight, Ludmilla would seek to lure her opponent into a pre-prepared trap, fleeing if outmatched and unable to meet the fight with some sort of advantage.
+***Morálka.*** V boji by se Ludmilla snažila vlákat protivníka do předem připravené pasti a uprchla by, kdyby byla přesilou a nemohla boj svést s nějakou výhodou.
 
-***Relationships.*** Ludmilla is Strahd's second-eldest vampiric bride and the matron of the coven of **Barovian witches** at Castle Ravenloft.
+***Vztahy.*** Ludmilla je Strahdova druhá nejstarší upíří nevěsta a představená sabatu barovských čarodějnic (**Barovian witches**) na hradě Ravenloft.
 
-#### First Encounter
+#### První setkání
 
 
 <div class="statblock">
@@ -494,7 +494,7 @@
     <p><strong><em>Contingency (1/day).</em></strong> If Ludmilla would drop to 0 hit points as a result of taking damage, a <em>contingency</em> spell activates, allowing her to gain the effects of <em>dimension door</em>. (Because Ludmilla doesn't cast the spell at the time of her reaction, it can't be countered.)</p>
 </div>
 
-#### Second Encounter
+#### Druhé setkání
 
 <div class="statblock">
 <h2>Ludmilla Vilisevic, Elementalist</h2>
@@ -623,22 +623,22 @@
 <p><strong><em>Ambush.</em></strong> In response to hearing or seeing a creature move within 30 feet while she's hidden, Ludmilla moves up to her speed toward it and attacks it with her claws.</p>
 </div>
 
-## Anastrasya Karelova
-**Roleplaying Information**
-***Resonance.*** Anastrasya should inspire flattery for her compliments and charm, suspicion for her disguised efforts to probe for the players’ secrets, and disgust for her apathy toward the plight of the Barovian people.
+## Anastrasja Karelova
+**Pro hraní role**
+***Vyznění.*** Anastrasja by měla hráčům lichotit svými komplimenty a šarmem, vzbuzovat podezření svými zastřenými snahami vyzvědět jejich tajemství a znechucení svou lhostejností k osudu barovského lidu.
 
-***Emotions.*** Anastrasya most often feels calm, amused, satisfied, or intrigued.
+***Emoce.*** Anastrasja nejčastěji cítí klid, pobavení, uspokojení nebo zaujetí.
 
-***Motivations.*** Anastrasya wants to remove Volenta, Ludmilla, and the players as competitors to Strahd’s affections—by setting them against each other, if at all possible.
+***Motivace.*** Anastrasja chce odstranit Volentu, Ludmillu a hráče jako soupeře o Strahdovu náklonnost – nejlépe tím, že je poštve proti sobě.
 
-***Inspirations.*** When playing Anastrasya, channel Lara Raith (*The Dresden Files*), Margaery Tyrell (*Game of Thrones*), and Irene Adler (*Sherlock Holmes*)
+***Inspirace.*** Při hraní Anastrasji se inspirujte postavami Lara Raith (*The Dresden Files*), Margaery Tyrell (*Game of Thrones*) a Irene Adler (*Sherlock Holmes*)
 
-**Character Information**
-***Persona.*** To the world, Anastrasya is an empathetic, thoughtful, and charming socialite. To those who know her better, Anastrasya is a cunning, merciless chessmaster with a penchant for worming her way out of even the stickiest situations.
+**O postavě**
+***Tvář.*** Pro svět je Anastrasja empatická, přemýšlivá a okouzlující dáma ze společnosti. Pro ty, kdo ji znají lépe, je mazanou, nemilosrdnou šachistkou se zálibou ve vykroucení se i z té nejlepkavější situace.
 
-***Morale.*** In a fight, Anastrasya would parlay for peace—and stab her enemy in the back as soon as an opportune moment presented itself.
+***Morálka.*** V boji by Anastrasja vyjednávala o mír – a jakmile by se naskytla vhodná chvíle, vrazila by nepříteli kudlu do zad.
 
-***Relationships.*** Anastrasya is Strahd’s third-youngest bride and a former Vallakian noble from a now-extinct house.
+***Vztahy.*** Anastrasja je Strahdova třetí nejmladší nevěsta a bývalá vallacká šlechtična z dnes již vymřelého rodu.
 
 
 <div class="statblock">
@@ -757,60 +757,59 @@
 <p><strong><em>Wing Attack.</em></strong> When Anastrasya takes damage from a creature within 5 feet of her, she can force the attacker to make a <span class="highlight">DC 14 Strength saving throw</span>. On a failed save, the attacker is pushed back <span class="highlight">10 feet</span>. If they fail the save by 5 or more, they also fall prone.</p>
 <p><strong><em>Vampiric Command.</em></strong> When a creature moves within 10 feet of Anastrasya or damages her while within 10 feet of her, she can use her reaction to force the creature to make a <span class="highlight">DC 14 Wisdom saving throw</span>. On a failed save, Anastrasya can command the creature as if she had cast the <em>command</em> spell, without expending a spell slot or using any components.</p>
 </div>
-
 ## Escher
-**Roleplaying Information**
-***Resonance.*** Escher should make the players feel amused and flattered with his flamboyantly flirtatious behavior, irritated with his snide or condescending commentary, and, eventually, sympathetic to his unspoken guilt for his role in bringing harm to his friends and neighbors by awakening Strahd.
+**Pro hraní role**
+***Vyznění.*** Escher by měl hráče pobavit a polichotit jim svým okázale koketním chováním, dráždit je svými jízlivými či blahosklonnými poznámkami a nakonec v nich vzbudit soucit se svou nevyslovenou vinou za to, že probuzením Strahda přivodil neštěstí svým přátelům a sousedům.
 
-***Emotions.*** Escher most often feels annoyed, curious, angry, smug, anxious, fearful, playful, mischievous, amused, guilty, bitter, regretful, or ashamed.
+***Emoce.*** Escher nejčastěji cítí rozladění, zvědavost, hněv, samolibost, úzkost, strach, hravost, škodolibost, pobavení, vinu, hořkost, lítost nebo stud.
 
-***Motivations.*** Escher wants to please Strahd and avoid falling from his favor.
+***Motivace.*** Escher se chce Strahdovi zalíbit a nepřijít o jeho přízeň.
 
-***Inspirations.*** When roleplaying Escher, channel Astarion (*Baldur's Gate 3*), Crowley (*Good Omens*), and Renly Baratheon (*Game of Thrones*).
+***Inspirace.*** Při hraní Eschera se inspirujte postavami Astarion (*Baldur's Gate 3*), Crowley (*Good Omens*) a Renly Baratheon (*Game of Thrones*).
 
-**Character Information**
-***Persona.*** To the world, Escher is a flamboyant and self-assured member of Strahd's court, with a love for preening, luxuries, and attention. Only Escher knows that he is a guilt-ridden, self-loathing, broken man who longs desperately for Strahd's approval and has long since resigned himself to the cage his choices have trapped him in.
+**O postavě**
+***Tvář.*** Pro svět je Escher okázalý a sebevědomý člen Strahdova dvora, který miluje strojení, přepych a pozornost. Jen Escher sám ví, že je zlomený muž zmítaný vinou a nenávistí k sobě samému, který zoufale touží po Strahdově uznání a už dávno se smířil s klecí, do níž ho uvěznila jeho vlastní rozhodnutí.
 
-***Morale.*** In a fight, Escher would seek to entreat or flee his adversary, fighting only if cornered or if grievously offended.
+***Morálka.*** V boji by se Escher snažil protivníka uprosit nebo před ním utéct; bojoval by, jen kdyby byl zahnán do kouta nebo těžce uražen.
 
-***Relationships.*** Before becoming one of Strahd's consorts, Escher had a crush on Doru, his former best friend. He is now one of Strahd's consorts—though not formally wed to him—and an inferior member of Strahd's court.
+***Vztahy.*** Než se stal jedním ze Strahdových druhů, byl Escher zamilovaný do Dorua, svého bývalého nejlepšího přítele. Nyní je jedním ze Strahdových druhů – ačkoli s ním není formálně oddán – a podřízeným členem Strahdova dvora.
 ## Sasha Ivliskova
-**Roleplaying Information**
-***Resonance.*** Sasha should make the players feel sympathetic toward her clear discomfort as one of Strahd's brides, endeared to her for her efforts to maintain her dignity in the face of dismissal and cruelty from Strahd's other brides, and mildly put off by her standoffish reluctance to allow others to get close to her.
+**Pro hraní role**
+***Vyznění.*** Sasha by měla v hráčích vzbuzovat soucit se svým zjevným nepohodlím v roli jedné ze Strahdových nevěst, náklonnost svou snahou zachovat si důstojnost tváří v tvář pohrdání a krutosti ostatních Strahdových nevěst a mírný odstup svou odměřenou neochotou pustit si kohokoli blíž.
 
-***Emotions.*** Sasha most often feels melancholy, anxious, despondent, uncomfortable, anguished, reluctant, or fearful. If treated with kindness, she might feel grateful or hopeful.
+***Emoce.*** Sasha nejčastěji cítí melancholii, úzkost, sklíčenost, nepohodlí, trýzeň, zdráhavost nebo strach. Pokud se k ní někdo chová laskavě, může cítit vděčnost či naději.
 
-***Motivations.*** Sasha is motivated by her desire to avoid Strahd's wrath, protect other vulnerable Barovians from falling under Strahd's thrall, and free herself from the vampiric curse of undeath.
+***Motivace.*** Sashu pohání touha vyhnout se Strahdovu hněvu, ochránit další zranitelné Barovany, aby nepropadli Strahdovu vlivu, a osvobodit se z upíří kletby nemrtvosti.
 
-***Inspirations.*** When roleplaying Sasha, channel Sansa Stark (*Game of Thrones)*), Katniss Everdeen (*The Hunger Games*), and Elsa (*Frozen*).
+***Inspirace.*** Při hraní Sashy se inspirujte postavami Sansa Stark (*Game of Thrones)*), Katniss Everdeen (*The Hunger Games*) a Elsa (*Frozen*).
 
-**Character Information**
-***Persona.*** To the world, Sasha is a quiet, brooding vampire with little interest in others. To those she trusts, Sasha is a sorrowful, guilt-ridden soul desperate to escape her monstrous existence.
+**O postavě**
+***Tvář.*** Pro svět je Sasha tichá, zadumaná upírka s malým zájmem o ostatní. Pro ty, kterým důvěřuje, je smutnou duší zmítanou vinou, která zoufale touží uniknout ze své zrůdné existence.
 
-***Morale.*** In a fight, Sasha would seek to flee or entreat her adversary, fighting only if cornered by an evil or malevolent opponent.
+***Morálka.*** V boji by se Sasha snažila uprchnout nebo protivníka uprosit; bojovala by, jen kdyby ji do kouta zahnal zlý či zlovolný protivník.
 
-***Relationships.*** Sasha is Strahd's first bride and a secret friend to Gertruda, Doru's betrothed and Strahd's prisoner.
+***Vztahy.*** Sasha je Strahdova první nevěsta a tajná přítelkyně Gertrudy, Doruovy snoubenky a Strahdovy vězeňkyně.
 
 
 ## Rahadin
 
-**Roleplaying Information**
-***Resonance.*** Rahadin should inspire anger for his condescension and unease for his deadly calm and undying devotion to carrying out Strahd’s will.
+**Pro hraní role**
+***Vyznění.*** Rahadin by měl vzbuzovat hněv svou blahosklonností a neklid svým smrtícím klidem a nehynoucí oddaností plnění Strahdovy vůle.
 
-***Emotions.*** Rahadin most often feels calm, disdainful, satisfied, bored, or irritated. 
+***Emoce.*** Rahadin nejčastěji cítí klid, pohrdání, uspokojení, nudu nebo podráždění. 
 
-***Motivations.*** Rahadin wants to serve Strahd’s will as his faithful, ever-loyal servant—no matter the cost to himself or others.
+***Motivace.*** Rahadin chce plnit Strahdovu vůli jako jeho věrný, navždy loajální služebník – bez ohledu na cenu pro sebe či druhé.
 
-***Inspirations.*** When playing Rahadin, channel Tywin Lannister (*Game of Thrones*), Severus Snape (*Harry Potter*), and Agent Smith (*The Matrix*).
+***Inspirace.*** Při hraní Rahadina se inspirujte postavami Tywin Lannister (*Game of Thrones*), Severus Snape (*Harry Potter*) a Agent Smith (*The Matrix*).
 
-**Character Information**
-***Persona.*** To the world, Rahadin is Strahd’s loyal right-hand man and merciless enforcer. Only Rahadin knows the depths of his dedication to the Von Zarovich family, who he believes saved him from shame and despair.
+**O postavě**
+***Tvář.*** Pro svět je Rahadin Strahdovou věrnou pravou rukou a nemilosrdným vykonavatelem. Jen Rahadin sám zná hloubku své oddanosti rodu von Zarovichů, o němž věří, že ho zachránil před hanbou a zoufalstvím.
 
-***Morale.*** In a fight, Rahadin would immediately draw his weapons and softly offer his opponent an opportunity to stand down—then attack mercilessly and with every strategic advantage if denied.
+***Morálka.*** V boji by Rahadin okamžitě tasil zbraně a tiše protivníkovi nabídl možnost ustoupit – a pokud by ji odmítl, zaútočil by nemilosrdně a s využitím každé strategické výhody.
 
-***Relationships.*** Rahadin is the chamberlain of Castle Ravenloft, the adopted brother of Strahd von Zarovich, the cousin of the dusk elf Kasimir Velikov, the son of the late dusk elf prince Erevan Löwenhart (the original owner of the blade that would later become the *Sunsword*), and the killer of the dusk elf women (excepting the **banshee** Patrina Velikov, who was killed by her brother Kasimir).
+***Vztahy.*** Rahadin je komoří hradu Ravenloft, adoptivní bratr Strahda von Zaroviche, bratranec soumračného elfa Kasimira Velikova, syn zesnulého soumračného elfího prince Erevana Löwenharta (původního majitele čepele, z níž se později stal *Sluneční meč*) a vrah soumračných elfek (kromě banshee (**banshee**) Patriny Velikov, kterou zabil její bratr Kasimir).
 
-### Pre-Corruption
+### Před zkažením
 
 <div class="statblock">
 <h2>Rahadin, Castle Chamberlain</h2>
@@ -936,7 +935,7 @@
 <p><strong><em>Amulet of Ravenloft (1/day, Castle Ravenloft only).</em></strong> When Rahadin is reduced to 50 hit points or fewer, he can use his reaction to end all effects currently affecting him, and use the <em>Amulet of Ravenloft</em> (see below). If he was reduced to 0 hit points, he drops to 1 hit point instead and suffers an internal injury as described in <span class="citation">Lingering Injuries (Dungeon Master's Guide, p. 272)</span>. He can then move up to his speed without triggering opportunity attacks.</p>
 </div>
 
-### Post-Corruption
+### Po zkažení
 <div class="statblock">
 <h2>Rahadin, Amber-Touched</h2>
 <em>Medium humanoid (elf), lawful evil</em>
@@ -1060,37 +1059,37 @@
 </div>
 
 ## Cyrus Belview
-**Roleplaying Information**
-***Resonance.*** Cyrus should inspire endearment for his sincere efforts to make himself useful despite his physical handicaps and poor memory, amusement for his grumpiness and bizarrely opinionated (and occasionally conspiratorial) rants, and discomfort with his inability to appreciate the boundaries of personal space.
+**Pro hraní role**
+***Vyznění.*** Cyrus by měl vzbuzovat náklonnost svou upřímnou snahou být užitečný navzdory tělesnému postižení a špatné paměti, pobavení svou nevrlostí a podivně zaujatými (a občas konspiračními) tirádami a nepohodlí tím, že nedokáže respektovat hranice osobního prostoru.
 
-***Emotions.*** Cyrus most often feels curious, intrigued, determined, agitated, impatient, or skeptical.
+***Emoce.*** Cyrus nejčastěji cítí zvědavost, zaujetí, odhodlání, rozrušení, netrpělivost nebo skepsi.
 
-***Motivations.*** Cyrus wants to help Strahd restore Castle Ravenloft, believing that Strahd will furnish him with the knowledge required to restore his family to their original forms.
+***Motivace.*** Cyrus chce pomoci Strahdovi obnovit hrad Ravenloft, protože věří, že mu Strahd poskytne vědění potřebné k tomu, aby své rodině vrátil původní podobu.
 
-***Inspirations.*** When playing Cyrus, channel Ebenezar Scrooge (*A Christmas Carol*), Grandpa Simpson (*The Simpsons*), and Grand Maester Pycelle (*Game of Thrones*).
+***Inspirace.*** Při hraní Cyruse se inspirujte postavami Ebenezer Scrooge (*A Christmas Carol*), děda Simpson (*The Simpsons*) a velmistr Pycelle (*Game of Thrones*).
 
-**Character Information**
-***Persona.*** To the world, Cyrus is a doddering old butler with an affinity for conspiratorial rants. To those he trusts—and in his moments of lucidity—Cyrus is a sad old man who has long since resigned himself to the belief that his family is forever damned for their ancestors’ sins.
+**O postavě**
+***Tvář.*** Pro svět je Cyrus senilní starý komorník se zálibou v konspiračních tirádách. Pro ty, kterým důvěřuje – a ve svých chvilkách jasné mysli –, je smutným starcem, který se už dávno smířil s přesvědčením, že jeho rod je za hříchy předků navěky zatracen.
 
-***Morale.*** In a fight, Cyrus would cower in a corner, brandishing any nearby object as an impromptu weapon but immediately surrendering if actually wounded.
+***Morálka.*** V boji by se Cyrus krčil v koutě a mával jakýmkoli předmětem po ruce jako improvizovanou zbraní, ale jakmile by byl skutečně zraněn, okamžitě by se vzdal.
 
-***Relationships.*** Cyrus is the former patriarch of the Belview family and the butler of Castle Ravenloft.
+***Vztahy.*** Cyrus je bývalý patriarcha rodu Belviewů a komorník hradu Ravenloft.
 ## Gertruda
-**Roleplaying Information**
-***Resonance.*** Gertruda should inspire endearment for her idealism and pity for Escher, sympathy for her devotion to Doru and her mother, and flattery for her sincere gratitude to the players for rescuing her.
+**Pro hraní role**
+***Vyznění.*** Gertruda by měla vzbuzovat náklonnost svým idealismem a soucitem s Escherem, soucit se svou oddaností Doruovi a matce a lichotit hráčům svou upřímnou vděčností za záchranu.
 
-***Emotions.*** Gertruda most often feels curious, thoughtful, excited, or worried.
+***Emoce.*** Gertruda nejčastěji cítí zvědavost, zamyšlení, nadšení nebo starost.
 
-***Motivations.*** Gertruda wants to confirm Doru’s safety and return home safely to the village of Barovia.
+***Motivace.*** Gertruda se chce ujistit, že je Doru v bezpečí, a bezpečně se vrátit domů do barovské vesnice.
 
-***Inspirations.*** When playing Gertruda, channel Belle (*Beauty and the Beast*), Aang (*Avatar: the Last Airbender*), and Steven Universe (*Steven Universe*).
+***Inspirace.*** Při hraní Gertrudy se inspirujte postavami Belle (*Beauty and the Beast*), Aang (*Avatar: the Last Airbender*) a Steven Universe (*Steven Universe*).
 
-**Character Information**
-***Persona.*** To the world, Gertruda is an intelligent and determined young woman with a sunny disposition and a tendency to see the silver lining on every dark cloud—occasionally to her detriment.
+**O postavě**
+***Tvář.*** Pro svět je Gertruda inteligentní a odhodlaná mladá žena se slunnou povahou a sklonem vidět na každém černém mraku stříbrný lem – občas ke své škodě.
 
-***Morale.*** If attacked, or if Doru were threatened, Gertruda would immediately grab the nearest weapon and attempt to defend herself and her loved ones.
+***Morálka.*** Pokud by byla napadena nebo by bylo ohroženo Doruovo bezpečí, Gertruda by okamžitě popadla nejbližší zbraň a pokusila se ubránit sebe i své blízké.
 
-***Relationships.*** Gertruda is the daughter of Mad Mary, the betrothed of Doru, and a childhood friend of Ireena Kolyana.
+***Vztahy.*** Gertruda je dcera Šílené Mary, snoubenka Dorua a přítelkyně Ireeny Kolyana z dětství.
 
 ## Varushka
 
@@ -1211,24 +1210,24 @@
 <p><strong><em>Calming Whispers.</em></strong> In response to a creature that she can see within 10 feet targeting her with an attack or spell, Varushka forces that creature to succeed on a DC 15 Wisdom saving throw. On a failure, the creature takes 5 (2d4) psychic damage and gains one level of exhaustion for the next minute. If the creature wasn’t already exhausted, it can repeat the saving throw at the end of each of its turns except this one, decreasing its exhaustion by one level on a success.
 </div>
 
-# Old Bonegrinder
+# Starý Kostimlýn
 
-## Morgantha, Dream Peddler
-**Roleplaying Information**
-***Resonance.*** At the time the players meet her, Morgantha should inspire flattery and comfort with her grandmotherly charm, gratitude for her willingness to share compliments and "free samples," endearment for her complaints about the mundane trials of an old woman's life, and slight wariness of her confidence and comfort traveling alone on a dangerous road.
+## Morgantha, prodavačka snů
+**Pro hraní role**
+***Vyznění.*** V době, kdy ji hráči potkají, by Morgantha měla lichotit a vzbuzovat pocit pohodlí svým babičkovským šarmem, vděčnost za svou ochotu rozdávat komplimenty a „ochutnávky zdarma“, náklonnost svými stížnostmi na všední trápení stáří a lehkou ostražitost tím, jak sebejistě a klidně cestuje sama po nebezpečné cestě.
 
-***Emotions.*** Morgantha most often appears to feel cheerful, amused, or thoughtful.
+***Emoce.*** Morgantha nejčastěji působí vesele, pobaveně nebo zamyšleně.
 
- ***Motivations.*** Morgantha wants to keep her cover, keep her business operating peacefully, make strangers feel endeared to and comfortable with her, and encourage others to try her dream pastries if they appear inclined to do so.
+ ***Motivace.*** Morgantha si chce udržet své krytí, nechat svůj obchod v klidu běžet, získat si náklonnost a důvěru cizinců a povzbudit ostatní, aby ochutnali její snové pečivo, pokud se k tomu zdají být nakloněni.
 
- ***Inspirations.*** Granny Weatherwax (*Discworld*), Minerva McGonagall (*Harry Potter*), Dr. Kureha (*One Piece*)
+ ***Inspirace.*** Bábi Zlopočasná (Granny Weatherwax, *Discworld*), Minerva McGonagallová (*Harry Potter*), Dr. Kureha (*One Piece*)
  
- **Character Information**
- ***Persona.*** To the world, Morgantha is a cheerful old lady with a love for gossip and complaining. Only Morgantha and her daughters know that she is secretly the black-hearted matron of a night hag coven.
+ **O postavě**
+ ***Tvář.*** Pro svět je Morgantha veselá stařenka, která miluje drby a stěžování si. Jen Morgantha a její dcery vědí, že je tajně černosrdcou představenou sabatu nočních ježibab.
 
- ***Morale.*** In a fight, Morgantha would attempt to parlay for peace, then use her ***etherealness*** ability to escape into the Ethereal Plane if doing so appears fruitless.
+ ***Morálka.*** V boji by se Morgantha pokusila vyjednat mír, a kdyby to vypadalo marně, pomocí své schopnosti ***etherealness*** by unikla na Éterickou úroveň.
 
- ***Relationships.*** Morgantha is the mother of the **night hags** Bella and Offalia, and the dream-pastry dealer for the Barovian refugee [[Arc H - The Lost Soul#H3b. Franz’s Tent|Franz]].
+ ***Vztahy.*** Morgantha je matka nočních ježibab (**night hags**) Belly a Offalie a dodavatelka snového pečiva pro barovského uprchlíka [[Arc H - The Lost Soul#H3b. Franz’s Tent|Franze]].
  
 <div class="statblock">
 <h2>The Bonegrinder Coven</h2>
@@ -1366,24 +1365,24 @@
 </div>
 
 
-# Town of Vallaki
-## Blue Water Inn
+# Město Vallaki
+## Hostinec U Modré vody
 #### Urwin Martikov
-**Roleplaying Information**
-***Resonance.*** Urwin should inspire amusement with his bad puns and jokes, gratitude for his fatherly counsel and support, and comfort from his compassion and sincerity.
+**Pro hraní role**
+***Vyznění.*** Urwin by měl vzbuzovat pobavení svými mizernými slovními hříčkami a vtipy, vděčnost za své otcovské rady a podporu a pocit bezpečí svým soucitem a upřímností.
 
-***Emotions.*** Urwin most often feels amused, satisfied, cheerful, thoughtful, concerned, and hopeful.
+***Emoce.*** Urwin nejčastěji cítí pobavení, uspokojení, veselí, zamyšlení, starost a naději.
 
-***Motivations.*** Urwin wants to raise his children well, serve guests with hospitality and skill, and see the people of Barovia freed from Strahd’s tyranny.
+***Motivace.*** Urwin chce dobře vychovat své děti, obsluhovat hosty pohostinně a zručně a vidět lid Barovie osvobozený od Strahdovy tyranie.
 
-***Inspirations.*** When playing Urwin, channel Vander (Arcane), Greg Universe (Steven Universe), and Linda Belcher (Bob's Burgers).
+***Inspirace.*** Při hraní Urwina se inspirujte postavami Vander (Arcane), Greg Universe (Steven Universe) a Linda Belcher (Bob's Burgers).
 
-**Character Information**
-***Persona.*** To the world, Urwin is a kind fatherly figure, family man, and welcoming host with an ever-present twinkle in his eye. To those he trusts, Urwin is a cunning spymaster and tactician with fierce hope for the future of Barovia. Deep down, Urwin fears for his sons’ futures in a realm ruled by Strahd.
+**O postavě**
+***Tvář.*** Pro svět je Urwin laskavý otcovský typ, rodinný muž a vlídný hostitel s věčnou jiskrou v oku. Pro ty, kterým důvěřuje, je prohnaným vůdcem zvědů a taktikem s pevnou nadějí v budoucnost Barovie. V hloubi duše se Urwin bojí o budoucnost svých synů v říši, které vládne Strahd.
 
-***Morale.*** In a fight, Urwin would immediately attempt to defuse the situation, and attempt to flee if unsuccessful—though not before escorting anyone else out of harm's way.
+***Morálka.*** V boji by se Urwin okamžitě pokusil situaci uklidnit, a kdyby neuspěl, pokusil by se uprchnout – ne však dřív, než by do bezpečí odvedl všechny ostatní.
 
-***Relationships.*** Urwin is the father of Brom and Bray Martikov and the husband of Danika Dorakova. He is also the exiled son of Davian Martikov, and the beloved older brother of Adrian, Elvir, and Stefnia Martikov. In addition to co-owning the Blue Water Inn, Urwin is the spymaster of the Keepers of the Feather.
+***Vztahy.*** Urwin je otec Broma a Braye Martikovových a manžel Daniky Dorakova. Je také vyhnaným synem Daviana Martikova a milovaným starším bratrem Adriana, Elvira a Stefnie Martikov. Kromě toho, že je spolumajitelem hostince U Modré vody, je Urwin vůdcem zvědů Strážců pera.
 
 <div class="statblock">
     <h2>Urwin Martikov</h2>
@@ -1437,54 +1436,54 @@
 </div>
 
 #### Danika Dorakova
-**Roleplaying Information**
-***Resonance.*** Danika should inspire amusement with her “straight-man,” good-natured banter with Urwin, gratitude for her hospitality and motherly care, and comfort from her practical, down-to-earth nature and her fierce dedication to her family, home, and guests.
+**Pro hraní role**
+***Vyznění.*** Danika by měla vzbuzovat pobavení svým věcným, dobromyslným pošťuchováním s Urwinem, vděčnost za svou pohostinnost a mateřskou péči a pocit bezpečí svou praktickou, přízemní povahou a zarputilou oddaností rodině, domovu a hostům.
 
-***Emotions.*** Danika most often feels fond, satisfied, congenial, determined, defiant, and affectionate.
+***Emoce.*** Danika nejčastěji cítí náklonnost, uspokojení, vlídnost, odhodlání, vzdor a něhu.
 
-***Motivations.*** Danika wants to keep her family safe, run a successful business, and ensure that her children one day see sunlight over Barovia.
+***Motivace.*** Danika chce ochránit svou rodinu, vést úspěšný podnik a zajistit, aby její děti jednou spatřily nad Barovií sluneční světlo.
 
-***Inspirations.*** When playing Danika, channel Tenzin (Avatar: The Legend of Korra), Bob Belcher (Bob's Burgers), and Garnet (Steven Universe).
+***Inspirace.*** Při hraní Daniky se inspirujte postavami Tenzin (Avatar: The Legend of Korra), Bob Belcher (Bob's Burgers) a Garnet (Steven Universe).
 
-**Character Information**
-***Persona.*** To the world, Danika is a practical, no-nonsense businesswoman with a heart of gold. To those she trusts, Danika is a fierce mother with a deep dedication to the Martikov clan. Deep down, Danika is grimly prepared to defend those she loves—at any cost necessary.
+**O postavě**
+***Tvář.*** Pro svět je Danika praktická, věcná obchodnice se zlatým srdcem. Pro ty, kterým důvěřuje, je zarputilou matkou hluboce oddanou klanu Martikovových. V hloubi duše je Danika zachmuřeně připravena bránit ty, které miluje – za jakoukoli cenu.
 
-***Morale.*** In a fight, Danika would swiftly attempt to de-escalate, but would fight to the death to defend her family or her guests.
+***Morálka.*** V boji by se Danika rychle pokusila situaci zklidnit, ale na obranu své rodiny či hostů by bojovala až do smrti.
 
-***Relationships.*** Danika is the mother of Brom and Bray Martikov and the wife of Urwin Martikov. In addition to co-owning the Blue Water Inn, Danika is a high-ranking member of the Keepers of the Feather.
+***Vztahy.*** Danika je matka Broma a Braye Martikovových a manželka Urwina Martikova. Kromě toho, že je spolumajitelkou hostince U Modré vody, je Danika vysoce postavenou členkou Strážců pera.
 ### Dr. Rudolph van Richten
-#### Disguised (as Rictavio)
-**Roleplaying Information**
-***Resonance.*** Rictavio should inspire amusement for his flamboyant dress, his ringmaster’s extravagance, and his colorful manner of speech, which most often includes referring to himself in the third person.
+#### V přestrojení (jako Rictavio)
+**Pro hraní role**
+***Vyznění.*** Rictavio by měl vzbuzovat pobavení svým okázalým oděvem, svou principálskou výstředností a barvitým způsobem řeči, v němž o sobě nejčastěji mluví ve třetí osobě.
 
-***Emotions.*** To onlookers, Rictavio most often appears to feel amused, delighted, or satisfied.
+***Emoce.*** Přihlížejícím Rictavio nejčastěji připadá pobavený, potěšený nebo spokojený.
 
-***Motivations.*** Rictavio wants to maintain his reputation as an amusing, though somewhat outrageous carnival ringmaster.
+***Motivace.*** Rictavio si chce udržet pověst zábavného, byť poněkud nehorázného principála kočovné pouti.
 
-***Inspirations.*** When planning Rictavio, channel Varrick (Avatar: The Legend of Korra) or a stereotypical carnival barker.
+***Inspirace.*** Při hraní Rictavia se inspirujte postavou Varrick (Avatar: The Legend of Korra) nebo typickým pouťovým vyvolávačem.
 
-**Character Information**
-***Persona.*** To the world, Rictavio appears as a flamboyant, irreverent, and occasionally narcissistic carnival ringmaster.
+**O postavě**
+***Tvář.*** Pro svět je Rictavio okázalý, neuctivý a občas narcistický principál kočovné pouti.
 
-***Morale.*** In a fight, Rictavio would attempt to fast-talk his way out of trouble, fleeing from battle if hostilities seem unavoidable. (He might, however, step in to defend an innocent from harm at the hands of the supernatural—though doing his best to preserve his secret identity.)
+***Morálka.*** V boji by se Rictavio pokusil z potíží vykroutit výřečností, a kdyby se nepřátelství zdálo nevyhnutelné, z boje by utekl. (Mohl by však zasáhnout na obranu nevinného před nadpřirozenou hrozbou – a přitom by se ze všech sil snažil uchovat svou tajnou identitu.)
 
-***Relationships.*** Rictavio is secretly Dr. Rudolph van Richten, the famed vampire hunter.
-#### Undisguised (as Himself)
-**Roleplaying Information**
-***Resonance.*** Van Richten should inspire gratitude for his knowledge (freely shared), comfort with his confidence and experience, and mild irritation with his paranoia and bluntness.
+***Vztahy.*** Rictavio je ve skutečnosti dr. Rudolph van Richten, proslulý lovec upírů.
+#### Bez přestrojení (jako on sám)
+**Pro hraní role**
+***Vyznění.*** Van Richten by měl vzbuzovat vděčnost za své (ochotně sdílené) vědění, pocit bezpečí svou sebejistotou a zkušeností a mírné podráždění svou paranoiou a přímostí.
 
-***Emotions.*** Van Richten most often feels suspicious, wary, thoughtful, concerned, wistful, satisfied, inquisitive, guilty, and ashamed.
+***Emoce.*** Van Richten nejčastěji cítí podezíravost, ostražitost, zamyšlení, starost, nostalgii, uspokojení, zvídavost, vinu a stud.
 
-***Motivations.*** Van Richten wants to keep Arabelle safe, avoid Strahd's detection, assist Strahd's enemies, and redeem himself for Erasmus's death and his slaughter of the Radanaviches.
+***Motivace.*** Van Richten chce ochránit Arabelle, uniknout Strahdově pozornosti, pomáhat Strahdovým nepřátelům a odčinit Erasmovu smrt a své vyvraždění Radanavichových.
 
-***Inspiration.*** When playing Van Richten, channel Alastor "Mad-Eye" Moody (*Harry Potter*), Geralt of Rivia (*The Witcher*), and Mike Ehrmantraut (*Breaking Bad*).
+***Inspirace.*** Při hraní Van Richtena se inspirujte postavami Alastor „Pošuk“ Moody (*Harry Potter*), Geralt z Rivie (*The Witcher*) a Mike Ehrmantraut (*Breaking Bad*).
 
-**Character Information**
-***Persona.*** To the world, Van Richten is a merciless, battle-hardened monster hunter. To those he trusts, Van Richten is a compassionate mentor with exceedingly high standards, a hefty paranoid streak, and an occasional temper. Only Van Richten knows the depths of the guilt, shame, and self-loathing he feels for the deaths of his son and wife, and his slaughter of the Radanavich Vistani caravan.
+**O postavě**
+***Tvář.*** Pro svět je Van Richten nemilosrdný, bitvami zocelený lovec netvorů. Pro ty, kterým důvěřuje, je soucitným mentorem s nesmírně vysokými nároky, notnou dávkou paranoie a občasnými výbuchy hněvu. Jen Van Richten sám zná hloubku viny, studu a nenávisti k sobě samému, které cítí za smrt svého syna a ženy a za vyvraždění vistanské karavany Radanavichových.
 
-***Morale.*** In a fight, Van Richten would attempt to outwit or outmaneuver his foe, retreating as necessary in order to secure the most advantageous terrain.
+***Morálka.*** V boji by se Van Richten snažil protivníka přelstít nebo vymanévrovat a podle potřeby by ustupoval, aby získal co nejvýhodnější terén.
 
-***Relationships.*** Van Richten is the mentor of the Vistana monster hunter Ezmerelda d'Avenir, the father of the late and Ethereal Plane-bound Erasmus van Richten (whom he can neither communicate with nor perceive), the former owner of the monkey Piccolo now owned by the Vallakian toymaker Gadof Blinsky, the killer of the family of Arturi Radanavich, and the former ally of Doru's rebellion against Castle Ravenloft.
+***Vztahy.*** Van Richten je mentorem vistanské lovkyně netvorů Ezmereldy d'Avenir, otcem zesnulého Erasma van Richtena, uvězněného na Éterické úrovni (s nímž nemůže komunikovat ani ho vnímat), bývalým majitelem opičky Piccola, kterou nyní vlastní vallacký hračkář Gadof Blinsky, vrahem rodiny Arturiho Radanaviche a bývalým spojencem Doruovy vzpoury proti hradu Ravenloft.
 
 <div class="statblock">
 <h2>Rudolph Van Richten</h2>
@@ -1544,23 +1543,22 @@
 <p><strong><em>Charm Bracelet.</em></strong> <em>Trigger:</em> A hostile creature attacks Van Richten or ends its turn. <em>Effect</em>: Van Richten casts a spell using his <em>charm bracelet</em>.</p>
 <p><strong><em>Uncanny Dodge.</em></strong> <em>Trigger:</em> An attacker hits Van Richten with an attack roll. <Em>Effect:</em> Van Richten halves the attack’s damage against him (rounding down).</p>
 </div>
-
 ### Muriel Vinshaw
-**Roleplaying Information**
-***Resonance.*** Muriel should inspire endearment with her enthusiastic, go-getter attitude, amusement with her snarky comments and cheerful sense of humor, and mild irritation with her stubbornness and occasional (though apologetic) refusals to reveal the secrets of the Keepers of the Feather.
+**Pro hraní role**
+***Vyznění.*** Muriel by měla vzbuzovat náklonnost svým nadšeným, průbojným přístupem, pobavení svými jízlivými poznámkami a veselým smyslem pro humor a mírné podráždění svou umíněností a občasným (byť omluvným) odmítáním prozradit tajemství Strážců pera.
 
-***Emotions.*** Muriel most often feels curious, excited, determined, triumphant, gleeful, amused, angry, or sad.
+***Emoce.*** Muriel nejčastěji cítí zvědavost, nadšení, odhodlání, triumf, škodolibou radost, pobavení, hněv nebo smutek.
 
-***Motivations.*** Muriel wants to honor Elric's life through her resistance to Strahd and make a difference in the everyday lives of Barovians in her capacity as a field agent for the Keepers of the Feather.
+***Motivace.*** Muriel chce svým odporem proti Strahdovi uctít Elricův život a jako polní agentka Strážců pera změnit k lepšímu všední život Barovanů.
 
-***Inspirations.*** When playing Muriel, channel Amethyst (*Steven Universe*), Sokka (*Avatar: the Last Airbender*), and Peter Parker (*Spider-Man*).
+***Inspirace.*** Při hraní Muriel se inspirujte postavami Amethyst (*Steven Universe*), Sokka (*Avatar: the Last Airbender*) a Peter Parker (*Spider-Man*).
 
-**Character Information**
-***Persona.*** To the world, Muriel is a cheerful, if occasionally scatterbrained young woman. To those she trusts, Muriel is a determined field agent for the Keepers of the Feather, with a strong sense of justice and a fierce independent streak. Deep down, Muriel is still grieving the death of her fiancé, Elric Martikov, and wonders whether she'll ever fix what his death broke inside of her.
+**O postavě**
+***Tvář.*** Pro svět je Muriel veselá, byť občas roztržitá mladá žena. Pro ty, kterým důvěřuje, je odhodlanou polní agentkou Strážců pera se silným smyslem pro spravedlnost a zarputilou nezávislostí. V hloubi duše Muriel stále truchlí nad smrtí svého snoubence Elrica Martikova a přemítá, zda někdy spraví to, co v ní jeho smrt zlomila.
 
-***Morale.*** In a fight, Muriel would gladly pull out her shortsword or crossbow and dare her opponent to strike first, fleeing only if her regeneration were blocked or outmatched.
+***Morálka.*** V boji by Muriel ochotně vytáhla krátký meč nebo kuši a vyzvala protivníka, ať udeří první; utekla by, jen kdyby byla zablokována její regenerace nebo by byla v přesile.
 
-***Relationships.*** Muriel is an agent of the Keepers of the Feather under Davian Martikov, a contact and ally of Keeper spymaster Urwin Martikov, and the once-fiancé of Davian's deceased son, Elric Martikov, who was imprisoned while assisting Doru's rebellion against Castle Ravenloft.
+***Vztahy.*** Muriel je agentkou Strážců pera pod Davianem Martikovem, kontaktem a spojenkyní vůdce zvědů Strážců Urwina Martikova a bývalou snoubenkou Davianova zesnulého syna Elrica Martikova, který byl uvězněn, když pomáhal Doruově vzpouře proti hradu Ravenloft.
 
 
 <div class="statblock">
@@ -1616,73 +1614,73 @@
     <p><strong><em>Interpose.</em></strong> When a creature Muriel can see hits another target within 5 feet of Muriel with an attack, she can use her reaction to take the damage instead.</p>
 </div>
 
-## St. Andral's Church
-### Father Lucian Petrovich
-**Roleplaying Information**
-***Resonance.*** Father Petrovich should inspire gratitude with his hospitality, flattery with his willingness to listen and empathize, comfort with his warmth, serenity, and wisdom, and sympathy for his anxiety regarding the missing bones and the safety of his congregation.
+## Kostel svatého Andrala
+### Otec Lucian Petrovich
+**Pro hraní role**
+***Vyznění.*** Otec Petrovich by měl vzbuzovat vděčnost svou pohostinností, lichotit hráčům svou ochotou naslouchat a vcítit se, vzbuzovat pocit bezpečí svou vřelostí, klidem a moudrostí a soucit se svou úzkostí kvůli zmizelým kostem a bezpečí svých farníků.
 
-***Emotions.*** Father Petrovich’s most frequent emotions are thoughtfulness, hopefulness, concern, and compassion.
+***Emoce.*** Otec Petrovich nejčastěji cítí zamyšlení, naději, starost a soucit.
 
-***Motivations.*** Father Petrovich wants to keep Vallaki's spirits up, to keep the church a place of sanctuary and comfort, and to raise Yeska as best as he can.
+***Motivace.*** Otec Petrovich chce udržet ducha Vallaki, zachovat kostel jako místo útočiště a útěchy a co nejlépe vychovat Jesku.
 
-***Inspirations.*** When playing Father Petrovich, channel Uncle Iroh (*Avatar: The Last Airbender*), Michael Carpenter and Father Forthill (*The Dresden Files*), and Mr. Rogers (*Mr. Rogers' Neighborhood*).
+***Inspirace.*** Při hraní otce Petroviche se inspirujte postavami strýček Iroh (*Avatar: The Last Airbender*), Michael Carpenter a otec Forthill (*The Dresden Files*) a pan Rogers (*Mr. Rogers' Neighborhood*).
 
-**Character Information**
-***Persona.*** To strangers, Father Petrovich is a serene, humble, and compassionate priest who is always happy to share a word of praise or a few pearls of wisdom. To those he trusts, Father Petrovich is a dedicated and stalwart defender of his community, who nonetheless worries about his ability to keep his congregants safe. Deep down, Father Petrovich harbors a twinge of doubt about the Morninglord's providence and power, wondering if Strahd's awakening is a test of Barovians' faith or a sign that the land is forsaken forever.
+**O postavě**
+***Tvář.*** Pro cizince je otec Petrovich klidný, pokorný a soucitný kněz, který vždy rád věnuje slovo chvály nebo pár perel moudrosti. Pro ty, kterým důvěřuje, je oddaným a neochvějným ochráncem své obce, který se přesto bojí, zda dokáže své farníky ochránit. V hloubi duše otec Petrovich chová špetku pochybností o prozřetelnosti a moci Jitřního pána a přemítá, zda je Strahdovo probuzení zkouškou víry Barovanů, nebo znamením, že je země navždy zapomenuta.
 
-***Morale.*** In a fight, Father Petrovich would prefer to dissuade his attackers, surrendering peacefully if necessary to avoid unnecessary bloodshed. However, if an innocent life or the members of his congregation were threatened, he would fight to the death with a prayer on his lips and peace in his heart.
+***Morálka.*** V boji by otec Petrovich nejraději útočníky odradil, a bylo-li by třeba, pokojně by se vzdal, aby se vyhnul zbytečnému krveprolití. Pokud by však byl ohrožen nevinný život nebo jeho farníci, bojoval by až do smrti s modlitbou na rtech a pokojem v srdci.
 
-***Relationships.*** Father Petrovich is a mentor and father figure to the orphan and altar boy Yeska, the employer of the groundskeeper Milivoj, the brother of Baroness Lydia Petrovna, and the distant descendant of Tasha Petrovna, an ancient cleric of the Morninglord whose remains are kept in the catacombs of Castle Ravenloft.
+***Vztahy.*** Otec Petrovich je mentorem a otcovskou postavou pro sirotka a ministranta Jesku, zaměstnavatelem hrobníka Milivoje, bratrem baronky Lydie Petrovna a vzdáleným potomkem Taši Petrovna, dávné klerika Jitřního pána, jejíž ostatky leží v katakombách hradu Ravenloft.
 ### Milivoj
-**Roleplaying Information**
-***Resonance.*** Milivoj should inspire scorn with his gruff, cynical, and stubborn personality, sympathy for his frustration at his parents' addiction to dream pastries, and endearment to him for his wholehearted dedication to provide for his siblings, no matter the cost to himself.
+**Pro hraní role**
+***Vyznění.*** Milivoj by měl vzbuzovat opovržení svou nevrlou, cynickou a umíněnou povahou, soucit se svou frustrací ze závislosti rodičů na snovém pečivu a náklonnost svou bezvýhradnou oddaností péči o sourozence, ať ho to stojí cokoli.
 
-***Emotions.*** Milivoj's most frequent emotions are annoyance, worry, frustration, boredom, bitterness, and cynicism, and (when with his siblings) compassion, mirth, and joy.
+***Emoce.*** Milivoj nejčastěji cítí rozladění, starost, frustraci, nudu, hořkost a cynismus, a (se sourozenci) soucit, veselí a radost.
 
-***Motivations.*** Milivoj wants to provide for himself and his siblings.
+***Motivace.*** Milivoj chce uživit sebe a své sourozence.
 
-***Inspirations.*** When playing Milivoj, channel Katniss Everdeen (*The Hunger Games*), Arya Stark (*Game of Thrones*), and Carl Fredericksen (*Up*).
+***Inspirace.*** Při hraní Milivoje se inspirujte postavami Katniss Everdeen (*The Hunger Games*), Arya Stark (*Game of Thrones*) a Carl Fredericksen (*Up*).
 
-**Character Information**
-***Persona.*** To strangers, Milivoj is a quiet, gruff, and hardworking groundskeeper. To those he trusts, Milivoj is a loving and dedicated elder sibling, a frustrated and bitter son, and a desperate and confused young man.
+**O postavě**
+***Tvář.*** Pro cizince je Milivoj tichý, nevrlý a pracovitý hrobník. Pro ty, kterým důvěřuje, je milujícím a oddaným starším sourozencem, frustrovaným a zahořklým synem a zoufalým a zmateným mladíkem.
 
-***Morale.*** In a fight, Milivoj would brandish his shovel in an attempt to get his attacker to back down, but would quickly surrender if seriously wounded. (If defending his siblings, however, Milivoj would fiercely and gladly fight to the death.)
+***Morálka.*** V boji by Milivoj mával lopatou, aby útočníka přiměl couvnout, ale při vážném zranění by se rychle vzdal. (Pokud by však bránil své sourozence, bojoval by zuřivě a ochotně až do smrti.)
 
-***Relationships.*** Milivoj is employed by Father Lucian Petrovich, secretly works for the coffin maker Henrik van der Voort, and is the eldest of nine children belonging to Oleg and Jarzinka, two dream pastry-addicted Vallakians.
+***Vztahy.*** Milivoj pracuje pro otce Luciana Petroviche, tajně pracuje pro rakváře Henrika van der Voorta a je nejstarším z devíti dětí Olega a Jarzinky, dvou vallackých obyvatel závislých na snovém pečivu.
 
-## Vallakovich Manor
+## Vallakovichovo sídlo
 ### Baron Vargas Vallakovich
-**Roleplaying Information**
-***Resonance.*** Vargas should inspire frustration with his obstinance, disgust for his narcissistic arrogance, and mild amusement for his utter and ridiculous self-assurance.
+**Pro hraní role**
+***Vyznění.*** Vargas by měl vzbuzovat frustraci svou paličatostí, znechucení svou narcistickou arogancí a mírné pobavení svou naprostou a směšnou sebejistotou.
 
-***Emotions.*** Vargas most often feels annoyed, offended, satisfied, outraged, impatient, or smug.
+***Emoce.*** Vargas nejčastěji cítí rozladění, uraženost, uspokojení, pobouření, netrpělivost nebo samolibost.
 
-***Motivations.*** Vargas wants to secure his power free from Strahd's influence and lead Vallaki to escape the Mists by forcing everyone in the town to be happy.
+***Motivace.*** Vargas si chce upevnit moc bez Strahdova vlivu a dovést Vallaki k úniku z Mlh tím, že donutí každého ve městě být šťastný.
 
-***Inspirations.*** When playing Vargas, channel Lord Farquaad (Shrek), Joffrey Baratheon (Game of Thrones), and Governor Ratcliffe (Pocahontas).
+***Inspirace.*** Při hraní Vargase se inspirujte postavami lord Farquaad (Shrek), Joffrey Baratheon (Game of Thrones) a guvernér Ratcliffe (Pocahontas).
 
-**Character Information**
-***Persona.*** To the world, Vargas is an entitled, narcissistic, blue-blooded noble with a bad temper, delusions of salvation, and a love for praise and adoration.
+**O postavě**
+***Tvář.*** Pro svět je Vargas zhýčkaný, narcistický modrokrevný šlechtic s prchlivou povahou, bludy o spáse a láskou ke chvále a obdivu.
 
-***Morale.*** In a fight, Vargas would command his dogs, Claw and Fang, as well as Izek Strazni and any present guards to seize any who oppose him. If deprived of his defenders, Vargas would either attempt to flee, or—if flight were obstructed—grovel pathetically at the feet of his attacker, begging for mercy.
+***Morálka.*** V boji by Vargas poslal své psy Drápa a Tesáka, Izeka Strazniho a všechny přítomné stráže, aby zajali každého, kdo se mu postaví. Pokud by přišel o své ochránce, pokusil by se buď utéct, nebo – kdyby mu útěk byl znemožněn – by se ubožácky plazil u nohou útočníka a prosil o milost.
 
-***Relationships.*** Vargas, the burgomaster of Vallaki, is the father of Victor Vallakovich, the husband of Baroness Lydia Petrovna, the brother-in-law of Father Lucian Petrovich, and the son of the late Baron Valentin Vallakovich. He is also the employer and adoptive "father" of Izek Strazni, his captain of the guard and chief enforcer.
+***Vztahy.*** Vargas, purkmistr Vallaki, je otcem Victora Vallakoviche, manželem baronky Lydie Petrovna, švagrem otce Luciana Petroviche a synem zesnulého barona Valentina Vallakoviche. Je také zaměstnavatelem a adoptivním „otcem“ Izeka Strazniho, svého kapitána stráže a hlavního vykonavatele.
 ### Izek Strazni
-**Roleplaying Information**
-***Resonance.*** Izek should inspire disgust with his cruelty and indifference to human life, and discomfort with his unnerving interest in Ireena Kolyana.
+**Pro hraní role**
+***Vyznění.*** Izek by měl vzbuzovat znechucení svou krutostí a lhostejností k lidskému životu a nepohodlí svým znepokojivým zájmem o Ireenu Kolyana.
 
-***Emotions.*** Izek most often feels irritated, enraged, impatient, sadistic, obsessed, or bored.
+***Emoce.*** Izek nejčastěji cítí podráždění, zuřivost, netrpělivost, sadistické potěšení, posedlost nebo nudu.
 
-***Motivations.*** Izek wants to serve the Baron faithfully—and, far more importantly, find and possess the woman he's been dreaming of.
+***Motivace.*** Izek chce věrně sloužit baronovi – a, což je mnohem důležitější, najít a získat ženu, o které sní.
 
-***Inspirations.*** When playing Izek, channel Ser Gregor Clegane (Game of Thrones), Fenrir Greyback (Harry Potter), and Kratos (God of War).
+***Inspirace.*** Při hraní Izeka se inspirujte postavami ser Gregor Clegane (Game of Thrones), Fenrir Šedohřbet (Harry Potter) a Kratos (God of War).
 
-**Character Information**
-***Persona.*** To the world, Izek is a cruel and brutish enforcer with a love for fire and blood.
+**O postavě**
+***Tvář.*** Pro svět je Izek krutý a surový vykonavatel, který miluje oheň a krev.
 
-***Morale.*** In a fight, Izek would gladly draw his silvered battleaxe and fight to the death.
+***Morálka.*** V boji by Izek ochotně tasil svou postříbřenou válečnou sekeru a bojoval až do smrti.
 
-***Relationships.*** Izek is the adoptive "son" of Baron Vargas Vallakovich, the captain of Vallaki's town guard, a frequent customer of the toymaker Gadof Blinsky, and (unbeknownst to either of them) the biological brother of Ireena Kolyana.
+***Vztahy.*** Izek je adoptivní „syn“ barona Vargase Vallakoviche, kapitán městské stráže Vallaki, častý zákazník hračkáře Gadofa Blinského a (aniž by o tom kdokoli z nich věděl) rodný bratr Ireeny Kolyana.
 
 <div class="statblock">
 <h2>Izek Strazni, 1st Form</h2>
@@ -1801,117 +1799,117 @@
 </div>
 
 ### Victor Vallakovich
-Victor’s spellbook contains the _sending_ and _fear_ spells and does not contain _remove curse._
+Victorova kniha kouzel obsahuje kouzla _sending_ a _fear_ a neobsahuje _remove curse._
 
-**Roleplaying Information**
-***Resonance.*** Victor should make the players feel annoyed at his suspicion and condescension, sympathetic to his anxiety, frustration, and desperation, and endeared to his stubborn determination to see Stella healed.
+**Pro hraní role**
+***Vyznění.*** Victor by měl hráče rozladit svou podezíravostí a blahosklonností, vzbuzovat soucit se svou úzkostí, frustrací a zoufalstvím a náklonnost svým umíněným odhodláním vidět Stellu uzdravenou.
 
-***Emotions.*** Victor most often feels curious, frustrated, suspicious, excited, bored, anxious, desperate, or determined.
+***Emoce.*** Victor nejčastěji cítí zvědavost, frustraci, podezíravost, nadšení, nudu, úzkost, zoufalství nebo odhodlání.
 
-***Motivations.*** Victor wants to restore Stella’s soul to her body and escape Barovia.
+***Motivace.*** Victor chce vrátit Stellinu duši do jejího těla a uniknout z Barovie.
 
-***Inspirations.*** When playing Victor, channel Jonathan Byers (*Stranger Things*), Prince Zuko (*Avatar: The Last Airbender*), Raven (*Teen Titans*), and Perrin Aybara (*Wheel of Time*).
+***Inspirace.*** Při hraní Victora se inspirujte postavami Jonathan Byers (*Stranger Things*), princ Zuko (*Avatar: The Last Airbender*), Raven (*Teen Titans*) a Perrin Aybara (*Wheel of Time*).
 
-**Character Information**
-***Persona.*** To the world, Victor is a quiet, moody, and isolated young man with an awkward manner and a total lack of social graces. To those he trusts, Victor is a devoted and compassionate friend, with a spark of brilliance and the stubbornness of a mule. Only Victor knows that he secretly fears losing Stella’s friendship—both due to the harm caused by his *teleportation circle* and due to the time she’s spent with Erasmus van Richten in the Ethereal Plane.
+**O postavě**
+***Tvář.*** Pro svět je Victor tichý, náladový a osamělý mladík s neohrabaným vystupováním a naprostým nedostatkem společenského taktu. Pro ty, kterým důvěřuje, je oddaným a soucitným přítelem se záblesky geniality a mulí umíněností. Jen Victor sám ví, že se tajně bojí ztráty Stellina přátelství – jak kvůli škodě, kterou způsobil jeho *teleportation circle*, tak kvůli času, který strávila s Erasmem van Richtenem na Éterické úrovni.
 
-***Morale.*** In a fight, Victor would attempt to flee, but would resort to his most dangerous spells with wanton and amateurish abandon if cornered or if defending his friends or family.
+***Morálka.*** V boji by se Victor pokusil uprchnout, ale kdyby byl zahnán do kouta nebo bránil své přátele či rodinu, sáhl by s bezohlednou a amatérskou nerozvážností po svých nejnebezpečnějších kouzlech.
 
-***Relationships.*** Victor is the only child of Baron Vargas Vallakovich and Baroness Lydia Petrovna. He is a close friend to Stella Wachter, and a friendly (though wary) acquaintance to the ghost of Erasmus van Richten. Victor despises and fears Izek Strazni, who killed Victor’s childhood cat, Murka, by kicking it across a room when it wandered into his path two years ago. (Victor has since reanimated Murka’s skeleton through the use of his *animate dead* spell.)
+***Vztahy.*** Victor je jediné dítě barona Vargase Vallakoviche a baronky Lydie Petrovna. Je blízkým přítelem Stelly Wachter a přátelským (byť ostražitým) známým ducha Erasma van Richtena. Victor nenávidí Izeka Strazniho a bojí se ho – Izek před dvěma lety zabil Victorovu kočku z dětství, Murku, když mu vlezla do cesty a on ji kopnutím odmrštil přes celou místnost. (Victor od té doby Murčinu kostru oživil kouzlem *animate dead*.)
 
-## Blinsky Toys
+## Blinského hračkářství
 ### Gadof Blinsky
-**Roleplaying Information**
-***Resonance.*** Blinsky should inspire amusement with his accent, attire, and morbid aesthetic, endearment for his loneliness and sincerity, and sympathy for his terror of Izek.
+**Pro hraní role**
+***Vyznění.*** Blinsky by měl vzbuzovat pobavení svým přízvukem, oděvem a morbidní estetikou, náklonnost svou osamělostí a upřímností a soucit se svou hrůzou z Izeka.
 
-***Emotions.*** Blinsky most often feels cheerful, frightened, anxious, lonely, joyful, or melancholy.
+***Emoce.*** Blinsky nejčastěji cítí veselí, strach, úzkost, osamělost, radost nebo melancholii.
 
-***Motivations.*** Blinsky wants to use his macabre toys to bring joy to Barovia’s children and to succeed Fritz von Weerg as the greatest toymaker of history.
+***Motivace.*** Blinsky chce svými děsuplnými hračkami přinášet radost barovským dětem a stát se nástupcem Fritze von Weerga jako největší hračkář v dějinách.
 
-***Inspirations.*** When playing Blinsky, channel Olaf (*Frozen*), Rubeus Hagrid (*Harry Potter*), and Gepetto (*Pinocchio*).
+***Inspirace.*** Při hraní Blinského se inspirujte postavami Olaf (*Frozen*), Rubeus Hagrid (*Harry Potter*) a Gepetto (*Pinocchio*).
 
-**Character Information**
-***Persona.*** To the world, Gadof Blinsky is a cheerful toymaker with a love for the macabre. To those he trusts, Blinsky is a lonely and anxious man, fearful that his work will never be good enough to win his customers’ love.
+**O postavě**
+***Tvář.*** Pro svět je Gadof Blinsky veselý hračkář se zálibou v makabrálnu. Pro ty, kterým důvěřuje, je osamělým a úzkostným mužem, který se bojí, že jeho práce nikdy nebude dost dobrá, aby mu získala lásku zákazníků.
 
-***Morale.*** In a fight, Blinsky would plead for peace, stumbling over himself and babbling for mercy while looking for an opportunity to flee.
+***Morálka.*** V boji by Blinsky prosil o mír, zakopával by sám o sebe a blábolil o milost, zatímco by vyhlížel příležitost k útěku.
 
-***Relationships.*** Blinsky owns Piccolo, a pet monkey that was given to him by Rictavio, the traveling ringmaster. Blinsky also makes dolls resembling Ireena Kolyana for Izek Strazni, and receives a humble stipend to craft decorations for Baron Vallakovich’s weekly festivals.
-## Vistani Encampment
+***Vztahy.*** Blinsky vlastní Piccola, opičku, kterou mu daroval kočovný principál Rictavio. Blinsky také vyrábí pro Izeka Strazniho panenky podobné Ireeně Kolyana a dostává skromný příspěvek za výrobu dekorací na týdenní slavnosti barona Vallakoviche.
+## Tábor Vistani
 ### Luvash
-**Roleplaying Information**
-***Resonance.*** Luvash should make the players feel sympathetic to his grief, endeared to his dedication to his daughter, irritated with his stubbornness, and mildly uncomfortable with his hot temper.
+**Pro hraní role**
+***Vyznění.*** Luvash by měl v hráčích vzbuzovat soucit se svým žalem, náklonnost svou oddaností dceři, podráždění svou umíněností a mírné nepohodlí svou prchlivostí.
 
-***Emotions.*** Luvash most often feels angered, melancholy, anxious, guilty, desperate, frustrated, joyful, content, amused, or grateful.
+***Emoce.*** Luvash nejčastěji cítí hněv, melancholii, úzkost, vinu, zoufalství, frustraci, radost, spokojenost, pobavení nebo vděčnost.
 
-***Motivations.*** Luvash wants to ensure that his daughter, Arabelle, is safe and loved, and that the families of the Vistani encampment can thrive and prosper.
+***Motivace.*** Luvash chce zajistit, aby jeho dcera Arabelle byla v bezpečí a milovaná a aby rodiny z tábora Vistani vzkvétaly a prospívaly.
 
-***Inspirations.*** When playing Luvash, channel Boromir (*The Lord of the Rings*), Robert Baratheon (*A Game of Thrones*), Bob Parr (*The Incredibles*), and Wolverine (*X-Men*).
+***Inspirace.*** Při hraní Luvashe se inspirujte postavami Boromir (*The Lord of the Rings*), Robert Baratheon (*A Game of Thrones*), Bob Parr (*The Incredibles*) a Wolverine (*X-Men*).
 
-**Character Information**
-***Persona.*** To the world, Luvash is a gruff, stubborn brawler with an impatient spirit and a heart of gold. To those he trusts, Luvash is a fiercely devoted father with a soft and gentle compassion—but near-overwhelmed by anxiety for the safety of his daughter.
+**O postavě**
+***Tvář.*** Pro svět je Luvash nevrlý, umíněný rváč s netrpělivou povahou a zlatým srdcem. Pro ty, kterým důvěřuje, je zarputile oddaným otcem s jemným a laskavým soucitem – kterého však téměř přemáhá úzkost o bezpečí jeho dcery.
 
-***Morale.*** In a fight, Luvash would draw his blade to protect his people without a moment’s hesitation, but would swiftly sheathe it if necessary to keep Arabelle safe.
+***Morálka.*** V boji by Luvash bez okamžiku zaváhání tasil čepel, aby ochránil svůj lid, ale rychle by ji zasunul zpět, kdyby to bylo třeba pro Arabellino bezpečí.
 
-***Relationships.*** Luvash is the elder brother of Arrigal, one of Strahd’s spies. (Luvash doesn’t know that Arrigal is a spy for Strahd.) Luvash is also the father of Arabelle, whose mother was one of Madam Eva’s descendants, and—along with Arrigal—one of the two leaders of the Vistani camp outside of Vallaki.
+***Vztahy.*** Luvash je starší bratr Arrigala, jednoho ze Strahdových špehů. (Luvash neví, že Arrigal Strahdovi špehuje.) Luvash je také otcem Arabelle, jejíž matka byla jednou z potomků madam Evy, a – spolu s Arrigalem – jedním ze dvou vůdců tábora Vistani u Vallaki.
 ### Arrigal
-**Roleplaying Information**
-***Resonance.*** Arrigal should make the players feel insulted by his slight condescension, unnerved by his intense curiosity and veneer of cheerful courtesy, and—when they learn of it—both disgusted by and sympathetic to his decision to serve Strahd.
+**Pro hraní role**
+***Vyznění.*** Arrigal by měl hráče urážet svou lehkou blahosklonností, znepokojovat je svou intenzivní zvědavostí a pozlátkem veselé zdvořilosti a – až se o tom dozvědí – vzbuzovat znechucení i soucit svým rozhodnutím sloužit Strahdovi.
 
-***Emotions.*** Arrigal most often feels curious, suspicious, frustrated, resentful, relaxed, or amused.
+***Emoce.*** Arrigal nejčastěji cítí zvědavost, podezíravost, frustraci, zášť, uvolnění nebo pobavení.
 
-***Motivations.*** Arrigal wants to protect his family and ensure a bright future for Barovia’s Vistani, free of the resentments of the small-minded Barovians—a goal which he intends to accomplish by serving Strahd.
+***Motivace.*** Arrigal chce ochránit svou rodinu a zajistit barovským Vistani světlou budoucnost bez zášti malomyslných Barovanů – a tohoto cíle hodlá dosáhnout službou Strahdovi.
 
-***Inspirations.*** When playing Arrigal, channel Loki (*Thor*), Littlefinger (*A Game of Thrones*), and Hannibal Lecter (*The Silence of the Lambs*).
+***Inspirace.*** Při hraní Arrigala se inspirujte postavami Loki (*Thor*), Malíček (*A Game of Thrones*) a Hannibal Lecter (*The Silence of the Lambs*).
 
-**Character Information**
-***Persona.*** To the world, Arrigal is Luvash’s enforcer and adviser: a cautious, cheerful, and curious man who prefers to remain aloof from the troubles of others. To those he trusts, Arrigal is a dedicated uncle, a fierce advocate for the Vistani, and a duelist with a slew of deadly skills. Only Arrigal knows that he serves Strahd von Zarovich faithfully as one of his spies—and that he would go to great lengths to serve the vampire’s will in exchange for the prosperity of his family and people.
+**O postavě**
+***Tvář.*** Pro svět je Arrigal Luvashovým vykonavatelem a rádcem: opatrný, veselý a zvědavý muž, který se raději drží stranou od trápení druhých. Pro ty, kterým důvěřuje, je oddaným strýcem, zarputilým zastáncem Vistani a šermířem s celou řadou smrtících dovedností. Jen Arrigal sám ví, že věrně slouží Strahdovi von Zarovichovi jako jeden z jeho špehů – a že by pro upírovu vůli udělal téměř cokoli výměnou za prosperitu své rodiny a svého lidu.
 
-***Morale.*** In a fight, Arrigal would act with ruthless cunning, retreating as necessary before striking from the shadows, using deceit, manipulation, or dirty tricks to ensure an advantage.
+***Morálka.*** V boji by Arrigal jednal s bezohlednou mazaností – podle potřeby by ustoupil, aby pak udeřil ze stínů, a výhodu by si zajistil lstí, manipulací či špinavými triky.
 
-***Relationships.*** Arrigal is Luvash’s younger brother and Arabelle’s uncle. He is also a spy for Strahd and makes regular reports to Anastrasya, one of Strahd’s vampiric brides.
+***Vztahy.*** Arrigal je Luvashův mladší bratr a Arabellin strýc. Je také Strahdovým špehem a pravidelně podává hlášení Anastrasje, jedné ze Strahdových upířích nevěst.
 ### Kasimir Velikov
 
-**Roleplaying Information**
-***Resonance.*** Kasimir should make the players feel grateful for his competence and genuine interest in assisting them, mildly insulted by his slight condescension, mildly suspicious of his caginess, and sympathetic to his sorrow for the plight of his people.
+**Pro hraní role**
+***Vyznění.*** Kasimir by měl v hráčích vzbuzovat vděčnost za svou zručnost a upřímný zájem jim pomoci, mírně je urážet svou lehkou blahosklonností, vzbuzovat mírné podezření svou zdrženlivostí a soucit se svým žalem nad osudem svého lidu.
 
-***Emotions.*** Kasimir most often feels curious, frustrated, suspicious, excited, melancholy, nostalgic, somber, or regretful.
+***Emoce.*** Kasimir nejčastěji cítí zvědavost, frustraci, podezíravost, nadšení, melancholii, nostalgii, zachmuřenost nebo lítost.
 
-***Motivations.*** Kasimir wants to ensure the safety of the dusk elves and resurrect his sister, Patrina, once he’s freed her of Strahd’s dark influence and seen Strahd destroyed.
+***Motivace.*** Kasimir chce zajistit bezpečí soumračných elfů a vzkřísit svou sestru Patrinu, jakmile ji osvobodí od Strahdova temného vlivu a uvidí Strahda zničeného.
 
-***Inspirations.*** When playing Kasimir, channel Stephen Strange (*Doctor Strange*), Sherlock Holmes (*Sherlock*), Spock (*Star Trek*), and the Twelfth Doctor (*Doctor Who*).
+***Inspirace.*** Při hraní Kasimira se inspirujte postavami Stephen Strange (*Doctor Strange*), Sherlock Holmes (*Sherlock*), Spock (*Star Trek*) a Dvanáctý Doktor (*Doctor Who*).
 
-**Character Information**
-***Persona.*** To the world, Kasimir is a quiet and withdrawn scholar, with a powerful curiosity and a fierce dedication to his people. To those he trusts, Kasimir is a lost and broken man, guilt-ridden for his role in Patrina’s death and resigned to somber despair for the dusk elves’ future. Only Kasimir knows the lengths to which he is willing to go to resurrect his sister—and the price he is willing to pay.
+**O postavě**
+***Tvář.*** Pro svět je Kasimir tichý a uzavřený učenec s mocnou zvědavostí a zarputilou oddaností svému lidu. Pro ty, kterým důvěřuje, je ztraceným a zlomeným mužem, kterého sužuje vina za podíl na Patrinině smrti a který propadl zachmuřenému zoufalství nad budoucností soumračných elfů. Jen Kasimir sám ví, kam až je ochoten zajít, aby svou sestru vzkřísil – a jakou cenu je ochoten zaplatit.
 
-***Morale.*** In a fight, Kasimir would attempt to negotiate a peace, but would not hesitate to unleash his most powerful spells—or use his magic to escape—if a diplomatic solution proved untenable.
+***Morálka.*** V boji by se Kasimir pokusil vyjednat mír, ale kdyby se diplomatické řešení ukázalo jako neudržitelné, neváhal by rozpoutat svá nejmocnější kouzla – nebo pomocí magie uniknout.
 
-***Relationships.*** Kasimir is the leader of the dusk elf encampment and the younger brother of the late Patrina Velikovna, a **banshee** who resides in the catacombs of Castle Ravenloft. Kasimir is also the cousin of Rahadin, Strahd’s chamberlain, and the nephew of the late dusk elf prince, Erevan Löwenhart. (Kasimir is not a direct blood relation of Erevan, who married Kasimir’s aunt, Lorelei.)
+***Vztahy.*** Kasimir je vůdcem tábora soumračných elfů a mladším bratrem zesnulé Patriny Velikovna, banshee (**banshee**), která přebývá v katakombách hradu Ravenloft. Kasimir je také bratrancem Rahadina, Strahdova komořího, a synovcem zesnulého soumračného elfího prince Erevana Löwenharta. (Kasimir není s Erevanem přímo pokrevně spřízněn – Erevan si vzal Kasimirovu tetu Lorelei.)
 ## Wachterhaus
 ### Lady Fiona Wachter
-Lady Wachter still has the statistics of a **priest**. However, she has a different list of prepared spells:
+Lady Wachter má stále statistiky kněze (**priest**). Má však jiný seznam připravených kouzel:
 
-* Cantrips (at will): _light, toll the dead, thaumaturgy_ 
-* 1st level (4 slots): _command, sanctuary, bane_ 
-* 2nd level (3 slots): _blindness/deafness, zone of truth, hold person_ 
-* 3rd level (2 slots): _animate dead, spirit guardians_
+* Triky (libovolně): _light, toll the dead, thaumaturgy_ 
+* 1. úroveň (4 pozice): _command, sanctuary, bane_ 
+* 2. úroveň (3 pozice): _blindness/deafness, zone of truth, hold person_ 
+* 3. úroveň (2 pozice): _animate dead, spirit guardians_
 
-**Roleplaying Information**
-***Resonance.*** Lady Wachter should inspire wariness for her loyalty to Strahd, grudging respect for her streak of pragmatic rationality, endearment for her dedication to her children, and pity for the tragedy of her family.
+**Pro hraní role**
+***Vyznění.*** Lady Wachter by měla vzbuzovat ostražitost svou oddaností Strahdovi, neochotný respekt svým pragmatickým rozumem, náklonnost svou oddaností dětem a lítost nad tragédií své rodiny.
 
-***Emotions.*** Lady Wachter most often feels concerned, apprehensive, irate, melancholic, satisfied, thoughtful, determined, stern, or (with her children) compassionate and loving.
+***Emoce.*** Lady Wachter nejčastěji cítí starost, obavy, rozhořčení, melancholii, uspokojení, zamyšlení, odhodlání, přísnost nebo (se svými dětmi) soucit a lásku.
 
-***Motivations.*** Lady Wachter wants to keep Vallaki—and especially her children—safe from harm. To that end, she hopes to see Baron Vargas Vallakovich removed from power and to reassure Strahd von Zarovich that Vallaki is no danger to his rule.
+***Motivace.*** Lady Wachter chce ochránit Vallaki – a zejména své děti – před újmou. Za tím účelem doufá, že barona Vargase Vallakoviche zbaví moci a ujistí Strahda von Zaroviche, že Vallaki jeho vládě nijak nehrozí.
 
-***Inspirations.*** When playing Lady Wachter, channel Moiraine Damodred (The Wheel of Time), Olenna Tyrell (Game of Thrones), Minerva McGonagall (Harry Potter), and Lady Jessica (Dune).
+***Inspirace.*** Při hraní lady Wachter se inspirujte postavami Moiraine Damodred (The Wheel of Time), Olenna Tyrell (Game of Thrones), Minerva McGonagallová (Harry Potter) a lady Jessica (Dune).
 
-**Character Information**
-***Persona.*** To the world, Lady Wachter is a cold, cunning, and cordial noblewoman. To those she trusts, Lady Wachter is a melancholic, wry, yet fiercely determined advocate for what she sees as the good of Vallaki. Only Lady Wachter herself appreciates the depth of love she feels for her children—and her shattered sense of faith and hope.
+**O postavě**
+***Tvář.*** Pro svět je lady Wachter chladná, mazaná a zdvořilá šlechtična. Pro ty, kterým důvěřuje, je melancholickou, ironickou, a přesto zarputile odhodlanou zastánkyní toho, co považuje za dobro Vallaki. Jen lady Wachter sama chápe hloubku lásky, kterou cítí ke svým dětem – a svou roztříštěnou víru a naději.
 
-***Morale.*** In a fight, Lady Wachter would attempt to negotiate or flee, seeking any means necessary to quell hostilities, up to and including outright surrender. If necessary to save her life or those of her children, however, she would fight to the death with bitter ferocity.
+***Morálka.*** V boji by se lady Wachter pokusila vyjednávat nebo uprchnout a hledala by jakýkoli způsob, jak nepřátelství utlumit, včetně bezpodmínečné kapitulace. Pokud by však bylo třeba zachránit život svůj či svých dětí, bojovala by až do smrti s hořkou zuřivostí.
 
-***Relationships.*** Lady Wachter is the widow of the deceased Nikolai Wachter I, and the mother of Nikolai Wachter II, Karl Wachter, and Stella Wachter. She is the employer of the **spy** Ernst Larnak, and an outspoken critic of Baron Vargas Vallakovich.
+***Vztahy.*** Lady Wachter je vdovou po zesnulém Nikolaiovi Wachterovi I. a matkou Nikolaie Wachtera II., Karla Wachtera a Stelly Wachter. Zaměstnává špeha (**spy**) Ernsta Larnaka a je otevřenou kritičkou barona Vargase Vallakoviche.
 
-### Gallows Speaker
+### Šibeniční mluvčí (Gallows Speaker)
 
 <div class="statblock">
 <h2>Speaker of the Gallows</h2>
@@ -2033,42 +2031,42 @@ Lady Wachter still has the statistics of a **priest**. However, she has a diffe
 <p><strong><em>Haunting Echoes.</em></strong> In response to taking damage from a creature, the gallows speaker forces that creature to make a DC 16 Wisdom saving throw. On a failure, that creature takes 10 (4d4) psychic damage and has disadvantage on the next attack roll or ability check it makes before the start of its next turn.</p>
 </div>
 
-# Village of Krezk
+# Vesnice Krezk
 ## Baron Dmitri Krezkov
-**Roleplaying Information.**
-***Resonance.*** Dmitri should inspire comfort with his quiet confidence and leadership, sympathy for his anxiety and grief following his son's disappearance, and mild annoyance for his stubbornness and habitual suspicion of outsiders.
+**Pro hraní role.**
+***Vyznění.*** Dmitri by měl vzbuzovat pocit bezpečí svou tichou sebejistotou a vůdcovstvím, soucit se svou úzkostí a žalem po zmizení syna a mírné rozladění svou umíněností a zvykovou podezíravostí vůči cizincům.
 
-***Emotions.*** Dmitri most often feels concerned, melancholy, somber, determined, wary, stubborn, or gracious.
+***Emoce.*** Dmitri nejčastěji cítí starost, melancholii, zachmuřenost, odhodlání, ostražitost, umíněnost nebo laskavost.
 
-***Motivations.*** Dmitri wants to protect his village and keep his family together.
+***Motivace.*** Dmitri chce ochránit svou vesnici a udržet svou rodinu pohromadě.
 
-***Inspirations.*** When playing Dmitri, channel Eddard Stark (*Game of Thrones*), King Théoden (*Lord of the Rings*) and Stoick the Vast (*How to Train Your Dragon*).
+***Inspirace.*** Při hraní Dmitriho se inspirujte postavami Eddard Stark (*Game of Thrones*), král Théoden (*Lord of the Rings*) a Kliďas Veliký (Stoick the Vast, *How to Train Your Dragon*).
 
-**Character Information**
-***Persona.*** To the world, Dmitri is a grim, but warm leader. To those he trusts, Dmitri is a warm and loving father, husband, and friend. Only Dmitri knows the extent of his grief, anxiety, and guilt regarding his family's curse and the fate of his children and wife.
+**O postavě**
+***Tvář.*** Pro svět je Dmitri zachmuřený, ale vřelý vůdce. Pro ty, kterým důvěřuje, je vřelým a milujícím otcem, manželem a přítelem. Jen Dmitri sám zná rozsah svého žalu, úzkosti a viny kvůli kletbě své rodiny a osudu svých dětí a ženy.
 
-***Morale.*** In a fight, Dmitri would act only to protect himself or his loved ones, beginning by warning his opponent to stand down, then fighting fiercely until his opponent yielded or was defeated.
+***Morálka.*** V boji by Dmitri jednal jen na ochranu sebe či svých blízkých – nejprve by protivníka varoval, ať ustoupí, a pak by zuřivě bojoval, dokud by se protivník nevzdal nebo nebyl poražen.
 
-***Relationships.*** Dmitri, a secret **werewolf**, is the husband of Baroness Anna Krezkova, the brother of the **werewolf** cleric of Mother Night Zuleika Toranescu, the father of Kala and Ilya Krezkov, and the burgomaster of the village of Krezk.
+***Vztahy.*** Dmitri, tajný vlkodlak (**werewolf**), je manželem baronky Anny Krezková, bratrem vlkodlačí (**werewolf**) kleričky Matky Noci Zuleiky Toranescu, otcem Kaly a Ilji Krezkovových a purkmistrem vesnice Krezk.
 
 
-# Abbey of St. Markovia
+# Opatství svaté Markovie
 ### Ezmerelda d'Avenir
-**Roleplaying Information**
-***Resonance.*** Ezmerelda should inspire amusement for her irreverent sense of humor, gratitude for her cool competence, endearment for her fiery spirit in the face of adversity, and sympathy for her complicated feelings regarding Dr. Rudolph van Richten.
+**Pro hraní role**
+***Vyznění.*** Ezmerelda by měla vzbuzovat pobavení svým neuctivým smyslem pro humor, vděčnost za svou chladnokrevnou zručnost, náklonnost svým ohnivým duchem tváří v tvář nepřízni a soucit se svými složitými city k dr. Rudolphu van Richtenovi.
 
-***Emotions.*** Ezmerelda most often feels determined, thoughtful, skeptical, proud, enthusiastic, angry, amused, wary, or cautious.
+***Emoce.*** Ezmerelda nejčastěji cítí odhodlání, zamyšlení, skepsi, hrdost, nadšení, hněv, pobavení, ostražitost nebo opatrnost.
 
-***Motivations.*** Ezmerelda wants to save innocents from things that go "bump!" in the night, escape her parents' dark legacy, and prove herself as capable a vampire hunter as Dr. Van Richten.
+***Motivace.*** Ezmerelda chce zachraňovat nevinné před věcmi, co v noci „dělají bububu“, uniknout temnému odkazu svých rodičů a dokázat, že je stejně schopnou lovkyní upírů jako dr. Van Richten.
 
-***Inspirations.*** The Tenth Doctor (*Doctor Who*), Captain Jack Harkness (*Doctor Who*), Buffy Summers (*Buffy the Vampire Slayer*), Malcolm Reynolds (*Firefly*)
+***Inspirace.*** Desátý Doktor (*Doctor Who*), kapitán Jack Harkness (*Doctor Who*), Buffy Summers (*Buffy the Vampire Slayer*), Malcolm Reynolds (*Firefly*)
 
-**Character Information**
-***Persona.*** To the world, Ezmerelda is a cool, suave, professional monster hunter. To those she trusts, Ezmerelda is a fiery, wise-cracking, and eternally loyal friend. Deep down, Ezmerelda wonders if Dr. Van Richten thought she wasn't good enough—or if her family's crimes against him are enough to stain her legacy forever.
+**O postavě**
+***Tvář.*** Pro svět je Ezmerelda chladnokrevná, uhlazená, profesionální lovkyně netvorů. Pro ty, kterým důvěřuje, je ohnivou, vtipkující a navždy věrnou přítelkyní. V hloubi duše Ezmerelda přemítá, zda si dr. Van Richten myslel, že není dost dobrá – nebo zda zločiny její rodiny proti němu stačí k tomu, aby navždy poskvrnily její odkaz.
 
-***Morale.*** In a fight, Ezmerelda would move swiftly and tactically to secure an insurmountable advantage, then strike when the moment was right.
+***Morálka.*** V boji by Ezmerelda jednala rychle a takticky, aby si zajistila nepřekonatelnou výhodu, a pak by udeřila ve správnou chvíli.
 
-***Relationships.*** Ezmerelda is the former student of Dr. Rudolph van Richten, and the daughter of the d'Avenirs who kidnapped and sold his son, Erasmus, to the vampire Baron Metus.
+***Vztahy.*** Ezmerelda je bývalou žačkou dr. Rudolpha van Richtena a dcerou d'Avenirových, kteří unesli jeho syna Erasma a prodali ho upírovi baronu Metusovi.
 
 <div class="statblock">
     <h2>Ezmerelda d'Avenir</h2>
@@ -2129,23 +2127,23 @@ Lady Wachter still has the statistics of a **priest**. However, she has a diffe
     <p><strong><em>Cast Spell.</em></strong> Ezmerelda casts <em>zephyr strike</em>.
 </div>
 
-## The Abbot
-### Before Redemption
-**Roleplaying Information**
-***Resonance.*** The Abbot should inspire discomfort with his stoicism and routine observations regarding "mortals," disgust for his lack of respect for human life or values, anger for his supreme and unshakeable self-confidence, and gratitude for his (somewhat off-putting) friendliness and willingness to cure the players of lycanthropy without cost.
+## Opat
+### Před vykoupením
+**Pro hraní role**
+***Vyznění.*** Opat by měl vzbuzovat nepohodlí svým stoicismem a rutinními poznámkami o „smrtelnících“, znechucení svým nedostatkem úcty k lidskému životu či hodnotám, hněv svou svrchovanou a neotřesitelnou sebejistotou a vděčnost za svou (poněkud odpudivou) přátelskost a ochotu vyléčit hráče z lykantropie zdarma.
 
-***Emotions.*** The Abbot most often feels curious, intrigued, cold, dispassionate, or (rarely) enraged.
+***Emoce.*** Opat nejčastěji cítí zvědavost, zaujetí, chlad, nezaujatost nebo (zřídka) zuřivost.
 
-***Motivations.*** The Abbot wants to lift the "curse" upon Barovia and preserve the "sanctity" of the Abbey of Saint Markovia.
+***Motivace.*** Opat chce sejmout z Barovie „kletbu“ a zachovat „posvátnost“ Opatství svaté Markovie.
 
-***Inspirations.*** When playing the Abbot, channel Vision (*Marvel*), Data (*Star Trek*), and Dr. Manhattan (*Watchmen*).
+***Inspirace.*** Při hraní Opata se inspirujte postavami Vision (*Marvel*), Data (*Star Trek*) a Dr. Manhattan (*Watchmen*).
 
-**Character Information**
-***Persona.*** To the world, the Abbot is a serene, but inhumanly dispassionate holy man and "scientist." Only the Abbot knows that he is Ithuriel: an angel of the Morninglord sent to honor the memory of Saint Markovia.
+**O postavě**
+***Tvář.*** Pro svět je Opat klidný, ale nelidsky nezaujatý svatý muž a „vědec“. Jen Opat sám ví, že je Ithuriel: anděl Jitřního pána seslaný, aby uctil památku svaté Markovie.
 
-***Morale.*** In a fight, the Abbot would reveal his divine form, then command his enemies to lay down their weapons and surrender. If they failed to do so, he would attack them mercilessly, seeking to crush any resistance until and unless they surrendered or fled.
+***Morálka.*** V boji by Opat odhalil svou božskou podobu a pak by svým nepřátelům přikázal složit zbraně a vzdát se. Pokud by tak neučinili, nemilosrdně by na ně zaútočil a snažil se rozdrtit jakýkoli odpor, dokud by se nevzdali nebo neutekli.
 
-***Relationships.*** The Abbot, an angel of the Morninglord once called Ithuriel, is the master of the Abbey of Saint Markovia, including the **mongrelfolk** Otto, Zygfrek, and Clovin Belview. He is also the creator of the **flesh golem** Vasilka and the resurrector of Kala Krezkova.
+***Vztahy.*** Opat, anděl Jitřního pána kdysi zvaný Ithuriel, je pánem Opatství svaté Markovie včetně kříženců (**mongrelfolk**) Otta, Zygfreka a Clovina Belviewových. Je také tvůrcem masového golema (**flesh golem**) Vasilky a tím, kdo vzkřísil Kalu Krezková.
 
 
 <div class="statblock">
@@ -2277,70 +2275,69 @@ At will: detect evil and good<br>
 <p><strong><em>Frightful Presence (1/day).</em></strong> In response to assuming his second form, Ithuriel forces each creature of his choice within 120 feet that is aware of him to make a DC 18 Wisdom saving throw. On a failure, a creature is frightened of Ithuriel until the end of its next turn. A creature that fails the saving throw and has 30 hit points or fewer falls unconscious for 1 minute, until it takes damage, or until someone uses an action to shake or slap it awake.</p>
 </div>
 
-### After Redemption
-Ithuriel uses the statistics of a **pegasus**, but with the **healing touch** feature of a **unicorn** and the size, creature type, languages, and ***change shape*** feature of a **deva**. Replace the pegasus’s ***hooves*** attack with the following: ***Mace.*** *Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit*: 1d6 + 4 bludgeoning damage plus 4 (1d8) radiant damage. In addition, Ithuriel can cast *raise dead* once per day, but no more than three times per year.
+### Po vykoupení
+Ithuriel používá statistiky pegase (**pegasus**), ale se schopností **healing touch** jednorožce (**unicorn**) a s velikostí, typem tvora, jazyky a schopností ***change shape*** devy (**deva**). Útok pegase ***hooves*** nahraďte následujícím: ***Mace.*** *Melee Weapon Attack:* +6 k zásahu, dosah 5 stop, jeden cíl. *Zásah*: 1d6 + 4 drtivého (bludgeoning) zranění plus 4 (1d8) zářivého (radiant) zranění. Ithuriel navíc může jednou denně seslat *raise dead*, ale nejvýše třikrát do roka.
 
-**Roleplaying Information**
-***Resonance.*** Ithuriel should inspire endearment for his determination to repair the harm he has done, comfort for his deep compassion and care, and gratitude for his earnest efforts to aid the players.
+**Pro hraní role**
+***Vyznění.*** Ithuriel by měl vzbuzovat náklonnost svým odhodláním napravit škody, které způsobil, pocit bezpečí svým hlubokým soucitem a péčí a vděčnost za své upřímné snahy hráčům pomoci.
 
-***Emotions.*** Ithuriel most often feels thoughtful, sorrowful, cheerful, guilty, ashamed, apprehensive, defiant, bold, or serene.
+***Emoce.*** Ithuriel nejčastěji cítí zamyšlení, smutek, veselí, vinu, stud, obavy, vzdor, odvahu nebo klid.
 
-***Motivations.*** Ithuriel wants to repair the harm he has done to Vasilka, the Belviews, the Krezkovs, and the players, and to defend the Abbey and the village of Krezk from those who might wish them harm.
+***Motivace.*** Ithuriel chce napravit škody, které způsobil Vasilce, Belviewovým, Krezkovovým a hráčům, a bránit Opatství a vesnici Krezk před těmi, kdo by jim mohli chtít ublížit.
 
-***Inspirations.*** When roleplaying Ithuriel, channel Zuko (*Avatar: The Last Airbender*), Neji Hyuuga (*Naruto*), and Father Forthill (*The Dresden Files*).
+***Inspirace.*** Při hraní Ithuriela se inspirujte postavami Zuko (*Avatar: The Last Airbender*), Neji Hyuuga (*Naruto*) a otec Forthill (*The Dresden Files*).
 
-**Character Information**
-***Persona.*** To the world, Ithuriel is a mature, contemplative youth with a strong sense of humility and a deep compassion for others. To those he trusts, Ithuriel is a young angel persevering to reassemble his purpose and identity following his corruption, defeat, and restoration.
+**O postavě**
+***Tvář.*** Pro svět je Ithuriel vyzrálý, přemýšlivý mladík se silným smyslem pro pokoru a hlubokým soucitem s druhými. Pro ty, kterým důvěřuje, je mladým andělem, který po svém zkažení, porážce a obnovení vytrvale skládá dohromady svůj smysl a identitu.
 
-***Morale.*** In a fight, Ithuriel would seek to calm his foe, but would not hesitate to forcefully defend an innocent threatened by enemies of ill intent.
+***Morálka.*** V boji by se Ithuriel snažil svého protivníka uklidnit, ale neváhal by rázně bránit nevinného, kterého ohrožují nepřátelé se zlými úmysly.
 
 ## Vasilka
-**Roleplaying Information**
-***Resonance.*** Vasilka should inspire endearment for her clumsy sweetness, occasionally awkward naivete, overpowering innocence, insatiable love of learning, and ability to find a silver lining to every cloud; sympathy for her anxiety and fear of angering the Abbot; and flattery for her genuine and rapt fascination with the players and their heroic adventures.
+**Pro hraní role**
+***Vyznění.*** Vasilka by měla vzbuzovat náklonnost svou nemotornou sladkostí, občas neohrabanou naivitou, odzbrojující nevinností, neukojitelnou touhou po poznání a schopností najít na každém mraku stříbrný lem; soucit se svou úzkostí a strachem, že rozhněvá Opata; a lichotit hráčům svou upřímnou a zaujatou fascinací jimi a jejich hrdinskými dobrodružstvími.
 
-***Emotions.*** Vasilka most often feels curious, joyful, thoughtful, shy, anxious, hopeful, and dreamy.
+***Emoce.*** Vasilka nejčastěji cítí zvědavost, radost, zamyšlení, plachost, úzkost, naději a zasněnost.
 
-***Motivations.*** Vasilka wants to make the Abbot happy, befriend her **flesh golem** "brother," and learn as much as she can about people and the world.
+***Motivace.*** Vasilka chce udělat Opatovi radost, spřátelit se se svým „bratrem“, masovým golemem (**flesh golem**), a naučit se co nejvíc o lidech a o světě.
 
-***Inspirations.*** When playing Vasilka, channel Newt Scamander (*Fantastic Beasts*), Hinata Hyuuga (*Naruto*), and Alice (*Alice in Wonderland*).
+***Inspirace.*** Při hraní Vasilky se inspirujte postavami Mlok Scamander (*Fantastic Beasts*), Hinata Hyuuga (*Naruto*) a Alenka (*Alice in Wonderland*).
 
-**Character Information**
-***Persona.*** To the world, Vasilka is a polite, withdrawn, and well-mannered maiden. To those she trusts, she is a shy, occasionally anxious, and desperately curious spirit.
+**O postavě**
+***Tvář.*** Pro svět je Vasilka zdvořilá, uzavřená a dobře vychovaná dívka. Pro ty, kterým důvěřuje, je plachou, občas úzkostnou a zoufale zvídavou duší.
 
-***Morale.*** At the time the players meet her, Vasilka would cower and plead for peace if attacked, not fighting even to defend herself.
+***Morálka.*** V době, kdy ji hráči potkají, by se Vasilka při napadení krčila a prosila o mír a nebojovala by ani na vlastní obranu.
 
-***Relationships.*** Vasilka is the Abbot's creation and the "younger sister" of the Abbey's mindless **flesh golem**.
+***Vztahy.*** Vasilka je Opatovým výtvorem a „mladší sestrou“ bezduchého masového golema (**flesh golem**) z Opatství.
 
 
 
-# The Wizard of Wines
-When roleplaying the Martikov family, keep the following information in mind:
+# Vinařství Čaroděj vín
+Při hraní rodiny Martikovových mějte na paměti následující:
 
-* **Adrian** is two years older than Urwin, and is generally quiet and observant, though he isn’t afraid to take charge when necessary. He takes no sides in the feud between Davian and Urwin and believes that Elric died fighting for what he believed in, and that his death should therefore be respected. Adrian should make the players feel flattered and grateful, and most often feels thoughtful, determined, or melancholy.
-* **Elvir** is ten years younger than Urwin and the twin brother of the late Elric Martikov, and is generally sharp, sarcastic, and quick-tempered. He believes that Davian was wrong to scorn Urwin, and that the theft of the third enchanted gem likely wasn’t Urwin’s fault. He shares freely his position that Elric’s death was worthless, and that the whole family would be better off had he never gone to Castle Ravenloft to fight in Doru’s rebellion. Deep down, however, Elvir feels deeply betrayed that Elric would go to fight Strahd without him. Elvir should make the players feel irritated, insulted, sympathetic, and endeared to him, and most often feels frustrated, annoyed, melancholy, angry, determined, or amused.
-* **Stefania** is five years older than Urwin. She doesn’t begrudge Urwin for the theft of the third enchanted gem, but shares Davian’s position that Urwin was most likely mistaken about what he saw. She believes that Elric’s death was a tragedy, but that he was an adult member of the Keepers of the Feather and that his choice therefore deserves respect. Stefania should make the players feel comforted and grateful, and most often feels cheerful or determined.
-* **Dag**, who married into the Martikov family, takes no position on Davian’s feud with Urwin, though he shares Stefania’s position that Elric’s death was a tragedy but his choice deserves respect. He most often feels amused, thoughtful, playful, or determined, and should make the players feel grateful, amused, and endeared to him.
-* **Claudiu** doesn’t care about Davian’s feud with Urwin, and believes that Elric’s death was a clear signal that resisting Strahd is hopeless and anyone who does so is doomed to failure. He most often feels grim, bored, annoyed, frustrated, or melancholy, and should make the players feel irritated, insulted, and sympathetic to him.
-* **Martin and Viggo** don’t know about Davian’s feud with Urwin, who they have never met. They don’t understand the full nature of Elric’s revolt against Castle Ravenloft, but know enough to understand that he died there. They most often feel playful, bored, fearful, intrigued, or excited, and should make the players feel flattered, amused, and endeared to them.
-* **Davian** is the patriarch of the Martikov family and the widower of his late wife, Mirabel Oraonova. Publicly, he avows that Elric was a fool, insubordinate, and disobedient for refusing Davian’s command to stay away from Castle Ravenloft. Deep down, Davian is shattered that the last words he spoke to his son before Elric’s death were, “*And don’t come back!*" Davian most often feels annoyed, irritated, satisfied, or grumpy, and should make the players feel insulted, grateful, and sympathetic to him.
-
-# The Werewolf Den
+* **Adrian** je o dva roky starší než Urwin a je obvykle tichý a pozorný, ačkoli se nebojí v případě potřeby převzít velení. Ve sporu mezi Davianem a Urwinem nestraní nikomu a věří, že Elric zemřel v boji za to, v co věřil, a že jeho smrt by proto měla být respektována. Adrian by měl hráčům lichotit a vzbuzovat jejich vděčnost a nejčastěji cítí zamyšlení, odhodlání nebo melancholii.
+* **Elvir** je o deset let mladší než Urwin a je dvojčetem zesnulého Elrica Martikova; je obvykle bystrý, sarkastický a prchlivý. Věří, že Davian neměl Urwinem pohrdat a že krádež třetího očarovaného drahokamu nejspíš nebyla Urwinova vina. Otevřeně tvrdí, že Elricova smrt byla k ničemu a že celé rodině by bylo lépe, kdyby nikdy nešel na hrad Ravenloft bojovat v Doruově vzpouře. V hloubi duše se však Elvir cítí hluboce zrazen tím, že Elric šel bojovat proti Strahdovi bez něj. Elvir by měl hráče dráždit, urážet, vzbuzovat jejich soucit i náklonnost a nejčastěji cítí frustraci, rozladění, melancholii, hněv, odhodlání nebo pobavení.
+* **Stefania** je o pět let starší než Urwin. Krádež třetího očarovaného drahokamu Urwinovi nezazlívá, ale sdílí Davianův názor, že se Urwin v tom, co viděl, nejspíš mýlil. Věří, že Elricova smrt byla tragédie, ale že byl dospělým členem Strážců pera a jeho volba si proto zaslouží respekt. Stefania by měla hráče utěšovat a vzbuzovat jejich vděčnost a nejčastěji cítí veselí nebo odhodlání.
+* **Dag**, který se do rodiny Martikovových přiženil, k Davianovu sporu s Urwinem nezaujímá žádný postoj, ačkoli sdílí Stefaniin názor, že Elricova smrt byla tragédie, ale jeho volba si zaslouží respekt. Nejčastěji cítí pobavení, zamyšlení, hravost nebo odhodlání a měl by v hráčích vzbuzovat vděčnost, pobavení a náklonnost.
+* **Claudiu** se o Davianův spor s Urwinem nestará a věří, že Elricova smrt byla jasným znamením, že vzdorovat Strahdovi je beznadějné a každý, kdo to zkusí, je odsouzen k nezdaru. Nejčastěji cítí zachmuřenost, nudu, rozladění, frustraci nebo melancholii a měl by hráče dráždit, urážet a vzbuzovat jejich soucit.
+* **Martin a Viggo** o Davianově sporu s Urwinem, kterého nikdy nepotkali, nevědí. Nechápou plně podstatu Elricovy vzpoury proti hradu Ravenloft, ale vědí dost na to, aby chápali, že tam zemřel. Nejčastěji cítí hravost, nudu, strach, zaujetí nebo nadšení a měli by hráčům lichotit, bavit je a vzbuzovat jejich náklonnost.
+* **Davian** je patriarchou rodiny Martikovových a vdovcem po své zesnulé ženě Mirabel Oraonova. Veřejně prohlašuje, že Elric byl hlupák, neposlušný a vzpurný, když odmítl Davianův příkaz držet se od hradu Ravenloft dál. V hloubi duše je Davian zdrcený tím, že poslední slova, která svému synovi před Elricovou smrtí řekl, zněla: „*A už se nevracej!*“ Davian nejčastěji cítí rozladění, podráždění, uspokojení nebo nevrlost a měl by hráče urážet a vzbuzovat jejich vděčnost i soucit.
+# Vlčí doupě
 ## Bianca Stoyanovich
-**Roleplaying Information**
-***Resonance.*** When the players first meet her, Bianca should inspire sympathy for her anxiety and uncertainty and endearment for her good spirits in the faith of a stressful dilemma.
+**Pro hraní role**
+***Vyznění.*** Když ji hráči poprvé potkají, měla by Bianca vzbuzovat soucit se svou úzkostí a nejistotou a náklonnost svou dobrou náladou tváří v tvář stresujícímu dilematu.
 
-***Emotions.*** Bianca most often feels melancholy, cheerful, amused, thoughtful, curious, desperate, or anxious.
+***Emoce.*** Bianca nejčastěji cítí melancholii, veselí, pobavení, zamyšlení, zvědavost, zoufalství nebo úzkost.
 
-***Motivations.*** Bianca wants to keep Kiril safe, happy, and sane while protecting the pack and innocent Barovians from his wrath, hunger, and ambitions.
+***Motivace.*** Bianca chce, aby byl Kiril v bezpečí, šťastný a při smyslech, a zároveň chránit smečku a nevinné Barovany před jeho hněvem, hladem a ambicemi.
 
-***Inspirations.*** When playing Bianca, channel Yennefer of Vengerberg (*The Witcher*), Rogue (*X-Men*), and Princess Amidala (*Star Wars*).
+***Inspirace.*** Při hraní Biancy se inspirujte postavami Yennefer z Vengerbergu (*The Witcher*), Rogue (*X-Men*) a princezna Amidala (*Star Wars*).
 
-**Character Information**
-***Persona.*** To the world, Bianca is an excitable, albeit surprisingly refined woman. To those she trusts, Bianca is anxious and desperate to bring Kiril back from the brink of madness. Deep down, Bianca wonders if she regrets joining Kiril as a **werewolf**.
+**O postavě**
+***Tvář.*** Pro svět je Bianca vznětlivá, byť překvapivě uhlazená žena. Pro ty, kterým důvěřuje, je úzkostná a zoufale se snaží přivést Kirila zpět z pokraje šílenství. V hloubi duše Bianca přemítá, zda nelituje, že se ke Kirilovi přidala jako vlkodlak (**werewolf**).
 
-***Morale.*** In a fight, Bianca would attempt to negotiate or flee, but fight savagely if cornered.
+***Morálka.*** V boji by se Bianca pokusila vyjednávat nebo uprchnout, ale zahnána do kouta by bojovala divoce.
 
-***Relationships.*** Bianca is Kiril's mate and wife, and the disinherited daughter of a noble family outside of Barovia.
+***Vztahy.*** Bianca je Kirilova družka a žena a vyděděná dcera šlechtického rodu z ciziny za hranicemi Barovie.
 
 ## Kiril Stoyanovich
 
@@ -2465,7 +2462,7 @@ When roleplaying the Martikov family, keep the following information in mind:
 </div>
 
 # Argynvostholt
-## Zorya
+## Zorja
 
 <div class="statblock">
 <h2>Zorya, Pseudodragon Spirit</h2>
@@ -2519,42 +2516,42 @@ When roleplaying the Martikov family, keep the following information in mind:
 <p><strong><em>Misty Step.</em></strong> In response to Zorya or a creature within 5 feet of her being hit or missed by an attack, Zorya casts <em>misty step</em>, bringing along up to one willing creature within 5 feet of her. A creature teleported in this way takes half damage from the triggering attack.</p>
 </div>
 
-## Brother Marek
-In death, Brother Marek is a cold, apathetic shell of a man. His once-jovial cheer has wizened to a dry, sarcastic cynicism, and he views the Order’s fates as damnation for their failures. However, he is not without compassion, and truly wishes the players nothing but the best—so long as they abandon their foolish efforts to stir up the spirits of Argynvostholt. Brother Marek’s spirit should make the players feel irritated, insulted, and sympathetic, and most often feels melancholy, annoyed, skeptical, bitter, resigned, bemused, or disapproving.
+## Bratr Marek
+Po smrti je bratr Marek chladnou, apatickou schránkou muže. Jeho kdysi bodrá veselost zvadla v suchý, sarkastický cynismus a osudy řádu považuje za zatracení za jeho selhání. Není však bez soucitu a upřímně hráčům přeje jen to nejlepší – pokud ovšem zanechají svých pošetilých snah burcovat duchy Argynvostholtu. Duch bratra Marka by měl hráče dráždit, urážet a vzbuzovat jejich soucit a nejčastěji cítí melancholii, rozladění, skepsi, hořkost, rezignaci, pobavený údiv nebo nesouhlas.
 
 ## Sir Godfrey Gwilym
-**Roleplaying Information**
-***Resonance.*** Godfrey should inspire pity over his imprisonment, and sympathy for his desire to redeem Vladimir.
+**Pro hraní role**
+***Vyznění.*** Godfrey by měl vzbuzovat lítost nad svým uvězněním a soucit se svou touhou vykoupit Vladimíra.
 
-***Emotions.*** Godfrey most often feels sadness and remorse for what has befallen Vladimir, hope that someone will arrive to restore Argynvost's power, and distrust for those who seek the Amber Temple.
+***Emoce.*** Godfrey nejčastěji cítí smutek a výčitky nad tím, co postihlo Vladimíra, naději, že přijde někdo, kdo obnoví Argynvostovu moc, a nedůvěru k těm, kdo hledají Jantarový chrám.
 
-***Motivations.*** Godfrey wants to meet heroes who will seek out the whispers of Argynvost's spirit.
+***Motivace.*** Godfrey chce potkat hrdiny, kteří se vydají za šepotem Argynvostova ducha.
 
-***Inspirations.*** When playing Godfrey, channel Theoden (*The Lord of the Rings*), Aragorn (*The Lord of the Rings*), and Ned Stark (*A Game of Thrones*).
+***Inspirace.*** Při hraní Godfreyho se inspirujte postavami Théoden (*The Lord of the Rings*), Aragorn (*The Lord of the Rings*) a Ned Stark (*A Game of Thrones*).
 
-**Character Information**
-***Persona.*** To the world, Godfrey is a tortured revenant bound by his oath to Vladimir. To those he trusts, he is a faithful husband who believes that love can conquer vengeance.
+**O postavě**
+***Tvář.*** Pro svět je Godfrey zmučený revenant spoutaný svou přísahou Vladimírovi. Pro ty, kterým důvěřuje, je věrným manželem, který věří, že láska může přemoci pomstu.
 
-***Morale.*** In a fight, Godfrey would gladly take up arms against those who he sees as evil, or preying on the weak.
+***Morálka.*** V boji by Godfrey ochotně pozvedl zbraň proti těm, které považuje za zlé nebo za ty, kdo se živí slabými.
 
-***Relationships.*** Godfrey is a member of the Order of the Silver Dragon (to whom he has sworn an oath), and the husband of Vladimir Horngaard (whose relationship Vladimir has forgotten).
+***Vztahy.*** Godfrey je členem Řádu stříbrného draka (jemuž složil přísahu) a manželem Vladimíra Horngaarda (který na jejich vztah zapomněl).
 
-## Commander Vladimir Horngaard
-**Roleplaying Information**
-***Resonance.*** Vladimir should inspire unease and discomfort with his suspicion and paranoia, (restrained) anger with his apathy for the plight of the Barovian people, and pity for the ways in which his rage and pain have blinded him.
+## Velitel Vladimír Horngaard
+**Pro hraní role**
+***Vyznění.*** Vladimír by měl vzbuzovat neklid a nepohodlí svou podezíravostí a paranoiou, (zadržovaný) hněv svou lhostejností k osudu barovského lidu a lítost nad tím, jak ho jeho vztek a bolest oslepily.
 
-***Emotions.*** Vladimir most often feels suspicious, enraged, irritated, placid, stoic, or apathetic.
+***Emoce.*** Vladimír nejčastěji cítí podezíravost, zuřivost, podráždění, netečnost, stoický klid nebo apatii.
 
-***Motivations.*** Vladimir wants to preserve Strahd's prison in the Mists to avenge his desecration of Argynvost's corpse and the destruction of the Order of the Silver Dragon.
+***Motivace.*** Vladimír chce zachovat Strahdovo vězení v Mlhách, aby pomstil znesvěcení Argynvostovy mrtvoly a zničení Řádu stříbrného draka.
 
-***Inspirations.*** When playing Vladimir, channel Stannis Baratheon (*Game of Thrones*), Frank Castle (*The Punisher*), and Rorschach (*Watchmen*).
+***Inspirace.*** Při hraní Vladimíra se inspirujte postavami Stannis Baratheon (*Game of Thrones*), Frank Castle (*The Punisher*) a Rorschach (*Watchmen*).
 
-**Character Information**
-***Persona.*** To the world, Vladimir is a cruel, apathetic, and self-righteous creature consumed by vengeance and hatred.
+**O postavě**
+***Tvář.*** Pro svět je Vladimír krutý, apatický a samospravedlivý tvor, kterého stravuje pomsta a nenávist.
 
-***Morale.*** In a fight, Vladimir would gladly take up arms against any person that insulted, disobeyed, or threatened him.
+***Morálka.*** V boji by Vladimír ochotně pozvedl zbraň proti každému, kdo by ho urazil, neuposlechl nebo ohrožoval.
 
-***Relationships.*** Vladimir is the commander of the Order of the Silver Dragon, the source of the other revenants' undeath (through the oath they swore him), and the husband of Sir Godfrey Gwilym (whose relationship to him Vladimir has forgotten).
+***Vztahy.*** Vladimír je velitelem Řádu stříbrného draka, zdrojem nemrtvosti ostatních revenantů (skrze přísahu, kterou mu složili) a manželem sira Godfreyho Gwilyma (na jejich vztah však Vladimír zapomněl).
 
 
 <div class="statblock">
@@ -2682,7 +2679,7 @@ In death, Brother Marek is a cold, apathetic shell of a man. His once-jovial che
 <p><strong><em>Sentinel’s Strike.</em></strong> In response to a creature attempting to move out of his reach without first taking the Disengage action, Vladimir makes an attack against it with his <strong><em>+2 greatsword</em></strong>. On a hit, the creature takes no damage from the attack, but it falls prone and its speed becomes 0 for the rest of the turn.</p>
 </div>
 
-# Amber Temple
+# Jantarový chrám
 
 ## Vilnius
 
@@ -3016,9 +3013,9 @@ In death, Brother Marek is a cold, apathetic shell of a man. His once-jovial che
 </div>
 
 > [!info]+ **Grasping Vine**
-> Baba Lysaga’s *grasping vine* spell uses the base statistics provided in the 2024 Player’s Handbook, rather than those provided in the 2014 *Player’s Handbook*.
+> Kouzlo *grasping vine* Baby Lysagy používá základní statistiky z Player’s Handbook z roku 2024, nikoli z *Player’s Handbook* z roku 2014.
 
-## Creeping Hut
+## Plazivá chýše
 
 <div class="statblock">
 <h2>Creeping Hut</h2>

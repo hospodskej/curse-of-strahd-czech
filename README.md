@@ -13,7 +13,8 @@ z materiálů Wizards of the Coast; nešiřte ho dál.
 | Dějství III (shrnutí, oblouky J, K, L, M, O, P, Q) | přeloženo |
 | Shrnutí dějství IV | přeloženo |
 | Oblouky R, S, T, U (Dějství IV) | rozpracováno (části v `.preklad/`) |
-| Epilog, přílohy (Jantarové střepy, Bestiář, Slovníček, Cizí postavy) | zatím v angličtině |
+| Přílohy (Jantarové střepy, Bestiář, Slovníček, Cizí postavy) | přeloženo |
+| Epilog | zatím v angličtině |
 | Úvod, kapitoly 1–3, Dějství I a II | zatím v angličtině (mimo rozsah) |
 
 ## Jak číst barvy (Obsidian)

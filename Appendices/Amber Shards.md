@@ -1,167 +1,167 @@
-Throughout the adventure, the players will have the opportunity to obtain one or more *amber shards*—fragments of the amber sarcophagi that imprison the vestiges of the Amber Temple.
+Během dobrodružství budou mít hráči příležitost získat jeden či více *jantarových střepů* – úlomků jantarových sarkofágů, které vězní pozůstatky z Jantarového chrámu.
 
-Though they don't carry the full essence of the vestiges, each amber shard bears a psychic link to the sarcophagus from which it came. Through that link, a vestige can whisper to the shard's holder, offering promises of power in exchange for descent into corruption.
+Přestože jantarové střepy nenesou celou podstatu pozůstatků, každý z nich je psychicky spjat se sarkofágem, z něhož pochází. Skrze toto spojení může pozůstatek šeptat držiteli střepu a slibovat mu moc výměnou za sestup do zkaženosti.
 
-> [!info]+ **Finding Amber Shards**
-> The players have an opportunity to obtain an amber shard:
-> * during [[Character Creation]]
-> * after defeating Izek Strazni in [[Arc F - Lady Wachter's Wish]] / [[Arc G - The Strazni Siblings]] (see [[#Seriach, the Hell Hound Whisperer]])
-> * after raiding the Castle Ravenloft treasury in [[Arc P - Ravenloft Heist]] (see [[#Great Taar Haak, the Five-Headed Destroyer]])
-> * following Scorilo if he loses the boasting match in [[Arc R - Trials of the Mountain]] (see [[#Zrin-Hala, the Howling Storm]])
-> * after defeating the bodaks in [[Arc R - Trials of the Mountain]] (see [[#Sykane, the Soul Hungerer]])
-> * within the [[Arc R - Trials of the Mountain#The Cave of Daggers|Cave of Daggers]] (see [[#Yog the Invincible]])
-> * from the **nothic** Meda in [[Arc S - A Sword of Sunlight]] (see [[#Khirad, the Star of Secrets]])
+> [!info]+ **Kde najít jantarové střepy**
+> Hráči mají příležitost získat jantarový střep:
+> * při [[Character Creation|Tvorba postav]]
+> * po porážce Izeka Strazniho v [[Arc F - Lady Wachter's Wish|Oblouk F – Přání lady Wachter]] / [[Arc G - The Strazni Siblings|Oblouk G – Sourozenci Strazniovi]] (viz [[#Seriach, Našeptávač pekelných psů|Seriach, Našeptávač pekelných psů]])
+> * po vyloupení pokladnice hradu Ravenloft v [[Arc P - Ravenloft Heist|Oblouk P – Loupež v Ravenloftu]] (viz [[#Velký Taar Haak, Pětihlavý ničitel|Velký Taar Haak, Pětihlavý ničitel]])
+> * když budou sledovat Scorila, pokud prohraje chlubivé klání v [[Arc R - Trials of the Mountain|Oblouk R – Zkoušky hory]] (viz [[#Zrin-Hala, Vyjící bouře|Zrin-Hala, Vyjící bouře]])
+> * po porážce bodaků v [[Arc R - Trials of the Mountain|Oblouk R – Zkoušky hory]] (viz [[#Sykane, Hladovitel duší|Sykane, Hladovitel duší]])
+> * v [[Arc R - Trials of the Mountain#The Cave of Daggers|Jeskyni dýk]] (viz [[#Yog Nepřemožitelný|Yog Nepřemožitelný]])
+> * od nothica (**nothic**) Medy v [[Arc S - A Sword of Sunlight|Oblouk S – Meč slunečního světla]] (viz [[#Khirad, Hvězda tajemství|Khirad, Hvězda tajemství]])
 > 
-> You should not, however, add additional shards for the players to obtain.
+> Další střepy, které by hráči mohli získat, však nepřidávejte.
 
-> [!info]+ **The Magic of the Shards**
-> A player who scrutinizes an amber shard with a *detect magic* spell discerns tinges of abjuration magic. A player who attempts to identify a shard with an *identify* spell learns that it was once a part of a larger framework meant to contain or imprison some entity or creature, and that it still retains some arcane link to the original container.
+> [!info]+ **Magie střepů**
+> Hráč, který jantarový střep prozkoumá kouzlem *detect magic*, rozezná nádech ochranné (abjuration) magie. Hráč, který se pokusí střep určit kouzlem *identify*, zjistí, že byl kdysi součástí většího celku určeného k zadržení či uvěznění nějaké bytosti nebo tvora a že si s původní schránkou stále uchovává jisté arkánní spojení.
 
-> [!info]+ **Why Amber?**
-> A player who succeeds on a DC 15 Intelligence (Arcana) check recalls that amber has a unique magical property: it is a magical “insulator," and cannot be damaged or crossed by any kind of energy, be it magical or divine. On a result of 20 or more, the player further recalls that magical energies can pass through amber only very slowly, on a timescale of years to decades.
+> [!info]+ **Proč jantar?**
+> Hráč, který uspěje v ověření Intelligence (Arcana) se DC 15, si vzpomene, že jantar má jedinečnou magickou vlastnost: je magickým „izolantem“ a žádná energie, ať magická, či božská, ho nemůže poškodit ani jím projít. Při výsledku 20 nebo vyšším si hráč navíc vzpomene, že magické energie mohou jantarem procházet jen velmi pomalu – v řádu let až desetiletí.
 
-# Stage One
-In this stage, the player is a mere possessor of the amber shard, likely unaware of the true power it offers. 
+# První stupeň
+V tomto stupni je hráč pouhým vlastníkem jantarového střepu a o skutečné moci, kterou nabízí, nejspíš neví. 
 
-The first time that the player is reduced to 0 hit points and knocked unconscious while possessing the shard, a dark silhouette appears to them in a vision and offers to help them escape the specter of death and return to the fight. The silhouette names no price, and remains silent unless the player accepts their offer. 
+Když hráč, který má střep u sebe, poprvé klesne na 0 hit pointů a upadne do bezvědomí, zjeví se mu ve vidění temná silueta a nabídne mu, že mu pomůže uniknout přízraku smrti a vrátit se do boje. Silueta nejmenuje žádnou cenu a mlčí, dokud hráč nabídku nepřijme. 
 
-If the player accepts, they regain all of their hit points. The player then proceeds to Stage Two of the shard's corruption. If they decline, the vestige does not appear to them again unless the player falls unconscious in a particularly dire situation.
-# Stage Two
-In this stage, the player is aware of the shard's unnatural power, but unable to contact the vestige for further aid.
+Pokud hráč přijme, získá zpět všechny své hit pointy. Hráč pak postupuje do druhého stupně zkaženosti střepu. Pokud odmítne, pozůstatek se mu znovu nezjeví, ledaže hráč upadne do bezvědomí v obzvlášť zoufalé situaci.
+# Druhý stupeň
+V tomto stupni hráč o nepřirozené moci střepu ví, ale nemůže pozůstatek požádat o další pomoc.
 
-The first time that the player is reduced to half of their maximum hit points or fewer while in combat, the silhouette's voice speaks to them in their mind. The vestige offers to grant the player the power to strike down their foes. If the player declines the voice's offer, the vestige does not contact them again unless the player is reduce to half of their maximum hit points or fewer while in combat with an enemy that they particularly loathe.
+Když hráč v boji poprvé klesne na polovinu svého maxima hit pointů nebo méně, promluví mu v mysli hlas siluety. Pozůstatek mu nabídne moc srazit jeho nepřátele. Pokud hráč nabídku hlasu odmítne, pozůstatek ho znovu neosloví, ledaže hráč klesne na polovinu svého maxima hit pointů nebo méně v boji s nepřítelem, kterého obzvlášť nenávidí.
 
-If the player accepts, they gain a number of temporary hit points equal to twice their proficiency bonus at the start of each of their turns for 1 minute. During that time, the player can also cast a particular spell once as a bonus action without expending a spell slot and without components, as given in the **Amber Corruption** section below. (The spell's attack bonus is +7, and its spell save DC is 15.) 
+Pokud hráč přijme, získá na začátku každého svého tahu po dobu 1 minuty počet dočasných hit pointů rovný dvojnásobku svého zdatnostního bonusu. Během této doby může hráč také jednou jako bonusovou akci seslat určité kouzlo, aniž by utratil pozici kouzla a bez složek, jak je uvedeno v části **Jantarová zkaženost** níže. (Bonus kouzla k útoku je +7 a jeho DC záchranného hodu 15.) 
 
-Upon granting these boons, the vestige's voice invites the player to commune with its shard if they wish to obtain the power they seek. The player then proceeds to Stage Three of the shard's corruption.
-# Stage Three
-In this stage, the player has tasted of the shard's eldritch power and wishes to pursue it further.
+Když pozůstatek tyto dary udělí, vyzve hráče jeho hlas, aby s jeho střepem rozmlouval, pokud chce získat moc, po níž touží. Hráč pak postupuje do třetího stupně zkaženosti střepu.
+# Třetí stupeň
+V tomto stupni hráč okusil nadpozemské moci střepu a chce se jí dál oddávat.
 
-The player can successfully commune with the vestige by meditating for 1 minute while focusing their thoughts on the shard. The vestige's voice then speaks to them in their mind, offering them a permanent boon as a gift, and as a taste of the full power that they can obtain should they travel to the vestige's home in the Amber Temple. 
+Hráč může s pozůstatkem úspěšně rozmlouvat, pokud 1 minutu medituje a soustředí své myšlenky na střep. Hlas pozůstatku k němu pak promluví v mysli a nabídne mu trvalý dar – jako dárek a jako ochutnávku plné moci, kterou může získat, pokud se vydá do domova pozůstatku v Jantarovém chrámu. 
 
-If the player accepts, they gain the following effects:
+Pokud hráč přijme, získá následující účinky:
 
-* They gain a particular boon, as given in the **Amber Corruption** section below. 
-* They can continue to cast that vestige's spell once per day. Each time they do, they gain a number of levels of exhaustion equal to the number of times they've cast the spell. This number resets only if the player spends three full days without casting the vestige's spell. (For example, if a player casts Fekre's *stinking cloud* spell two days in a row, they receive one level of exhaustion on the first day and two levels of exhaustion on the second day. If the player waits three days before casting the spell again, they will receive only one level of exhaustion for doing so; otherwise, they will receive three additional levels of exhaustion.)
-* They suffer a particular condition, as given in the same section below. The condition is incurable without the aid of a *greater restoration* spell or similar magic. (A player can also receive St. Markovia's healing in [[Arc Q - A Shining Beacon]].) If the condition is cured, the player also loses all of the vestige's gifts, including its spell and boon.
+* Získá určitý dar, jak je uvedeno v části **Jantarová zkaženost** níže. 
+* Může dál sesílat kouzlo daného pozůstatku jednou denně. Pokaždé, když tak učiní, získá počet úrovní vyčerpání (exhaustion) rovný počtu, kolikrát už kouzlo seslal. Tento počet se vynuluje, jen pokud hráč stráví tři celé dny, aniž by kouzlo pozůstatku seslal. (Pokud například hráč sešle Fekreino kouzlo *stinking cloud* dva dny po sobě, získá první den jednu úroveň vyčerpání a druhý den dvě. Pokud hráč před dalším sesláním počká tři dny, získá za něj jen jednu úroveň vyčerpání; jinak získá další tři úrovně vyčerpání.)
+* Trpí určitým postižením, jak je uvedeno v téže části níže. Postižení je nevyléčitelné bez pomoci kouzla *greater restoration* nebo podobné magie. (Hráč se může dočkat i uzdravení od svaté Markovie v [[Arc Q - A Shining Beacon|Oblouk Q – Zářící maják]].) Je-li postižení vyléčeno, přijde hráč také o všechny dary pozůstatku, včetně jeho kouzla a daru.
 
-If the player asks the vestige about the condition, the vestige informs them that the condition is a byproduct of the imperfect connection forged by the shards. It invites that player to the Amber Temple to receive the vestige's full gift and complete their transformation.
+Pokud se hráč na postižení pozůstatku zeptá, pozůstatek mu sdělí, že je vedlejším účinkem nedokonalého spojení, které střepy vytvářejí. Pozve hráče do Jantarového chrámu, aby přijal plný dar pozůstatku a dokončil svou proměnu.
 
-If the player declines the voice's offer, they can commune with the vestige again at any subsequent time by repeating the same process.
-# Amber Corruption
-## Fekre, Queen of Poxes
-***Spell.*** _Stinking Cloud._
+Pokud hráč nabídku hlasu odmítne, může s pozůstatkem rozmlouvat kdykoli později zopakováním téhož postupu.
+# Jantarová zkaženost
+## Fekre, Královna neštovic
+***Kouzlo.*** _Stinking Cloud._
 
-***Boon.*** When you make a critical hit, you can force the target to succeed on a constitution saving throw or be poisoned. The target can repeat the saving throw at the end of each of its turns, ending the effect on a success.
+***Dar.*** Když dosáhnete kritického zásahu, můžete cíl donutit, aby uspěl v záchranném hodu na Constitution, jinak je otrávený (poisoned). Cíl může záchranný hod opakovat na konci každého svého tahu; při úspěchu účinek skončí.
 
-***Condition.*** Your body is covered in boils and pustules. Other creatures have disadvantage on Wisdom (Medicine) checks made to stabilize you.
-## Zrin-Hala, the Howling Storm
-*Shard Location: Soldav*
+***Postižení.*** Vaše tělo pokrývají vředy a hnisavé puchýře. Ostatní tvorové mají nevýhodu na ověření Wisdom (Medicine) ke stabilizaci vašeho stavu.
+## Zrin-Hala, Vyjící bouře
+*Umístění střepu: Soldav*
 
-***Spell.*** _Lightning Bolt._
+***Kouzlo.*** _Lightning Bolt._
 
-***Boon.*** When you make a critical hit, you can force the target to succeed on a constitution saving throw or be paralyzed until the start of your next turn.
+***Dar.*** Když dosáhnete kritického zásahu, můžete cíl donutit, aby uspěl v záchranném hodu na Constitution, jinak je až do začátku vašeho příštího tahu ochromený (paralyzed).
 
-***Condition.*** One side of your face sags and loses all feeling. You have disadvantage on Charisma (Persuasion) checks.
-## Sykane, the Soul Hungerer
-*Shard Location: Tsolenka Pass*
+***Postižení.*** Jedna strana vaší tváře poklesne a ztratí veškerý cit. Máte nevýhodu na ověření Charisma (Persuasion).
+## Sykane, Hladovitel duší
+*Umístění střepu: průsmyk Tsolenka*
 
-***Spell.*** _Spirit Guardians (Necrotic)._
+***Kouzlo.*** _Spirit Guardians (Necrotic)._
 
-***Boon.*** You make death saving throws with advantage, and have advantage made on Wisdom (Medicine) checks made to stabilize other creatures.
+***Dar.*** Záchranné hody proti smrti házíte s výhodou a máte výhodu na ověření Wisdom (Medicine) ke stabilizaci jiných tvorů.
 
-***Condition.*** Your eyes glow a sickly yellow. You have disadvantage on Charisma (Deception) checks.
-## Savnok, the Inscrutable
-***Spell.*** _Greater Invisibility._
+***Postižení.*** Vaše oči chorobně žlutě září. Máte nevýhodu na ověření Charisma (Deception).
+## Savnok, Nevyzpytatelný
+***Kouzlo.*** _Greater Invisibility._
 
-***Boon.*** You have advantage on Charisma (Deception) checks.
+***Dar.*** Máte výhodu na ověření Charisma (Deception).
 
-***Condition.*** Your eyes melt away, leaving empty sockets that can still see. You have disadvantage on Wisdom (Perception) checks.
-## Tarakamedes, the Grave Wyrm
-***Spell.*** _Fly._
+***Postižení.*** Vaše oči se rozpustí a zůstanou po nich prázdné důlky, které však stále vidí. Máte nevýhodu na ověření Wisdom (Perception).
+## Tarakamedes, Hrobový drak
+***Kouzlo.*** _Fly._
 
-***Boon.*** While aloft, you gain a flying speed equal to your walking speed. However, you can't use this speed to gain altitude, and you descend 1 foot for every 10 feet of horizontal distance covered.
+***Dar.*** Dokud jste ve vzduchu, máte rychlost letu rovnou své rychlosti chůze. Tuto rychlost však nemůžete použít k nabírání výšky a na každých 10 stop vodorovné vzdálenosti klesnete o 1 stopu.
 
-***Condition.*** Malformed skeletal wings sprout from your back. You must eat bones or grave dirt to survive. At dawn, if you have not eaten at least 1 pound of bones or grave dirt in the past 24 hours, you gain 1 level of exhaustion.
-## Shami-Amourae, the Lady of Delights
-***Spell.*** _Suggestion._
+***Postižení.*** Ze zad vám vyraší znetvořená kostěná křídla. Abyste přežili, musíte jíst kosti nebo hřbitovní hlínu. Pokud jste za posledních 24 hodin nesnědli alespoň 1 libru kostí nebo hřbitovní hlíny, získáte za úsvitu 1 úroveň vyčerpání (exhaustion).
+## Shami-Amourae, Paní rozkoší
+***Kouzlo.*** _Suggestion._
 
-***Boon.*** You have advantage on Charisma (Persuasion) checks.
+***Dar.*** Máte výhodu na ověření Charisma (Persuasion).
 
-***Condition.*** You gain an extra finger on each hand. You have disadvantage on Constitution saving throws against poison, spells, and magical effects.
-## Drizlash, the Nine-Eyed Spider
-***Spell.*** _Web._
+***Postižení.*** Na každé ruce vám naroste prst navíc. Máte nevýhodu na záchranné hody na Constitution proti jedu, kouzlům a magickým účinkům.
+## Drizlash, Devítioký pavouk
+***Kouzlo.*** _Web._
 
-***Boon.*** You can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.
+***Dar.*** Dokážete šplhat po obtížných površích, včetně stropů hlavou dolů, aniž byste museli provádět ověření vlastnosti.
 
-***Condition.*** You grow an extra eye somewhere on your body, which is blind and never open. You have disadvantage on Wisdom (Insight) checks.
-## Dahlver-Nar, He of the Many Teeth
-***Spell.*** _Polymorph._
+***Postižení.*** Někde na těle vám naroste oko navíc, které je slepé a nikdy se neotevře. Máte nevýhodu na ověření Wisdom (Insight).
+## Dahlver-Nar, Ten s mnoha zuby
+***Kouzlo.*** _Polymorph._
 
-***Boon.*** When you would be reduced to 0 hit points, you can use your reaction to drop to 1 hit point instead and gain 1 level of exhaustion.
+***Dar.*** Když byste měli klesnout na 0 hit pointů, můžete reakcí místo toho klesnout na 1 hit point a získat 1 úroveň vyčerpání (exhaustion).
 
-***Condition.*** You lose all of your teeth. You have disadvantage on Charisma (Persuasion) checks.
-## Zantras, the Kingmaker
-***Spell.*** _Charm Monster._
+***Postižení.*** Přijdete o všechny zuby. Máte nevýhodu na ověření Charisma (Persuasion).
+## Zantras, Tvůrce králů
+***Kouzlo.*** _Charm Monster._
 
-***Boon.*** You have advantage on Charisma (Persuasion) checks.
+***Dar.*** Máte výhodu na ověření Charisma (Persuasion).
 
-***Condition.*** Your skin turns red and your teeth become filed points. You have disadvantage on Wisdom saving throws.
-## Delban, the Star of Ice and Hate
-***Spell.*** _Hunger of Hadar._
+***Postižení.*** Vaše kůže zrudne a zuby se vám zostří do špiček. Máte nevýhodu na záchranné hody na Wisdom.
+## Delban, Hvězda ledu a nenávisti
+***Kouzlo.*** _Hunger of Hadar._
 
-***Boon.*** When you make a critical hit, you can force the target to succeed on a strength saving throw or be restrained by ice until the end of its next turn.
+***Dar.*** Když dosáhnete kritického zásahu, můžete cíl donutit, aby uspěl v záchranném hodu na Strength, jinak ho do konce jeho příštího tahu zadrží (restrained) led.
 
-***Condition.*** Your skin turns ice-blue and brittle. You have disadvantage on Strength checks.
-## Khirad, the Star of Secrets
-*Shard Location: The Amber Temple*
+***Postižení.*** Vaše kůže zledovatí do modra a zkřehne. Máte nevýhodu na ověření Strength.
+## Khirad, Hvězda tajemství
+*Umístění střepu: Jantarový chrám*
 
-***Spell.*** _Phantasmal Killer._
+***Kouzlo.*** _Phantasmal Killer._
 
-***Boon.*** You have advantage on Intelligence checks.
+***Dar.*** Máte výhodu na ověření Intelligence.
 
-***Condition.*** Your voice becomes a low whisper, and your mouth is frozen in a perpetual smile. You are incapable of shouting or speaking loudly.
-## Yrrga, the Eye of Shadows
-***Spell.*** _Blindness/Deafness._
+***Postižení.*** Váš hlas se změní v tichý šepot a ústa vám ztuhnou ve věčném úsměvu. Nedokážete křičet ani hlasitě mluvit.
+## Yrrga, Oko stínů
+***Kouzlo.*** _Blindness/Deafness._
 
-***Boon.*** When you make a critical hit, you can force the target to succeed on a constitution saving throw or be blinded. The target can repeat this saving throw at the end of each of its turns, ending the effect on a success.
+***Dar.*** Když dosáhnete kritického zásahu, můžete cíl donutit, aby uspěl v záchranném hodu na Constitution, jinak je oslepený (blinded). Cíl může záchranný hod opakovat na konci každého svého tahu; při úspěchu účinek skončí.
 
-***Condition.*** Your eyes become starry voids. You have disadvantage on Wisdom (Perception) checks.
-## Great Taar Haak, the Five-Headed Destroyer
-*Shard Location: Castle Ravenloft*
+***Postižení.*** Z vašich očí se stanou hvězdné prázdnoty. Máte nevýhodu na ověření Wisdom (Perception).
+## Velký Taar Haak, Pětihlavý ničitel
+*Umístění střepu: hrad Ravenloft*
 
-***Spell.*** _Earth Tremor (at 5th level)._
+***Kouzlo.*** _Earth Tremor (at 5th level)._
 
-***Boon.*** You have advantage on Strength checks.
+***Dar.*** Máte výhodu na ověření Strength.
 
-***Condition.*** Your head becomes lumpy and misshapen. You have disadvantage on Intelligence checks.
-## Yog the Invincible
-*Shard Location: Tsolenka Pass*
+***Postižení.*** Vaše hlava zhrbolatí a znetvoří se. Máte nevýhodu na ověření Intelligence.
+## Yog Nepřemožitelný
+*Umístění střepu: průsmyk Tsolenka*
 
-***Spell.*** _Stoneskin._
+***Kouzlo.*** _Stoneskin._
 
-***Boon.*** Your hit point maximum increases by an amount equal to your proficiency bonus.
+***Dar.*** Vaše maximum hit pointů se zvýší o hodnotu rovnou vašemu zdatnostnímu bonusu.
 
-***Condition.*** Oily black fur covers your face and body. You have disadvantage on checks made to escape a grapple.
-## Norganas, the Finger of Oblivion
-*Shard Location: Death House*
+***Postižení.*** Tvář a tělo vám pokryje mastná černá srst. Máte nevýhodu na ověření k vymanění se ze sevření (grapple).
+## Norganas, Prst zapomnění
+*Umístění střepu: Dům smrti*
 
-***Spell.*** _Bestow Curse (at 5th level)._
+***Kouzlo.*** _Bestow Curse (at 5th level)._
 
-***Boon.*** When a creature you can see within 30 feet of you is reduced to 0 hit points, you can use your reaction to gain temporary hit points equal to your proficiency bonus.
+***Dar.*** Když tvor, kterého vidíte do 30 stop od sebe, klesne na 0 hit pointů, můžete reakcí získat dočasné hit pointy rovné svému zdatnostnímu bonusu.
 
-***Condition.*** Your blood turns pitch black and viscid, like tar. If you would regain hit dice after finishing a long rest, you regain one less hit die.
-## Vaund the Evasive
-***Spell.*** _Blur._
+***Postižení.*** Vaše krev zčerná jako smola a zhoustne jako dehet. Pokud byste po dokončení dlouhého odpočinku měli získat zpět kostky životů (hit dice), získáte o jednu méně.
+## Vaund Vyhýbavý
+***Kouzlo.*** _Blur._
 
-***Boon.*** You have advantage on Dexterity saving throws against effects that you can see, such as traps and spells.
+***Dar.*** Máte výhodu na záchranné hody na Dexterity proti účinkům, které vidíte, například pastem a kouzlům.
 
-***Condition.*** You become twitchy and nervous. You have disadvantage on Charisma (Deception) checks.
-## Seriach, the Hell Hound Whisperer
-*Shard Location: Izek Strazni*
+***Postižení.*** Stanete se nervózními a cukavými. Máte nevýhodu na ověření Charisma (Deception).
+## Seriach, Našeptávač pekelných psů
+*Umístění střepu: Izek Strazni*
 
-***Spell.*** _Scorching Ray._
+***Kouzlo.*** _Scorching Ray._
 
-***Boon.*** You gain resistance to fire damage.
+***Dar.*** Získáte odolnost vůči ohnivému (fire) zranění.
 
-***Condition.*** The skin of your left arm  turns crimson red and gains barbed spines, elongated fingers, and long nails. You have disadvantage on Wisdom saving throws.
+***Postižení.*** Kůže vaší levé paže zkarmínoví, vyrostou na ní ostnaté trny, prodloužené prsty a dlouhé nehty. Máte nevýhodu na záchranné hody na Wisdom.

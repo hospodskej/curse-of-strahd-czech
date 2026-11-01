@@ -1,5 +1,5 @@
 
-### Animated Major Object
+### Velký oživlý předmět (Animated Major Object)
 
 <div style="clear: both; padding-top: 0.8rem;"></div>
 
@@ -46,7 +46,7 @@
 <p><strong><em>Slam.</em></strong> <em>Melee Weapon Attack:</em> +8 to hit, one target, reach 5 ft. <em>Hit:</em> 15 (2d10 + 4) bludgeoning damage and the target must succeed on a DC 16 Strength saving throw or be pushed up to 10 feet (Varushka’s choice). If the target then comes into contact with a hard surface or heavy object, the target takes 1d6 bludgeoning damage per 5 feet not moved and is grappled by the object (escape DC 16).</p>
 </div>
 
-### Animated Minor Object
+### Malý oživlý předmět (Animated Minor Object)
 
 <div style="clear: both; padding-top: 0.8rem;"></div>
 
@@ -93,7 +93,7 @@
 <p><strong><em>Slam.</em></strong> <em>Melee Weapon Attack:</em> +6 to hit, one target, reach 5 ft. <em>Hit:</em> 8 (1d10 + 3) bludgeoning damage and the target must succeed on a DC 14 Strength saving throw or fall prone.</p>
 </div>
 
-### Castle Gargoyle
+### Hradní chrlič (Castle Gargoyle)
 
 <div style="clear: both; padding-top: 0.8rem;"></div>
 
@@ -150,7 +150,7 @@
 <p><strong><em>Claws.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d6 + 3) slashing damage. Instead of dealing damage, the gargoyle can grapple the target (escape DC 13).</p>
 </div>
 
-### Druid Assailant
+### Druidský útočník (Druid Assailant)
 
 <div style="clear: both; padding-top: 0.8rem;"></div>
 
@@ -208,7 +208,7 @@
     <p><strong><em>Gift of the Gulthias.</em></strong> In response to being attacked by a creature it can see, the druid casts <em>barkskin</em>, provided it has a 2nd-level spell slot available. (The spell doesn't require concentration when cast in this way.)</p>
 </div>
 
-### Druid Naturalist
+### Druidský přírodovědec (Druid Naturalist)
 
 <div style="clear: both; padding-top: 0.8rem;"></div>
 
@@ -265,7 +265,7 @@
     <p><strong><em>Gift of the Gulthias.</em></strong> In response to being attacked by a creature it can see, the druid casts <em>barkskin</em>, provided it has a 2nd-level spell slot available. (The spell doesn't require concentration when cast in this way.)</p>
 </div>
 
-### Elder Twig Blight
+### Starší větvičkový zhoubce (Elder Twig Blight)
 
 <div style="clear: both; padding-top: 0.8rem;"></div>
 
@@ -317,7 +317,7 @@
     <p><strong><em>Root.</em></strong> <em>Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one creature that is grappled by the blight, incapacitated, or restrained. <em>Hit:</em> 4 (1d4 + 2) piercing damage plus 5 (2d4) necrotic damage. The target's hit point maximum is reduced by an amount equal to the necrotic damage taken, and the blight regains hit points equal to that amount. The reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0.</p>
 </div>
 
-### Gargoyle
+### Chrlič (Gargoyle)
 
 <div style="clear: both; padding-top: 0.8rem;"></div>
 
@@ -374,7 +374,7 @@
 <p><strong><em>Claws.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 6 (1d6 + 3) slashing damage. Instead of dealing damage, the gargoyle can grapple the target (escape DC 13).</p>
 </div>
 
-### Plague of Rats
+### Krysí mor (Plague of Rats)
 
 <div style="clear: both; padding-top: 0.8rem;"></div>
 
@@ -426,7 +426,7 @@
 <p><strong><em>Bites.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 0 ft., each creature in the swarm's space. <em>Hit:</em> 14 (4d6) piercing damage, or 7 (2d6) piercing damage if the swarm has half of its hit points or fewer.</p>
 </div>
 
-### Rootspike Triad
+### Kořenoostná trojice (Rootspike Triad)
 
 <div style="clear: both; padding-top: 0.8rem;"></div>
 
@@ -479,7 +479,7 @@
 <hr>
 </div>
 
-### Swarm of Twig Blights
+### Hejno větvičkových zhoubců (Swarm of Twig Blights)
 
 <div style="clear: both; padding-top: 0.8rem;"></div>
 
@@ -530,7 +530,7 @@
     <p><strong><em>Claws.</em></strong> <em>Melee Weapon Attack:</em> +3 to hit, reach 5 ft., up to two targets in the swarm's space. <em>Hit:</em> 10 (4d4) piercing damage, or 5 (2d4) piercing damage if the swarm has half of its hit points or fewer.</p>
 </div>
 
-### Werewolf
+### Vlkodlak (Werewolf)
 
 <div style="clear: both; padding-top: 0.8rem;"></div>
 
@@ -586,7 +586,7 @@
 <p><strong><em>Shapechange.</em></strong> The werewolf polymorphs into a wolf-humanoid hybrid or into a wolf, or back into its true form, which is humanoid. Its statistics, other than its AC, are the same in each form. Any equipment it is wearing or carrying melds into the new form. It reverts to its true form if it dies.</p>
 </div>
 
-### Werewolf Brawler
+### Vlkodlačí rváč (Werewolf Brawler)
 
 <div style="clear: both; padding-top: 0.8rem;"></div>
 
@@ -646,7 +646,7 @@
 <p><strong><em>Crushing Grip.</em></strong> The werewolf forces a creature it's grappling to succeed on a DC 14 Constitution saving throw. The creature takes 10 (3d6) bludgeoning damage on a failure, and half as much damage on a success. A creature that fails the saving throw by 5 or more is also dazed until the end of its next turn. (The creature can move or take one action on its turn, not both. It also can't take a bonus action or a reaction.)
 </div>
 
-### Wight Commander
+### Velitel wightů (Wight Commander)
 
 <div style="clear: both; padding-top: 0.8rem;"></div>
 
@@ -702,7 +702,7 @@
 <p><strong><em>Longbow.</em></strong> <em>Ranged Weapon Attack:</em> +5 to hit, range 150/600 ft., one target. <em>Hit:</em> 11 (2d8 + 2) piercing damage.</p>
 </div>
 
-### Zombie
+### Zombie (Zombie)
 
 <div style="clear: both; padding-top: 0.8rem;"></div>
 
@@ -747,7 +747,7 @@
 </div>
 
 
-### Zombie Plague Spreader
+### Šiřitel moru (Zombie Plague Spreader)
 
 <div style="clear: both; padding-top: 0.8rem;"></div>
 

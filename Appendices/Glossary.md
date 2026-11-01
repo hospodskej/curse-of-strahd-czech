@@ -1,8 +1,8 @@
-# Conditions
-***Bloodied.*** The creature has half of its maximum hit points remaining (rounded up) or fewer.
+# Stavy
+***Zkrvavený (Bloodied).*** Tvoru zbývá polovina maxima hit pointů (zaokrouhleno nahoru) nebo méně.
 
-***Dazed.*** The creature can move or take one action on its turn, not both. It also can't take a bonus action or a reaction.
+***Omámený (Dazed).*** Tvor se ve svém tahu může buď pohnout, nebo provést jednu akci, ne obojí. Nemůže také provést bonusovou akci ani reakci.
 
-***Hindered.*** The creature is slowed, can use one less reaction per round, and can't use its multiattack. A creature can be hindered multiple times. Each additional time a creature is hindered, it loses an additional reaction (minimum zero). Other effects of being hindered don't stack.
+***Spoutaný (Hindered).*** Tvor je zpomalený (slowed), může za kolo použít o jednu reakci méně a nemůže použít svůj multiattack. Tvor může být spoutaný vícekrát. S každým dalším spoutáním přijde o další reakci (minimálně na nulu). Ostatní účinky spoutání se nesčítají.
 
-***Slowed.*** The creature must spend 1 extra foot of movement for every foot it moves using its speed, attack rolls against it have advantage, and it has disadvantage on Dexterity saving throws.
+***Zpomalený (Slowed).*** Tvor musí za každou stopu, kterou se pohne svou rychlostí, utratit 1 stopu pohybu navíc, hody na útok proti němu mají výhodu a má nevýhodu na záchranné hody na Dexterity.
