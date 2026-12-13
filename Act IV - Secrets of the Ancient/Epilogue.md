@@ -1,497 +1,497 @@
-Strahd von Zarovich is dead, and the Sun has risen over the Balinok Mountains for the first time in centuries. But for the people of Barovia, this ending is only a new beginning.
+Strahd von Zarovich je mrtev a nad pohořím Balinok poprvé po staletích vyšlo slunce. Pro lid Barovie však tento konec znamená teprve nový začátek.
 
-In Vallaki, a grateful town prepares a celebration for the party of returning heroes. In Krezk, the cursed Belviews face a choice between humanity and peace. At Argynvostholt, a silver egg waits amidst the ashes of its forebear.
+Ve Vallaki chystá vděčné město oslavu pro družinu vracejících se hrdinů. V Krezku stojí prokletí Belviewovi před volbou mezi lidstvím a mírem. V Argynvostholtu čeká uprostřed popela svého předka stříbrné vejce.
 
-Meanwhile, the Ladies Three have been reborn, but a fourth sister dreads their judgment. Lady Fiona Wachter must lead her people to a new future, but fears her past has left her unworthy. Victor Vallakovich must decide whether his feelings for Stella Wachter are worth fighting for. Rudolph van Richten and Doru must find a way to live where once dwelled only death. And, in the wilds of Barovia, bereft of his master, Escher must decide whether to seek redemption—or revenge.
+Mezitím byly Tři paní znovuzrozeny, ale čtvrtá sestra se děsí jejich soudu. Lady Fiona Wachter musí vést svůj lid k nové budoucnosti, ale obává se, že kvůli své minulosti není hodna. Victor Vallakovich se musí rozhodnout, zda stojí jeho city ke Stelle Wachter za to, aby o ně bojoval. Rudolph van Richten a Doru musí najít způsob, jak žít tam, kde dříve přebývala jen smrt. A v divočině Barovie se Escher, zbavený svého pána, musí rozhodnout, zda hledat vykoupení – nebo pomstu.
 
-Will the players help Barovia find its first steps in this brave new world? Will they leave a legacy strong enough to endure the uncertain paths ahead? And—when the call to adventure comes once again—will they answer it or refuse?
-## 1. Return From the Castle
-***Cyrus & Lief***. When Strahd summoned the eternal night, he ordered every creature in Ravenloft to join the undead horde marching upon the settlements of Barovia. Three members of the horde, however, snuck away: Cyrus Belview, Lief Lipsiege, and (if still present in Ravenloft) Pidlwick II.
+Pomohou hráči Barovii udělat první krůčky v tomto odvážném novém světě? Zanechají odkaz dost silný na to, aby přetrval nejisté cesty, které leží před nimi? A – až je volání k dobrodružství znovu zastihne – odpovědí na něj, nebo ho odmítnou?
+## 1. Návrat z hradu
+***Cyrus a Lief***. Když Strahd přivolal věčnou noc, přikázal každému tvoru v Ravenloftu, aby se přidal k hordě nemrtvých táhnoucí na osady Barovie. Tři členové hordy se však vytratili: Cyrus Belview, Lief Lipsiege a (pokud je stále v Ravenloftu) Pidlwick II.
 
-Since escaping Strahd’s armies, the three deserters have lingered by **I. Black Carriage (p. 37)**, watching to ensure they haven’t been missed while anxiously debating their next moves. Cyrus is terrified of the lingering undead and anxious about Strahd’s promise to restore his family’s forms, while Lief is despondent from his apparent dismissal from service. If present, Pidlwick is suspicious of the world outside the castle but delighted to explore the world beyond Ravenloft’s walls. All three are awed by the rising of the sun—though Cyrus is suspicious that it’s some sort of trick and Lief, as a wight, finds the sun’s rays taxing, painful, and “unsightly."
+Od chvíle, kdy unikli Strahdovým armádám, se tři dezertéři zdržují u **I. Black Carriage (p. 37)**, dávají pozor, aby se nezjistilo, že chybí, a úzkostlivě debatují o svých dalších krocích. Cyrus se děsí potulujících se nemrtvých a znepokojuje ho Strahdův slib, že jeho rodině vrátí původní podobu, zatímco Lief je zdrcený tím, že byl zjevně propuštěn ze služby. Pokud je přítomen, Pidlwick je vůči světu mimo hrad podezíravý, ale nadšený, že může prozkoumávat svět za hradbami Ravenloftu. Všechny tři ohromí východ slunce – ačkoli Cyrus má podezření, že jde o nějaký trik, a Lief, jakožto mátoha, považuje sluneční paprsky za vyčerpávající, bolestivé a „nevzhledné“.
 
-When the players arrive at the crossroads following their return from Ravenloft, will they find the deserters lingering nearby? If so, will they help Cyrus find new hope in the wake of Strahd’s broken promise, help Lief find new purpose in the destruction of Strahd’s power, and help Pidlwick II find a new home?
+Až hráči po návratu z Ravenloftu dorazí na rozcestí, najdou dezertéry poblíž? Pokud ano, pomohou Cyrusovi najít novou naději po Strahdově zlomeném slibu, pomohou Liefovi najít nový smysl po zničení Strahdovy moci a pomohou Pidlwickovi II najít nový domov?
 
-***The Town of Vallaki***. When the players departed Vallaki in [[Arc U - Dreams of Dawn]], they left their friends to face an oncoming horde of undead. Through the visions of the Heart of Sorrow, they beheld flashes of Vallaki’s fight against Strahd’s army—visions of death and life alike. Now, as they return to Vallaki, how much of the town will they find standing—and how will the town greet them?
-### 1a. The Odd Couple
-**When the players first return to I. Black Carriage (p. 37) after completing [[Arc U - Dreams of Dawn]],** read:
-
-<div class="description">
-<p>A familiar crossroads lies ahead, faintly illuminated in the morning sun. One branch leads west, toward Vallaki, and the other south, toward Barovia.</p> 
-<p>Across the way, something rustles in the bushes behind a tree. You catch a glimpse of a squat silhouette, then hear a sharp, short whine, followed by a muffled shushing noise.</p>
-</div>
-
-The squat silhouette is Cyrus Belview, who is hiding behind the tree.  Cyrus is joined by the **wight** Lief Lipsiege.
-
-**If the players didn’t retrieve Pidlwick II from Castle Ravenloft in [[Arc P - Ravenloft Heist]],** add:
+***Město Vallaki***. Když hráči v [[Arc U - Dreams of Dawn|Oblouk U – Sny o úsvitu]] opustili Vallaki, nechali své přátele čelit blížící se hordě nemrtvých. Ve vizích Srdce žalu spatřili záblesky boje Vallaki proti Strahdově armádě – vize smrti i života. Kolik z města najdou stát, až se teď do Vallaki vrátí – a jak je město přivítá?
+### 1a. Podivná dvojice
+**Když se hráči po dokončení [[Arc U - Dreams of Dawn|Oblouk U – Sny o úsvitu]] poprvé vrátí k I. Black Carriage (p. 37),** přečtěte:
 
 <div class="description">
-<p>A moment later, something clinks and whirs faintly from the underbrush nearby.</p>
+<p>Před vámi leží povědomé rozcestí, slabě osvětlené ranním sluncem. Jedna odbočka vede na západ, k Vallaki, druhá na jih, k Barovii.</p> 
+<p>Naproti přes cestu něco zašustí v křoví za stromem. Zahlédnete podsaditou siluetu a pak uslyšíte ostré, krátké zakňučení, po němž následuje tlumené šišlavé „pšššt“.</p>
 </div>
 
-The whirring is Pidlwick II, who is crouching in the bushes near Cyrus and Lief.
+Podsaditá silueta je Cyrus Belview, který se schovává za stromem. Cyruse doprovází mátoha (**wight**) Lief Lipsiege.
 
-**If the players have previously met Cyrus, Lief, or Pidlwick**, they recognize the sound of their voices and gears, respectively.
-
-**During this interaction,** Cyrus, Lief, and Pidlwick have the following perspectives:
-
-* **Cyrus.** Cyrus is terrified of lingering undead, determined to return to his family at the Abbey of St. Markovia, and grimly ready to defend himself.  
-* **Lief.** Lief is despondent following his apparent dismissal from service, irritated at the pains from exerting “old, aching bones," and disgusted at and fearful of the “big, ugly yellow thing" (the Sun).  
-* **Pidlwick II**. Pidlwick is simultaneously suspicious of the world outside of the castle (including the players) and delighted to be able to explore beyond Castle Ravenloft’s walls.
-
-**If the players investigate the lurkers,** their conversation might begin as follows:
-
-* **If a player calls out and succeeds on a DC 10 Charisma (Persuasion) check**, or a DC 5 Charisma (Persuasion) check if they identify themselves, Cyrus calls back, “You sure you ain’t more shamblers? ‘Cuz that’s what a shambler would say if they wanted to eat our brains." **If the players provide further reassurance,** Cyrus adds, “Fine, but if you try any funny business, I’ll take you apart." Cyrus, Lief, and Pidlwick II then reveal themselves, with Cyrus suspiciously brandishing a wooden spoon like a dagger.  
-* **If a player approaches the tree**, Cyrus calls out, “Oi! You shambley lads take one step forward, and I’ll take yer hands clean off." **If the players round the tree,** Cyrus whirls to face them, brandishing a wooden spoon like a dagger, with Lief nervously hiding behind him. “I mean it!" Cyrus warns.  
-* **If a player approaches the bushes and Pidlwick II is present,** they hear a quiet, steady ticking noise emanating from the bushes. **If a player pulls the bush’s branches aside,** Pidlwick cowers before them, holding its hands before its face.
-
-**If the players comfort or reassure the lurkers,** Cyrus and Lief relax and are willing to speak with them. **However, if the players invite Lief into the sunlight**, Lief won’t willingly leave the shadows unless sheltered by a cloak or similar protection.
-
-**If the conversation turns to the zombie army,** it might unfold as follows:
-
-* **Strahd’s Orders.** Lief shares solemnly that Strahd ordered every creature in Ravenloft to join the undead horde marching upon the settlements of Barovia. “Unacceptable," he sniffs. “I did not complete my accountancy apprenticeship to be *conscripted*."  
-* **Escape From the Horde.** Cyrus shares that he, Lief, and (if present) Pidlwick II snuck away from the horde soon after departing Ravenloft. “Don’t think none of them cared much what we were doing," he grumps. “So much the better for it. Didn’t want to give any of them shamblers a chance to take a bite out of my noggin."  
-* **Hope for Barovia.** Cyrus shares his quiet, solemn hope that “Clovin and the others made out okay." “That was an awful lot of shamblers," he mumbles, looking at the ground.
-
-**If the conversation turns to Strahd and Castle Ravenloft,** it might unfold as follows:
-
-* **Lief’s Broken Heart.** Lief asks the players whether “Lord von Zarovich" asked for Lief to return back to the castle. “I have served him faithfully for centuries," he says anxiously, fidgeting with his hands. “If I did something to displease him, I hope he might forgive it."  
-* **The Floating Castle.** Lief and Cyrus confirm that they saw “the floating castle" in the distance as they fled the horde. (Neither knows what it meant, or why the castle was floating. “Ain’t natural for a castle to float," Cyrus adds, gruffly.)  
-* **Cyrus’s Theory.** Cyrus freely shares his theory that the castle was secretly an enormous bat, and took to the skies at Strahd’s command. “It’s the only explanation that makes sense," he insists, crossing his arms.  
-* **Strahd’s Death.** **If the players share that Strahd is dead,** Cyrus’s jaw drops, and Lief freezes. “I apologize," Lief says stiffly, “but I must have misheard you." **If the players confirm that Strahd is dead,** (1) Lief grows despondent, wondering aloud how he might find work if his employer is deceased, and (2) Cyrus snarls in tearful frustration, demanding to know “how he’s gonna set his family back to rights if the old bloodsucker is dead." (Cyrus is referring to Strahd’s promise to “cure" the Belviews’ condition if Cyrus cleaned every room of Castle Ravenloft.)
-
-**If the conversation turns to the Sun**, it might unfold as follows:
-
-* **The Big, Ugly Yellow Thing.** Lief mops his head with an old, rotted handkerchief and complains about the “big, ugly yellow thing" in the sky. “My old skin is too sensitive for that kind of light," he moans. “Won’t someone extinguish it?"  
-* **The Lich-King’s Scheme.** Cyrus insists that the “giant torch in the sky" is a plot by the Lich-King Firan, who intends to use it to control the minds of every thinking creature in Barovia.   
-* **What’s a Sun?** **If informed that the Sun is the Sun**, (1) Lief glowers at it and notes that he “never cared much for the outdoors, anyway," and (2) Cyrus falls quiet, eyes the Sun worshipfully, and says softly that he had always believed it to be a myth.
-
-**If the conversation turns to the lurkers’ intentions after Strahd’s death**, it might unfold as follows:
-
-* **Lief’s Intent.** Lief bemoans the loss of his career. “With my lord gone, there is surely no place in this valley for a learned man as me," he murmurs, dabbing at a bloody tear with his handkerchief. **(If the players offer to introduce Lief to Lady Wachter or another employer**, Lief is skeptical, but cautiously grateful.)  
-* **Cyrus’s Intent.** Cyrus shares his intent to reunite with his family. “I don’t know how we’ll fix things, with *him* gone," he adds, bowing his head and slumping his shoulders. “I only went to the castle to help them—but if he’s gone, I guess it was all for nothing."  
-* **Pidlwick’s Intent.** **If present**, Pidlwick is curious about the players, and eager for any opportunities to explore Barovia further.
-
-**If the players invite the lurkers to join them**, Lief, Cyrus, and Pidlwick II are glad to do so.
-### 1b. The New Svalich Road
-**If the players depart the crossroads** for Vallaki, read:
-
-<div class="description">  
-<p>The crumbling Barovian gates hang open, their rusted hinges too old and tired to bar the way ahead. Beyond them, the road winds north through a familiar wood—but a wood that seems fresh and new again.</p>  
-<p>Flowers bloom in the soft, loamy earth beneath the trees, and a quiet creek trickles beside the road, its waters sparkling and clear. A cool wind stirs the orange-red leaves above, which seem to be on fire beneath the golden light of the autumn sun. Birdsong flows through the woodland canopies, joined by the chittering of squirrels and the tapping of a distant woodpecker.</p>  
-<p>A silhouette pads through the underbrush: a wolf, the dappled sunlight granting its gray-brown hide a golden sheen. Above it, a black-feathered raven alights upon a sturdy oak bough, where a gossamer spiderweb glistens like diamond-set silk.</p>  
-<p>Slowly—unmistakeably—the beasts bow low before you.</p>  
-</div>
-
-The wolf, raven, and spider are messengers of the Ladies Three. Regardless of the players’ response, they vanish into the woods shortly after paying their respects.
-### 1c. The Gates of Vallaki
-**When the players return to Vallaki**, read:
-
-<div class="description">  
-<p>Death surrounds the walls of Vallaki—piles of bodies, heaped a dozen high.</p>  
-<p>The walls are battered, the gates askew, and the road stained with blood. But above it all, fluttering defiantly beneath a clear blue sky, stands a proud flag painted with a golden sunburst.</p>  
-<p>People fill the road. Some drag bodies toward the mounds of the dead, while others set pyres alight, their leaping flames sending ash into the wind. Some clean debris through the streets, while others patch great holes and gouges in the town’s palisade wall.</p>  
-</div>
-
-Continue, modifying the text as necessary to reflect each character’s current status:
-
-<div class="description">  
-<p>One of the haulers catches sight of you and turns. Though his hair is stained with blood and grime, and though his clothes are torn and muddy, you recognize him: Milivoj. His eyes widen, and he sways faintly, as if in awe.</p>  
-<p>You recognize other faces in the crowd. Victor and Stella. Arrigal and Luvash, with Arabelle on Luvash’s shoulders. One by one, they follow Milivoj’s gaze—and one by one, their eyes widen in recognition.</p>  
-<p>Someone begins to clap—slowly at first, then faster, growing in volume as more and more join in. Whoops and cries of joy break through the air, many voices mixing in a single shared message:</p>  
-<p><em>They’re back.</em></p>  
-<p><em>They’re safe.</em></p>  
-<p><em>They <strong>did it!</strong></em></p>  
-</div>
-
-* **Milivoj** is grateful and humbled to see the players, and regrets ever doubting them. **If the players sanctified St. Andral’s Church**, he can gladly share that his siblings are safe in the church with Yeska, which sheltered the town’s children and elderly during the fighting.  
-* **Victor and Stella** are joyous to see the players, having missed them since their departure and having anxiously awaited their return. Victor, in particular, quietly feared that the players would never return, but has loudly proclaimed to any others who doubted that the players were guaranteed to “put the bloodsucker back in the dirt."  
-* **Arrigal** is quietly awed by the players and impressed by their strength. Although still slightly tense regarding his suspicion that the Vallakians might reject his people, he is deeply grateful to Lady Wachter and the rest of Vallaki for accepting the Vistani and dusk elves when they came to the town’s gates seeking shelter and allies against the oncoming horde.  
-* **Luvash and Arabelle** are delighted to see the players, with Luvash loudly congratulating them and offering an enormous bear hug to any player who will accept it. Arabelle welcomes the players back, and can quietly share that her foresight extended no further than the Eternal Night. “I wanted you to succeed," she says, hugging them tightly. “But I didn’t know for sure."
-
-**If the players ask**, they can learn the following information:
-
-* **The Gathering.** As the Whispering Wall retreated, the Vistani and dusk elves came to the town’s western gates, warning of a great host of undead and pleading for sanctuary. At Lady Wachter’s command, the gates were opened to them, with any children and elderly taking up refuge in St. Andral’s Church, any noncombatants fortifying the Blue Water Inn, and the remainder taking up arms to defend the town. To mark the alliance’s defiant stand, the defenders hoisted a sunburst flag above the walls. (A blushing Stella can admit that she painted the flag and shared it with the town’s guards. “I just thought that we needed something to fight for," she says, “not just something to fight against.")  
-* **The Siege.** Strahd’s undead breached the eastern gates and nearly tore down the western gates, but Vallaki’s defenders initially held them from taking any further ground. As the town’s forces seemed about to break, the beacon to the west flashed with silver light, and they rallied. Less than a minute later, the undead army fell as one, the crimson sigils on their foreheads vanishing and life leaving them.  
-* **The Dawn.** Soon after Strahd’s army fell, shouts came from the east that a new light had appeared on the horizon—a red-golden glow from beyond the eastern rim of the Balinok Mountains. Slowly, then rapidly, the townsfolk opened their windows, flooded into the streets, and looked up at the skies at a sight that Barovia had not seen for centuries: the rising Sun. (“This lad cried a bit at that," Luvash says, teasingly jostling Victor with an elbow. “Hey!" Victor retorts. “As if you didn’t too." “Aye," Luvash adds, chuckling. “That I did.")  
-* **The Rebuild.** Since the battle ended, the townsfolk have come together to identify and gather their dead, to repair fallen structures, and to remove and burn the remains of those they felled. (“They didn’t choose to fight for him," Milivoj says quietly. “They deserved that much.") Since then, many have waited anxiously for the players to return—not only for the players’ sake, but out of fear that their victory might be Strahd’s last trick: a trap to lower their guards.  
-* **The Others.** Lady Fiona Wachter is directing the rebuild from the town square, aided by the Martikovs (providing food and drink) and Father Petrovich (providing healing to the wounded and counsel to the grieving). The Vistani and dusk elves, led by Kasimir, have taken up residence in the town square as well, and are aiding in the recovery efforts.
-### 1d. The Town Square
-**If the players travel to the town square,** read the following, modifying the text as necessary:
-
-<div class="description">  
-<p>Tents, bedrolls, and smoldering campfires fill Vallaki’s town square, joined by throngs of people working, talking, or simply staring up at the sky in awe.</p>  
-<p>A line of townsfolk has assembled by the square’s wooden platform, where Urwin and Danika Martikov serve chunks of bread and stew from a great metal pot. You catch glimpses of Lady Wachter and Father Lucian going separately from fire to fire, pausing by each person, speaking quietly and kindly to them, then moving to the next. By the stocks, Blinsky acts out a play with a pair of puppets, a crowd of delighted children watching enraptured.</p>  
-</div>
-
-* **Urwin and Danika** are tired after a long night of aiding in the town’s defense, but relieved and grateful for the safety of their children. They’re delighted to see that the players are safe (and Danika is even happier to put them to work bringing deliveries of bread to some of the elderly and wounded in the square—though she and Urwin insist that the players eat their own fill first).  
-* **Lady Wachter** is heartened and deeply grateful to see the players. Although she does her best to remain polite and refined, she is sincerely and genuinely glad for their return and company. (“Thank you," she shares, earnestly, the tension leaving her shoulders. “I—*we*—would have been lost without you.")   
-* **Father Lucian** is overjoyed to see the players, and embraces them on sight. Although he’s eager to discuss the Sun’s return and the fate of Castle Ravenloft, he insists on seeing to the players’ needs first. (“You’ve returned!" he proclaims, looking them up and down. “Are you harmed? Have you had a chance to rest?")   
-* **Blinsky** is doing his best to distract and delight Vallaki’s children, especially those whose family members were wounded in the fighting. Although the children were initially intimidated by Blinsky’s macabre toys, he accidentally made them laugh by accidentally locking himself in the stocks—and for the past hour or so has been keeping them entertained by putting on a self-deprecating “silly" slapstick show with some of his toys and puppets.  
-* **Yeska, Brom, and Bray** are watching Blinsky’s show by the stocks alongside Milivoj’s siblings and several other Vallakian children. All are glad to see the players’ return.
-
-If the players ask after Kasimir, any Vistani, dusk elf, or Martikov can share that he departed the town a short while ago to return home. (“He said he needed to see something.")
-### 1e. The Vistani Camp
-**If the players travel to the Vistani encampment**, read:
-
-<div class="description">  
-<p>The hilltop stands bare, bereft of the great tent and many wagons that once stood here. Below it, the dusk elves’ small cottages stand silent and empty around the hilltop. A lone silhouette lies on the hillside, the grasses swaying in a sweet and gentle breeze.</p>  
-</div>
-
-The silhouette is **Kasimir**, who is watching the sky and thinking. 
-
-Kasimir is glad to see the players, though thoughtful and somber. He can share that he came here to escape the noise and bustle and think. (“I felt I had more I could do," he says, “but Miss Dorakova insisted that I rest—and so I came here.") 
-
-Kasimir has come to the hill to reflect on everything—his people, his sister, his regrets, and his future. (“For five hundred years, my people’s fates have been dictated by the whims of House Von Zarovich," he says. “To think of what might come after—I struggle to grapple with it, I admit.")
-
-Kasimir welcomes any thoughts or guidance the players may be willing to provide. Although he is grateful if the players join him on the hill for a little while, he is glad to accompany them back to Vallaki.
-## 2. The Festival of the Dawn
-When the players return to Vallaki, Urwin, Danika, Victor, and Stella urge Lady Wachter to organize a festival to celebrate their victory and Barovia’s freedom from Strahd. Publicly reluctant, but quietly pleased, Lady Wachter makes the necessary arrangements, with the Martikovs providing food and drink, Blinsky providing decorations and games, the Vistani providing music, the dusk elves providing stories, and the town’s resident mages—Victor and Kasimir—providing colorful displays of magic.
-
-But behind the festival lurks a collage of uncertainties. Lady Wachter, from the high table, wonders if her lack of faith leaves her unworthy to lead Vallaki into a new dawn. Victor, from the mages’ stage, wonders if he can muster up the courage to tell Stella how he feels. Escher, sulking in the darkened alleys, wonders if he can escape the sins of his past. And the Dreamer, cloaked and disguised, wonders if she can mend her relationship with her sisters, the Ladies Three. Will the players help each of these lost attendees find their path forward?
-### 2a. The Flickering Beacon
-Shortly after the players return to Vallaki, Lady Wachter visits them personally to request their aid.
-
-Lady Wachter shares that the beacon of Argynvostholt, which shone brightly through Strahd’s unending night, fell dark when the Sun rose over Barovia. Since then, however, she’s received reports that the beacon has lit again—but that, this time, it’s begun to flicker strangely with an odd, irregular pattern.
-
-Lady Wachter isn’t sure what the relit beacon means, but shares her concern that it may be some kind of message or distress signal. If the players are willing, she asks them to travel to Argynvostholt swiftly to uncover the truth. However, she also shares that traces of undead have been seen in the woods, and insists that the players return by dusk in case any return.
-
-> [!info]+ **Lady Wachter’s Scheme**  
-> Lady Wachter is telling only half the truth: Argynvost’s beacon *has* relit, and has been seen to flicker oddly. However, her request is merely a pretext to get the players out of Vallaki while she oversees the necessary preparations for the celebration of their victory. Moreover, while her scouts have seen “traces" of undead in the nearby woods, those traces have been limited to undead *remains*; Lady Wachter’s true motivation is to ensure that the players return in time for the festival.
-### 2b. The Empty Mansion
-If the players return to Argynvostholt, read the following when they arrive:
+**Pokud hráči v [[Arc P - Ravenloft Heist|Oblouk P – Loupež v Ravenloftu]] neodvedli Pidlwicka II z hradu Ravenloft,** doplňte:
 
 <div class="description">
-<p>The once-grand manor stands silently before you. Where once a cold shadow dwelled, there is now only emptiness—save for a faint silver light that pulses from the top of the mansion’s tallest tower.</p>
+<p>O okamžik později něco v podrostu nedaleko slabě cinkne a zavrní.</p>
 </div>
 
-If the players ascend to <span class="citation">Q53. Beacon of Argynvostholt (p.142)</span>, read:
+Vrnění vydává Pidlwick II, který se krčí v křoví poblíž Cyruse a Liefa.
+
+**Pokud se hráči s Cyrusem, Liefem nebo Pidlwickem dříve setkali**, poznají zvuk jejich hlasů, respektive ozubených koleček.
+
+**Během tohoto setkání** mají Cyrus, Lief a Pidlwick následující pohled na věc:
+
+* **Cyrus.** Cyrus se děsí potulujících se nemrtvých, je odhodlán vrátit se ke své rodině do Opatství svaté Markovie a je zachmuřeně připraven se bránit.  
+* **Lief.** Lief je zdrcený tím, že byl zjevně propuštěn ze služby, rozladěný bolestmi z namáhání „starých, bolavých kostí“ a znechucený i vyděšený „velkou, ošklivou žlutou věcí“ (sluncem).  
+* **Pidlwick II**. Pidlwick je zároveň podezíravý vůči světu mimo hrad (včetně hráčů) a nadšený, že může prozkoumávat svět za hradbami hradu Ravenloft.
+
+**Pokud hráči ty, kdo se tu skrývají, prozkoumají,** jejich rozhovor může začít takto:
+
+* **Pokud hráč zavolá a uspěje v ověření Charisma (Persuasion) se DC 10**, nebo se DC 5, pokud se představí, Cyrus zavolá zpátky: „Jste si jistí, že nejste další šouralové? Protože přesně tohle by šoural řekl, kdyby nám chtěl sežrat mozek.“ **Pokud hráči dál ujišťují,** Cyrus dodá: „Dobře, ale jestli zkusíte nějaký vtípky, rozeberu vás na kusy.“ Cyrus, Lief a Pidlwick II se pak ukážou, přičemž Cyrus podezíravě mává dřevěnou vařečkou jako dýkou.  
+* **Pokud se hráč přiblíží ke stromu**, Cyrus zavolá: „Hej! Vy šourací chlapci, udělejte krok dopředu a utrhnu vám ruce.“ **Pokud hráči strom obejdou,** Cyrus se k nim prudce otočí a mává dřevěnou vařečkou jako dýkou, zatímco se za ním nervózně schovává Lief. „Myslím to vážně!“ varuje Cyrus.  
+* **Pokud se hráč přiblíží ke křoví a Pidlwick II je přítomen,** uslyší z křoví vycházet tiché, pravidelné tikání. **Pokud hráč větve keře odhrne,** Pidlwick se před ním krčí a drží si ruce před obličejem.
+
+**Pokud hráči ty, kdo se tu skrývají, utěší nebo uklidní,** Cyrus a Lief se uvolní a jsou ochotni s nimi mluvit. **Pokud však hráči pozvou Liefa na sluneční světlo**, Lief stín dobrovolně neopustí, pokud ho nechrání plášť nebo podobná ochrana.
+
+**Pokud se rozhovor stočí k armádě zombie,** může probíhat takto:
+
+* **Strahdovy rozkazy.** Lief vážně sdělí, že Strahd přikázal každému tvoru v Ravenloftu, aby se přidal k hordě nemrtvých táhnoucí na osady Barovie. „Nepřijatelné,“ odfrkne si. „Nedokončil jsem učení účetního proto, abych byl *odveden*.“  
+* **Útěk před hordou.** Cyrus sdělí, že on, Lief a (pokud je přítomen) Pidlwick II se z hordy vytratili brzy po odchodu z Ravenloftu. „Nemyslím, že by se někdo z nich moc staral, co děláme,“ zabručí. „Tím líp. Nechtěl jsem dát žádnýmu z těch šouralů šanci ukousnout mi kus palice.“  
+* **Naděje pro Barovii.** Cyrus vysloví svou tichou, vážnou naději, že „Clovin a ostatní to zvládli“. „Bylo to strašně moc šouralů,“ zamumlá a dívá se do země.
+
+**Pokud se rozhovor stočí ke Strahdovi a hradu Ravenloft,** může probíhat takto:
+
+* **Liefovo zlomené srdce.** Lief se hráčů zeptá, zda „lord von Zarovich“ žádal, aby se Lief vrátil zpět na hrad. „Věrně jsem mu sloužil po staletí,“ řekne úzkostlivě a nervózně si pohrává s rukama. „Jestli jsem udělal něco, co ho rozladilo, doufám, že mi to odpustí.“  
+* **Létající hrad.** Lief a Cyrus potvrdí, že při útěku před hordou viděli v dálce „létající hrad“. (Ani jeden neví, co to znamenalo nebo proč se hrad vznášel. „Není přirozený, aby hrad létal,“ dodá Cyrus nevrle.)  
+* **Cyrusova teorie.** Cyrus ochotně sdělí svou teorii, že hrad byl ve skutečnosti obrovský netopýr a na Strahdův povel se vznesl do nebe. „Je to jediný vysvětlení, který dává smysl,“ trvá na svém a založí si ruce.  
+* **Strahdova smrt.** **Pokud hráči sdělí, že Strahd je mrtvý,** Cyrusovi spadne čelist a Lief ztuhne. „Omlouvám se,“ řekne Lief strnule, „ale musel jsem se přeslechnout.“ **Pokud hráči potvrdí, že Strahd je mrtvý,** (1) Lief propadne zoufalství a nahlas přemítá, jak by mohl najít práci, když je jeho zaměstnavatel po smrti, a (2) Cyrus v uslzené frustraci zavrčí a dožaduje se vědět, „jak má dát svou rodinu zase do pořádku, když je ten starej krvesaj mrtvej“. (Cyrus naráží na Strahdův slib, že Belviewy „vyléčí“ z jejich stavu, pokud Cyrus uklidí každou místnost na hradě Ravenloft.)
+
+**Pokud se rozhovor stočí ke slunci**, může probíhat takto:
+
+* **Velká, ošklivá žlutá věc.** Lief si otírá hlavu starým, shnilým kapesníkem a stěžuje si na „velkou, ošklivou žlutou věc“ na nebi. „Moje stará kůže je na takové světlo příliš citlivá,“ naříká. „Neuhasí to někdo?“  
+* **Plán krále lichů.** Cyrus trvá na tom, že „obří pochodeň na nebi“ je spiknutí krále lichů Firana, který ji hodlá použít k ovládání myslí každého myslícího tvora v Barovii.   
+* **Co je to slunce?** **Pokud se dozvědí, že slunce je slunce**, (1) Lief se na něj zamračí a poznamená, že „venku stejně nikdy moc nebyl rád“, a (2) Cyrus zmlkne, hledí na slunce s posvátnou úctou a tiše řekne, že vždycky věřil, že je to jen pověst.
+
+**Pokud se rozhovor stočí k tomu, co ti, kdo se tu skrývali, zamýšlejí po Strahdově smrti**, může probíhat takto:
+
+* **Liefův záměr.** Lief naříká nad ztrátou své kariéry. „Když je můj pán pryč, v tomto údolí jistě není místo pro tak učeného muže, jako jsem já,“ zamumlá a kapesníkem si otírá krvavou slzu. **(Pokud hráči nabídnou, že Liefa představí lady Wachter nebo jinému zaměstnavateli**, Lief je skeptický, ale opatrně vděčný.)  
+* **Cyrusův záměr.** Cyrus sdělí, že se chce znovu shledat se svou rodinou. „Nevím, jak to spravíme, když je *on* pryč,“ dodá, skloní hlavu a svěsí ramena. „Šel jsem na hrad jen proto, abych jim pomoh – ale jestli je pryč, tak to asi bylo všecko k ničemu.“  
+* **Pidlwickův záměr.** **Pokud je přítomen**, Pidlwick je zvědavý na hráče a dychtí po jakékoli příležitosti dál prozkoumávat Barovii.
+
+**Pokud hráči ty, kdo se tu skrývali, pozvou, aby se k nim přidali**, Lief, Cyrus a Pidlwick II tak rádi učiní.
+### 1b. Nová svalichská cesta
+**Pokud hráči opustí rozcestí** směrem k Vallaki, přečtěte:
 
 <div class="description">  
-<p>The tower’s peak is quiet and empty—save for a large silver egg that lies upon the floor, pulsing with an iridescent light.</p>  
+<p>Rozpadající se barovské brány visí otevřené a jejich rezavé panty jsou příliš staré a unavené, aby zahradily cestu. Za nimi se cesta vine na sever povědomým lesem – ale lesem, který se zdá znovu svěží a nový.</p>  
+<p>V měkké, kypré půdě pod stromy kvetou květiny a vedle cesty zurčí tichý potok, jehož voda jiskří a je průzračná. Chladný vítr čechrá oranžovočervené listí nad hlavou, které jako by v zlatém světle podzimního slunce hořelo. Korunami lesa se nese ptačí zpěv, k němuž se přidává štěbetání veverek a ťukání vzdáleného datla.</p>  
+<p>Podrostem tiše kráčí silueta: vlk, jehož šedohnědé kožešině dodává skvrnité sluneční světlo zlatý lesk. Nad ním usedá na pevnou dubovou větev havran s černým peřím; na větvi se jako diamanty posázené hedvábí třpytí jemná pavučina.</p>  
+<p>Pomalu – a nezaměnitelně – se před vámi zvířata hluboce ukloní.</p>  
 </div>
 
-The light fades permanently if the egg is touched.
+Vlk, havran a pavouk jsou poslové Tří paní. Bez ohledu na reakci hráčů krátce poté, co jim vzdají úctu, zmizí v lese.
+### 1c. Brány Vallaki
+**Když se hráči vrátí do Vallaki**, přečtěte:
 
-> [!info]+ **The Egg**  
-> The egg is the child—or reincarnation—of Argynvost, brought into being by the immolation of his spirit.  
+<div class="description">  
+<p>Hradby Vallaki obklopuje smrt – hromady těl, navršené do výšky tuctu mužů.</p>  
+<p>Hradby jsou potlučené, brány zkřivené a cesta potřísněná krví. Ale nad tím vším hrdě a vzdorně vlaje pod jasně modrým nebem vlajka s namalovaným zlatým slunečním paprskem.</p>  
+<p>Cestu zaplňují lidé. Někteří vlečou těla k hromadám mrtvých, jiní zapalují hranice, jejichž šlehající plameny posílají do větru popel. Někteří uklízejí trosky z ulic, jiní záplatují velké díry a rýhy v palisádové hradbě města.</p>  
+</div>
+
+Pokračujte a upravte text podle potřeby tak, aby odpovídal aktuálnímu stavu každé postavy:
+
+<div class="description">  
+<p>Jeden z mužů, kteří vlečou těla, si vás všimne a otočí se. Ačkoli má vlasy slepené krví a špínou a oblečení roztrhané a zablácené, poznáte ho: Milivoj. Rozšíří se mu oči a slabě se zakymácí, jako by byl ohromen.</p>  
+<p>V davu poznáváte další tváře. Victor a Stella. Arrigal a Luvash s Arabelle na Luvashových ramenou. Jeden po druhém sledují Milivojův pohled – a jeden po druhém se jim rozšíří oči poznáním.</p>  
+<p>Někdo začne tleskat – zpočátku pomalu, pak rychleji, a potlesk sílí, jak se přidává čím dál víc lidí. Vzduchem se nesou výskání a radostné výkřiky a mnoho hlasů se mísí v jediném společném poselství:</p>  
+<p><em>Vrátili se.</em></p>  
+<p><em>Jsou v bezpečí.</em></p>  
+<p><em><strong>Dokázali to!</strong></em></p>  
+</div>
+
+* **Milivoj** je vděčný a pokorný, že hráče vidí, a lituje, že o nich kdy pochyboval. **Pokud hráči vysvětili kostel svatého Andrala**, může s radostí sdělit, že jeho sourozenci jsou v bezpečí v kostele s Jeskou; kostel během bojů poskytl útočiště dětem a starým lidem města.  
+* **Victor a Stella** jsou nadšení, že hráče vidí; od jejich odchodu jim chyběli a úzkostlivě čekali na jejich návrat. Zvlášť Victor se potichu bál, že se hráči už nikdy nevrátí, ale všem ostatním, kdo pochybovali, hlasitě prohlašoval, že hráči zaručeně „zaženou toho krvesaje zpátky do hlíny“.  
+* **Arrigal** je hráči tiše ohromen a jejich síla na něj udělala dojem. Ačkoli je stále trochu napjatý kvůli svému podezření, že by Vallačané mohli jeho lid odmítnout, je hluboce vděčný lady Wachter a zbytku Vallaki za to, že přijali Vistani a soumračné elfy, když přišli k branám města hledat útočiště a spojence proti blížící se hordě.  
+* **Luvash a Arabelle** jsou nadšení, že hráče vidí; Luvash jim hlasitě blahopřeje a každému hráči, který o to stojí, nabídne obrovské medvědí objetí. Arabelle hráče vítá zpět a může tiše sdělit, že její jasnozřivost nesahala dál než za Věčnou noc. „Chtěla jsem, abyste uspěli,“ řekne a pevně je obejme. „Ale nevěděla jsem to jistě.“
+
+**Pokud se hráči zeptají**, mohou se dozvědět následující:
+
+* **Shromáždění.** Když Šeptající zeď ustoupila, přišli Vistani a soumrační elfové k západním branám města, varovali před velkým zástupem nemrtvých a prosili o útočiště. Na příkaz lady Wachter jim byly brány otevřeny; děti a staří lidé našli útočiště v kostele svatého Andrala, ti, kdo nebojovali, opevnili hostinec U Modré vody a ostatní se chopili zbraní, aby město bránili. Na znamení vzdorného postoje spojenectví vyvěsili obránci nad hradby vlajku se slunečním paprskem. (Stella se může začervenat a přiznat, že vlajku namalovala ona a dala ji městské stráži. „Jen jsem si myslela, že potřebujeme něco, za co bojovat,“ řekne, „ne jen něco, proti čemu bojovat.“)  
+* **Obléhání.** Strahdovi nemrtví prolomili východní brány a málem strhli západní brány, ale obránci Vallaki jim zprvu nedovolili získat další půdu. Když se zdálo, že síly města se zlomí, maják na západě zablýskl stříbrným světlem a obránci se vzchopili. O necelou minutu později padla armáda nemrtvých jako jeden muž, karmínové znaky na jejich čelech zmizely a opustil je život.  
+* **Úsvit.** Brzy poté, co Strahdova armáda padla, se z východu ozvaly výkřiky, že se na obzoru objevilo nové světlo – rudozlatá záře zpoza východního okraje pohoří Balinok. Pomalu a pak rychle otvírali měšťané okna, hrnuli se do ulic a vzhlíželi k nebi na podívanou, kterou Barovie neviděla po staletí: na vycházející slunce. („Tenhle chlapec u toho trochu brečel,“ řekne Luvash a škádlivě do Victora šťouchne loktem. „Hej!“ ohradí se Victor. „Jako bys ty nebrečel.“ „Jo,“ dodá Luvash a uchechtne se. „To jsem brečel.“)  
+* **Obnova.** Od konce bitvy se měšťané spojili, aby rozpoznali a shromáždili své mrtvé, opravili zřícené stavby a odklidili a spálili ostatky těch, které pobili. („Nevybrali si, že za něj budou bojovat,“ řekne Milivoj tiše. „Zasloužili si aspoň tohle.“) Od té doby mnozí úzkostlivě čekali na návrat hráčů – nejen kvůli hráčům samotným, ale i ze strachu, že jejich vítězství by mohlo být Strahdovým posledním trikem: pastí, která je má ukolébat.  
+* **Ostatní.** Lady Fiona Wachter řídí obnovu z náměstí za pomoci Martikovových (kteří zajišťují jídlo a pití) a otce Petroviche (který léčí raněné a utěšuje truchlící). Vistani a soumrační elfové v čele s Kasimirem se také usadili na náměstí a pomáhají s obnovou.
+### 1d. Náměstí
+**Pokud se hráči vydají na náměstí,** přečtěte následující text a podle potřeby ho upravte:
+
+<div class="description">  
+<p>Náměstí ve Vallaki zaplňují stany, srolované pokrývky a doutnající ohniště a k nim zástupy lidí, kteří pracují, hovoří nebo jen v úžasu hledí k nebi.</p>  
+<p>U dřevěného pódia na náměstí se seřadila fronta měšťanů, kde Urwin a Danika Martikovovi rozdávají z velkého kovového hrnce kusy chleba a dušené maso. Zahlédnete lady Wachter a otce Luciana, jak každý zvlášť chodí od ohně k ohni, zastaví se u každého člověka, tiše a laskavě s ním promluví a pak jdou k dalšímu. U klád hraje Blinsky představení s dvojicí loutek a zástup nadšených dětí ho uchvácené sleduje.</p>  
+</div>
+
+* **Urwin a Danika** jsou po dlouhé noci, kdy pomáhali s obranou města, unavení, ale ulevilo se jim a jsou vděční, že jejich děti jsou v bezpečí. Mají radost, že hráči jsou v bezpečí (a Danika je ještě šťastnější, že je může zapřáhnout do roznášení chleba některým starým a raněným na náměstí – ačkoli ona i Urwin trvají na tom, aby se hráči nejdřív sami najedli dosyta).  
+* **Lady Wachter** je povzbuzená a hluboce vděčná, že hráče vidí. Ačkoli se ze všech sil snaží zůstat zdvořilá a vybraná, z jejich návratu a společnosti má upřímnou a opravdovou radost. („Děkuji vám,“ řekne vážně a napětí jí opustí ramena. „Já – *my* – bychom bez vás byli ztraceni.“)   
+* **Otec Lucian** je nadšený, že hráče vidí, a hned je obejme. Ačkoli dychtí probrat návrat slunce a osud hradu Ravenloft, trvá na tom, že se nejdřív postará o potřeby hráčů. („Vrátili jste se!“ zvolá a prohlíží si je od hlavy k patě. „Jste zranění? Měli jste možnost si odpočinout?“)   
+* **Blinsky** dělá, co může, aby rozptýlil a potěšil děti Vallaki, zvlášť ty, jejichž příbuzní byli v boji zraněni. Ačkoli se děti zpočátku Blinského morbidních hraček bály, nedopatřením je rozesmál, když se omylem sám zamkl do klády – a zhruba poslední hodinu je baví sebeironickou „bláznivou“ grotesku s některými svými hračkami a loutkami.  
+* **Jeska, Brom a Bray** sledují Blinského představení u klád spolu s Milivojovými sourozenci a několika dalšími vallackými dětmi. Všichni mají radost z návratu hráčů.
+
+Pokud se hráči zeptají na Kasimira, každý Vistana, soumračný elf nebo Martikov jim může sdělit, že před chvílí odešel z města domů. („Říkal, že potřebuje něco vidět.“)
+### 1e. Tábor Vistani
+**Pokud se hráči vydají do tábora Vistani**, přečtěte:
+
+<div class="description">  
+<p>Vrchol kopce je holý, zbavený velkého stanu a mnoha vozů, které tu kdysi stály. Pod ním stojí kolem kopce mlčky a prázdně malé chalupy soumračných elfů. Na úbočí leží osamělá silueta a tráva se pohupuje ve sladkém, jemném vánku.</p>  
+</div>
+
+Silueta je **Kasimir**, který pozoruje nebe a přemýšlí. 
+
+Kasimir je rád, že hráče vidí, i když je zamyšlený a vážný. Může sdělit, že sem přišel, aby unikl hluku a shonu a mohl přemýšlet. („Měl jsem pocit, že bych mohl udělat víc,“ řekne, „ale slečna Dorakova trvala na tom, abych si odpočinul – a tak jsem přišel sem.“) 
+
+Kasimir přišel na kopec, aby přemítal o všem – o svém lidu, o své sestře, o svých výčitkách a o své budoucnosti. („Pět set let určovaly osudy mého lidu rozmary rodu Von Zarovich,“ řekne. „Pomyslet na to, co by mohlo přijít potom – přiznávám, že se s tím jen těžko vyrovnávám.“)
+
+Kasimir uvítá jakékoli myšlenky či rady, které jsou mu hráči ochotni poskytnout. Ačkoli je vděčný, pokud se k němu hráči na kopci na chvíli přidají, rád je doprovodí zpět do Vallaki.
+## 2. Slavnost úsvitu
+Když se hráči vrátí do Vallaki, Urwin, Danika, Victor a Stella naléhají na lady Wachter, aby uspořádala slavnost na oslavu jejich vítězství a osvobození Barovie od Strahda. Lady Wachter, navenek neochotná, ale v duchu potěšená, učiní nezbytná opatření: Martikovovi zajistí jídlo a pití, Blinsky výzdobu a hry, Vistani hudbu, soumrační elfové příběhy a městští mágové – Victor a Kasimir – barevné magické podívané.
+
+Za slavností se však skrývá mozaika nejistot. Lady Wachter u čestného stolu přemítá, zda ji nedostatek víry nečiní nehodnou vést Vallaki do nového úsvitu. Victor na pódiu mágů přemítá, zda sebere odvahu říct Stelle, co k ní cítí. Escher, který se zachmuřeně skrývá v potemnělých uličkách, přemítá, zda dokáže uniknout hříchům své minulosti. A Snící, zahalená v plášti a v přestrojení, přemítá, zda dokáže napravit vztah se svými sestrami, Třemi paními. Pomohou hráči každému z těchto zbloudilých hostů najít cestu vpřed?
+### 2a. Blikající maják
+Krátce poté, co se hráči vrátí do Vallaki, je lady Wachter osobně navštíví, aby je požádala o pomoc.
+
+Lady Wachter sdělí, že maják Argynvostholtu, který jasně zářil Strahdovou nekonečnou nocí, pohasl, když nad Barovií vyšlo slunce. Od té doby však dostává zprávy, že se maják znovu rozsvítil – ale tentokrát začal podivně blikat zvláštním, nepravidelným vzorem.
+
+Lady Wachter si není jistá, co znovu zažehnutý maják znamená, ale sdělí své obavy, že by mohlo jít o nějaký vzkaz či nouzový signál. Pokud jsou hráči ochotni, požádá je, aby se rychle vydali do Argynvostholtu a zjistili pravdu. Zároveň však sdělí, že v lesích byly spatřeny stopy nemrtvých, a trvá na tom, aby se hráči vrátili do soumraku, kdyby se nějací vrátili.
+
+> [!info]+ **Lest lady Wachter**  
+> Lady Wachter říká jen polovinu pravdy: Argynvostův maják se *opravdu* znovu rozsvítil a bylo vidět, že podivně bliká. Její žádost je však jen záminkou, jak dostat hráče z Vallaki, zatímco dohlíží na nezbytné přípravy oslavy jejich vítězství. Navíc ačkoli její zvědové v okolních lesích viděli „stopy“ nemrtvých, šlo jen o *ostatky* nemrtvých; skutečným důvodem lady Wachter je zajistit, aby se hráči vrátili včas na slavnost.
+### 2b. Prázdné sídlo
+Pokud se hráči vrátí do Argynvostholtu, přečtěte při jejich příchodu následující:
+
+<div class="description">
+<p>Kdysi velkolepé sídlo před vámi mlčky stojí. Kde kdysi přebýval chladný stín, je nyní jen prázdnota – kromě slabého stříbrného světla, které pulzuje z vrcholu nejvyšší věže sídla.</p>
+</div>
+
+Pokud hráči vystoupají do <span class="citation">Q53. Beacon of Argynvostholt (p.142)</span>, přečtěte:
+
+<div class="description">  
+<p>Vrchol věže je tichý a prázdný – kromě velkého stříbrného vejce, které leží na podlaze a pulzuje duhovým světlem.</p>  
+</div>
+
+Světlo natrvalo pohasne, pokud se vejce někdo dotkne.
+
+> [!info]+ **Vejce**  
+> Vejce je dítětem – nebo převtělením – Argynvosta, které přivedlo na svět spálení jeho ducha.  
 >   
-> A player who succeeds on a DC 15 Intelligence (Arcana or Nature) check recalls that the egg of a silver dragon can only incubate in a suitable environment—typically, ice or snow—and might take months to years to hatch.
-### 2c. Let the Festivities Commence!
-When the players return to Vallaki, the guards at the western gate inform them that Lady Wachter has requested their presence in the town square. (The guards refuse to divulge further information, insisting only that they were told that the players were needed on “urgent business.")
+> Hráč, který uspěje v ověření Intelligence (Arcana nebo Nature) se DC 15, si vybaví, že vejce stříbrného draka se může vylíhnout jen ve vhodném prostředí – obvykle v ledu či sněhu – a líhnutí může trvat měsíce až roky.
+### 2c. Ať slavnosti začnou!
+Když se hráči vrátí do Vallaki, stráže u západní brány jim oznámí, že lady Wachter žádá jejich přítomnost na náměstí. (Strážní odmítají prozradit víc a trvají jen na tom, že jim bylo řečeno, že hráčů je zapotřebí v „naléhavé záležitosti“.)
 
-As the players traverse Vallaki’s streets, read:
-
-<div class="description">  
-<p>The town’s streets are quiet—near deserted. Not a light flickers in the windows of St. Andral’s Church, and the Blue Water Inn stands empty and dark. In the distance, however, light shines past the rooftops surrounding the distant town square—and faint tones of music float through the air.</p>  
-</div>
-
-If the players proceed to the town square, continue:
+Když hráči procházejí ulicemi Vallaki, přečtěte:
 
 <div class="description">  
-<p>A now-familiar street splits off from the main road toward the town square, winding south past dark houses and empty storefronts. The sound of distant music grows stronger, now matched by swells of laughter and the echoes of many voices.</p>  
-<p>The street bends once more—and the town square comes into view, filled with life and color and <em>light</em>.</p>  
-<p>Golden banners and garlands criss-cross the square, and flags bearing sunbursts hang from a dozen windows and roofs. A hundred lanterns hang from hooks around the perimeter, their flickering light illuminating hundreds of people talking, laughing, dancing. At the center of the square, near the stone fountain, a great bonfire has been raised, its fierce tongues of flame casting shadows across a troupe of Vistani musicians and dancers who lead a circle of celebrants in a frolic around the fire’s edge.</p>  
-<p>Eight points of shimmering light streak into the clear sky above, then explode in showers of blue and violet light. Atop the wooden stage overlooking the square, you see Victor and Kasimir standing with arms outstretched, conjuring another stream of arcane fireworks as their royal-blue cloaks whip in the cool wind.</p>  
-<p>"They’re here!" Stella Wachter, from a position posted beside the nearest lantern, turns toward the stage and waves her hand excitedly while gesturing toward you. “They’re here!" A cheer runs through the crowd, which surges toward you in welcome.</p>  
+<p>Ulice města jsou tiché – téměř opuštěné. V oknech kostela svatého Andrala nebliká jediné světlo a hostinec U Modré vody stojí prázdný a temný. V dálce však nad střechami kolem vzdáleného náměstí září světlo – a vzduchem se nesou slabé tóny hudby.</p>  
 </div>
 
-Unless the players resist, they soon find themselves well-supplied with mugs of wine, cheese pastries, and honey cakes. 
+Pokud hráči pokračují na náměstí, pokračujte:
 
-Soon after Stella’s arrival, Lady Wachter arrives to greet them personally. Lady Wachter makes no apologies for her deception, but is honored to formally welcome the players as the guests of honor to “the Festival of the Dawn." (“I am not particularly fond of “festivals," she sniffs, smiling wryly, “but I found myself outvoted.")
+<div class="description">  
+<p>Od hlavní cesty k náměstí odbočuje teď už povědomá ulice a vine se na jih kolem tmavých domů a prázdných krámků. Zvuk vzdálené hudby sílí a nyní ho doprovázejí vlny smíchu a ozvěny mnoha hlasů.</p>  
+<p>Ulice se znovu stočí – a před vámi se objeví náměstí, plné života, barev a <em>světla</em>.</p>  
+<p>Náměstí křižují zlaté prapory a girlandy a z tuctu oken a střech visí vlajky se slunečními paprsky. Po obvodu visí na hácích stovka luceren, jejichž mihotavé světlo osvětluje stovky lidí, kteří hovoří, smějí se a tančí. Uprostřed náměstí, u kamenné kašny, byla vztyčena velká vatra, jejíž divoké jazyky plamenů vrhají stíny na skupinu vistanských hudebníků a tanečníků, kteří vedou kruh oslavujících v rozverném tanci kolem ohně.</p>  
+<p>Do jasného nebe nad vámi vystřelí osm třpytivých světelných bodů a pak vybuchnou ve sprškách modrého a fialového světla. Na dřevěném pódiu s výhledem na náměstí vidíte Victora a Kasimira, jak stojí s rozpřaženýma rukama a vyčarovávají další proud magického ohňostroje, zatímco jejich královsky modré pláště vlají v chladném větru.</p>  
+<p>„Jsou tady!“ Stella Wachter, která stojí u nejbližší lucerny, se otočí k pódiu, vzrušeně mává rukou a ukazuje na vás. „Jsou tady!“ Davem projde jásot a ten se k vám vlní, aby vás přivítal.</p>  
+</div>
 
-> [!info]+ **The Decorations**  
-> The decorations are leftovers from old Vallakovich festivals that Blinsky kept stored in his cellar.
+Pokud se hráči nebrání, brzy zjistí, že jsou hojně zásobeni korbely vína, sýrovým pečivem a medovými koláči. 
 
-Lady Wachter invites the players to relax and celebrate, and encourages them to enjoy themselves. “Our walls are well-watched tonight," she assures them. “You have more than earned a night of feasting and festivities."
-### 2d. Festival Games
-If the players explore the festival, they can find the following attractions:
+Brzy po Stellině příchodu přijde lady Wachter, aby je osobně přivítala. Lady Wachter se za svůj klam neomlouvá, ale je poctěna, že může hráče formálně přivítat jako čestné hosty „Slavnosti úsvitu“. („Nejsem zrovna velkou příznivkyní ‚slavností‘,“ odfrkne si s ironickým úsměvem, „ale byla jsem přehlasována.“)
 
-* A game of “pin-the-tail-on-the-nightmare," run by Blinsky outside his shop. (To play, a character must make a Wisdom check. On a result of 20 or more, the character pins the tail on the nightmare and wins a free toy from <span class="citation">Blinsky Toy (p. 50)</span> or <span class="citation">N7. Blinsky Toys (p. 118)</span>. The lower the result, the further the tail lands.)  
-* A wine stand run by any Martikovs still in Vallaki, at which Davian Martikov is loudly telling the tale of the players’ defeat of Baba Lysaga to anyone who will listen. (If asked, Urwin or Danika can share that the Vistani had several barrels of wine in their wagons and tent and gladly donated them to the festivities.) Davian’s audience includes Nikolai and Karl Wachter, who gleefully challenge the players to a drinking competition—soon joined by Arrigal, who asks slyly if the players would mind “an additional competitor." (To play, a character must make a Constitution saving throw each time they drink a glass. The DC begins at 4 and increases by 2 with each successive glass. The first time a character fails a saving throw, they become ****poisoned****—i.e., drunk—and the DC resets to 4. The second time a character fails a saving throw, they fall unconscious.)  
-* A fortunetelling stand run by Sofiya Zalken, a young Vistani woman with a tabby cat named Joie (pronounced “Zhwah") curled up around her neck. Sofiya is glad to offer Tarokka readings for a silver piece, but insists that the players don’t pay if she learns their identities. (Although Sofiya plays up her “inner eye" for children and onlookers, she freely admits that she is no true seer. “Nevertheless," she says, with a gleam in her eye and a grin on her face, “I’ve always thought that the future one sees in the cards is often the future that one *needed* to see—or at least, that’s what my mother always told me.")
+> [!info]+ **Výzdoba**  
+> Výzdoba jsou zbytky ze starých vallakovichovských slavností, které Blinsky uchovával ve svém sklepě.
 
-Other attendees of the festival include Milivoj (with his siblings and Yeska), Luvash (with Arabelle), and Szoldar and Yevgeni.
-### 2e. Tales of Faith & Victory
-Once the players have had an opportunity to enjoy the festival, they’re approached by Lady Wachter and Father Lucian, who can share the following information:
+Lady Wachter vyzve hráče, aby si odpočinuli a slavili, a povzbudí je, aby se bavili. „Naše hradby jsou dnes v noci dobře střeženy,“ ujistí je. „Noc hodování a veselí jste si víc než zasloužili.“
+### 2d. Slavnostní hry
+Pokud hráči prozkoumají slavnost, najdou následující atrakce:
 
-* Lady Wachter intends to officially dedicate the festival in a ceremony later this evening, and would be honored if one or more of the players would tell the tale of Strahd’s defeat to the festivalgoers.  
-* Father Lucian intends to open the ceremony with an invocation, but is uncertain how to properly acknowledge the “nature goddesses" he’s heard about from Lady Wachter. He would appreciate the players’ help or guidance in doing so.
+* Hru „připíchni můře ocas“, kterou provozuje Blinsky před svým obchodem. (Ke hře musí postava provést ověření Wisdom. Při výsledku 20 či vyšším připíchne postava můře ocas a vyhraje hračku zdarma z <span class="citation">Blinsky Toy (p. 50)</span> nebo <span class="citation">N7. Blinsky Toys (p. 118)</span>. Čím nižší výsledek, tím dál ocas dopadne.)  
+* Stánek s vínem, který provozují Martikovovi, kteří jsou stále ve Vallaki, a u něhož Davian Martikov hlasitě vypráví příběh o tom, jak hráči porazili Babu Lysagu, každému, kdo poslouchá. (Na požádání mohou Urwin nebo Danika sdělit, že Vistani měli ve vozech a ve stanu několik sudů vína a rádi je na slavnost věnovali.) Mezi Davianovými posluchači jsou Nikolaj a Karl Wachterovi, kteří hráče rozjařeně vyzvou k pijácké soutěži – a brzy se k nim přidá Arrigal, který se lstivě zeptá, zda by hráčům nevadil „další soupeř“. (Ke hře musí postava pokaždé, když vypije sklenici, provést záchranný hod na Constitution. DC začíná na 4 a s každou další sklenicí se zvyšuje o 2. Když postava poprvé v záchranném hodu neuspěje, stane se ****otrávenou (poisoned)**** – tj. opilou – a DC se vrátí na 4. Když postava v záchranném hodu neuspěje podruhé, upadne do bezvědomí.)  
+* Věštecký stánek, který provozuje Sofiya Zalken, mladá Vistanka s mourovatou kočkou jménem Joie (vyslovuje se „Žoa“) stočenou kolem krku. Sofiya ráda nabídne výklad taroky za stříbrňák, ale trvá na tom, že hráči platit nemusí, pokud zjistí, kdo jsou. (Ačkoli Sofiya před dětmi a přihlížejícími své „vnitřní oko“ přehání, otevřeně přizná, že žádnou skutečnou věštkyní není. „Přesto,“ řekne s jiskrou v oku a úsměvem na tváři, „vždycky jsem si myslela, že budoucnost, kterou člověk vidí v kartách, je často ta budoucnost, kterou *potřeboval* vidět – nebo aspoň tak mi to vždycky říkala matka.“)
 
-> [!abstract]+ **Milivoj’s Plea**  
-> If Father Lucian is dead, Milivoj instead approaches the players separately shortly after Lady Wachter’s request. He shares that, given Father Lucian’s absence and Yeska’s youth, Lady Wachter has invited him to deliver an invocation to begin the ceremony. However, Milivoj has no idea how to give a proper invocation, and feels unworthy of doing so given his past complicity with Strahd’s schemes. Milivoj is grateful for any help or guidance the players can provide.
+Mezi další hosty slavnosti patří Milivoj (se svými sourozenci a Jeskou), Luvash (s Arabelle) a Szoldar s Jevgenim.
+### 2e. Příběhy víry a vítězství
+Jakmile si hráči měli možnost slavnost užít, přistoupí k nim lady Wachter a otec Lucian a mohou sdělit následující:
 
-> [!abstract]+ **Fiona’s Uncertainty**  
-> A player with a passive Wisdom (Insight) score of 13 or more notices that Lady Wachter appears distracted and somewhat anxious. If pressed, Lady Wachter quietly admits that she wonders whether she is truly qualified to lead Vallaki into this new age. “I failed to see the sunrise until it had very nearly risen," she confesses. “I pushed for acquiescence instead of resilience, and schemed instead of defending. What right have I to lead these people—my neighbors—when I failed to fight for them for so long?"  
+* Lady Wachter hodlá slavnost později večer oficiálně zasvětit obřadem a byla by poctěna, kdyby jeden či více hráčů vyprávěli účastníkům slavnosti příběh o Strahdově porážce.  
+* Otec Lucian hodlá obřad zahájit vzýváním, ale není si jistý, jak náležitě uctít „bohyně přírody“, o nichž slyšel od lady Wachter. Byl by vděčný za pomoc či radu hráčů.
+
+> [!abstract]+ **Milivojova prosba**  
+> Pokud je otec Lucian mrtvý, přistoupí k hráčům krátce po žádosti lady Wachter zvlášť Milivoj. Sdělí, že vzhledem k nepřítomnosti otce Luciana a Jeskovu mládí ho lady Wachter vyzvala, aby obřad zahájil vzýváním. Milivoj však netuší, jak se náležité vzývání pronáší, a vzhledem ke své dřívější spoluvině na Strahdových plánech se cítí nehodný. Milivoj je vděčný za jakoukoli pomoc či radu, kterou mu hráči mohou poskytnout.
+
+> [!abstract]+ **Fionina nejistota**  
+> Hráč s pasivní hodnotou Wisdom (Insight) 13 či vyšší si všimne, že lady Wachter působí roztržitě a poněkud úzkostně. Pokud na ni hráči naléhají, lady Wachter tiše přizná, že přemítá, zda je skutečně způsobilá vést Vallaki do tohoto nového věku. „Neviděla jsem východ slunce, dokud téměř nevyšlo,“ přizná se. „Prosazovala jsem podřízenost místo odolnosti a kula pikle místo obrany. Jaké mám právo vést tyto lidi – své sousedy –, když jsem za ně tak dlouho nedokázala bojovat?“  
 >   
-> Lady Wachter is grateful for any guidance or counsel the players can provide.
+> Lady Wachter je vděčná za jakoukoli radu či útěchu, kterou jí hráči mohou poskytnout.
 
-At a suitable time after speaking with Lady Wachter and Father Lucian, Lady Wachter invites the players to speak on stage as parts of the ceremony. Unless the players intervene or otherwise alter the agenda, the ceremony unfolds as follows:
+Ve vhodnou chvíli po rozhovoru s lady Wachter a otcem Lucianem pozve lady Wachter hráče, aby v rámci obřadu promluvili na pódiu. Pokud hráči nezasáhnou nebo jinak nezmění program, obřad probíhá takto:
 
-* Lady Wachter stands atop the wooden platform and welcomes the attendees to the Festival of the Dawn, “the day when Vallaki—and all of Barovia—celebrates our freedom from the neverending night."  
-* Lady Wachter shares her hope that the attendees are enjoying the festival—receiving a hearty cheer in response—and thanks them for their “spirited defense of our home, at a time when all seemed lost."  
-* Lady Wachter invites the following “exceptional individuals" to the stage to receive “tokens of Vallaki’s gratitude": the Vistana Arabelle, for “courageous and timely foresight"; the mages Kasimir Velikov and Victor Vallakovich, for “igniting a fire in the dark"; and the players, for “returning sunlight to a land that had long forgotten it." She then affixes a golden pin in the shape of a sunburst to each character’s chest, proclaiming them a “friend of Vallaki" and guest of honor of the festival.  
-* While the guests of honor linger on the stage, Father Lucian delivers an invocation to the Morninglord and Ladies Three, thanking the Morninglord for “lighting the way" to dawn and thanking the Ladies for “restoring a land long-lost to darkness and decay." He concludes by asking the gods to bless Vallaki, the valley of Barovia, and all their people, for “this night and all the nights to come."  
-* Lady Wachter then invites one or more of the players to deliver the tale of Strahd’s defeat, which the attendees receive with enraptured delight. (The players are welcome to make this tale as long and inclusive as they would like.)
-### 2f. Tales of Fear and Forgiveness
-Shortly after the ceremony, the players are prompted to action by one or both of the following events:
+* Lady Wachter vystoupí na dřevěné pódium a přivítá účastníky na Slavnosti úsvitu, „dni, kdy Vallaki – a celá Barovie – slaví naše osvobození od nekonečné noci“.  
+* Lady Wachter vysloví naději, že si účastníci slavnost užívají – a odpovědí je jí srdečný jásot – a poděkuje jim za jejich „srdnatou obranu našeho domova v době, kdy se zdálo, že je vše ztraceno“.  
+* Lady Wachter pozve na pódium následující „výjimečné osobnosti“, aby převzaly „znamení vděčnosti Vallaki“: Vistanu Arabelle za „odvážnou a včasnou jasnozřivost“, mágy Kasimira Velikova a Victora Vallakoviche za „zažehnutí ohně ve tmě“ a hráče za „navrácení slunečního světla zemi, která na něj dávno zapomněla“. Pak každé postavě připne na hruď zlatý odznak v podobě slunečního paprsku a prohlásí ji za „přítele Vallaki“ a čestného hosta slavnosti.  
+* Zatímco čestní hosté zůstávají na pódiu, pronese otec Lucian vzývání Jitřního pána a Tří paní; děkuje Jitřnímu pánovi, že „osvítil cestu“ k úsvitu, a Paním za „obnovení země dlouho ztracené temnotě a rozkladu“. Na závěr prosí bohy, aby požehnali Vallaki, údolí Barovie a všem jeho lidem, „pro tuto noc i pro všechny noci, které přijdou“.  
+* Lady Wachter pak vyzve jednoho či více hráčů, aby vyprávěli příběh o Strahdově porážce, který účastníci přijmou s uchváceným nadšením. (Hráči mohou tento příběh vyprávět tak dlouze a podrobně, jak chtějí.)
+### 2f. Příběhy strachu a odpuštění
+Krátce po obřadu přiměje hráče k činu jedna nebo obě z následujících událostí:
 
-***Victor’s Hesitation.*** Kasimir asks the players to help him find Victor, who has gone missing shortly before their fireworks “grand finale." A player who succeeds on a DC 10 Wisdom (Perception) or Intelligence (Investigation) check, or who finds and asks a suitable witness, can track Victor to the stone fountain at the center of the square, where he’s sitting slumped on the ground with his head in his hands.
+***Victorovo váhání.*** Kasimir požádá hráče, aby mu pomohli najít Victora, který zmizel krátce před „velkým finále“ jejich ohňostroje. Hráč, který uspěje v ověření Wisdom (Perception) nebo Intelligence (Investigation) se DC 10, nebo který najde vhodného svědka a zeptá se ho, vystopuje Victora ke kamenné kašně uprostřed náměstí, kde sedí shrbený na zemi s hlavou v dlaních.
 
-A player who treats Victor kindly can convince him to share that he nearly asked Stella to dance with him by the fire after the ceremony, but lost his nerve at the last minute and offered to fetch them honey cakes instead. Victor is uncomfortable with the romantic feelings he’s developed for Stella, and terrified of losing her friendship if he shares them with her. He is grateful for any guidance or counsel the players can provide.
+Hráč, který s Victorem jedná laskavě, ho může přimět, aby se svěřil, že po obřadu málem požádal Stellu o tanec u ohně, ale na poslední chvíli ztratil odvahu a místo toho nabídl, že jim donese medové koláče. Victorovi jsou nepříjemné romantické city, které ke Stelle začal chovat, a děsí se, že by přišel o její přátelství, kdyby se jí s nimi svěřil. Je vděčný za jakoukoli radu či útěchu, kterou mu hráči mohou poskytnout.
 
-***The Dreamer’s Return.*** If the players redeemed the Dreamer’s heart in [[Arc U - Dreams of Dawn]], a player with the highest passive Wisdom (Perception) score notices a figure watching them from an alleyway. Read:
-
-<div class="description">  
-<p>You feel a prickling on the back of your neck and sense the temperature around you suddenly plummet. Out of the corner of your eye, you catch a figure watching you from a darkened alleyway, its form concealed beneath a pale blue cloak. It lingers beneath your gaze for a moment, regarding you silently—then recedes and vanishes around a corner.</p>  
-</div>
-
-The figure is a manifestation of the Dreamer. If the players initially ignore it, the figure appears twice more to them from an alleyway during the festival before disappearing into the night.
-
-If the players follow the figure into the alley, read:
+***Návrat Snící.*** Pokud hráči v [[Arc U - Dreams of Dawn|Oblouk U – Sny o úsvitu]] vykoupili srdce Snící, všimne si hráč s nejvyšší pasivní hodnotou Wisdom (Perception) postavy, která je pozoruje z uličky. Přečtěte:
 
 <div class="description">  
-<p>The light and laughter of the festival seems so distant here, and the cold and darkness everpresent. A light, chill mist crawls across the earth, a faint lattice of frost forming across the nearby windows.</p>  
-<p>A small butterfly flutters down from the night sky above, its pale violet wings glittering like faerie dust beneath the silver moon. It pauses before you, then turns to fly deeper into the shadows, as if to beckon you forward.</p>  
+<p>Na zátylku vás zamrazí a cítíte, jak teplota kolem vás náhle prudce klesne. Koutkem oka zahlédnete postavu, která vás pozoruje z potemnělé uličky; její podobu skrývá bledě modrý plášť. Chvíli pod vaším pohledem setrvá a mlčky si vás prohlíží – pak ustoupí a zmizí za rohem.</p>  
 </div>
 
-If the players follow the butterfly, read:
+Postava je projevem Snící. Pokud ji hráči zpočátku ignorují, postava se jim během slavnosti z uličky ukáže ještě dvakrát, než zmizí v noci.
+
+Pokud hráči postavu do uličky následují, přečtěte:
 
 <div class="description">  
-<p>You round the corner—and find a dead end, blocked by a wooden fence and a pile of old barrels. A puddle around the barrels has frozen over, crystals of ice shimmering beneath the pale moonlight.</p>  
-<p>A figure, wearing a cloak of pale blue, stands at the end of the alley, the ground beneath its feet frozen solid. The butterfly alights upon its shoulder, settling comfortably beside the figure’s neck.</p>  
+<p>Světlo a smích slavnosti se tu zdají tak vzdálené a chlad a tma všudypřítomné. Po zemi se plíží lehká, chladná mlha a na okolních oknech se tvoří slabá krajka jinovatky.</p>  
+<p>Z nočního nebe se snese malý motýl, jehož bledě fialová křídla se pod stříbrným měsícem třpytí jako vílí prach. Zastaví se před vámi a pak se otočí a letí hlouběji do stínů, jako by vás lákal za sebou.</p>  
 </div>
 
-The figure is a manifestation of the Dreamer. If she speaks, a player who spoke with her in [[Arc U - Dreams of Dawn#U3h. Osamělá panna|The Lonely Maid]] recognizes her voice.
-
-If not addressed first, the Dreamer greets the players and apologizes for watching them. She then removes the hood to her cloak, revealing a young woman’s features, pale violet eyes, slightly pointed ears, and snow-white hair that falls past her shoulders.
-
-The Dreamer can share the following information:
-
-* She has had many names but most call her “Dreamer." (If asked, the Dreamer can also sadly confirm that she is also sometimes called “Lady Winter," though she winces at the name.)  
-* She is the youngest of her sisters, whom she believes the players are familiar with. If asked, she confirms that her sisters’ names are Weaver, Huntress, and Seeker, though her eyes grow sad at the mention of their names.  
-* Long ago, she perished at the hands of her sisters for crimes she had committed. “You need not fear, however," she assures the players. “I have had long to reflect on my folly, and I accept the justice they meted out to me."  
-* After her death, her essence lay fallow amidst the “whispering mists" for many years—until it was taken and encased in amber by a guild of mages. “I do not know how many years my spirit lay imprisoned," she confesses. “Little of my mind remained, and that which did was twisted by pain and hate."  
-* From time to time, mortals would come to her prison seeking power. Each time she granted such power, she took a sliver of their soul as compensation—and as she did, she grew in awareness.  
-* By the time the “blood-drinker"—Strahd—came to her prison, she had enough awareness to smell the stench of his darkness—and to recognize the power of her sisters that flowed within him. He tore her from her prison, then imprisoned her anew in a heart of crystal blood. “I know not how he did it," she says, “but he forced the entirety of my sisters’ power through me—to focus it, to control it. But it was tainted and corrupted, and too much for the shreds of my mind to bear. It was agony—until you saved me."  
-* The Dreamer saw the players, their faces refracted through the many facets of the crystal heart, as they ascended the tower and fought the “blood-drinker" beneath “a void of blackest night." “When you struck him down," she says, “his prison shattered—and for the first time in an eternity, I was free."  
-* Her body—her mantle of power—called to her from the western valley, and she was drawn to it “like a moth to a firelight." Infused with the lingering power of her sisters’ Fanes, she united with her ancient remains—and so was reborn. In doing so, she also gained the memories of her heart, and saw the players as her heart had seen them, both in the whispering mists and upon the frozen lake.  
-* Since then, she has traversed the cold and dark places of the valley, searching for her saviors in the hopes of thanking them for her freedom.
-
-The Dreamer comes to the players with two things: a gift and a plea.
-
-***The Dreamer’s Gift.*** The Dreamer, still empowered by the lingering energies of the Heart of Sorrow and the Grand Conjunction, can offer the players a single boon, “so long as it is within my power to give." The Dreamer’s boon takes the form of a *wish* spell, with the following constraints:
-
-* The spell’s effects must relate to darkness, cold, ice, sleep, or dreams.  
-* The spell can’t be used to duplicate a spell of 8th or 9th level.  
-* The spell can’t affect a range larger than a single community.  
-* The spell can’t manipulate space or time.  
-* The Dreamer won’t use the spell to harm innocents.
-
-***The Dreamer’s Plea.*** The Dreamer senses that her sisters have returned to power. She wants nothing more than to reconcile with them—to apologize for the evil she once wrought, and for the jealousy that made her a monster. “But I am too ashamed to face them," she says, “and they would not have me if I did. You are their champions—is there no hope for me at all? What should I do?"
-
-The Dreamer is grateful for any guidance or counsel the players can provide. When satisfied, she dissipates into a shroud of chill grey mist, which soon fades into the night air.
-## 3. Return to Krezk
-
-> [!abstract]+ **Cyrus’s Request**  
-> If the players escorted Cyrus to Vallaki, he approaches them following the [[Epilogue#2. The Festival of the Dawn|Festival of the Dawn]] to request their escort to Krezk and the Abbey of St. Markovia. “I will return a failure," he says mournfully, “but better to be a failure with family than a failure without. They deserve to know the truth, if nothing else."
-### 3a. Arrival at the Walls
-If the players return to the village of Krezk after defeating Strahd, they find the gate guarded by Zygfrek and Otto Belview.
-
-Zygfrek and Otto are glad to welcome the players back to Krezk, and can share the following information:
-
-* The village was attacked by an onslaught of undead, but fought them off in a great battle.  
-* To help keep the village safe, Zygfrek and Otto have been deputized as “official guards" by the village. (Otto puffs up at the thought, and even Zygfrek seems somewhat proud.)  
-* The Abbot is helping the “important man" (Baron Krezkov) tend to the wounded at the “big house" (the Krezkovs’ cottage).
-
-Zygfrek and Otto are glad to open the gates and lead the players to Ithuriel and the Krezkovs if asked.
-### 3b. Krezk’s Gratitude
-If the players visit the burgomaster’s cottage, they can find the following characters there:
-
-* **Ithuriel**, if redeemed, is—with Vasilka’s assistance—tending to the wounded, changing bandages, pouring water, and sharing prayers to the Morninglord. (“My healing touch is less than it was," he says, abashedly, “but I shall still do what I can.")  
-* **Anna and Dmitri Krezkov** are discussing repairs to the walls with a small group of townsfolk. (If asked, they can share that Ilya and Kala have gone to the Shrine of the White Sun to play. “I didn’t want to let either of them out of my sight," Anna says, biting her lip. “But something about the light just makes it feel . . . safe." Dmitri can also privately share, if asked, that Emil is helping him and Ilya learn to meditate in order to commune with and calm the wolf within. “I still don’t know that I like him," he says. “But I suppose I’m beginning to understand him, against my better judgment.")  
-* **Zuleika** is assisting Ithuriel with healing and tending to the wounded, and discussing lore of the Morninglord and Mother Night (while engaging in friendly debate about the merits of serving either).  
-* **Emil** is helping to deliver fresh blankets and food where needed.
-
-**If the players ascend to the Abbey of St. Markovia,** they find that some of the Belviews have been released from their cells or sheds to play, bicker, weed, and bask in the garden beneath the warm light of the sun, beneath the watchful eye of Clovin Belview and the flesh golem.
-
-**If the players reunite Ithuriel and Cyrus Belview**, Ithuriel prostrates himself before Cyrus and begs his forgiveness for his lies and sins against him—specifically, his offering of Cyrus to Strahd as a servant and failing to dispute Strahd’s implication that he could help “cure" Cyrus’s family. Cyrus, surprised to see the “new" Abbot, looks to the players for guidance before responding.
-
-Although Cyrus still hopes for an opportunity to cure his family of their madness, Ithuriel has few ideas for how to do so. “The Sun has helped some of them regain a semblance of their wits, but many are still lost in the darkness of their minds and instincts," Ithuriel says. “The Morninglord is not a master of the minds or bodies of the beasts of the woods. I fear that my abilities to help them are limited and, perhaps, have always been so, despite my best efforts otherwise."
-
-Ithuriel is grimly determined to continue doing what he can to help the Belviews—by making them comfortable, if nothing else. If the players suggest seeking the help of the Huntress at the Forest Fane, he is surprised, but more than willing to assist them.
-### 3c. Return to the Forest Fane
-If the players return to Yester Hill, they are greeted by a gray-brown **wolf** where the path emerges from the trees—the same wolf they encountered in [[#1b. The New Svalich Road]]. The wolf, a servant of the Huntress, can guide them to the Forest Fane atop Yester Hill. The Fane is largely as the players left it in [[Arc T - The Three Fanes]], except that the oak sapling has grown into a young, sturdy tree, approximately ten feet in height.
-
-If the players attempt to commune with the Huntress at the Forest Fane, read:
+Pokud hráči motýla následují, přečtěte:
 
 <div class="description">  
-<p>Tongues of emerald flame wreathe the trunk of the oak tree, dancing in feral delight. The flames suggest the faint shape of a woman—a stalwart maid of long hair, a spear clasped in her hand.</p>  
+<p>Zahnete za roh – a narazíte na slepou uličku, zatarasenou dřevěným plotem a hromadou starých sudů. Louže kolem sudů zamrzla a krystalky ledu se třpytí v bledém měsíčním světle.</p>  
+<p>Na konci uličky stojí postava v bledě modrém plášti a země pod jejíma nohama je promrzlá na kámen. Motýl jí usedne na rameno a pohodlně se uvelebí vedle jejího krku.</p>  
 </div>
 
-The Huntress welcomes the “champions of the Forest Fane" to her demesne, and is glad to do what she can to help the Belviews if asked. If the players haven’t brought a Belview, she invites them to bring one of the Belviews to the Fane so that she can study “the nature of their affliction."
+Postava je projevem Snící. Pokud promluví, hráč, který s ní mluvil v [[Arc U - Dreams of Dawn#U3h. Osamělá panna|Osamělá panna]], pozná její hlas.
 
-If the players bring one of the Belviews to the Forest Fane, the Huntress asks them to touch the trunk of the burning tree. (Depending on the Belview, this request might take some mild persuasion.) Once the Belview does so, the flames run across their skin, briefly wreathing them in fire before returning to the trunk. (The flames are warm, but not hot, and might be observed to “tickle.")
+Pokud ji hráči neosloví první, Snící hráče pozdraví a omluví se, že je pozorovala. Pak si sundá kápi pláště a odhalí rysy mladé ženy, bledě fialové oči, mírně špičaté uši a sněhobílé vlasy, které jí splývají přes ramena.
 
-After inspecting a Belview, the Huntress can solemnly share the following information:
+Snící může sdělit následující:
 
-* She cannot heal the dark magic that has twisted their souls and bodies. “Beast and man live as one within them," she says, “instincts and rationality at war within their minds. I cannot separate them without destroying both."  
-* She can, however, allow them to complete their transformation fully—to allow them to become one of the beasts whose bodies they share. “They would not be human anymore," she says, “but they would be whole and whole-minded."
+* Měla mnoho jmen, ale většina jí říká „Snící“. (Na požádání může Snící také smutně potvrdit, že se jí někdy říká „Paní Zima“, ačkoli při tom jméně sebou trhne.)  
+* Je nejmladší ze svých sester, o nichž věří, že je hráči znají. Na požádání potvrdí, že se její sestry jmenují Tkadlena, Lovkyně a Hledačka, ačkoli při zmínce o jejich jménech jí oči posmutní.  
+* Před dávnými časy zahynula rukou svých sester za zločiny, které spáchala. „Nemusíte se však bát,“ ujistí hráče. „Měla jsem dlouho na to, abych o své pošetilosti přemýšlela, a přijímám spravedlnost, kterou mi odměřily.“  
+* Po její smrti ležela její podstata mnoho let ladem uprostřed „šeptajících mlh“ – dokud ji nevzal cech mágů a neuzavřel do jantaru. „Nevím, kolik let byl můj duch uvězněn,“ přizná. „Z mé mysli zbylo jen málo a to, co zbylo, bylo pokřivené bolestí a nenávistí.“  
+* Čas od času přicházeli k jejímu vězení smrtelníci a hledali moc. Pokaždé, když jim takovou moc poskytla, vzala si za odměnu úlomek jejich duše – a tím rostlo její vědomí.  
+* Než k jejímu vězení přišel „krvepijec“ – Strahd –, měla dost vědomí na to, aby ucítila puch jeho temnoty – a poznala moc svých sester, která jím proudila. Vytrhl ji z jejího vězení a pak ji znovu uvěznil v srdci z křišťálové krve. „Nevím, jak to dokázal,“ řekne, „ale protlačil skrze mě celou moc mých sester – aby ji soustředil, aby ji ovládl. Byla však poskvrněná a zkažená a na zbytky mé mysli jí bylo příliš. Byla to agónie – dokud jste mě nezachránili.“  
+* Snící viděla hráče, jejichž tváře se lámaly v mnoha plochách křišťálového srdce, jak stoupají věží a bojují s „krvepijcem“ pod „prázdnotou nejčernější noci“. „Když jste ho srazili,“ řekne, „jeho vězení se roztříštilo – a poprvé po celou věčnost jsem byla svobodná.“  
+* Její tělo – její plášť moci – ji volalo ze západního údolí a táhlo ji to k němu „jako můru ke světlu ohně“. Prodchnutá přetrvávající mocí svatyní svých sester se spojila se svými prastarými ostatky – a tak se znovu zrodila. Tím také získala vzpomínky svého srdce a viděla hráče tak, jak je vidělo její srdce, v šeptajících mlhách i na zamrzlém jezeře.  
+* Od té doby prochází chladnými a temnými místy údolí a hledá své zachránce v naději, že jim poděkuje za svou svobodu.
 
-Any Belview who comes to the Forest Fane and chooses to undergo the Huntress’s transformation is engulfed by a cocoon of emerald flame. When the flames retreat, the Belview is transformed into a beast of their choice from one of their mutations. 
+Snící přichází k hráčům se dvěma věcmi: s darem a s prosbou.
 
-> [!info]+ **The Belviews’ Choice**  
-> If offered the opportunity, Otto chooses to undergo the transformation, but asks the players whether he should choose to be a wolf, a lion, or a donkey.  
+***Dar Snící.*** Snící, stále posílená přetrvávajícími energiemi Srdce žalu a Velké konjunkce, může hráčům nabídnout jediný dar, „pokud je v mé moci ho dát“. Dar Snící má podobu kouzla *wish* s následujícími omezeními:
+
+* Účinky kouzla se musí týkat tmy, chladu, ledu, spánku nebo snů.  
+* Kouzlem nelze napodobit kouzlo 8. nebo 9. úrovně.  
+* Kouzlo nemůže zasáhnout oblast větší než jedno společenství.  
+* Kouzlo nemůže manipulovat s prostorem ani časem.  
+* Snící kouzlo nepoužije k ublížení nevinným.
+
+***Prosba Snící.*** Snící cítí, že se její sestry vrátily k moci. Nepřeje si nic víc, než se s nimi usmířit – omluvit se za zlo, které kdysi způsobila, a za žárlivost, která z ní udělala nestvůru. „Ale příliš se stydím, než abych jim pohlédla do tváře,“ řekne, „a nepřijaly by mě, i kdybych to udělala. Vy jste jejich šampioni – není pro mě vůbec žádná naděje? Co mám dělat?“
+
+Snící je vděčná za jakoukoli radu či útěchu, kterou jí hráči mohou poskytnout. Když je spokojená, rozplyne se v závoj chladné šedé mlhy, který brzy zmizí v nočním vzduchu.
+## 3. Návrat do Krezku
+
+> [!abstract]+ **Cyrusova žádost**  
+> Pokud hráči doprovodili Cyruse do Vallaki, přistoupí k nim po [[Epilogue#2. Slavnost úsvitu|Slavnosti úsvitu]] a požádá je, aby ho doprovodili do Krezku a do Opatství svaté Markovie. „Vrátím se jako neúspěšnej,“ řekne smutně, „ale líp být neúspěšnej s rodinou než bez ní. Zaslouží si znát pravdu, když už nic jinýho.“
+### 3a. Příchod k hradbám
+Pokud se hráči po porážce Strahda vrátí do vesnice Krezk, najdou bránu střeženou Zygfrekem a Ottou Belviewovými.
+
+Zygfrek a Otto rádi přivítají hráče zpět v Krezku a mohou sdělit následující:
+
+* Vesnici napadl příval nemrtvých, ale ve velké bitvě je odrazila.  
+* Aby pomohli udržet vesnici v bezpečí, byli Zygfrek a Otto vesnicí jmenováni „oficiálními strážnými“. (Otto se při té myšlence nafoukne a i Zygfrek se zdá být poněkud hrdý.)  
+* Opat pomáhá „důležitému muži“ (baronu Krezkovovi) ošetřovat raněné ve „velkém domě“ (chalupě Krezkovových).
+
+Pokud o to hráči požádají, Zygfrek a Otto jim rádi otevřou brány a zavedou je k Ithurielovi a Krezkovovým.
+### 3b. Vděčnost Krezku
+Pokud hráči navštíví purkmistrovu chalupu, najdou tam následující postavy:
+
+* **Ithuriel**, pokud byl vykoupen, ošetřuje za Vasilčiny pomoci raněné, vyměňuje obvazy, nalévá vodu a pronáší modlitby k Jitřnímu pánovi. („Můj léčivý dotek už není tím, čím býval,“ řekne zahanbeně, „ale přesto udělám, co mohu.“)  
+* **Anna a Dmitri Krezkovovi** probírají s malou skupinou vesničanů opravy hradeb. (Na požádání mohou sdělit, že Ilja a Kala si šli hrát ke Svatyni Bílého slunce. „Nechtěla jsem ani jednoho z nich pustit z očí,“ řekne Anna a kousne se do rtu. „Ale něco na tom světle prostě působí… bezpečně.“ Dmitri může na požádání také v soukromí sdělit, že Emil pomáhá jemu a Iljovi naučit se meditovat, aby mohli rozmlouvat s vlkem v sobě a uklidnit ho. „Pořád nevím, jestli ho mám rád,“ řekne. „Ale asi ho začínám chápat, proti vlastnímu lepšímu úsudku.“)  
+* **Zuleika** pomáhá Ithurielovi s léčením a ošetřováním raněných a probírá nauku o Jitřním pánovi a Matce Noci (a přátelsky přitom debatuje o přednostech služby jednomu či druhé).  
+* **Emil** pomáhá roznášet čisté přikrývky a jídlo tam, kde je jich třeba.
+
+**Pokud hráči vystoupají k Opatství svaté Markovie,** zjistí, že někteří Belviewovi byli propuštěni ze svých cel či kůlen, aby si hráli, hašteřili se, pleli a vyhřívali se na zahradě pod teplým slunečním světlem, pod bdělým dohledem Clovina Belviewa a masového golema.
+
+**Pokud hráči znovu shledají Ithuriela s Cyrusem Belviewem**, Ithuriel se před Cyrusem vrhne na kolena a prosí ho o odpuštění za své lži a hříchy proti němu – konkrétně za to, že Cyruse nabídl Strahdovi jako služebníka, a za to, že nevyvrátil Strahdův náznak, že by mohl Cyrusovu rodinu „vyléčit“. Cyrus, překvapený, že vidí „nového“ opata, se podívá na hráče, jak má reagovat, než odpoví.
+
+Ačkoli Cyrus stále doufá, že se mu naskytne příležitost vyléčit rodinu z jejího šílenství, Ithuriel má jen málo představ, jak to udělat. „Slunce pomohlo některým z nich znovu nabýt zdání rozumu, ale mnozí jsou stále ztraceni v temnotě svých myslí a pudů,“ řekne Ithuriel. „Jitřní pán není pánem myslí ani těl lesní zvěře. Obávám se, že mé schopnosti jim pomoci jsou omezené a možná takové vždycky byly, navzdory mé nejlepší snaze.“
+
+Ithuriel je zachmuřeně odhodlán dál dělat, co může, aby Belviewovým pomohl – když už nic jiného, aby jim zajistil pohodlí. Pokud hráči navrhnou vyhledat pomoc Lovkyně v Lesní svatyni, je překvapen, ale víc než ochoten jim pomoci.
+### 3c. Návrat do Lesní svatyně
+Pokud se hráči vrátí na Yesterský vrch, přivítá je tam, kde stezka vychází ze stromů, šedohnědý vlk (**wolf**) – tentýž vlk, se kterým se setkali v [[#1b. Nová svalichská cesta|1b. Nová svalichská cesta]]. Vlk, služebník Lovkyně, je může dovést k Lesní svatyni na vrcholu Yesterského vrchu. Svatyně do značné míry odpovídá stavu, v jakém ji hráči zanechali v [[Arc T - The Three Fanes|Oblouk T – Tři svatyně]], jen z dubového stromku vyrostl mladý, statný strom, vysoký zhruba deset stop.
+
+Pokud se hráči pokusí rozmlouvat s Lovkyní v Lesní svatyni, přečtěte:
+
+<div class="description">  
+<p>Kmen dubu ovinou jazyky smaragdového plamene a tančí v divoké radosti. Plameny naznačují slabou podobu ženy – statné dívky s dlouhými vlasy a kopím sevřeným v ruce.</p>  
+</div>
+
+Lovkyně vítá „šampiony Lesní svatyně“ ve svém panství, a pokud o to hráči požádají, ráda udělá, co může, aby Belviewovým pomohla. Pokud hráči žádného Belviewa nepřivedli, vyzve je, aby jednoho z Belviewových do svatyně přivedli, aby mohla prozkoumat „povahu jejich trápení“.
+
+Pokud hráči jednoho z Belviewových do Lesní svatyně přivedou, Lovkyně ho požádá, aby se dotkl kmene hořícího stromu. (V závislosti na tom, o kterého Belviewa jde, může tato žádost vyžadovat mírné přemlouvání.) Jakmile to Belview udělá, plameny mu přeběhnou po kůži, nakrátko ho ovinou ohněm a pak se vrátí ke kmeni. (Plameny jsou teplé, ale ne horké, a může se zdát, že „lechtají“.)
+
+Po prohlídce Belviewa může Lovkyně vážně sdělit následující:
+
+* Nedokáže vyléčit temnou magii, která pokřivila jejich duše a těla. „Zvíře a člověk v nich žijí jako jedno,“ řekne, „a pudy s rozumem spolu válčí v jejich myslích. Nemohu je oddělit, aniž bych zničila obojí.“  
+* Může jim však dovolit, aby svou proměnu plně dokončili – aby se stali jedním ze zvířat, jejichž těla sdílejí. „Už by nebyli lidmi,“ řekne, „ale byli by celí a celí i myslí.“
+
+Každého Belviewa, který přijde do Lesní svatyně a rozhodne se podstoupit Lovkynino proměnění, obalí kokon smaragdového plamene. Když plameny ustoupí, je Belview proměněn ve zvíře podle své volby, odpovídající jedné z jeho mutací. 
+
+> [!info]+ **Volba Belviewových**  
+> Pokud dostane příležitost, Otto se rozhodne proměnu podstoupit, ale zeptá se hráčů, zda si má vybrat, že bude vlkem, lvem, nebo oslem.  
 >   
-> If the players have treated her kindly, Zygfrek chooses to remain humanoid. Otherwise, she chooses to become a lizard, scrambling off into the foliage soon after her transformation.  
+> Pokud s ní hráči jednali laskavě, Zygfrek se rozhodne zůstat humanoidem. Jinak se rozhodne stát se ještěrkou a brzy po proměně se odhrabe do porostu.  
 >  
-> If brought to the Forest Fane, Mishka Belview becomes a spider and scurries into the woods, while Marzena Belview becomes a bat and flies into the air.  
+> Pokud jsou přivedeni do Lesní svatyně, Mishka Belview se stane pavoukem a odcupitá do lesa, zatímco Marzena Belview se stane netopýrem a vzlétne do vzduchu.  
 >  
-> Neither Clovin nor Cyrus choose to undergo the transformation, having mastered their animal instincts years ago. However, both are simultaneously sorrowful to bid their family members farewell and glad to see them finally at peace.
-## 4. Return to Barovia
-### 4a. The Raven and the Rider
-If the players return to <span class="citation">F. River Ivlis Crossroads (p. 35)</span> after defeating Strahd, read:
+> Ani Clovin, ani Cyrus se nerozhodnou proměnu podstoupit, neboť své zvířecí pudy ovládli už před lety. Oba se však s lítostí loučí se svými příbuznými a zároveň mají radost, že je konečně vidí v míru.
+## 4. Návrat do Barovie
+### 4a. Havran a jezdec
+Pokud se hráči po porážce Strahda vrátí na <span class="citation">F. River Ivlis Crossroads (p. 35)</span>, přečtěte:
 
 <div class="description">  
-<p>The old wooden gallows stands quietly beneath the warm, golden light, its aged wood speckled with lush green moss and lichens. Near the small graveyard rests a pile of bones beneath the watchful vigil of a raven.</p>  
+<p>Stará dřevěná šibenice tiše stojí v teplém, zlatém světle a její stařecké dřevo je poseté svěže zeleným mechem a lišejníky. U malého hřbitova leží hromada kostí pod bdělou stráží havrana.</p>  
 </div>
 
-The pile of bones are the remains of the skeletal rider—Dalvan Olensky and his stolen horse—whose spirit found peace when the Mists dissipated. A player who inspects the remains finds the bones of a horse and a man, as well as a lopsided, rusty lantern.
+Hromada kostí jsou ostatky kostlivého jezdce – Dalvana Olenskyho a jeho ukradeného koně –, jehož duch nalezl klid, když se Mlhy rozplynuly. Hráč, který ostatky prozkoumá, najde kosti koně a muže a také pokřivenou, rezavou lucernu.
 
-The raven is an ordinary raven and servant of the Seeker, come to honor Dalvan’s remains for his service to the Seeker.
-### 4b. Return to Tser Pool
-If the players return to <span class="citation">G. Tser Pool Encampment (p. 36)</span>, they find that only two tents remain: Stanimir’s tent and Madam Eva’s. (The other Vistani have traveled to the village of Barovia to assist in the rebuilding efforts. Only Stanimir and his family—who are currently out hunting—have remained to tend to the encampment and Madam Eva.)
+Havran je obyčejný havran a služebník Hledačky, který přišel uctít Dalvanovy ostatky za jeho službu Hledačce.
+### 4b. Návrat k Tserskému jezírku
+Pokud se hráči vrátí do <span class="citation">G. Tser Pool Encampment (p. 36)</span>, zjistí, že zůstaly jen dva stany: Stanimirův stan a stan madam Evy. (Ostatní Vistani odcestovali do vesnice Barovie pomoci s obnovou. Jen Stanimir a jeho rodina – která je momentálně na lovu – zůstali, aby se starali o tábor a o madam Evu.)
 
-Stanimir is delighted to see the players, whom he assumes are responsible for the return of the Sun and Strahd’s evident defeat. However, while he believes that Strahd’s defeat was necessary for the good of all Barovia, he quietly mourns the future and legacy of the young soldier his ancestors once aided on the battlefield, as described in <span class="citation">Mysterious Visitors (p. 19)</span>. “I know not how darkness came to consume him," he says sorrowfully. “If only a man of such power and ambition had put his spark to good, instead of ill, what might he have accomplished?"
+Stanimir je nadšený, že hráče vidí, a předpokládá, že právě oni stojí za návratem slunce a Strahdovou zjevnou porážkou. Ačkoli věří, že Strahdova porážka byla nezbytná pro dobro celé Barovie, tiše truchlí nad budoucností a odkazem mladého vojáka, jemuž jeho předkové kdysi pomohli na bojišti, jak je popsáno v <span class="citation">Mysterious Visitors (p. 19)</span>. „Nevím, jak ho temnota pohltila,“ řekne smutně. „Kdyby jen muž takové moci a ctižádosti obrátil svou jiskru k dobru místo ke zlu – čeho všeho mohl dosáhnout?“
 
-If the players enter Madam Eva’s tent, read:
+Pokud hráči vstoupí do stanu madam Evy, přečtěte:
 
 <div class="description">  
-<p>The open tent-flap casts a ray of warm light into the dark, quiet tent. At its center, Madam Eva lies slumped over her black velvet-covered table, as though sleeping. A piece of parchment lies on the table before her, an inkwell and quill a few inches from her fingers.</p>  
+<p>Otevřená chlopeň stanu vrhá do temného, tichého stanu paprsek teplého světla. Uprostřed leží madam Eva shrbená nad svým stolem potaženým černým sametem, jako by spala. Na stole před ní leží kus pergamenu a kalamář s brkem jsou několik palců od jejích prstů.</p>  
 </div>
 
-A player who inspects Madam Eva finds that she is unresponsive, but has a warm, genuine smile on her face. A successful DC 2 Wisdom (Medicine) check confirms that she is dead; on a result of 10 or more, the players learn that she has been dead for only a few hours, evidently of natural causes.
+Hráč, který madam Evu prozkoumá, zjistí, že nereaguje, ale na tváři má vřelý, upřímný úsměv. Úspěšné ověření Wisdom (Medicine) se DC 2 potvrdí, že je mrtvá; při výsledku 10 či vyšším se hráči dozvědí, že je mrtvá teprve několik hodin a zemřela zřejmě přirozenou smrtí.
 
-The parchment appears to be an incomplete letter. It reads, simply:
+Pergamen vypadá jako nedokončený dopis. Stojí na něm prostě:
 
 <div class="description">  
-<p>My dearest Varushka,</p>  
-<p>I have so much to tell you.</p>  
+<p>Má nejdražší Varushko,</p>  
+<p>mám ti toho tolik co říct.</p>  
 </div>
 
-If the players tell Stanimir of Eva’s death, he reverently and mournfully shares that Eva has watched over the Tser Pool Encampment since “his birth, and his father’s birth, and his father’s father’s birth." “To lose her wisdom is a grievous loss indeed," he says. “But I hope she found peace." (Stanimir doesn’t know Eva’s true identity as Katarina or the avatar of the Seeker, or how she has remained alive for centuries, but has always believed that she remained at Tser Pool for a purpose. “Perhaps that purpose has now been fulfilled," he ponders.)
+Pokud hráči Stanimirovi řeknou o Evině smrti, uctivě a smutně sdělí, že Eva bděla nad táborem u Tserského jezírka od „jeho narození, narození jeho otce i narození otce jeho otce“. „Ztráta její moudrosti je vskutku těžká ztráta,“ řekne. „Ale doufám, že nalezla klid.“ (Stanimir nezná Evinu pravou totožnost jakožto Katariny či avatara Hledačky, ani neví, jak zůstala po staletí naživu, ale vždycky věřil, že u Tserského jezírka zůstávala s nějakým účelem. „Možná se ten účel nyní naplnil,“ zamyslí se.)
 
-After the players depart Tser Pool, if they helped the Dreamer in [[#2f. Tales of Fear and Forgiveness]], they encounter a brief vision of the Rozana reunited. Read or paraphrase: 
+Poté, co hráči opustí Tserské jezírko, mají – pokud pomohli Snící v [[#2f. Příběhy strachu a odpuštění|2f. Příběhy strachu a odpuštění]] – krátkou vizi znovu sjednocené Rozany. Přečtěte nebo převyprávějte: 
 
 <div class="description">  
-<p>As you turn to depart the crossroads, a warm breeze sighs through the woods, sending a flurry of fallen, red-gold leaves dancing across the road. Beyond the lonely graveyard, something catches your eye: the silhouette of a woman, raven-haired, robed in the blues of the darkest storm, and with a raven atop her shoulder. Beside her stands a tall, stocky, fur-clad woman with fiery red hair and a tall, sharp spear; and a shorter, squatter woman whose dress seems to be woven from long grasses and flowering vines. All three stand proudly beside a fourth figure: a slender maid, clad in gossamer ice and mist, her eyes bright and full of joy. They incline their heads in greeting—and then vanish with the gusting wind.</p>  
+<p>Když se otočíte k odchodu z rozcestí, lesem zavane teplý vánek a přes cestu se roztančí vír spadaného rudozlatého listí. Za osamělým hřbitovem vás něco upoutá: silueta ženy s havraními vlasy, oděné do modří nejtemnější bouře, s havranem na rameni. Vedle ní stojí vysoká, statná žena v kožešinách s ohnivě rudými vlasy a vysokým, ostrým kopím a menší, podsaditější žena, jejíž šaty jako by byly utkány z dlouhých trav a kvetoucích úponků. Všechny tři hrdě stojí vedle čtvrté postavy: štíhlé dívky oděné do jemného ledu a mlhy, jejíž oči jsou jasné a plné radosti. Na pozdrav sklopí hlavy – a pak zmizí s poryvem větru.</p>  
 </div>
-### 4c. A Heroes’ Welcome
-If the players return to the village of Barovia, they can find:
+### 4c. Uvítání hrdinů
+Pokud se hráči vrátí do vesnice Barovie, mohou najít:
 
-* **Four of the five Vistani families** from Tser Pool recamped to tents at the foot of Lugdana’s Knoll, just outside the village, assisting the villagers with the rebuilding efforts.  
-* **Ismark** at the Blood of the Vine tavern, having established a small “office" in the taproom from which to manage and oversee the rebuilding efforts.  
-* **Father Donavich**, **Van Richten**, **Erasmus**, and **Parriwimple** at the village church, tending to the wounded and grieving.  
-* **Gertruda** and **Mary** in their home, preparing stew and bread for the wounded in the church, and to be distributed to those whose homes were damaged or destroyed in the fighting.  
-* **Doru** in a soil-filled crate in his room during the day, helping Mary and Gertruda distribute food at dusk and evening, and in Gertruda’s room or on her rooftop at night.
+* **Čtyři z pěti vistanských rodin** od Tserského jezírka, které se přestěhovaly do stanů na úpatí Lugdanina pahorku, kousek za vesnicí, a pomáhají vesničanům s obnovou.  
+* **Ismarka** v krčmě U Krve révy, kde si v šenkovně zřídil malou „kancelář“, ze které řídí obnovu a dohlíží na ni.  
+* **Otce Donavicha**, **Van Richtena**, **Erasma** a **Parriwimpla** ve vesnickém kostele, kde ošetřují raněné a utěšují truchlící.  
+* **Gertrudu** a **Mary** v jejich domě, kde připravují dušené maso a chléb pro raněné v kostele a k rozdání těm, jejichž domy byly v bojích poškozeny nebo zničeny.  
+* **Doru** přes den v bedně naplněné hlínou ve svém pokoji, za soumraku a večer pomáhá Mary a Gertrudě rozdávat jídlo a v noci je v Gertrudině pokoji nebo na její střeše.
 
-All are glad to see the players again, and assume that their actions are responsible for the rising of the Sun and the defeat of the undead army. 
+Všichni mají radost, že hráče znovu vidí, a předpokládají, že východ slunce a porážka armády nemrtvých jsou zásluhou jejich činů. 
 
-If the players remain until nightfall, Ismark insists that they attend a celebration—with all drinks paid—at the Blood of the Vine tavern that night.
+Pokud hráči zůstanou do setmění, Ismark trvá na tom, aby se té noci zúčastnili oslavy – s veškerým pitím zaplaceným – v krčmě U Krve révy.
 
-Before the players depart, if the players helped Doru overcome his bloodthirst in [[Arc B - Welcome to Barovia]], Van Richten and Doru approach them with a proposition and a request. They can share the following information:
+Než hráči odejdou, přistoupí k nim – pokud hráči pomohli Doruovi v [[Arc B - Welcome to Barovia|Oblouk B – Vítejte v Barovii]] přemoci jeho krvežíznivost – Van Richten a Doru s návrhem a žádostí. Mohou sdělit následující:
 
-* Following Strahd’s defeat at the players’ hands and Van Richten’s reunion with his son, Van Richten believes that the time has come for him to retire.  
-* However, upon seeing the evidence of Doru’s ability to resist his bloodthirst, and following Van Richten’s experience with his own curse and redemption, Van Richten believes that he can still do good as a *rehabilitator* of monsters and the accursed, rather than as a slayer of monsters. Doru intends to join him in this venture, as his apprentice and partner.  
-* Van Richten has heard that the Abbey of Saint Markovia was once a holy place of healing and refuge, and that the Abbot there is a holy man of great stature. “If it would not be too great an imposition," he says, “I would most appreciate an introduction."
-## 5. Escher’s Fate
-Escher’s ultimate fate depends on the players’ choices and actions earlier in the campaign:
+* Po Strahdově porážce rukou hráčů a po Van Richtenově shledání se synem Van Richten věří, že nadešel čas, aby odešel na odpočinek.  
+* Když však viděl důkaz Doruovy schopnosti odolat krvežíznivosti, a po vlastní zkušenosti s kletbou a vykoupením, Van Richten věří, že může stále konat dobro jako *napravitel* nestvůr a prokletých, nikoli jako jejich přemožitel. Doru se k němu v tomto podniku hodlá přidat jako jeho učeň a společník.  
+* Van Richten slyšel, že Opatství svaté Markovie bylo kdysi svatým místem uzdravování a útočiště a že tamní opat je svatý muž velkého věhlasu. „Pokud by to nebylo příliš velké obtěžování,“ řekne, „velmi bych ocenil, kdybyste mě představili.“
+## 5. Escherův osud
+Escherův konečný osud závisí na volbách a činech hráčů v dřívější části kampaně:
 
-* If the players (1) reunited Escher with Doru (e.g., during [[Arc P - Ravenloft Heist]], (2) treated Escher with respect and compassion, and (3) encouraged Escher to seek redemption, run [[#5a. Escher’s Quest]].  
-* If the players achieved only two of these three prerequisites, run [[#5b. Escher’s Isolation]].  
-* If the players achieved only one of these three prerequisites, run [[#5c. Escher’s Temptation]].  
-* If the players achieved none of these three prerequisites, run [[#5d. Escher’s Fall]].
-### 5a. Escher’s Quest
-Shortly after Strahd’s defeat, Escher seeks out the players in Vallaki, traveling by night and presenting himself openly at the gates. 
+* Pokud hráči (1) znovu shledali Eschera s Doruem (např. během [[Arc P - Ravenloft Heist|Oblouk P – Loupež v Ravenloftu]], (2) jednali s Escherem s úctou a soucitem a (3) povzbudili Eschera, aby hledal vykoupení, odehrajte [[#5a. Escherova výprava|5a. Escherova výprava]].  
+* Pokud hráči splnili jen dva z těchto tří předpokladů, odehrajte [[#5b. Escherova osamělost|5b. Escherova osamělost]].  
+* Pokud hráči splnili jen jeden z těchto tří předpokladů, odehrajte [[#5c. Escherovo pokušení|5c. Escherovo pokušení]].  
+* Pokud hráči nesplnili žádný z těchto tří předpokladů, odehrajte [[#5d. Escherův pád|5d. Escherův pád]].
+### 5a. Escherova výprava
+Krátce po Strahdově porážce vyhledá Escher hráče ve Vallaki; cestuje v noci a otevřeně se ohlásí u bran. 
 
-* ***If the players are known to be present in Vallaki,*** one of the town guards fetches them and asks them to come to the gate, where “one of the Devil’s spawn" is asking for them.  
-* ***If the players aren’t known to be present in Vallaki***, Escher insists that he be allowed to meet them and requests an audience with Lady Wachter. Upon her arrival, he surrenders to her and insists that he be granted an opportunity to speak with the players. At Lady Wachter’s direction, Escher is bound in manacles and imprisoned in <span class="citation">N4t. Cult Headquarters (p. 114)</span>, whose secret door is locked and guarded by two **guards** until the players return to Vallaki.
+* ***Pokud se ví, že jsou hráči ve Vallaki,*** jeden z městských strážných pro ně dojde a požádá je, aby přišli k bráně, kde se po nich ptá „jeden z ďáblových zplozenců“.  
+* ***Pokud se neví, že jsou hráči ve Vallaki***, Escher trvá na tom, aby se s nimi směl setkat, a žádá o slyšení u lady Wachter. Když dorazí, vzdá se jí a trvá na tom, aby dostal příležitost promluvit s hráči. Na pokyn lady Wachter je Escher spoután do želez a uvězněn v <span class="citation">N4t. Cult Headquarters (p. 114)</span>, jejíž tajné dveře jsou zamčené a střežené dvěma strážnými (**guards**), dokud se hráči do Vallaki nevrátí.
 
-If the players subsequently speak with Escher, he surrenders to them and asks them to decide his fate. “I can’t atone for the things I did or the people I hurt," he says, his voice choked with tears. “Every time I sleep, I see their faces in my dreams. Please—I just want it to stop."
+Pokud s ním hráči poté promluví, Escher se jim vzdá a požádá je, aby rozhodli o jeho osudu. „Nemůžu odčinit, co jsem udělal, ani lidi, kterým jsem ublížil,“ řekne hlasem přidušeným slzami. „Pokaždé, když usnu, vidím jejich tváře ve snech. Prosím – chci jen, aby to přestalo.“
 
-Escher is willing to accept any decision the players make.
-### 5b. Escher’s Isolation
-One to two weeks after Strahd’s defeat, local hunters report sightings of dead livestock and wildlife in the woods around Vallaki, with two puncture wounds in each victim’s neck. Fearing a new kind of bestial vampire, Lady Wachter asks the players to investigate and deal with any threat.
+Escher je ochoten přijmout jakékoli rozhodnutí hráčů.
+### 5b. Escherova osamělost
+Týden až dva po Strahdově porážce hlásí místní lovci, že v lesích kolem Vallaki nacházejí mrtvý dobytek a divokou zvěř a každá oběť má na krku dvě bodné rány. Lady Wachter, která se obává nového druhu zvířecího upíra, požádá hráče, aby věc vyšetřili a s případnou hrozbou se vypořádali.
 
-Szoldar Szoldarovich and Yevgeni Krushkin can lead the players to Jander’s Hollow, a small valley in the Svalich Woods where the most recent victims have been found. Upon their arrival, the players can find a dead stag with two puncture wounds along its throat. A DC 15 Wisdom (Medicine) check reveals that the puncture wounds were likely made by sharp humanoid teeth—not a beast.
+Szoldar Szoldarovich a Jevgeni Krushkin mohou hráče zavést do Janderovy prohlubně, malého údolí ve Svalichském lese, kde byly nalezeny poslední oběti. Po příchodu mohou hráči najít mrtvého jelena se dvěma bodnými ranami na hrdle. Ověření Wisdom (Medicine) se DC 15 odhalí, že bodné rány nejspíš způsobily ostré lidské zuby – nikoli zvíře.
 
-* If the players investigate the area during the day, they can also find a trail of fresh footprints leading around the edge of the hollow into a small cavern below an ancient oak tree. Within the cavern, the players can find Escher, asleep in a small depression in the ground and covered with pine boughs. Escher swiftly surrenders if awakened.  
-* If the players investigate the area at night, they are watched by Escher from the trees, who attempts to conceal himself in the shadows. If a player’s Wisdom (Perception) check or passive Wisdom (Perception) score exceeds Escher’s Dexterity (Stealth) check, they automatically detect his silhouette crouched in the canopy. Escher attempts to flee if detected, but swiftly surrenders if caught.
+* Pokud hráči oblast prozkoumají za dne, mohou také najít stopu čerstvých šlépějí, která vede podél okraje prohlubně do malé jeskyně pod prastarým dubem. V jeskyni mohou hráči najít Eschera, jak spí v malé prohlubni v zemi přikrytý borovými větvemi. Pokud ho probudí, Escher se rychle vzdá.  
+* Pokud hráči oblast prozkoumají v noci, Escher je pozoruje ze stromů a snaží se skrýt ve stínech. Pokud ověření Wisdom (Perception) hráče nebo jeho pasivní hodnota Wisdom (Perception) převýší Escherovo ověření Dexterity (Stealth), automaticky odhalí jeho siluetu skrčenou v koruně stromů. Pokud je odhalen, Escher se pokusí uprchnout, ale pokud ho chytí, rychle se vzdá.
 
-If caught, Escher can share that he fled Strahd’s army shortly after its departure from Castle Ravenloft, and sought refuge in the woods following the rise of the Sun. Since then, he has done his best to live off the blood of beasts instead of human blood, hoping to “avoid any more trouble."
+Pokud ho chytí, Escher může sdělit, že uprchl ze Strahdovy armády krátce po jejím odchodu z hradu Ravenloft a po východu slunce hledal útočiště v lesích. Od té doby dělá, co může, aby žil z krve zvířat místo lidské krve, v naději, že „se vyhne dalším potížím“.
 
-Players who show Escher compassion and respect and succeed on a DC 10 Charisma (Persuasion) check can convince him to seek rehabilitation, rolling with advantage if they mention Doru or Van Richten’s goal of rehabilitating “monsters." 
+Hráči, kteří Escherovi projeví soucit a úctu a uspějí v ověření Charisma (Persuasion) se DC 10, ho mohou přesvědčit, aby hledal nápravu; hází se s výhodou (advantage), pokud zmíní Doru nebo Van Richtenův cíl napravovat „nestvůry“. 
 
-Escher fights only in self-defense, but prefers to flee if attacked.
-### 5c. Escher’s Temptation
-Shortly after Strahd’s downfall, Escher searches the ruins of Castle Ravenloft in search of the secret to becoming a vampire lord, determined not to let his immortality be in vain. After multiple nights of searching, he unearths Strahd’s teleportation brazier and uses it to teleport to the Amber Temple, where he’s driven out of the amber vault by the ghost of Exethanter. 
+Escher bojuje jen v sebeobraně, ale pokud je napaden, raději uprchne.
+### 5c. Escherovo pokušení
+Krátce po Strahdově pádu prohledává Escher trosky hradu Ravenloft a hledá tajemství, jak se stát upířím pánem, odhodlaný nenechat svou nesmrtelnost přijít nazmar. Po několika nocích hledání objeví Strahdovu teleportační pánev a použije ji, aby se teleportoval do Jantarového chrámu, kde ho duch Exethantera vyžene z jantarové klenby. 
 
-Before fleeing the temple, Escher accepts the dark gift of Zrin-Hala, hungry to exact revenge on the players for “destroying his life." He then proceeds to fight his way down Mount Ghakis, defeating or escaping multiple amber-cursed demons and slaughtering a group of Mountain Folk hunters before entering the valley and tracking the players down.
+Než z chrámu uprchne, přijme Escher temný dar Zrin-Haly, lačný pomstít se hráčům za to, že mu „zničili život“. Pak se probíjí dolů z hory Ghakis, porazí nebo unikne několika jantarem prokletým démonům a pobije skupinu lovců Horského lidu, než vstoupí do údolí a vystopuje hráče.
 
-Approximately two weeks after Strahd’s downfall, Escher attacks the players on a night and at a time of his choosing, hoping to ambush and kill one of them before fleeing, then repeating the pattern each night thereafter. When he does, he has the statistics of a **vampire spawn**, with the following changes:
+Zhruba dva týdny po Strahdově pádu zaútočí Escher na hráče v noci a v čase, který si sám zvolí, v naději, že jednoho z nich přepadne a zabije, než uprchne, a pak bude tento postup každou další noc opakovat. Když tak učiní, má statistiky upířího zplozence (**vampire spawn**) s následujícími změnami:
 
-* He has a Strength of 19 (+4).  
-* He has an **armanite**’s ***claw*** and ***magic resistance*** features, as well as a resistance to lightning damage.  
-* He can cast *call lightning* and *lightning bolt* without components twice per day each. Each time he casts either spell, he must make a DC 5 Charisma saving throw, transforming into an **armanite** on a failure and increasing the DC of future saving throws by 3 on a success.  
-* His feet have fused into cloven hooves, two bony horns have burst from his head, and his fingernails have sharpened into long, jagged claws.
+* Má Strength 19 (+4).  
+* Má vlastnosti ***claw*** a ***magic resistance*** armanita (**armanite**) a také odolnost (resistance) vůči lightning damage.  
+* Může dvakrát denně bez komponent seslat každé z kouzel *call lightning* a *lightning bolt*. Pokaždé, když sešle kterékoli z těchto kouzel, musí provést záchranný hod na Charisma se DC 5; při neúspěchu se promění v armanita (**armanite**), při úspěchu se DC budoucích záchranných hodů zvýší o 3.  
+* Nohy mu srostly v rozdvojená kopyta, z hlavy mu vyrazily dva kostěné rohy a nehty se mu zostřily v dlouhé, zubaté drápy.
 
-Escher fights to the death, fleeing only if he successfully kills one of the players.
-### 5d. Escher’s Fall
-Three weeks after Strahd’s downfall, an isolated and blood-starved Escher journeys to Vallaki, where he takes up residence in an abandoned house and begins preying upon townsfolk in the streets. After a Vallakian woman named Miruna Swilova narrowly escapes death at his hands, Lady Wachter directs the players to find the “vampire" still haunting Vallaki’s streets.
+Escher bojuje na život a na smrt a uprchne jen tehdy, pokud se mu podaří zabít jednoho z hráčů.
+### 5d. Escherův pád
+Tři týdny po Strahdově pádu přijde osamělý a krve hladový Escher do Vallaki, kde se usadí v opuštěném domě a začne v ulicích lovit měšťany. Poté, co vallacká žena jménem Miruna Swilova o vlásek unikne smrti jeho rukou, pověří lady Wachter hráče, aby našli „upíra“, který stále straší v ulicích Vallaki.
 
-Miruna can direct the players to an abandoned house three doors down from Milivoj’s home in northern Vallaki, where she first saw the vampire’s silhouette crouched upon the roof. If asked, Milivoj can confirm that, although the home’s residents died in Strahd’s siege, he’s had a strange feeling of being *watched* whenever he’s passed by that home on recent nights.
+Miruna může hráče nasměrovat k opuštěnému domu tři dveře od Milivojova domova v severním Vallaki, kde poprvé spatřila upírovu siluetu skrčenou na střeše. Na požádání může Milivoj potvrdit, že ačkoli obyvatelé domu zahynuli při Strahdově obléhání, má v posledních nocích pokaždé, když kolem domu prochází, zvláštní pocit, že je *pozorován*.
 
-* If the players investigate the home during the day, Escher is asleep in a coffin in the basement. Escher immediately attacks if awakened.  
-* If the players investigate the home at night, Escher is watching the players from atop a roof on the opposite side of the street. If a player’s Wisdom (Perception) check or passive Wisdom (Perception) score exceeds Escher’s Dexterity (Stealth) check, they automatically detect his silhouette crouched on the rooftop. If detected, Escher descends into an alley and hides there, hoping to lure the players into an ambush. Whether the players detect him or not, Escher subsequently stalks the players through the night, hoping to ambush them and drain their blood.
+* Pokud hráči dům prozkoumají za dne, Escher spí v rakvi ve sklepě. Pokud ho probudí, Escher okamžitě zaútočí.  
+* Pokud hráči dům prozkoumají v noci, Escher hráče pozoruje ze střechy na protější straně ulice. Pokud ověření Wisdom (Perception) hráče nebo jeho pasivní hodnota Wisdom (Perception) převýší Escherovo ověření Dexterity (Stealth), automaticky odhalí jeho siluetu skrčenou na střeše. Pokud je odhalen, Escher sestoupí do uličky a skryje se tam v naději, že hráče vláká do léčky. Ať ho hráči odhalí, nebo ne, Escher je pak celou noc sleduje v naději, že je přepadne a vysaje jim krev.
 
-Escher’s anger, isolation, and hunger have driven him to forsake his humanity altogether, reducing him to an enraged, near-feral state. He refuses to listen to reason and fights to the death.
-## 6. Endings & Beginnings
-### 6a. The Council
-Within two weeks of Strahd’s defeat, Lady Fiona Wachter invites the players—either by a letter, messenger, or personal invitation—to a meeting at Wachterhaus to discuss Barovia’s future.
+Escherův hněv, osamělost a hlad ho dohnaly k tomu, že se svého lidství docela vzdal, a zbyl z něj zuřivý, téměř zdivočelý tvor. Odmítá naslouchat rozumu a bojuje na život a na smrt.
+## 6. Konce a začátky
+### 6a. Rada
+Do dvou týdnů od Strahdovy porážky pozve lady Fiona Wachter hráče – dopisem, poslem nebo osobně – na schůzku ve Wachterhausu, kde se má jednat o budoucnosti Barovie.
 
-The meeting, which takes place in **N4j. Dining Room (p. 112)**, is attended by Lady Wachter, Kasimir Velikov, Ismark Kolyanovich, Dmitri Krezkov, Urwin Martikov, Luvash, and Stanimir (or their replacements, if any are deceased).
+Schůzky, která se koná v **N4j. Dining Room (p. 112)**, se účastní lady Wachter, Kasimir Velikov, Ismark Kolyanovich, Dmitri Krezkov, Urwin Martikov, Luvash a Stanimir (nebo jejich náhradníci, pokud je někdo z nich mrtev).
 
-The purpose of this meeting, Lady Wachter explains, is as follows:
+Účel této schůzky, jak vysvětlí lady Wachter, je následující:
 
-* to evaluate and address the remnants of Strahd’s court and castle, including the “druidic tribes" (i.e., the Forest Folk and Mountain Folk), the werewolf pack, the hag coven (if still alive), and any of Strahd’s surviving vampire spawn (if any)  
-* to confirm the fate of the Order of the Silver Dragon  
-* to discuss the valley’s governance, trade, and common defense  
-* to discuss the valley’s reintroduction to the outside world (i.e., exploring the local area and establishing diplomatic relations)  
-* to facilitate the return of the Barovian refugees to their home village, for those that wish to do so
+* posoudit pozůstatky Strahdova dvora a hradu a vypořádat se s nimi, včetně „druidských kmenů“ (tj. Lesního lidu a Horského lidu), vlkodlačí smečky, covinu ježibab (pokud jsou stále naživu) a případných přeživších Strahdových upířích zplozenců  
+* potvrdit osud Řádu stříbrného draka  
+* projednat správu údolí, obchod a společnou obranu  
+* projednat návrat údolí do vnějšího světa (tj. průzkum okolí a navázání diplomatických vztahů)  
+* usnadnit návrat barovských uprchlíků do jejich rodné vesnice, pro ty, kdo si to přejí
 
-The meeting’s attendees have the following goals and interests, though they can be swayed from these interests with suitable arguments and a Charisma (Persuasion) check:
+Účastníci schůzky mají následující cíle a zájmy, ačkoli je lze od těchto zájmů odvrátit vhodnými argumenty a ověřením Charisma (Persuasion):
 
-* **Lady Wachter** hopes to create a defensive and trade alliance between the three settlements, with Vallaki as a senior partner due to its size and resources, and to provide for the centralized (or at least coordinated) government of the valley to ensure shared prosperity, facilitate reintegration with the outside world, and provide for defense against external threats.  
-* **Kasimir** hopes to preserve the culture, dignity, and independence of the dusk elves while allowing them to reintegrate with Barovia’s population. (“Perhaps we have lingered too long in the shadows of the past," he muses, “unwilling to let go of memories and grief.")  
-* **Ismark** hopes to bolster and fund the village of Barovia’s restoration efforts, especially following Strahd’s second siege, to facilitate the return of the refugees to Barovia, and to ensure the village’s prosperity and defense in the future (especially due to its exposure to the valley’s eastern pass and lack of walls).  
-* **Dmitri** (still somewhat suspicious of outsiders, and faithful of his village’s high walls and self-sufficiency) hopes to preserve Krezk’s independence and autonomy.  
-* **Urwin** (who has assumed command of the Keepers of the Feather following Davian’s recent retirement) hopes to preserve the Keepers’ independence and to avoid allowing any political leader to control them for martial use or surveillance.  
-* **Luvash** has no strong opinions on politics or government, but wants to ensure the freedom of Vistani caravans (and traders) to come and go as they please while preserving Vistani culture and providing a safe, permanent, place for the Vallakian encampment to remain.  
-* **Stanimir** is present merely to inform the other attendees that, following Madam Eva’s death, the Tser Pool encampment will be disbanding, with some caravans relocating to the Vallakian encampment and others (including Stanimir) departing for distant lands. 
+* **Lady Wachter** doufá, že vytvoří obranné a obchodní spojenectví mezi třemi osadami, v němž bude Vallaki díky své velikosti a zdrojům vedoucím partnerem, a že zajistí centralizovanou (nebo aspoň koordinovanou) správu údolí, která zaručí společnou prosperitu, usnadní návrat do vnějšího světa a zajistí obranu proti vnějším hrozbám.  
+* **Kasimir** doufá, že zachová kulturu, důstojnost a nezávislost soumračných elfů a zároveň jim umožní znovu se začlenit mezi obyvatele Barovie. („Možná jsme příliš dlouho prodlévali ve stínech minulosti,“ přemítá, „neochotni pustit vzpomínky a žal.“)  
+* **Ismark** doufá, že posílí a zafinancuje obnovu vesnice Barovie, zvlášť po druhém Strahdově obléhání, usnadní návrat uprchlíků do Barovie a zajistí vesnici prosperitu a obranu do budoucna (zvlášť kvůli tomu, že leží u východního průsmyku údolí a nemá hradby).  
+* **Dmitri** (stále poněkud podezíravý vůči cizincům a věrný vysokým hradbám a soběstačnosti své vesnice) doufá, že zachová nezávislost a samostatnost Krezku.  
+* **Urwin** (který po nedávném odchodu Daviana na odpočinek převzal velení Strážců pera) doufá, že zachová nezávislost Strážců a zabrání tomu, aby je kterýkoli politický vůdce ovládl k vojenskému využití či sledování.  
+* **Luvash** nemá na politiku ani správu vyhraněné názory, ale chce zajistit svobodu vistanských karavan (a obchodníků) přicházet a odcházet, jak se jim zlíbí, zachovat vistanskou kulturu a poskytnout vallackému táboru bezpečné, trvalé místo, kde může zůstat.  
+* **Stanimir** je přítomen jen proto, aby ostatním účastníkům oznámil, že po smrti madam Evy se tábor u Tserského jezírka rozpustí; některé karavany se přestěhují do vallackého tábora a jiné (včetně Stanimirovy) odejdou do vzdálených zemí. 
 
-The attendees welcome the players’ input and assistance as mediators. However, none are willing to live beneath the rule of a monarch again.
-### 6b. Into the Mists
-Shortly after Lady Wachter’s council, Muriel Vinshaw approaches the players alongside Ezmerelda and Elvir Martikov. (If Ireena entered a romantic relationship with Ezmerelda, Ireena accompanies them as well.) All carry heavy packs containing supplies for several days’ travel.
+Účastníci uvítají názory hráčů a jejich pomoc jako prostředníků. Nikdo z nich však není ochoten znovu žít pod vládou panovníka.
+### 6b. Do Mlh
+Krátce po radě u lady Wachter přistoupí k hráčům Muriel Vinshaw spolu s Ezmereldou a Elvirem Martikovem. (Pokud Ireena navázala romantický vztah s Ezmereldou, doprovází je i Ireena.) Všichni nesou těžké batohy se zásobami na několik dní cesty.
 
-Muriel and Ezmerelda have learned, both from migrating flocks of ravens and traveling Vistani caravans, that—although Strahd has been defeated and Barovia freed—the Mists (or a near-identical phenomenon) still survive elsewhere, and that the Powers that entrapped Barovia may have ensnared other innocent settlements within them. (“It seems Barovia may not have been the only victim of the Mists," Ezmerelda says grimly. “I’ve heard tales of far-off lands spirited away—desert kingdoms, jungle temples, and sprawling cities where the living sleep forever.")
+Muriel a Ezmerelda se od táhnoucích hejn havranů i od putujících vistanských karavan dozvěděly, že – ačkoli byl Strahd poražen a Barovie osvobozena – Mlhy (nebo téměř totožný jev) jinde stále přetrvávají a že Mocnosti, které uvěznily Barovii, možná lapily do svých sítí i jiné nevinné osady. („Zdá se, že Barovie možná nebyla jedinou obětí Mlh,“ řekne Ezmerelda zachmuřeně. „Slyšela jsem vyprávění o vzdálených zemích, které zmizely – pouštních královstvích, chrámech v džungli a rozlehlých městech, kde živí navěky spí.“)
 
-Muriel, Ezmerelda, Elvir, and Ireena intend to travel to these lands with the aid of an item called a *mist talisman* that Ezmerelda obtained from a Vistani merchant. (See **Domains of Ravenloft (*Van Richten’s Guide to Ravenloft*, p. 61**) for a list of mist talismans that Ezmerelda might have obtained.) Upon their arrival in each land, Muriel intends to found new chapters of the Keepers of the Feather—and will need new members to help do so.
+Muriel, Ezmerelda, Elvir a Ireena hodlají do těchto zemí cestovat s pomocí předmětu zvaného *mlžný talisman* (*mist talisman*), který Ezmerelda získala od vistanského obchodníka. (Seznam mlžných talismanů, které mohla Ezmerelda získat, najdete v **Domains of Ravenloft (*Van Richten’s Guide to Ravenloft*, p. 61**).) Po příchodu do každé země hodlá Muriel založit nové pobočky Strážců pera – a bude k tomu potřebovat nové členy.
 
-The four have come to bid the players farewell—and, if they’re interested, to invite any of them to join their venture. (“So long as any of us are trapped in the Mists," Ireena says, with steely determination, “all of us are.")
+Všichni čtyři přišli, aby se s hráči rozloučili – a pokud mají zájem, aby kohokoli z nich pozvali, ať se k jejich podniku přidá. („Dokud je kdokoli z nás uvězněn v Mlhách,“ řekne Ireena s ocelovým odhodláním, „jsme uvězněni všichni.“)
 
-Even if no players join their expedition, the travelers thank the players for their efforts to aid Barovia and bid them warm farewells.
+I když se k jejich výpravě žádný hráč nepřidá, cestovatelé hráčům poděkují za jejich úsilí pomoci Barovii a srdečně se s nimi rozloučí.
 
-> [!tip] You've Reached the End of the Mists
-> You’ve reached the end of the current public release of the *Curse of Strahd: Reloaded* guide.
+> [!tip] Dosáhli jste konce Mlh
+> Dosáhli jste konce aktuálního veřejného vydání průvodce *Curse of Strahd: Reloaded*.
 > 
-> To get a sneak peek at revisions of published arcs and other future work, support the guide by joining the author’s [Patreon](https://www.patreon.com/DragnaCarta)!
+> Chcete-li nahlédnout do revizí vydaných oblouků a další budoucí práce, podpořte průvodce tím, že se připojíte k autorovu [Patreonu](https://www.patreon.com/DragnaCarta)!

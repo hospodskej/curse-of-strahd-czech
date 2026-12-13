@@ -17,7 +17,7 @@ z materiálů Wizards of the Coast; nešiřte ho dál.
 | Oblouk T – Tři svatyně (Dějství IV) | přeloženo |
 | Oblouk U – Sny o úsvitu (Dějství IV) | přeloženo |
 | Přílohy (Jantarové střepy, Bestiář, Slovníček, Cizí postavy) | přeloženo |
-| Epilog | zatím v angličtině |
+| Epilog | přeloženo |
 | Úvod, kapitoly 1–3, Dějství I a II | zatím v angličtině (mimo rozsah) |
 
 ## Jak číst barvy (Obsidian)
