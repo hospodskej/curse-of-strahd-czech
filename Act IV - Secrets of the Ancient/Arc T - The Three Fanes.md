@@ -259,7 +259,7 @@ Pokud hráči vstoupí do vinařství, najdou ho prázdné. Pokud vystoupají do
 ### Městské brány
 Pokud se hráči vrátí do Vallaki, najdou každou bránu střeženou dvěma strážemi (**guards**), dvěma kultisty (**cultists**) věrnými lady Wachter a jedním kultistickým fanatikem (**cult fanatic**). Hráči, kteří se s kultistickými fanatiky Andrejem, Borisem a Mirunou dříve setkali v [[Arc H - The Lost Soul|Oblouk H – Ztracená duše]], je poznají u západní brány Západu slunce, severní Zarovichovy brány a východní Ranní brány (v tomto pořadí).
 
-Pokud se hráči pokusí projít branami, stráže jim vážně oznámí, že mají přísný rozkaz hráčům vstup do Vallaki zakázat. Kultističtí fanatici mohou dodat, že tyto rozkazy vydala z neznámých důvodů purkmistrová lady Fiona Wachter. Hráč, který uspěje v ověření Charisma (Intimidation) se DC 15, může stráže přesvědčit, aby ho nechaly projít. Jinak stráže a kultisté zaútočí, pokud hráči jejich rozkaz poruší a pokusí se do Vallaki přesto vstoupit. 
+Pokud se hráči pokusí projít branami, stráže jim vážně oznámí, že mají přísný rozkaz hráčům vstup do Vallaki zakázat. Kultističtí fanatici mohou dodat, že tyto rozkazy vydala z neznámých důvodů purkmistryně lady Fiona Wachter. Hráč, který uspěje v ověření Charisma (Intimidation) se DC 15, může stráže přesvědčit, aby ho nechaly projít. Jinak stráže a kultisté zaútočí, pokud hráči jejich rozkaz poruší a pokusí se do Vallaki přesto vstoupit. 
 
 Pokud hráči zabijí některou stráž či kultistu, stráže a kultisté bojují na život a na smrt a snaží se hráče zabít na oplátku. Jinak stráže a kultisté používají nesmrtící taktiku a vzdají se, jakmile tři či více stráží a/nebo kultistů upadne do bezvědomí.
 
@@ -277,7 +277,7 @@ Pokud hráči zabijí některou stráž či kultistu, stráže a kultisté bojuj
 >
 > Lady Wachter zatím nařídila, že hráči mají zakázán vstup do Vallaki a že po celém městě mají být vyvěšeny plakáty, které je označují za nepřátele Vallaki. Dále zakázala Vallačanům opouštět město, nařídila zatknout otce Luciana Petroviche pro „velezradu“ a přikázala zavřít hostinec U Modré vody za „ukrývání nepřátel Vallaki“. Pokud se s ním hráči spřátelili, dala lady Wachter, když hračkář Gadof Blinsky začal prodávat panenky podobné hráčům, Blinského také posadit do klády.
 >
-> Šeptá se o skupině vallackých strážných, kteří navštívili Wachterhaus, aby se ohradili proti novým výnosům lady Wachter – a kteří zmizeli; má se za to, že jsou mrtví nebo byli odvlečeni na hrad Ravenloft. Všeobecně se také ví, že někde ve Vallaki teď spí roje netopýrů, kteří každou noc vylétají do ulic a špehují pro purkmistrovou. Ačkoli tedy někteří Vallačané pod novým režimem reptají, nikdo se mu neodváží postavit.
+> Šeptá se o skupině vallackých strážných, kteří navštívili Wachterhaus, aby se ohradili proti novým výnosům lady Wachter – a kteří zmizeli; má se za to, že jsou mrtví nebo byli odvlečeni na hrad Ravenloft. Všeobecně se také ví, že někde ve Vallaki teď spí roje netopýrů, kteří každou noc vylétají do ulic a špehují pro purkmistryni. Ačkoli tedy někteří Vallačané pod novým režimem reptají, nikdo se mu neodváží postavit.
 
 > [!item]+ **Lektvar bdělého spánku (Potion of Waking Slumber)**
 > Tvor, který vypije tento lektvar, musí uspět v záchranném hodu na Wisdom se DC 17, jinak na jednu hodinu usne. Dokud takto spí, slyší a plní veškeré příkazy, které dostane v jazyce, jemuž rozumí.
@@ -298,7 +298,7 @@ Pokud hráči projdou kolem <span class="citation">N1. St. Andral’s Church (p.
 <p>„To stříbrné světlo je poselstvím od Ezry, Té, jež přebývá v Mlhách,“ hlásá žena. „Nesmíme se poddat temnotě ani se ztratit ve snech o zlatém úsvitu. Musíme se sklonit před větrem a hledat útěchu v mlze, neboť jen tam dokážeme snést, co snést musíme.“</p>
 </div>
 
-Pokud se s ní hráči dříve setkali v [[Arc H - The Lost Soul|Oblouk H – Ztracená duše]], poznají v ní kultistickou fanatičku (**cult fanatic**) Ruxandru, věrnou stoupenkyni lady Wachter. („Stříbrné světlo“, o němž Ruxandra mluví, je zažehnutý maják Argynvostholtu.) Pokud si hráči plakát prohlédnou, stojí na něm: „POZOR: OZBROJENI A NEBEZPEČNÍ. KAŽDÉ SPATŘENÍ HLASTE PURKMISTROVÉ“ a je na něm hrubá kresba a popis hráčů.
+Pokud se s ní hráči dříve setkali v [[Arc H - The Lost Soul|Oblouk H – Ztracená duše]], poznají v ní kultistickou fanatičku (**cult fanatic**) Ruxandru, věrnou stoupenkyni lady Wachter. („Stříbrné světlo“, o němž Ruxandra mluví, je zažehnutý maják Argynvostholtu.) Pokud si hráči plakát prohlédnou, stojí na něm: „POZOR: OZBROJENI A NEBEZPEČNÍ. KAŽDÉ SPATŘENÍ HLASTE PURKMISTRYNI“ a je na něm hrubá kresba a popis hráčů.
 
 > [!abstract]+ **Ruxandřino kázání**
 > Pokud hráči poslouchají její kázání dál, Ruxandra davu káže, že „jak nás učí Ezra, toužit znamená zraňovat sám sebe. Když zápasíme, ubližujeme jen sobě a těm, které milujeme. Chceme-li najít mír, musíme se odevzdat a otevřít se tomu, co *je*, nikoli tomu, co *být nemůže*. Ve snech nalezneme jen hořkost; jen skrze přijetí můžeme najít útěchu a úlevu.“
@@ -321,7 +321,7 @@ Pokud se mu hráči dají poznat, Milivoj je pozdraví s úzkostnou vděčností
 
 Milivoj hráče požádá, aby lady Wachter přesvědčili, ať otce Luciana propustí z vězení – a pokud odmítne, dodá temně, ať ho osvobodí sami. Je vděčný za jakoukoli pomoc, kterou mu hráči dokážou slíbit či nabídnout.
 ### Hostinec U Modré vody
-Pokud hráči projdou kolem <span class="citation">N2. Blue Water Inn (p. 98)</span> nebo se k němu přiblíží, najdou hostinec zjevně opuštěný. Na předních dveřích je přibitá velká cedule s nápisem: „ZAVŘENO Z NAŘÍZENÍ PURKMISTROVÉ.“ (Dveře nejsou zamčené.)
+Pokud hráči projdou kolem <span class="citation">N2. Blue Water Inn (p. 98)</span> nebo se k němu přiblíží, najdou hostinec zjevně opuštěný. Na předních dveřích je přibitá velká cedule s nápisem: „ZAVŘENO Z NAŘÍZENÍ PURKMISTRYNĚ.“ (Dveře nejsou zamčené.)
 
 Pokud hráči vstoupí do hostince za dne, najdou <span class="citation">N2c. Taproom (p. 100)</span> a <span class="citation">N2e. Kitchen (p. 101)</span> prázdné, ale přes <span class="citation">N2j. Great Balcony (p. 102)</span> k nim dolehne Daničin hlas, který vychází z <span class="citation">N2o. Boys’ Bedroom (p. 102)</span>.
 
@@ -465,7 +465,7 @@ Plešatějící muž je rybář Bluto Krogarov. Podsaditý muž je Gadof Blinsky
 >
 > Když lady Wachter vydala výnos zakazující většině Vallačanů vycházet za městské hradby, Bluto napochodoval k Severní bráně a požadoval, aby ho pustili, aby mohl dál vydělávat na živobytí na jezeře Zarovich. Následovala krátká potyčka, po níž byl Bluto zamčen do klády za „neposlušnost a výtržnictví“.
 
-Na každé vyhlášce stojí „POZOR: OZBROJENI A NEBEZPEČNÍ. KAŽDÉ SPATŘENÍ HLASTE PURKMISTROVÉ“ a je na ní hrubá kresba a popis hráčů.
+Na každé vyhlášce stojí „POZOR: OZBROJENI A NEBEZPEČNÍ. KAŽDÉ SPATŘENÍ HLASTE PURKMISTRYNI“ a je na ní hrubá kresba a popis hráčů.
 
 Dva strážní (**guards**), kteří hlídají klády, nechovají k Blinskému a Blutovi žádné osobní nepřátelství ani velkou věrnost k lady Wachter. Oba se však zdráhají být potrestáni nebo vyloučeni ze stráže. A co je důležitější, oba se bojí zvěstí, které slyšeli o nejnovějším hostu lady Wachter, o němž se mezi městskou stráží říká, že je to vyslanec poslaný přímo z hradu Ravenloft.
 
@@ -1955,7 +1955,7 @@ Pokud hráči navštíví Wachterhaus po dokončení [[Arc S - A Sword of Sunlig
 > [!info]+ **Kočky**
 > Strahdův vyslanec se usídlil v <span class="citation">N4p. Library (p. 113)</span>, a lady Wachter tak musela svým osmi kočkám dovolit volně se pohybovat po Wachterhausu. Haliq proto většinu času v posledních dnech trávil tím, že kočkám bránil ničit nábytek, utíkat z domu nebo jinak dělat potíže, a odnesl si z toho několik škrábanců na tváři a pažích.
 
-Pokud hráče pozná, je Haliqovi jejich přítomnost viditelně nepříjemná a trvá na tom, že lady Wachter není k zastižení. Pokud se ho hráči zeptají na důvod jeho rozpaků, Haliq jen tvrdí, že byl „velmi zaneprázdněn“ pomocí lady Wachter s jejími povinnostmi purkmistrové a že má jen málo času bavit hosty.
+Pokud hráče pozná, je Haliqovi jejich přítomnost viditelně nepříjemná a trvá na tom, že lady Wachter není k zastižení. Pokud se ho hráči zeptají na důvod jeho rozpaků, Haliq jen tvrdí, že byl „velmi zaneprázdněn“ pomocí lady Wachter s jejími povinnostmi purkmistryně a že má jen málo času bavit hosty.
 
 Hráči mohou Haliqa přesvědčit, aby je pustil dovnitř nebo jim sdělil, co ví, pokud uspějí v ověření Charisma (Persuasion nebo Intimidation) se DC 20. Při neúspěchu jim Haliq popřeje „dobrý den“ a pokusí se jim zavřít dveře před nosem. Při úspěchu jim Haliq na požádání může tichým, ustrašeným hlasem sdělit následující:
 

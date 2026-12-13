@@ -1,1030 +1,1028 @@
-*An adventure for five 10th-level characters.*
+*Dobrodružství pro pět postav 10. úrovně.*
 
-In this arc, after reconsecrating the Fanes, the players are invited to a Vallakian war council with a simple goal: overthrow Strahd, and return freedom to Barovia. That night, however, as the players sleep, the Dark Powers spirit them away into a dream of Barovia’s future and offer them a terrible choice: sacrifice Ireena’s soul, and secure peace for the valley once more.
+V tomto oblouku jsou hráči po opětovném vysvěcení svatyní pozváni na vallackou válečnou radu, jež má prostý cíl: svrhnout Strahda a navrátit Barovii svobodu. Té noci však, zatímco hráči spí, je Temné mocnosti uchvátí do snu o budoucnosti Barovie a předloží jim strašlivou volbu: obětovat Ireeninu duši a zajistit údolí znovu mír.
 
-If the players reject the Dark Powers’ choice, they awaken to find that Strahd has used the power of the Heart of Sorrow to plunge Barovia into eternal night—and Vallaki is under siege. The Whispering Wall has devoured Vallaki’s western half, while a horde of undead fast approaches from the east. To defend the town—and themselves—the players must halt the Whispering Wall’s inexorable advance and defend Vallaki’s walls from the oncoming dead.
+Pokud hráči volbu Temných mocností odmítnou, probudí se a zjistí, že Strahd mocí Srdce žalu uvrhl Barovii do věčné noci – a Vallaki je v obležení. Šeptající zeď pohltila západní polovinu Vallaki, zatímco od východu se rychle blíží horda nemrtvých. Aby ubránili město – i sami sebe –, musí hráči zastavit neúprosný postup Šeptající zdi a ubránit hradby Vallaki před valícími se mrtvými.
 
-With Vallaki saved, however, the players soon learn a grimmer truth: hordes of the dead have risen all across the valley, and an army of thousands more undead is headed toward Vallaki. To stop them, the players must journey to Castle Ravenloft and defeat Strahd—once and for all.
-# U1. The War Council
-## U1a. The Invitation
-Shortly after the players reconsecrate the final Fane in [[Arc T - The Three Fanes]], they receive an urgent invitation from Lady Wachter asking them to meet with her at Wachterhaus:
+Jakmile je však Vallaki zachráněno, hráči brzy poznají ještě ponurejší pravdu: po celém údolí povstaly hordy mrtvých a k Vallaki táhne armáda tisíců dalších nemrtvých. Aby je zastavili, musí hráči vyrazit na hrad Ravenloft a porazit Strahda – jednou provždy.
+# U1. Válečná rada
+## U1a. Pozvání
+Krátce poté, co hráči v [[Arc T - The Three Fanes|Oblouk T – Tři svatyně]] znovu vysvětí poslední svatyni, dostanou naléhavé pozvání od lady Wachter, která je žádá, aby se s ní sešli ve Wachterhausu:
 
-* If the players are in Vallaki, they receive a personal invitation from Stella Wachter, who informs them that her mother has summoned them to Wachterhaus for an urgent meeting. (Stella doesn’t know what the meeting is about.)
-* If the players are in Krezk, they receive a parchment scroll sent via raven, which reads: “I must speak with you tonight. I await you at Wachterhaus. —Burgomistress Fiona Wachter."
+* Pokud jsou hráči ve Vallaki, dostanou osobní pozvání od Stelly Wachter, která jim oznámí, že je její matka svolává do Wachterhausu na naléhavou poradu. (Stella neví, čeho se porada týká.)
+* Pokud jsou hráči v Krezku, dostanou pergamenový svitek doručený havranem, na němž stojí: „Musím s vámi dnes večer mluvit. Očekávám vás ve Wachterhausu. —Purkmistryně Fiona Wachter.“
 ## U1b. Wachterhaus
-When the players arrive at Wachterhaus, they are shown to <span class="citation">N4j. Dining Room (p. 106)</span> and <span class="citation">N4i Parlor (p. 106)</span>. There, they are met by Lady Fiona Wachter, Father Lucian Petrovich, Victor Vallakovich, and Urwin Martikov.
+Když hráči dorazí do Wachterhausu, jsou uvedeni do <span class="citation">N4j. Dining Room (p. 106)</span> a <span class="citation">N4i Parlor (p. 106)</span>. Tam je přivítají lady Fiona Wachter, otec Lucian Petrovich, Victor Vallakovich a Urwin Martikov.
 
-Lady Wachter welcomes the players to Wachterhaus and thanks them for arriving on short notice. She then informs them of the purpose of the meeting: to determine whether and when Vallaki shall march on Castle Ravenloft and defeat Strahd von Zarovich—once and for all.
+Lady Wachter hráče ve Wachterhausu uvítá a poděkuje jim, že přišli tak narychlo. Pak jim sdělí účel porady: rozhodnout, zda a kdy Vallaki vytáhne na hrad Ravenloft a porazí Strahda von Zaroviche – jednou provždy.
 
-Lady Wachter can share the following information:
+Lady Wachter může prozradit následující:
 
-* After aiding the players in defying Strahd’s will (and killing his servants) in [[Arc T - The Three Fanes]], she is now a traitor to Castle Ravenloft. 
-* She is unsure what consequences the Fanes’ reconsecration will bring—and how and when Strahd will strike back. “However," she says grimly, “I don’t intend to wait to find out."
+* Poté, co v [[Arc T - The Three Fanes|Oblouk T – Tři svatyně]] pomohla hráčům vzepřít se Strahdově vůli (a zabít jeho služebníky), je nyní pro hrad Ravenloft zrádkyní. 
+* Není si jistá, jaké následky opětovné vysvěcení svatyní přinese – ani jak a kdy Strahd vrátí úder. „Nehodlám však čekat, až to zjistím,“ praví zachmuřeně.
 
-The meeting’s attendees have thus far taken the following positions regarding Lady Wachter’s proposal:
+Účastníci porady zatím k návrhu lady Wachter zaujali tato stanoviska:
 
-* **Lady Wachter.** Lady Wachter believes that Strahd’s counterattack will come swiftly, and that all of Vallaki is likely to suffer for her defiance. She believes that her people are ready to rise up against Castle Ravenloft, and that they must strike first, before Strahd rains destruction upon them.
-* **Father Lucian.** Father Lucian is disturbed by the prospect of Strahd’s wrath, but believes that Vallaki must not move hastily, lest they fall into one of Strahd’s traps. Although he fears the blood and death that may occur from a march on Castle Ravenloft, he reluctantly believes that a confrontation is now inevitable. As such, he believes that a march on Castle Ravenloft may be necessary, but that Vallaki must be given a week to prepare before doing so.
-* **Victor Vallakovich.** Victor believes that Strahd won’t attack Vallaki, and believes that—even if he does—he may be content to simply take Lady Wachter and be done with it. Should Vallaki strike first, he believes, they will seal their own fate and ensure a punishment that rivals the village of Barovia’s. (Though he hasn’t mentioned it, Victor is still angry at Lady Wachter for failing to protect Stella from Strahd’s emissary in [[Arc T - The Three Fanes]].)
-* **Urwin Martikov.** Urwin isn’t certain that Strahd might attack, but believes it to be a viable possibility. Accordingly, he’s thus far advocated a preparation of Vallaki to defend itself—and to march to Castle Ravenloft, if necessary—but making no overt moves unless Urwin’s spies reveal evidence that Strahd is planning to strike back against them. (“The Keepers of the Feather—too terrified of moving into the open—failed to warn the village of Barovia of what they faced," he says, his voice colored with guilt. “We will not make that mistake again.")
+* **Lady Wachter.** Lady Wachter věří, že Strahdův protiúder přijde rychle a že za její vzdor bude nejspíš trpět celé Vallaki. Věří, že její lid je připraven povstat proti hradu Ravenloft a že musí udeřit první, dřív než na ně Strahd sešle zkázu.
+* **Otec Lucian.** Otce Luciana vyhlídka na Strahdův hněv znepokojuje, ale věří, že Vallaki nesmí jednat ukvapeně, aby nepadlo do některé ze Strahdových pastí. Ačkoli se bojí krve a smrti, které by tažení na hrad Ravenloft mohlo přinést, zdráhavě uznává, že střetnutí je nyní nevyhnutelné. Proto věří, že tažení na hrad Ravenloft může být nezbytné, ale že Vallaki musí dostat týden na přípravu, než k němu dojde.
+* **Victor Vallakovich.** Victor věří, že Strahd na Vallaki nezaútočí, a věří, že i kdyby to udělal, možná se spokojí s tím, že si prostě odvede lady Wachter, a tím to skončí. Pokud by Vallaki udeřilo první, věří, že by tím zpečetilo vlastní osud a zajistilo si trest, který by se vyrovnal trestu vesnice Barovie. (Ačkoli o tom nemluvil, Victor se na lady Wachter dosud zlobí, že v [[Arc T - The Three Fanes|Oblouk T – Tři svatyně]] neochránila Stellu před Strahdovým vyslancem.)
+* **Urwin Martikov.** Urwin si není jistý, že by Strahd zaútočil, ale považuje to za reálnou možnost. Proto dosud prosazoval, aby se Vallaki připravilo k obraně – a v případě nutnosti k tažení na hrad Ravenloft –, ale nepodnikalo žádné otevřené kroky, dokud Urwinovi zvědové neodhalí důkazy, že Strahd chystá odvetný úder. („Strážci pera – příliš vyděšení, než aby vystoupili na světlo – nevarovali vesnici Barovii před tím, co jí hrozí,“ řekne a v hlase mu zazní vina. „Tu chybu už neuděláme znovu.“)
 
-Although any individual attendee may require convincing or argument, the attendees of the war council welcome any insight, guidance, and leadership the players are able to provide.
-# U2. The Dream
-## U2a. The Dream Begins
-The first time the players take a long rest in Vallaki after [[#U1. The War Council]], if Ireena Kolyana and Ezmerelda d’Avenir are still alive and traveling with them, the players—along with Ireena and Ezmerelda—are drawn into a dream created by the Dark Powers. Read:
+Přestože kteréhokoli jednotlivého účastníka může být třeba přesvědčit či mu předložit argumenty, účastníci válečné rady uvítají jakýkoli vhled, radu a vedení, které jim hráči dokážou poskytnout.
+# U2. Sen
+## U2a. Začátek snu
+Když si hráči poprvé po [[#U1. Válečná rada|U1. Válečná rada]] dopřejí ve Vallaki dlouhý odpočinek, jsou – pokud jsou Ireena Kolyana a Ezmerelda d’Avenir stále naživu a cestují s nimi – spolu s Ireenou a Ezmereldou vtaženi do snu, který stvořily Temné mocnosti. Přečtěte:
 
 <div class="description">
-<p>You feel yourselves sinking into a warm, soft darkness as sleep draws its arms around you. There’s a sensation of falling, of the tide of unconsciousness washing over you. You don’t notice the moment you fall asleep, but you notice when, a heartbeat later, your eyes snap open again—only to find yourselves somewhere else.</p>
+<p>Cítíte, jak se noříte do teplé, měkké temnoty, zatímco vás spánek objímá svými pažemi. Zmocní se vás pocit pádu, jako by vás zaplavoval příliv bezvědomí. Okamžik, kdy usnete, nepostřehnete, ale postřehnete, když se vám o úder srdce později oči znovu prudce otevřou – a vy zjistíte, že jste někde úplně jinde.</p>
 </div>
 
-> [!abstract]+ **Elven Trances**
-> If any player is an elf or otherwise incapable of sleep, read the following as they begin their watch or long rest:
+> [!abstract]+ **Elfí tranz**
+> Pokud je některý hráč elf nebo z jiného důvodu nemůže spát, přečtěte mu následující text, když začne svou hlídku nebo dlouhý odpočinek:
 > 
 > ---
 >
-> *The air suddenly grows frigid. You can faintly hear the sound of nearby whispers, though you can’t make out the words.*
+> *Vzduch náhle mrazivě zchladne. Slabě slyšíte zvuk nedalekého šepotu, ale slova nerozeznáte.*
 >
 > ---
 >
-> If the players opens their eyes or otherwise investigates the sleeping characters, read or paraphrase:
+> Pokud hráč otevře oči nebo jinak prozkoumá spící postavy, přečtěte nebo převyprávějte:
 >
 > ---
 >
-> *A thick fog bank crawls across the ground, its depths swirling lazily in the chill air. Long, elegant tendrils of mist reach from its depths, their ends touching your friends’ foreheads as they sleep peacefully. The whispers seem to emanate from the mist.*
+> *Po zemi se plazí hustá mlžná clona a její hlubiny líně víří v chladném vzduchu. Z jejích hlubin se natahují dlouhé, elegantní úponky mlhy a jejich konce se dotýkají čel vašich přátel, kteří poklidně spí. Šepot jako by vycházel z mlhy.*
 >
 > ---
 >
-> A player who approaches the sleeping characters and succeeds on a DC 15 Wisdom (Perception) check can make out a few words and phrases from the cacophony of whispers:
+> Hráč, který přistoupí ke spícím postavám a uspěje v ověření Wisdom (Perception) se DC 15, dokáže z kakofonie šepotů rozeznat několik slov a vět:
 >
-> * “It doesn’t have to end this way."
-> * “Your friends need you."
-> * “Peace is within your grasp."
+> * „Nemusí to takhle skončit.“
+> * „Tví přátelé tě potřebují.“
+> * „Mír je na dosah ruky.“
 >
-> Any attempts to rouse the sleeping players fail. A player who touches the sleeping characters is instantly transported into the dream alongside them. 
-## U2b. Vallaki Town Square
-### Entering the Dream
-When the players first enter the dream, read the following, adjusting the text to remove any deceased characters:
+> Veškeré pokusy probudit spící hráče selžou. Hráč, který se spících postav dotkne, je okamžitě přenesen do snu spolu s nimi. 
+## U2b. Náměstí ve Vallaki
+### Vstup do snu
+Když hráči poprvé vstoupí do snu, přečtěte následující text a upravte ho tak, aby v něm nefigurovaly žádné mrtvé postavy:
 
 <div class="description">
-<p>Shops and homes enclose a familiar town square, decorated with muted, tasteful garlands and painted wooden boxes filled with small flowers. At the north end of the square stands an empty wooden platform, bearing a simple wreath of periwinkle-blue flowers resting on a stand.</p>
-<p>The town square is filled with people. You can make out several familiar faces within it: an older, silver-bearded man and a tall, dark-haired young man wearing priests’ robes; a raven-haired man well into middle age, standing beside a matronly-looking woman with silver streaks and black feathers running through her hair; a portly man wearing a jester’s cap; and a golden-haired youth with white wings tucked against his back.</p>
+<p>Obchody a domy obklopují známé náměstí, vyzdobené tlumenými, vkusnými girlandami a malovanými dřevěnými truhlíky plnými drobných květin. Na severním konci náměstí stojí prázdné dřevěné pódium a na něm na stojanu spočívá prostý věnec z barvínkově modrých květů.</p>
+<p>Náměstí je plné lidí. Rozeznáváte mezi nimi několik známých tváří: staršího muže se stříbrným plnovousem a vysokého tmavovlasého mladíka v kněžských rouchách; muže s havraně černými vlasy v pokročilém středním věku, který stojí vedle ženy matronovského vzhledu se stříbrnými prameny a černými pery ve vlasech; zavalitého muže v šaškovské čepici; a zlatovlasého mladíka s bílými křídly složenými na zádech.</p>
 </div>
 
-If any player has a passive (Wisdom) Perception score of 15 or greater, add:
+Pokud má některý hráč pasivní hodnotu Wisdom (Perception) 15 nebo vyšší, doplňte:
 
 <div class="description">
-<p>In an alley between two storefronts, a familiar-looking man with dark, greasy hair and a black robe watches silently from the shadows.</p>
+<p>V uličce mezi dvěma obchody tiše přihlíží ze stínů povědomě vyhlížející muž s tmavými, mastnými vlasy v černém plášti.</p>
 </div>
 
-Continue:
+Pokračujte:
 
 <div class="description">
-<p>Most people speak quietly amongst themselves, but some gaze instead toward a stone fountain at the center of the square. Standing tall at the center of the fountain is a gray statue of a familiar-looking woman facing west.</p>
-<p>You stand side-by-side along the eastern edge of the square, away from the crowd. You find that your clothes have changed, resembling a familiar uniform above a simple chain shirt. Each of you carries a spear in one hand and a shield in the other, with spears’ ends planted firmly upon the ground.</p>
+<p>Většina lidí mezi sebou tiše hovoří, ale někteří místo toho upírají zraky ke kamenné kašně uprostřed náměstí. Uprostřed kašny se tyčí šedá socha povědomě vyhlížející ženy, obrácená k západu.</p>
+<p>Stojíte bok po boku podél východního okraje náměstí, stranou od davu. Zjišťujete, že se vaše oblečení změnilo – připomíná známou uniformu oblečenou přes prostou kroužkovou košili. Každý z vás drží v jedné ruce kopí a ve druhé štít a konce kopí máte pevně opřené o zem.</p>
 </div>
 
-The players immediately recognize the square as <span class="citation">N8. Town Square (p. 119)</span>. In addition, players who approach the figures on the platform or the statue on the fountain, who successfully guess their identifies, or who succeed on a DC 12 Wisdom (Perception) check can confirm the following:
+Hráči náměstí okamžitě poznají jako <span class="citation">N8. Town Square (p. 119)</span>. Hráči, kteří přistoupí k postavám na pódiu nebo k soše na kašně, kteří úspěšně uhodnou jejich totožnost nebo kteří uspějí v ověření Wisdom (Perception) se DC 12, si navíc mohou potvrdit následující:
 
-* The men wearing priests’ robes are an older Father Lucian Petrovich and Yeska
-* The older man and matronly woman are an older Urwin Martikov and Danika Dorakova.
-* The portly man with the jester’s cap is an older Gadof Blinsky.
-* The golden-haired youth is Ithuriel.
-* The greasy-haired man is an older Victor Vallakovich.
-* The woman’s statue resembles Ireena Kolyana.
+* Muži v kněžských rouchách jsou starší otec Lucian Petrovich a Jeska
+* Starší muž a žena matronovského vzhledu jsou starší Urwin Martikov a Danika Dorakova.
+* Zavalitý muž v šaškovské čepici je starší Gadof Blinsky.
+* Zlatovlasý mladík je Ithuriel.
+* Muž s mastnými vlasy je starší Victor Vallakovich.
+* Socha ženy připomíná Ireenu Kolyana.
 
-Shortly after the players first arrive, a nondescript Vallakian hand-delivers them a note that they received from a “hooded figure." (The Vallakian doesn’t know who the figure is, or remember any other details about them, and is confused as to why the figure asked them to deliver the message, instead of doing so themselves.) The note, which bears a silver-gray seal shaped like a sprig of belladonna upon a silver shield, reads: “The masks we wear open many doors. To find mine, follow yours."
+Krátce poté, co hráči poprvé dorazí, jim nenápadný obyvatel Vallaki osobně doručí vzkaz, který dostal od „postavy v kápi“. (Dotyčný neví, kdo ta postava je, ani si o ní nepamatuje žádné další podrobnosti, a nechápe, proč ho požádala, aby vzkaz doručil, místo aby to udělala sama.) Vzkaz, zapečetěný stříbrošedou pečetí v podobě snítky rulíku na stříbrném štítu, zní: „Masky, které nosíme, otevírají mnohé dveře. Chcete-li najít mou, následujte své.“
 
-> [!lore]+ **The Message**
-> The message was sent by Ezra, the goddess of the Mists and the mask of the Dark Powers. She awaits the players at [[#U2c. Lake Zarovich]].
+> [!lore]+ **Vzkaz**
+> Vzkaz poslala Ezra, bohyně Mlh a maska Temných mocností. Čeká na hráče v [[#U2c. Jezero Zarovich|U2c. Jezero Zarovich]].
 
-> [!lore]+ **The Future World**
-> The Dark Powers have crafted this dream from a vision of Barovia’s future—ten years in the future—which unfolded as follows.
+> [!lore]+ **Budoucí svět**
+> Temné mocnosti utkaly tento sen z vidiny budoucnosti Barovie – deset let budoucnosti –, která se odvíjela takto.
 >
-> Within the dream, Ireena sacrificed her soul to the Dark Powers, ensuring her cycle of reincarnation would continue and protecting Strahd from claiming her this life. Her death caused Strahd’s soul jar, which he had crafted with Ireena’s blood to catch her soul upon death, to shatter. Strahd immediately departed Castle Ravenloft and confronted the players to learn of her fate, but was grievously wounded by the *Sunsword* and fled to Castle Ravenloft. Soon thereafter, Strahd sent the players a message: he would cease tormenting their friends and permit the players to depart Barovia freely if they did so together—and took the *Sunsword* with them. 
+> Ve snu Ireena obětovala svou duši Temným mocnostem, čímž zajistila, že koloběh jejích převtělení bude pokračovat, a ochránila se tak před tím, aby si ji Strahd v tomto životě vzal. Její smrt roztříštila Strahdovu nádobu na duši, kterou Strahd vytvořil z Ireeniny krve, aby v ní po její smrti zachytil její duši. Strahd okamžitě opustil hrad Ravenloft a postavil se hráčům, aby se dozvěděl o jejím osudu, ale *Sluneční meč* ho těžce zranil a Strahd uprchl na hrad Ravenloft. Brzy nato Strahd hráčům poslal vzkaz: přestane trýznit jejich přátele a dovolí hráčům volně opustit Barovii, pokud odejdou společně – a vezmou *Sluneční meč* s sebou. 
 >
-> Strahd further shared that, with Ireena’s disappearance, he no longer intended to use the Grand Conjunction to escape this cycle, preferring to linger within the Mists until he could find a way to recapture her soul from the Dark Powers. Strahd made good on his promises, and the players departed Barovia—but not before sharing the tale of Ireena’s sacrifice, and the peace her life had bought for the valley. Lady Wachter declared the day of Ireena’s death to be a Vallakian holiday: a day of mourning and celebration, in Ireena’s memory.
+> Strahd dále sdělil, že po Ireenině zmizení již nehodlá využít Velkou konjunkci k úniku z tohoto koloběhu a raději setrvá v Mlhách, dokud nenajde způsob, jak její duši znovu vyrvat Temným mocnostem. Strahd své sliby dodržel a hráči Barovii opustili – ale ne dřív, než vyprávěli příběh Ireeniny oběti a míru, který její život údolí vykoupil. Lady Wachter vyhlásila den Ireeniny smrti vallackým svátkem: dnem smutku i oslavy na Ireeninu památku.
 >
-> With the players departed, Strahd reconquered the power of the Fanes, desecrating them once more. Within a year, however, Strahd’s machinations and research reached a dead end. Frustrated, he returned to hibernation within his tomb, awaiting the day when Tatyana’s soul would be born anew. As Strahd slumbered, his wolves, bats, and undead retreated from civilization, kept at bay by the power of the *Holy Symbol of Ravenkind*.
+> Po odchodu hráčů Strahd znovu dobyl moc svatyní a opět je znesvětil. Do roka však Strahdovy machinace a bádání uvázly na mrtvém bodě. Rozmrzelý se vrátil k zimnímu spánku ve své hrobce a čekal na den, kdy se Taťánina duše znovu narodí. Zatímco Strahd dřímal, jeho vlci, netopýři a nemrtví ustoupili od civilizace, drženi v povzdálí mocí *Svatého symbolu Havraního rodu*.
 >
-> As the years passed, Lady Wachter abdicated her position as Burgomistress in favor of her son, Nikolai, finding comfort in retirement as old age sapped her strength. Yeska became a deacon at St. Andral’s Church. Victor Vallakovich, feeling betrayed by the players’ departure, had a bitter argument with Stella Wachter, who ended their friendship and married Ilya Krezkov several years later. Dmitri Krezkov died when his *wolfsbane potion* unexpectedly failed, forcing his wife, Anna, to strike him down to protect the townsfolk. Haunted by the experience, Anna passed the role of Burgomaster to their son, Ilya, who did his best to grow into his father’s shoes.
+> Jak roky plynuly, lady Wachter se vzdala úřadu purkmistryně ve prospěch svého syna Nikolaie a ve stáří, které jí odčerpávalo síly, nalezla útěchu v odpočinku. Jeska se stal jáhnem v kostele svatého Andrala. Victor Vallakovich, který se odchodem hráčů cítil zrazen, se trpce pohádal se Stellou Wachter, která jejich přátelství ukončila a o několik let později se provdala za Ilju Krezkova. Dmitri Krezkov zemřel, když jeho *lektvar vlčího moru* nečekaně selhal a jeho žena Anna ho musela srazit, aby ochránila obyvatele. Pronásledována tím zážitkem předala Anna úřad purkmistra jejich synovi Iljovi, který se ze všech sil snažil dorůst do role svého otce.
 >
-> Although peace has returned to the valley, some whisper of the Priests of Osybus, a secretive cult that, according to urban legend, intends to raise Strahd from his slumber and bring about an Age of Blood. To root out the cult, the three burgomasters have agreed to found the Ulmist Inquisition: a joint task force inspired by the original Ulmist Inquisition centuries prior, which once fought to destroy fiend-worshipping cults across distant lands. Still, most believe the Priests to be a myth; if they exist, most believe that their numbers are few, and their strength weak.
+> Ačkoli se do údolí vrátil mír, někteří si šeptají o Osybových kněžích, tajném kultu, který podle místních pověstí zamýšlí probudit Strahda z dřímoty a přivodit Věk krve. Aby kult vymýtili, dohodli se tři purkmistři na založení Ulmistské inkvizice: společné úderné skupiny inspirované původní Ulmistskou inkvizicí před staletími, která kdysi v dalekých zemích bojovala za zničení kultů uctívajících ďábly. Většina lidí však Osybovy kněze považuje za mýtus; a pokud existují, většina věří, že je jich málo a jejich síla je slabá.
 
-> [!info]+ **The Players’ Role**
-> To all characters except themselves, the players and Ireena appear as ordinary Vallakian guards and are expected to behave as such. Lady Wachter, Nikolai Wachter, Stella Wachter, and Urwin Martikov may know one or more of them by any of the following names: Velimir, Blazh, Rostislav, Borislav, Chedomir, Dobroslav, Nikola, Zoria, Zaria, Miroslava, Yelena, Darya, Rada, Boleslava, or Slavitsa.
-### Interacting with the Townsfolk
-The people in the town square are waiting for Burgomaster Nikolai Wachter, Burgomaster Ismark Kolyanovich, and Burgomaster Ilya Krezkov to begin the Festival of Peace—an annual celebration honoring the sacrifice of Ireena Kolyana and commemorating Strahd’s withdrawal following the Grand Conjunction. 
+> [!info]+ **Úloha hráčů**
+> Všem postavám kromě nich samotných se hráči a Ireena jeví jako obyčejní vallačtí strážní a očekává se od nich, že se tak budou chovat. Lady Wachter, Nikolai Wachter, Stella Wachter a Urwin Martikov mohou jednoho či více z nich znát pod některým z následujících jmen: Velimir, Blazh, Rostislav, Borislav, Chedomir, Dobroslav, Nikola, Zoria, Zaria, Miroslava, Jelena, Darja, Rada, Boleslava nebo Slavitsa.
+### Rozhovory s obyvateli
+Lidé na náměstí čekají na purkmistra Nikolaie Wachtera, purkmistra Ismarka Kolyanoviche a purkmistra Ilju Krezkova, kteří mají zahájit Slavnost míru – každoroční oslavu, jež uctívá oběť Ireeny Kolyana a připomíná Strahdův ústup po Velké konjunkci. 
 
-Although the players might recognize them, the characters in the dream don’t recognize them, and instead see them as ordinary Vallakian guards. Accordingly, dream characters might rebuff or rebuke players who act overly familiar with them, and express surprise if an “ordinary guard" (whom they may or may not recognize) acts with such familiarity. Dream characters may also be confused by, amused by, suspicious of, and/or uncomfortable with players who show or profess ignorance of Barovia’s “future history."
+Ačkoli hráči mohou postavy ve snu poznat, ony je nepoznávají a místo toho v nich vidí obyčejné vallacké strážné. Postavy ze snu proto mohou hráče, kteří se k nim chovají příliš důvěrně, odbýt nebo pokárat a podivit se, když se „obyčejný strážný“ (kterého mohou, ale nemusejí znát) chová tak familiárně. Postavy ze snu mohou být také zmatené, pobavené, podezíravé a/nebo nesvé, když hráči projeví či přiznají neznalost „budoucích dějin“ Barovie.
 
-> [!profile]+ **The People in the Square**
-> In general, the characters in the square act as follows if spoken with before or after the Festival of Peace begins:
+> [!profile]+ **Lidé na náměstí**
+> Obecně se postavy na náměstí chovají takto, pokud s nimi hráči mluví před začátkem Slavnosti míru nebo po něm:
 > 
-> ***Father Lucian Petrovich & Deacon Yeska Petrovich.*** The eighteen-year-old Yeska, now formally adopted as Lucian’s son, has trained studiously to become the new priest of St. Andral’s Church. A zealous follower of the Morninglord, it was Yeska who first suggested that the Burgomasters re-found the Ulmist Inquisition in order to root out the rumored Priests of Osybus that lurked in the Barovia’s midst. Lucian is proud of Yeska’s growth and wisdom, but occasionally fears that the young man’s zeal and pride will one day be his downfall.
+> ***Otec Lucian Petrovich a jáhen Jeska Petrovich.*** Osmnáctiletý Jeska, nyní Lucianem formálně adoptovaný za syna, se pilně připravoval, aby se stal novým knězem kostela svatého Andrala. Byl to právě Jeska, horlivý stoupenec Jitřního pána, kdo jako první navrhl, aby purkmistři znovu založili Ulmistskou inkvizici a vymýtili Osybovy kněze, o nichž se šeptá, že se skrývají uprostřed Barovie. Lucian je na Jeskův růst a moudrost hrdý, ale občas se obává, že mladíkova horlivost a pýcha se mu jednoho dne stanou osudnými.
 > 
-> ***Urwin Martikov & Danika Dorakova.*** When the players departed Barovia, Urwin moved quickly to reclaim and protect the enchanted gems from the Fanes. Although Urwin hid them from Strahd, Strahd’s spies uncovered his connection to the Fanes, and Strahd took Urwin as a prisoner of Castle Ravenloft for several months. Eventually, though Urwin never broke beneath Strahd’s questioning, Strahd found the gems without Urwin’s help. He then released Urwin back to Vallaki alive and unharmed, keeping his promise to the players that no friend of theirs would come to harm by his hand.
+> ***Urwin Martikov a Danika Dorakova.*** Když hráči Barovii opustili, Urwin rychle jednal, aby získal zpět očarované drahokamy ze svatyní a ochránil je. Přestože je Urwin před Strahdem ukryl, Strahdovi zvědové odhalili jeho spojení se svatyněmi a Strahd Urwina na několik měsíců uvěznil na hradě Ravenloft. Nakonec, ačkoli se Urwin pod Strahdovým výslechem nikdy nezlomil, našel Strahd drahokamy i bez Urwinovy pomoci. Pak Urwina propustil zpět do Vallaki živého a nezraněného a dodržel tak svůj slib hráčům, že žádnému z jejich přátel nebude jeho rukou ublíženo.
 > 
-> Shaken by the experience, Urwin was grateful to reunite with his family. Nevertheless, something broke within him when he accepted that the players would not—indeed, could not—rescue him from the depths of Castle Ravenloft. He left his position as the Keepers’ spymaster shortly after his return, allowing Muriel Vinshaw to assume the role instead, and refocused his attentions on raising his sons and maintaining the Blue Water Inn. Urwin no longer dreams of a future of sunlight for his children, and no longer dares hope that Strahd’s reign may eventually come to an end—though he hopes bitterly that Strahd will one day suffer for his crimes.
+> Otřesený tím zážitkem byl Urwin vděčný, že se mohl shledat s rodinou. Přesto se v něm něco zlomilo, když se smířil s tím, že ho hráči z hlubin hradu Ravenloft nezachrání – ba ani zachránit nemohou. Krátce po svém návratu opustil místo mistra zvědů Strážců, přenechal tuto úlohu Muriel Vinshaw a soustředil svou pozornost na výchovu synů a vedení hostince U Modré vody. Urwin už nesní o budoucnosti plné slunečního světla pro své děti a už se neodvažuje doufat, že Strahdova vláda jednou skončí – ačkoli trpce doufá, že Strahd bude jednoho dne za své zločiny trpět.
 > 
-> ***Gadof Blinsky.*** If he befriended the players, Blinsky has never fully accepted or understood the reasons why they departed Barovia. Nevertheless, he continues to craft small toys in their likeness from time to time, and is currently working to develop a scale model diorama of the entirety of Barovia, including notable characters and monsters.
+> ***Gadof Blinsky.*** Pokud se Blinsky s hráči spřátelil, nikdy zcela nepřijal ani nepochopil důvody, proč hráči Barovii opustili. Přesto pro ně čas od času dál vyrábí drobné hračky v jejich podobě a právě pracuje na zmenšeném modelu – dioramatu celé Barovie včetně významných postav a nestvůr.
 > 
-> ***Ithuriel.*** Ithuriel has been cautious to avoid rousing Strahd’s anger, well-aware of the fact that, in his current youthful state, he is far weaker than Strahd—and will likely remain so for the next several centuries or millennia. Nevertheless, Ithuriel has done his best to care for the Belviews, and to offer healing to the people of Krezk, who have cautiously accepted him as their neighbor. Ithuriel regrets the players’ decision to leave Barovia with the *Sunsword*, but does not condemn them for it. He has faith that, one day, the Morninglord will help set Barovia free—but he knows not when or how that day will come.
+> ***Ithuriel.*** Ithuriel se opatrně vyhýbá tomu, aby vzbudil Strahdův hněv, neboť si je dobře vědom, že ve svém nynějším mladistvém stavu je mnohem slabší než Strahd – a nejspíš tomu tak zůstane ještě několik staletí či tisíciletí. Přesto se Ithuriel ze všech sil snaží pečovat o Belviewovy a poskytovat uzdravení lidem z Krezku, kteří ho obezřetně přijali za souseda. Ithuriel lituje rozhodnutí hráčů opustit Barovii se *Slunečním mečem*, ale neodsuzuje je za ně. Věří, že Jitřní pán jednoho dne pomůže Barovii osvobodit – ale neví, kdy a jak ten den přijde.
 >
-> ***Victor Vallakovich.*** After he and Stella ended their friendship—and burgeoning relationship—Victor briefly lost himself to isolation and drink. Eventually, after a magical accident that nearly killed him, he forswore alcohol and returned to sobriety. However, Victor hasn’t returned to Vallakian society since, too wounded from Stella and the players’ “abandonment" of him to consider departing his family’s mansion once more. He has come to the Festival of Peace to pay his respects to Ireena, but has no intention of speaking with (or being noticed by) any member of the Wachter family today.
+> ***Victor Vallakovich.*** Poté, co se se Stellou rozešli a ukončili své přátelství – i rodící se vztah –, ztratil se Victor nakrátko v samotě a pití. Nakonec se po magické nehodě, která ho málem zabila, zřekl alkoholu a vrátil se ke střízlivosti. Do vallacké společnosti se však od té doby nevrátil; je příliš zraněn tím, jak ho Stella a hráči „opustili“, než aby pomyslel na to, že by znovu vyšel z rodinného sídla. Na Slavnost míru přišel vzdát úctu Ireeně, ale nemá v úmyslu dnes promluvit s kýmkoli z rodu Wachterů (ani aby si ho kdokoli z nich všiml).
 > 
-> ***Millivoj.*** Milivoj has intentionally skipped the Festival of Peace. Embittered by the players’ “betrayal" of Barovia, he has largely withdrawn from Vallakian society, preferring instead to dedicate all of his waking hours toward caring and providing for his siblings and his own young children.
-### The Festival of Peace
-Shortly after the players arrive in the dream—preferably after they have had an opportunity to interact with their friends, realize that their friends don’t recognize them, and gain basic information about this “future"—the three Burgomasters ascend the wooden platform and begin the festival’s remembrance ceremony. Read the following, pausing occasionally to allow the players an opportunity to interject or speak amongst themselves:
+> ***Milivoj.*** Milivoj Slavnost míru úmyslně vynechal. Zahořklý kvůli tomu, jak hráči Barovii „zradili“, se z velké části stáhl z vallacké společnosti a raději věnuje všechny chvíle bdění péči o své sourozence a vlastní malé děti a jejich zaopatření.
+### Slavnost míru
+Krátce poté, co hráči dorazí do snu – nejlépe poté, co měli příležitost promluvit si se svými přáteli, uvědomit si, že je přátelé nepoznávají, a získat základní informace o této „budoucnosti“ –, vystoupí tři purkmistři na dřevěné pódium a zahájí vzpomínkový obřad slavnosti. Přečtěte následující text a občas se odmlčte, aby hráči měli příležitost se vložit nebo spolu promluvit:
 
 <div class="description">
-<p>The crowd’s attention turns to the wooden platform that overlooks the square. Four figures climb its wooden steps: a bearded man wearing a silver medallion around his neck, an elderly woman wearing a gray dress, a golden-haired man approaching middle age, and a dark-skinned young man in his early twenties with an axe strapped across his back. All seem familiar to you.</p>
+<p>Pozornost davu se obrátí k dřevěnému pódiu, které se tyčí nad náměstím. Po jeho dřevěných schodech vystoupají čtyři postavy: vousatý muž se stříbrným medailonem na krku, postarší žena v šedých šatech, zlatovlasý muž blížící se střednímu věku a snědý mladík, kterému je sotva přes dvacet, se sekerou připnutou přes záda. Všichni vám připadají povědomí.</p>
 </div>
 
-Players who approach the figures on the platform, who successfully guess their identifies, or who succeed on a DC 12 Wisdom (Perception) check can confirm the following:
+Hráči, kteří přistoupí k postavám na pódiu, kteří úspěšně uhodnou jejich totožnost nebo kteří uspějí v ověření Wisdom (Perception) se DC 12, si mohou potvrdit následující:
 
-* The bearded man is an older Nikolai Wachter, Jr. 
-* The elderly woman is an older Fiona Wachter. 
-* The golden-haired man is an older Ismark Kolyanovich. 
-* The young man with the axe is an older Ilya Krezkov. 
+* Vousatý muž je starší Nikolai Wachter mladší. 
+* Postarší žena je starší Fiona Wachter. 
+* Zlatovlasý muž je starší Ismark Kolyanovich. 
+* Mladík se sekerou je starší Ilja Krezkov. 
 
-Continue, pausing occasionally to allow the players an opportunity to interject or speak amongst themselves:
+Pokračujte a občas se odmlčte, aby hráči měli příležitost se vložit nebo spolu promluvit:
 
 <div class="description">
-<p>"Welcome," the bearded man says, his arms spread wide, “to the Festival of Peace. I am honored to welcome our dignified guests from our neighbors: Burgomaster Ismark Kolyanovich and Burgomaster Ilya Krezkov." The golden-haired man steps bows stiffly, while the younger man raises a hand in greeting.</p>
-<p>"This year, we celebrate ten years of peace," the bearded man continues. “Ten years since the shadow of Castle Ravenloft retreated from our homes, allowing us to continue our lives with those we cherish and love—our neighbors, our friends, and our families."</p>
-<p>"But this peace came at a cost," he continues. “Accordingly, in this ceremony of remembrance, we honor the memory of the one who gave up her life, so that ours might be saved." He takes the wreath of flowers from its stand. “With this wreath, we honor the Lady Ireena Kolyana, daughter of Burgomaster Kolyan Indirovich and Korina Targolova. With it, we honor her sacrifice, and the peace her selflessness brought us."
-<p>He turns and offers it to Ismark, who accepts the wreath, his face solemn. With a nod, Ismark steps down from the platform. The crowd parts around him as he moves toward the fountain, the wreath clutched reverently in his hands.</p>
-<p>Ismark kneels before the fountain, placing the wreath upon a small, smooth slab that stands at the fountain’s northern end. “May you find rest in the rest you have brought us," he says—gently, but loud enough to be heard.</p>
-<p>"And may you find peace in the peace you have won," the crowd intones in a murmured reply.</p>
-<p>Ismark stands, then returns to the platform. The bearded man clasps him on the shoulder, then turns to the crowd.</p>
-<p>"Let us never forget where we came from," he says. “But as we honor her sacrifice through memory, so too do we honor her by living the lives she won for us—with joy, camaraderie, and good humor. So that we may celebrate those lives, I am glad to declare this tenth annual Festival of Peace begun!"</p>
-<p>A chorus of cheers echoes from the crowd, who begin to mill about and speak with themselves once more.</p>
+<p>„Vítejte,“ praví vousatý muž s rozpřaženými pažemi, „na Slavnosti míru. Je mi ctí přivítat naše vážené hosty od našich sousedů: purkmistra Ismarka Kolyanoviche a purkmistra Ilju Krezkova.“ Zlatovlasý muž se strnule ukloní, zatímco mladší muž zvedne ruku na pozdrav.</p>
+<p>„Letos slavíme deset let míru,“ pokračuje vousatý muž. „Deset let od chvíle, kdy se stín hradu Ravenloft stáhl z našich domovů a dovolil nám žít dál s těmi, kterých si vážíme a které milujeme – s našimi sousedy, přáteli a rodinami.“</p>
+<p>„Tento mír však měl svou cenu,“ pokračuje. „Proto v tomto obřadu vzpomínky uctíváme památku té, jež obětovala svůj život, aby mohly být zachráněny naše životy.“ Vezme ze stojanu věnec z květin. „Tímto věncem uctíváme lady Ireenu Kolyana, dceru purkmistra Kolyana Indiroviche a Koriny Targolova. Jím uctíváme její oběť a mír, který nám její nezištnost přinesla.“
+<p>Otočí se a podá věnec Ismarkovi, který ho s vážnou tváří přijme. Ismark kývne a sestoupí z pódia. Dav se před ním rozestupuje, zatímco kráčí ke kašně a uctivě svírá věnec v rukou.</p>
+<p>Ismark poklekne před kašnou a položí věnec na malou hladkou desku, která stojí na severním konci kašny. „Kéž najdeš klid v klidu, jejž jsi nám přinesla,“ praví – jemně, ale dost nahlas, aby ho bylo slyšet.</p>
+<p>„A kéž najdeš mír v míru, jejž jsi vybojovala,“ odpoví dav tlumeným mumláním.</p>
+<p>Ismark vstane a vrátí se na pódium. Vousatý muž ho poplácá po rameni a pak se obrátí k davu.</p>
+<p>„Nikdy nezapomeňme, odkud jsme přišli,“ praví. „Ale tak jako uctíváme její oběť vzpomínkou, uctíváme ji i tím, že žijeme životy, které pro nás vybojovala – s radostí, v družnosti a s dobrou náladou. Abychom ty životy mohli oslavit, s radostí prohlašuji desátou výroční Slavnost míru za zahájenou!“</p>
+<p>Z davu se rozlehne sborový jásot a lidé se znovu začnou procházet a hovořit mezi sebou.</p>
 </div>
 
-### The Burgomasters’ Request
-Shortly after the ceremony concludes—preferably after the players have had an opportunity to react to and discuss it—they are approached by Burgomaster Nikolai Wachter, Burgomaster Ismark Kolyanovich, and Burgomaster Ilya Krezkov, flanked by six **guards**—two Vallakian guards bearing chain shirts and spears, two Barovian guards wearing leather armor and longswords, and two Krezkian guards wearing leather armor, shortbows, and shortswords.
+### Žádost purkmistrů
+Krátce po skončení obřadu – nejlépe poté, co hráči měli příležitost na něj zareagovat a probrat ho – k hráčům přistoupí purkmistr Nikolai Wachter, purkmistr Ismark Kolyanovich a purkmistr Ilja Krezkov v doprovodu šesti strážných (**guards**) – dvou vallackých strážných v kroužkových košilích a s kopími, dvou barovských strážných v kožené zbroji a s dlouhými meči a dvou krezkských strážných v kožené zbroji s krátkými luky a krátkými meči.
 
-Nikolai greets the players with a salute, and informs them that Burgomaster Krezkov has been unable to find his wife, Lady Stella Wachter, whom they missed at the ceremony. He notes, in a low voice, that he and the other Burgomasters must return to Wachterhaus to discuss “the Ulmist project," but asks the players to find Stella and bring her to Wachterhaus. (Nikolai is referring to the Ulmist Inquisition, which Vallaki’s guards have been briefed on, but which has not yet been formally announced. Nikolai is reluctant to announce the Inquisition before its framework has been agreed upon, both to avoid alerting the Priests of Osybus and to avoid frightening the townsfolk.)
+Nikolai hráče pozdraví zasalutováním a oznámí jim, že purkmistr Krezkov nemůže najít svou ženu, lady Stellu Wachter, kterou na obřadu postrádali. Tlumeným hlasem poznamená, že on a ostatní purkmistři se musí vrátit do Wachterhausu, aby projednali „ulmistský projekt“, ale požádá hráče, aby Stellu našli a přivedli ji do Wachterhausu. (Nikolai mluví o Ulmistské inkvizici, o níž byli vallačtí strážní zpraveni, ale která dosud nebyla oficiálně vyhlášena. Nikolai se zdráhá inkvizici vyhlásit dřív, než se purkmistři shodnou na jejím uspořádání – jednak aby nevaroval Osybovy kněze, jednak aby nevyděsil obyvatele.)
 
-Neither Ilya nor Nikolai is certain where Stella has gone, but Nikolai suggests the players ask around the town square to find her. “It’s rare that my sister has an opportunity to catch up with old friends," he says. “Doubtlessly, she merely lost track of time while socializing or visiting old haunts."
+Ilja ani Nikolai si nejsou jistí, kam Stella odešla, ale Nikolai hráčům navrhne, aby se po ní poptali na náměstí. „Má sestra má jen vzácně příležitost setkat se se starými přáteli,“ řekne. „Bezpochyby jen při rozhovorech nebo při návštěvě starých známých míst zapomněla na čas.“
 
-If the players accept their mission, the burgomasters and their guards depart from the town square.
+Pokud hráči úkol přijmou, purkmistři i se svými strážnými náměstí opustí.
 
-> [!profile]+ **The Burgomasters**
-> ***Burgomaster Nikolai Wachter.*** Nikolai assumed the responsibilities—then, within months, the role—of Vallaki’s Burgomaster two years ago, shortly after Lady Wachter—overworked, aging, and fighting off a minor illness—fell down the stairs of Wachterhaus and broke her wrist. Now thirty years old, he’s done his best to fill his mother’s shoes. However, Nikolai’s newfound maturity and responsibilities have set him at odds with his younger brother, Karl, who Nikolai and Stella routinely scold for his immature escapades. Nikolai has largely settled into his position, but occasionally questions his fitness for the role compared to his mother, who continues to manage the family’s day-to-day affairs.
+> [!profile]+ **Purkmistři**
+> ***Purkmistr Nikolai Wachter.*** Nikolai převzal povinnosti – a během několika měsíců i úřad – purkmistra Vallaki před dvěma lety, krátce poté, co lady Wachter – přepracovaná, stárnoucí a sužovaná lehkou nemocí – spadla ze schodů ve Wachterhausu a zlomila si zápěstí. Nyní je mu třicet let a ze všech sil se snaží zastat matčino místo. Nikolaiova nově nabytá vyspělost a povinnosti ho však postavily do sporu s mladším bratrem Karlem, kterého Nikolai a Stella pravidelně kárají za jeho nedospělé kousky. Nikolai se do svého postavení z velké části vžil, ale občas pochybuje, zda se pro tu úlohu hodí ve srovnání se svou matkou, která dál řídí každodenní záležitosti rodiny.
 > 
-> ***Lady Fiona Wachter.*** The sixty-year-old Lady Wachter once regretted the necessity of abdicating her position as Burgomistress, but retirement has brought a sense of comfort that she welcomes in her senior years. She is proud of Nikolai’s performance in her stead, and for Stella’s work in bringing Krezk and Vallaki closer together via her marriage to Ilya Krezkov. Nevertheless, Lady Wachter, who had grown fond of Victor following his assistance in [[Arc H - The Lost Soul]], is occasionally wistful for the union that he may have shared with Stella. 
+> ***Lady Fiona Wachter.*** Šedesátiletá lady Wachter kdysi litovala, že se musela vzdát úřadu purkmistryně, ale odpočinek jí přinesl pocit pohodlí, který ve stáří vítá. Je hrdá na to, jak si Nikolai na jejím místě vede, i na Stellino úsilí sblížit Krezk a Vallaki jejím sňatkem s Iljou Krezkovem. Přesto lady Wachter, která si po jeho pomoci v [[Arc H - The Lost Soul|Oblouk H – Ztracená duše]] Victora oblíbila, občas teskně myslí na svazek, který mohl se Stellou uzavřít. 
 > 
-> Lady Wachter also harbors a quiet regret that, although the Sun briefly returned to Barovia in the form of the *Sunsword*, she was never able to see it again after the players departed through the Mists. Although she does not begrudge the players their decision, she wonders whether victory over Strahd—and true freedom from his reign—may have been within their grasp.
+> Lady Wachter také v tichosti lituje, že ačkoli se Slunce v podobě *Slunečního meče* do Barovie nakrátko vrátilo, už ho nikdy nespatřila poté, co hráči odešli Mlhami. Ačkoli hráčům jejich rozhodnutí nezazlívá, přemítá, zda vítězství nad Strahdem – a skutečné vysvobození z jeho vlády – nebylo na dosah.
 > 
-> ***Burgomaster Ismark Kolyanovich.*** The thirty-five-year-old Ismark has never finished mourning Ireena’s loss, but he has made his peace with it, grown past it, and set his sights on the future, rather than the past. While his efforts to rebuild the village of Barovia following [[Arc B - Welcome to Barovia]] and the Grand Conjunction have won him the loyalty and respect of his people, he often wonders whether he is suited for his role—and whether Ireena would approve of his leadership if she still lived. 
+> ***Purkmistr Ismark Kolyanovich.*** Pětatřicetiletý Ismark nikdy zcela nepřestal truchlit pro ztrátu Ireeny, ale smířil se s ní, přerostl ji a upřel zrak k budoucnosti, nikoli k minulosti. Ačkoli mu jeho úsilí o obnovu vesnice Barovie po [[Arc B - Welcome to Barovia|Oblouk B – Vítejte v Barovii]] a Velké konjunkci získalo věrnost a úctu jeho lidu, často přemítá, zda se pro svou úlohu hodí – a zda by Ireena jeho vedení schvalovala, kdyby dosud žila. 
 > 
-> ***Burgomaster Ilya Krezkov.*** The twenty-three-year-old Ilya ascended to his position just six months ago, after his mother, Anna, killed his father, Dmitri, when Dmitri’s wolfsbane potion failed and he broke free of his restraints. Although he puts on a brave face in public, Ilya has struggled to overcome his grief, and to embrace his new responsibilities as Burgomaster. Ilya has come to rely deeply on his wife, the twenty-six-year-old Stella Wachter, who he fell in love with two years ago during a diplomatic visit to Vallaki, and whom he married last year.
+> ***Purkmistr Ilja Krezkov.*** Třiadvacetiletý Ilja se ujal svého úřadu teprve před šesti měsíci, poté co jeho matka Anna zabila jeho otce Dmitriho, když Dmitrimu selhal lektvar vlčího moru a on se vyprostil z pout. Ačkoli na veřejnosti nasazuje statečnou tvář, Ilja se jen těžko vyrovnává se svým žalem i s novými povinnostmi purkmistra. Hluboce spoléhá na svou ženu, šestadvacetiletou Stellu Wachter, do níž se zamiloval před dvěma lety při diplomatické návštěvě Vallaki a s níž se loni oženil.
 
-The players can uncover the following information by asking around the town square:
+Hráči mohou vyptáváním na náměstí zjistit následující informace:
 
-* **Father Lucian Petrovich & Brother Yeska Petrovich.** Stella visited St. Andral’s Church earlier that morning, and mentioned that she might stop by Blinsky Toys immediately afterward.
-* **Gadof Blinsky.** Stella stopped by Blinsky Toys late that morning and purchased one of his toys, then mentioned she intended to catch up with “an old friend" before departing. (If asked, Blinsky recalls that Stella purchased an old toy, one which—curiously, he notes, chuckling awkwardly—he had made shortly after the Grand Conjunction ten years ago: a spinning wheel depicting the phases of the moon.)
-* **Urwin Martikov & Danika Dorakova.** Danika saw Stella speaking with Victor Vallakovich shortly before the ceremony, at the west end of the square.
-* **Ithuriel.** Ithuriel hasn’t seen Stella, but observed an unfamiliar cloaked man standing in an alley on the west side of the square during the ceremony; unlike the rest of the crowd, he didn’t seem to be paying attention to the ceremony. (Ithuriel can point the players toward Victor’s alley.)
-* **Victor Vallakovich.** Although initially irate and reluctant to speak with “Lord Wachter’s" guards, Victor can be easily convinced to share that, in their brief conversation shortly before the ceremony, Stella suggested that she intended to visit Lake Zarovich while the festival unfolded. 
+* **Otec Lucian Petrovich a bratr Jeska Petrovich.** Stella navštívila kostel svatého Andrala dnes ráno a zmínila se, že by se hned potom mohla zastavit v Blinského hračkářství.
+* **Gadof Blinsky.** Stella se v Blinského hračkářství zastavila pozdě dopoledne a koupila jednu z jeho hraček; pak se zmínila, že se chce před odchodem setkat se „starým přítelem“. (Pokud se ho hráči zeptají, Blinsky si vzpomene, že Stella koupila starou hračku – kterou, jak s rozpačitým uchechtnutím podotkne, zvláštní shodou vyrobil krátce po Velké konjunkci před deseti lety: otáčivé kolo zobrazující fáze měsíce.)
+* **Urwin Martikov a Danika Dorakova.** Danika viděla Stellu krátce před obřadem mluvit s Victorem Vallakovichem na západním konci náměstí.
+* **Ithuriel.** Ithuriel Stellu neviděl, ale během obřadu si všiml neznámého muže v plášti, který stál v uličce na západní straně náměstí; na rozdíl od zbytku davu se zdálo, že obřadu nevěnuje pozornost. (Ithuriel může hráče nasměrovat k Victorově uličce.)
+* **Victor Vallakovich.** Ačkoli je Victor zprvu rozlícený a se „strážnými lorda Wachtera“ mluví nerad, snadno ho lze přesvědčit, aby prozradil, že Stella mu v jejich krátkém rozhovoru krátce před obřadem naznačila, že během slavnosti hodlá navštívit jezero Zarovich. 
 
-> [!abstract]+ **Words Unsaid**
-> A player with a passive Wisdom (Insight) check of 13 or greater notices that Victor struggles to meet the players’ eyes as he mentions their conversation, and that his speech grows stilted as he mentions her destination. 
+> [!abstract]+ **Nevyřčená slova**
+> Hráč s pasivní hodnotou Wisdom (Insight) 13 nebo vyšší si všimne, že Victor se při zmínce o jejich rozhovoru jen těžko dívá hráčům do očí a že jeho řeč při zmínce o jejím cíli ztuhne. 
 >
-> If a player assures Victor that his words won’t be shared further and succeeds on a DC 15 Charisma (Persuasion) check, Victor reluctantly—and bitterly—shares that Stella invited him to join her on Lake Zarovich’s shore, as they had once often done together. “That was a long time ago," he says, quietly, “but she said that she would wait for me there." Victor refuses to elaborate further, and declines to accompany the players, preferring to return to his manor as swiftly as possible.
-## U2c. Lake Zarovich
-Lake Zarovich is largely as described in <span class="citation">L. Lake Zarovich (p. 38)</span>. However, revise the second paragraph of this area’s description as follows:
+> Pokud hráč Victora ujistí, že jeho slova nikomu dalšímu nepoví, a uspěje v ověření Charisma (Persuasion) se DC 15, Victor zdráhavě – a trpce – prozradí, že ho Stella pozvala, aby se k ní připojil na břehu jezera Zarovich, jak to spolu kdysi často dělávali. „To bylo už dávno,“ řekne tiše, „ale řekla, že tam na mě počká.“ Victor odmítne cokoli dalšího rozvádět i doprovodit hráče a raději se co nejrychleji vrátí do svého sídla.
+## U2c. Jezero Zarovich
+Jezero Zarovich do značné míry odpovídá popisu v <span class="citation">L. Lake Zarovich (p. 38)</span>. Druhý odstavec popisu této oblasti však upravte takto:
 
 <div class="description">
-<p>Pulled up along the south shore are four small rowboats. A gray-cloaked woman sits beside them, her long, brown tresses falling across her shoulders.</p>
+<p>Na jižním břehu jsou vytaženy čtyři malé veslice. Vedle nich sedí žena v šedém plášti a dlouhé hnědé kadeře jí splývají přes ramena.</p>
 </div>
 
-The woman resembles Stella from behind. If the players approach or interact with her, however, read:
+Zezadu žena připomíná Stellu. Pokud k ní však hráči přistoupí nebo ji osloví, přečtěte:
 
 <div class="description">
-<p>The woman’s head turns; although her body resembles Stella Wachter’s in form, the woman’s face is older—almost ageless—and strange and unfamiliar to you.</p>
-<p>She has thin eyebrows and high cheekbones, and an expression that at once looks stern, solemn, and comforting. Her eyes are a pale, light gray, and she wears a brooch upon her neck shaped like a sprig of belladonna upon a silver shield.</p>
-<p>"At long last," she says, smiling warmly. “I’ve truly looked forward to meeting you."</p>
+<p>Žena otočí hlavu; přestože tělem připomíná Stellu Wachter, její tvář je starší – téměř bez věku – a je vám cizí a neznámá.</p>
+<p>Má tenké obočí a vysoké lícní kosti a výraz, který působí zároveň přísně, vážně i konejšivě. Oči má bledé, světle šedé a na krku nosí brož v podobě snítky rulíku na stříbrném štítu.</p>
+<p>„Konečně,“ praví a vřele se usměje. „Na setkání s vámi jsem se opravdu těšila.“</p>
 </div>
 
-The woman is Ezra, the goddess of the Mists, and the mask of the Dark Powers. After the players have had an opportunity to react, she asks whether the players know who she is; if they fail to guess either identity, she taps her brooch and asks, with a knowing smile, whether they’ve seen “dear Fiona" wearing anything like it. (Players who have previously seen Lady Wachter’s holy symbol, either in [[Arc T - The Three Fanes]] or otherwise, immediately recognize it as bearing the same iconography.)
+Žena je Ezra, bohyně Mlh a maska Temných mocností. Poté, co hráči měli příležitost zareagovat, se jich zeptá, zda vědí, kdo je; pokud neuhodnou ani jednu z jejích podob, poklepe si na brož a s vědoucím úsměvem se zeptá, zda neviděli něco podobného nosit „drahou Fionu“. (Hráči, kteří již dříve viděli svatý symbol lady Wachter, ať už v [[Arc T - The Three Fanes|Oblouk T – Tři svatyně]], nebo jinde, okamžitě poznají, že nese stejnou ikonografii.)
 
-Ezra notes that she is “sure the players have so many questions," and that she is glad to answer them. Before she does, however, she asks only that they “listen to a story"—a tale of how this time came to be. If the players agree, Ezra shares the following information:
+Ezra poznamená, že „hráči mají jistě tolik otázek“ a že je ráda zodpoví. Než tak učiní, žádá však jen, aby „vyslechli jeden příběh“ – vyprávění o tom, jak tato doba vznikla. Pokud hráči souhlasí, Ezra jim prozradí následující:
 
-* Ten years ago, a great darkness fell upon the land. At Strahd’s command, the dead rose from their graves, and night extinguished day. All seemed lost—until a lone Barovian sacrificed her life to stop Strahd’s madness.
-* When she did, Strahd’s “greatest desire" again slipped through his fingers. Upon learning this, he departed Castle Ravenloft and confronted the players to learn what had occurred. When he did, Strahd gave them an offer: he would bring no harm to their friends, and allow them to depart Barovia freely, if they did so together.
-* Strahd did this because, with this loss, he no longer intended to use the Grand Conjunction to escape this cycle, preferring to linger within the Mists until he could find a way to recapture the object of his desire. 
-* The players accepted Strahd’s armistice, and departed the valley—though not before sharing the tale of their friend’s heroic sacrifice, and the peace her life had bought for the valley. Lady Wachter declared that day a Vallakian holiday, an occasion for remembrance and celebration.
-* Strahd made good on his promises, and brought no harm to the people of the valley, even in the players’ absence. He soon returned to hibernation within his crypt, awaiting the day when his desire would again return to his grasp. As he slumbered, his creatures—wolves, bats, and undead—retreated from civilization once more.
-* The Barovians rejoiced in their peace; for the past ten years, the valley has once again flourished, free of Strahd’s tyranny and the darkness he once brought upon them.
+* Před deseti lety padla na zemi veliká temnota. Na Strahdův povel povstali mrtví z hrobů a noc uhasila den. Vše se zdálo ztraceno – dokud jedna osamělá Barovanka neobětovala svůj život, aby Strahdovo šílenství zastavila.
+* Když tak učinila, Strahdova „největší touha“ mu znovu proklouzla mezi prsty. Když se to dozvěděl, opustil hrad Ravenloft a postavil se hráčům, aby zjistil, co se stalo. Přitom jim Strahd učinil nabídku: neublíží jejich přátelům a dovolí jim volně opustit Barovii, pokud odejdou společně.
+* Strahd tak učinil, protože po této ztrátě již nehodlal využít Velkou konjunkci k úniku z tohoto koloběhu a raději setrval v Mlhách, dokud nenajde způsob, jak předmět své touhy znovu polapit. 
+* Hráči Strahdovo příměří přijali a údolí opustili – ale ne dřív, než vyprávěli příběh hrdinské oběti své přítelkyně a míru, který její život údolí vykoupil. Lady Wachter vyhlásila ten den vallackým svátkem, příležitostí ke vzpomínce i oslavě.
+* Strahd své sliby dodržel a lidem v údolí neublížil, ani když hráči odešli. Brzy se vrátil k zimnímu spánku ve své kryptě a čekal na den, kdy se mu jeho touha opět dostane na dosah. Zatímco dřímal, jeho tvorové – vlci, netopýři a nemrtví – znovu ustoupili od civilizace.
+* Barované se ze svého míru radovali; posledních deset let údolí opět vzkvétá, osvobozené od Strahdovy tyranie i od temnoty, kterou na ně kdysi uvrhl.
 
-Ezra asks the players whether they know what “desire" escaped Strahd’s clutches, on that night ten years ago. If the players suggest that this desire was Ireena, Ezra knowingly smiles. If the players ask to know what this “desire" is, Ezra glances furtively toward Ireena and notes, smiling, “Surely you have not forgotten the one who first spurred his fall."
+Ezra se hráčů zeptá, zda vědí, jaká „touha“ Strahdovi oné noci před deseti lety unikla ze spárů. Pokud hráči naznačí, že touto touhou byla Ireena, Ezra se vědoucně usměje. Pokud hráči chtějí vědět, co je to za „touhu“, Ezra kradmo pohlédne k Ireeně a s úsměvem poznamená: „Jistě jste nezapomněli na tu, jež jako první podnítila jeho pád.“
 
-At a suitable time in their conversation, Ezra shares the following additional information:
+Ve vhodnou chvíli rozhovoru Ezra prozradí ještě následující:
 
-* She has brought the players to this dream to show them a vision of peace: a possibility of the future they can create.
-* As goddess of the Mists, she knows the desires that lie in the pit of Strahd’s soul. Although he craves freedom, he craves conquest even more—and he dares not flee the Mists if he knows that, in doing so, he would relinquish the one conquest he has always failed to make: Tatyana’s soul.
-* Ezra can prevent Strahd from conquering Ireena, as well as the “soul that she carries," by taking her soul from this dream and hiding it away in the Mists, until the cycle of reincarnation comes for her again. “If I do," she says reassuringly, “this future may yet come to pass—life rather than death, light rather than shadow, and peace rather than war."
+* Přivedla hráče do tohoto snu, aby jim ukázala vidinu míru: jednu z možných budoucností, kterou mohou vytvořit.
+* Jako bohyně Mlh zná touhy, které dřímají na dně Strahdovy duše. Ačkoli prahne po svobodě, ještě víc prahne po dobývání – a neodváží se uprchnout z Mlh, pokud ví, že by se tím vzdal jediného dobytí, které se mu nikdy nepodařilo: Taťániny duše.
+* Ezra může Strahdovi zabránit, aby si podmanil Ireenu i „duši, kterou nese“, tím, že vezme její duši z tohoto snu a ukryje ji v Mlhách, dokud si ji koloběh převtělování znovu nevyžádá. „Pokud tak učiním,“ praví konejšivě, „tato budoucnost se ještě může naplnit – život namísto smrti, světlo namísto stínu a mír namísto války.“
 
-To accept Ezra’s offer, she shares gently, Ireena need only wade into the waters of Lake Zarovich and submerge herself completely; once she does, the Mists shall take her to a place where Strahd cannot find her—until her soul is spun out once again in the cycle of reincarnation.
+Aby Ireena Ezřinu nabídku přijala, vysvětlí Ezra jemně, stačí jí vejít do vod jezera Zarovich a zcela se ponořit; jakmile tak učiní, Mlhy ji odnesou na místo, kde ji Strahd nenajde – dokud nebude její duše znovu vpředena do koloběhu převtělování.
 
-> [!info]+ **Ireena’s Choice**
-> Ireena, paralyzed by the possibility of sacrificing other Barovians’ lives to save her own, or offering her life to save theirs, is unable to choose whether to accept Ezra’s offer or deny it. While she is willing to make a decision on her own if forced, she is desperate for the players’ counsel and guidance.
+> [!info]+ **Ireenina volba**
+> Ireena, ochromená možností obětovat životy jiných Barovanů, aby zachránila ten svůj, nebo obětovat svůj život, aby zachránila jejich, se nedokáže rozhodnout, zda Ezřinu nabídku přijmout, či odmítnout. Ačkoli je ochotná rozhodnout se sama, pokud bude muset, zoufale touží po radě a vedení hráčů.
 >
-> If the players decline to provide any guidance and emphasize that the decision lies in Ireena’s hands alone, she acts in accordance with the players’ ideals as they have shown her so far:
+> Pokud hráči odmítnou poskytnout jakoukoli radu a zdůrazní, že rozhodnutí leží jen v Ireeniných rukou, zachová se podle ideálů, které jí hráči dosud ukázali:
 >
-> * If the players have inspired Ireena to dream of a brighter future, she rejects Ezra’s offer, stands by the players’ side, and declares calmly, then fiercely and tearfully, that she will never give up hope that her people will one day see the Sun again.
-> * If the players have planted great doubts in Ireena’s mind and expressed their fears that Strahd may not be defeated, Ireena tiredly agrees to enter Lake Zarovich, and so give up her soul to Ezra, so that her people may be saved.
+> * Pokud hráči v Ireeně probudili sen o jasnější budoucnosti, Ezřinu nabídku odmítne, postaví se po boku hráčů a prohlásí – nejprve klidně, pak divoce a se slzami v očích –, že se nikdy nevzdá naděje, že její lid jednoho dne znovu spatří Slunce.
+> * Pokud hráči v Ireenině mysli zaseli velké pochybnosti a vyslovili obavy, že Strahda možná nelze porazit, Ireena unaveně svolí, že vstoupí do jezera Zarovich a odevzdá tak svou duši Ezře, aby mohl být její lid zachráněn.
 
-If Ireena refuses Ezra’s offer, the Dark Powers’ mask falls away. Read:
+Pokud Ireena Ezřinu nabídku odmítne, maska Temných mocností spadne. Přečtěte:
 
 <div class="description">
-<p>Ezra frowns, and her eyes flash a dark, swirling gray. “Unfortunate," she says, but this time, a chorus of echoing whispers speaks with her—no, <em>through</em> her.</p>
-<p>The skies melt away into mist, the grey, overcast light vanishing into a black, infinite void. The mountains fall away behind them, then the forests, like paper cutouts—and as they do, you see the <em>strings</em> holding them up—strings of mist.</p>
-<p>Identical strings rise from Ezra’s shoulders, rising high into the sky above until they reach a swirling mass of mists, and an array of countless cloaked, faceless figures that look down upon you like giants. When they speak, they speak with one voice and thousands, a chorus and cacophony that echoes through your ears and minds alike.</p>
-<p>YOU CANNOT DEFEAT HIM, the figures say, their voices both a whisper and a shout. GIVE UP YOUR FOOLISH ENDEAVOR.</p>
+<p>Ezra se zamračí a oči jí zablesknou temnou, vířící šedí. „Nešťastné,“ praví, ale tentokrát s ní promlouvá sbor rozléhajících se šepotů – ne, promlouvá <em>skrze</em> ni.</p>
+<p>Nebe se rozplyne v mlhu a šedé, zatažené světlo zmizí v černé, nekonečné prázdnotě. Hory v pozadí odpadnou, pak i lesy, jako papírové vystřihovánky – a přitom spatříte <em>provázky</em>, které je držely vzhůru – provázky z mlhy.</p>
+<p>Stejné provázky stoupají z Ezřiných ramen, vysoko k nebi nad vámi, až dosáhnou vířící masy mlh a nesčetných postav v pláštích a bez tváří, které na vás shlížejí jako obři. Když promluví, mluví jedním hlasem i tisíci, sborem i kakofonií, jež se rozléhá vašima ušima i myslí.</p>
+<p>NEMŮŽETE HO PORAZIT, praví postavy a jejich hlasy jsou šepotem i výkřikem zároveň. VZDEJTE SE SVÉHO POŠETILÉHO SNAŽENÍ.</p>
 </div>
 
-The figures are the Dark Powers. If challenged, the Dark Powers retort that, if the players attempt to fight Strahd, many—if not all—of their friends shall die in the process.
+Ty postavy jsou Temné mocnosti. Pokud se jim hráči vzepřou, Temné mocnosti odvětí, že pokud se hráči pokusí se Strahdem bojovat, mnoho – ne-li všichni – z jejich přátel přitom zahyne.
 
-If the players defy them again, the mists swirl angrily, and the Dark Powers’ voices ring out like thunder: THEN TO YOUR DEATHS, WE RELINQUISH YOU—BUT OUR OFFER REMAINS.
+Pokud se jim hráči vzepřou znovu, mlhy rozzlobeně zavíří a hlasy Temných mocností zahřmí jako hrom: PAK VÁS VYDÁVÁME VAŠÍ SMRTI – ALE NAŠE NABÍDKA TRVÁ.
 
-The dream then ends, and the players awaken at the end of their long rest. When they do, Ireena awakens with a sprig of belladonna on her chest.
+Sen pak skončí a hráči se na konci svého dlouhého odpočinku probudí. Když se tak stane, Ireena se probudí se snítkou rulíku na hrudi.
 
-> [!abstract]+ **The Belladonna**
-> The sprig of belladonna—nightshade—is a deadly poison, enhanced by the Dark Powers’ magic. If Ireena ingests it, she dies one minute later, her soul collected by the Dark Powers.
+> [!abstract]+ **Rulík**
+> Snítka rulíku – belladony – je smrtelný jed, posílený magií Temných mocností. Pokud ji Ireena pozře, o minutu později zemře a její duši si vezmou Temné mocnosti.
 
-> [!abstract]+ **Ireena’s Death**
-> If Ireena accepts the Dark Powers’ gift in the dream or ingests the sprig of belladonna, her body dissipates into mist immediately after her death.
-# U3. The Whispering Wall	
-## U3a. The Long Night
-> [!lore]+ **The Long Night**
-> By reconsecrating the third Fane, the players prevent Strahd from using its power to escape during the Grand Conjunction. Yet Strahd has plans within plans, and the players’ success only pushes him to his backup plan: the Long Night.
+> [!abstract]+ **Ireenina smrt**
+> Pokud Ireena ve snu přijme dar Temných mocností nebo pozře snítku rulíku, její tělo se ihned po smrti rozplyne v mlhu.
+# U3. Šeptající zeď	
+## U3a. Dlouhá noc
+> [!lore]+ **Dlouhá noc**
+> Tím, že hráči znovu vysvětí třetí svatyni, zabrání Strahdovi využít její moc k útěku během Velké konjunkce. Strahd však má plány v plánech a úspěch hráčů ho pouze dožene k jeho záložnímu plánu: Dlouhé noci.
 >
-> Strahd can sense that the players have received the blessing of the Fanes in his place. Should the players visit Castle Ravenloft and fall before him, he will steal those connections to restore his bond to the Fanes, and so channel their energies to escape the Mists once and for all.
+> Strahd cítí, že požehnání svatyní namísto něj obdrželi hráči. Pokud hráči navštíví hrad Ravenloft a padnou před ním, ukradne jim tato pouta, aby obnovil své spojení se svatyněmi, a usměrní tak jejich energie k tomu, aby jednou provždy unikl z Mlh.
 >
-> Using the power stored in the Heart of Sorrow over his century of hibernation, channelled through the vestige of the Devourer entrapped within the Heart, Strahd plunges Barovia into an eternal night and raises every corpse from its slumber, forming an army of the endless dead. He then sends his ranks against the players and their friends, intending to force the players into a final confrontation: meet and fight him at Castle Ravenloft, or see all they love come to ruin.
+> Strahd s pomocí moci, kterou během staletí svého zimního spánku nashromáždil v Srdci žalu a kterou usměrňuje skrze pozůstatek Požírače uvězněné v Srdci, uvrhne Barovii do věčné noci a probudí každou mrtvolu z jejího spánku, čímž vytvoří armádu nekonečných mrtvých. Pak pošle své šiky proti hráčům a jejich přátelům v úmyslu přinutit hráče k poslednímu střetnutí: setkat se s ním a utkat se s ním na hradě Ravenloft, nebo přihlížet, jak vše, co milují, propadne zkáze.
 >
-> Now, the dead have risen from every grave in Barovia—marked and unmarked alike—and march to destroy the living. Strahd’s torments of the Devourer’s vestige, as well as the corrupted energies of the Heart of Sorrows, have awoken the Whispering Wall—the Devourer’s divine corpse—and sent it crawling across Barovia toward Castle Ravenloft, mindlessly seeking to shelter and save its tortured spirit. As it does, however, its misted depths swallow up all in its path, imprisoning them in an endless loop of nightmares to fuel its eastward march.
-### Into Darkness
-When the players awaken at the end of their first long rest after reconsecrating the Fanes in [[Arc T - The Three Fanes]], read:
+> Nyní mrtví povstali z každého hrobu v Barovii – označeného i neoznačeného – a táhnou zničit živé. Strahdovo trýznění pozůstatku Požírače i zkažené energie Srdce žalu probudily Šeptající zeď – božskou mrtvolu Požírače – a poslaly ji plazit se napříč Barovií k hradu Ravenloft, kde se bezmyšlenkovitě snaží ukrýt a zachránit svého mučeného ducha. Přitom však její zamlžené hlubiny pohlcují vše, co jí stojí v cestě, a vězní to v nekonečné smyčce nočních můr, jež pohánějí její pochod na východ.
+### Do temnoty
+Když se hráči probudí na konci svého prvního dlouhého odpočinku po opětovném vysvěcení svatyní v [[Arc T - The Three Fanes|Oblouk T – Tři svatyně]], přečtěte:
 
 <div class="description">
-<p>Your limbs and mind tell you that morning has come—but no light illuminates your resting place. Instead, the skies beyond are as dark as the blackest night, tinged with an eerie, crimson glow.</p>
-<p>Not far away, the sound of screams tears through the darkness.</p>
+<p>Vaše údy i mysl vám říkají, že nastalo ráno – ale vaše místo odpočinku neozařuje žádné světlo. Nebe venku je naopak temné jako ta nejčernější noc, zbarvené děsivou karmínovou září.</p>
+<p>Nedaleko trhá temnotu zvuk výkřiků.</p>
 </div>
 
-If a player looks at the sky, read:
+Pokud se některý hráč podívá na oblohu, přečtěte:
 
 <div class="description">
-<p>Alien constellations glitter in the night sky, joined by the shadows of great, distant planets. Amongst them, thirteen stars stand in perfect alignment, forming a line that cuts across the night sky like a bloody wound.</p>
-<p>Across the valley, amongst the eastern mountains where Castle Ravenloft stands, a distant pillar of crimson light thrusts toward the heavens, crackling with terrible power. Where it touches the skies, a tide of darkness flows forth, sustaining the night with waves of roiling shadow.</p>
+<p>Na noční obloze se třpytí cizí souhvězdí, provázená stíny velikých, vzdálených planet. Mezi nimi stojí třináct hvězd v dokonalé řadě a tvoří linii, která protíná noční nebe jako krvavá rána.</p>
+<p>Na druhé straně údolí, mezi východními horami, kde stojí hrad Ravenloft, se k nebesům vzpíná vzdálený sloup karmínového světla, praskající strašlivou mocí. Tam, kde se dotýká nebe, se z něj valí příliv temnoty a vlnami vířícího stínu udržuje noc.</p>
 </div>
 
-If a player looks to the west, read:
+Pokud se některý hráč podívá na západ, přečtěte:
 
 <div class="description">
-<p>A shadowed wall of impenetrable fog towers above the town, each building little more than an ant before it. Strange shapes and silhouettes seem to drift through its depths, which stretch forth to meet the heavens far above. The wall seems to extend across the entire western valley, its ends running from Mount Baratok to the north to Mount Ghakis to the south.</p>
-<p>At the wall’s center, a great winged shadow looms over the tiny rooftops below.</p>
+<p>Nad městem se tyčí zastíněná stěna neproniknutelné mlhy a každá budova je před ní jen o málo víc než mravenec. Jejími hlubinami, které sahají až k nebesům vysoko nahoře, jako by se vznášely podivné tvary a siluety. Zdá se, že stěna se táhne přes celé západní údolí a její konce sahají od hory Baratok na severu až k hoře Ghakis na jihu.</p>
+<p>Uprostřed stěny se nad drobnými střechami pod ní tyčí obrovský okřídlený stín.</p>
 </div>
 
-Players who have previously seen the Whispering Wall in [[Arc J - The Stolen Gem]] can immediately recognize the wall as the Whispering Wall. A player who inspects the shadow and succeeds on a DC 10 Wisdom (Perception) check observes that it resembles an enormous moth or butterfly.
+Hráči, kteří již dříve viděli Šeptající zeď v [[Arc J - The Stolen Gem|Oblouk J – Ukradený drahokam]], v ní okamžitě poznají Šeptající zeď. Hráč, který si stín prohlédne a uspěje v ověření Wisdom (Perception) se DC 10, zjistí, že připomíná obrovskou můru nebo motýla.
 
-Shortly after the players awaken, one of the following occurs, depending on where the players have rested:
+Krátce poté, co se hráči probudí, dojde k jedné z následujících událostí podle toho, kde hráči odpočívali:
 
-* **Blue Water Inn.** A horde of six **zombies** from the cemetery of St. Andral’s Church breaks down the inn’s doors, with three entering <span class="citation">N2c. Taproom (p. 100)</span> and three crashing through the door atop <span class="citation">N2b. Outside Staircase (p. 98)</span>.
-* **Wachterhaus.** A horde of six **zombies** from the cemetery of St. Andral’s Church breaks down the manor’s doors, with three entering <span class="citation">N4a. Front Door and Vestibule (p. 110)</span> and three entering <span class="citation">N4e. Back Vestibule (p. 112)</span>.
-* **St. Andral’s Church.** A horde of six **zombies** from the cemetery of St. Andral’s Church breaks down the doors of a house across the street, spurring cries of terror and pleas for help from the family inside (two Vallakian **commoners** and two noncombatant children with 1 hit point each).
+* **Hostinec U Modré vody.** Horda šesti zombie (**zombies**) ze hřbitova u kostela svatého Andrala vyrazí dveře hostince; tři vstoupí do <span class="citation">N2c. Taproom (p. 100)</span> a tři vtrhnou dveřmi na vrcholu <span class="citation">N2b. Outside Staircase (p. 98)</span>.
+* **Wachterhaus.** Horda šesti zombie (**zombies**) ze hřbitova u kostela svatého Andrala vyrazí dveře sídla; tři vstoupí do <span class="citation">N4a. Front Door and Vestibule (p. 110)</span> a tři do <span class="citation">N4e. Back Vestibule (p. 112)</span>.
+* **Kostel svatého Andrala.** Horda šesti zombie (**zombies**) ze hřbitova u kostela svatého Andrala vyrazí dveře domu na druhé straně ulice, což vyvolá zděšený křik a prosby o pomoc rodiny uvnitř (dvou vallackých prostých obyvatel (**commoners**) a dvou dětí, které se neúčastní boje a mají každé 1 HP).
 
-Each zombie bears a glowing crimson symbol on its forehead: the raven-and-keep shield crest of Castle Ravenloft. Each zombie’s symbol and eyes glow with the same color as the pillar of bloody light that rises in the eastern mountains.
-### Vallaki’s Dilemma
-The following events may occur in any order and at any time shortly after the players defeat the zombies, either separately or concurrently:
+Každá zombie nese na čele zářící karmínový symbol: erbovní štít hradu Ravenloft s havranem a věží. Symbol i oči každé zombie září stejnou barvou jako sloup krvavého světla, který se zvedá ve východních horách.
+### Dilema Vallaki
+Následující události mohou nastat v libovolném pořadí a kdykoli krátce poté, co hráči porazí zombie, a to buď odděleně, nebo současně:
 
-* ***The Wall’s Pain.*** To the east, in the mountains where Castle Ravenloft lies, a pulse of crimson light briefly fills the skies—and the winged shadow within the Whispering Wall writhes, a deep, angry rumble echoing through the earth. The wall then moves several dozen feet forward.
-* ***The Dreamer’s Remnants.*** As the players exit onto the streets or look toward the Whispering Wall, if they are in possession of the butterfly statuette from [[Arc J - The Stolen Gem#J4a. Kavanova mohyla|J4a. Kavan’s Cairn]], or the twilight crest from [[Arc J - The Stolen Gem#J6b. Šeptající zeď|J6b. The Whispering Wall]], the item glows a brilliant purple and emits a high-pitched, keening hum. The light and hum increase in intensity if brought closer to the Whispering Wall.
-* ***Urwin’s Warning.*** After conferring with his raven spies, a pale-faced Urwin Martikov confirms to the players that the Whispering Wall fills the entire sky, from Mount Baratok to Mount Ghakis, appears to have swallowed up the entire western half of the valley, including Krezk, the Wizard of Wines, and the western edge of Vallaki. He also shares that the wall is expanding eastward rapidly, and that the entirety of Vallaki may be swallowed up in less than an hour. He further shares that strange winged apparitions have been seen emerging from the wall and dragging Vallakians into it. (If asked, Urwin confirms that the winged apparitions resemble butterflies or moths, though he’s startled at how the players made such a guess.)
-* ***Fiona’s Plea.*** Lady Fiona Wachter, flanked by two **cult fanatics** and four **guards** covered in blood and gore, approaches the players with a bloodstained *mace* in hand. She informs the players that the dead have risen from the cemetery of St. Andral’s Church; while they have been largely cleared from the eastern half of the town, many more may still linger to the west. She also shares that a vast host of undead has been spotted approaching the town from the east, led by a pale, white-fleshed undead that emits great clouds of reddish smoke, and will arrive within a quarter-hour. Lady Wachter then kneels before the players, begs them to help defend her town, and informs them that all of Vallaki’s resources are at their disposal. If any of the players accept, Lady Wachter accompanies them to [[#U3j. The Morning Gate]].
-* ***Night Everlasting.*** Any Vallakian can inform the players that, although morning should have come by now, the Moon remains high in the sky, and no daylight has appeared over the horizon.
+* ***Bolest zdi.*** Na východě, v horách, kde leží hrad Ravenloft, zaplaví nebe na okamžik pulz karmínového světla – a okřídlený stín uvnitř Šeptající zdi se svíjí a zemí se rozlehne hluboké, rozhněvané dunění. Zeď se pak posune o několik desítek stop vpřed.
+* ***Pozůstatky Snícího.*** Když hráči vyjdou do ulic nebo pohlédnou k Šeptající zdi, pak pokud mají u sebe sošku motýla z [[Arc J - The Stolen Gem#J4a. Kavanova mohyla|J4a. Kavanova mohyla]] nebo *soumračný erb* z [[Arc J - The Stolen Gem#J6b. Šeptající zeď|J6b. Šeptající zeď]], předmět zazáří zářivě fialovým světlem a vydá vysoký, kvílivý bzukot. Světlo i bzukot sílí, čím blíž je předmět k Šeptající zdi.
+* ***Urwinovo varování.*** Poté, co se poradí se svými havraními zvědy, potvrdí hráčům Urwin Martikov, bledý ve tváři, že Šeptající zeď zaplňuje celé nebe od hory Baratok až k hoře Ghakis a zřejmě pohltila celou západní polovinu údolí včetně Krezku, vinařství Čaroděj vín a západního okraje Vallaki. Prozradí také, že se zeď rychle rozpíná k východu a že celé Vallaki může být pohlceno za méně než hodinu. Dále sdělí, že ze zdi byla spatřena vycházet podivná okřídlená zjevení, která do ní vlečou obyvatele Vallaki. (Pokud se ho hráči zeptají, Urwin potvrdí, že okřídlená zjevení připomínají motýly nebo můry, ačkoli ho zarazí, jak to hráči mohli uhodnout.)
+* ***Fionina prosba.*** Lady Fiona Wachter v doprovodu dvou kultistických fanatiků (**cult fanatics**) a čtyř strážných (**guards**) pokrytých krví a krvavými cáry přistoupí k hráčům s krví potřísněným *palcátem* v ruce. Oznámí hráčům, že mrtví povstali ze hřbitova u kostela svatého Andrala; zatímco východní polovinu města se od nich podařilo z velké části vyčistit, na západě jich může stále číhat mnohem víc. Prozradí také, že od východu se k městu blíží obrovský zástup nemrtvých vedený bledým nemrtvým s bílou plotí, z něhož se valí velká mračna načervenalého kouře, a že dorazí do čtvrt hodiny. Lady Wachter pak před hráči poklekne, prosí je, aby pomohli ubránit její město, a oznámí jim, že veškeré prostředky Vallaki jsou jim k dispozici. Pokud to někteří z hráčů přijmou, lady Wachter je doprovodí k [[#U3j. Jitřní brána|U3j. Jitřní brána]].
+* ***Věčná noc.*** Kterýkoli obyvatel Vallaki může hráčům prozradit, že ačkoli už mělo dávno nastat ráno, Měsíc zůstává vysoko na nebi a nad obzorem se neobjevilo žádné denní světlo.
 
-> [!info]+ **Running This Sequence**
-> Most groups of players will split the party to address the simultaneous threats of the Whispering Wall and undead horde. If they do, run these sequences in the following order:
+> [!info]+ **Vedení této sekvence**
+> Většina skupin hráčů se rozdělí, aby čelila souběžným hrozbám Šeptající zdi a hordy nemrtvých. Pokud se tak stane, veďte tyto sekvence v následujícím pořadí:
 >
-> * First, run both fights in [[#U3b. Vallaki Streets]] simultaneously.
-> * Second, run [[#Arrival at the Gate]], followed by [[#U3c. The Wall]]
-> * Third, run [[#Organizing the Defense]], followed by [[#U3d. The Nightmares]]
-> * Fourth, run [[#The Zarovich Gate]], followed by [[#U3e. Descent of the Mists]] and [[#U3f. Fall of the Devourer]]. Allow the players in the Whispering Wall to control any NPCs in [[#The Zarovich Gate]], but require them to obey the commands of any player characters present.
-> * Fifth, run [[#The Southern Wall]], followed by [[#U3g. Attack on the Swamp Fane]]. Allow the players in the Whispering Wall to control any NPCs at the Southern Wall, and vice-versa, but require them to obey the commands of any player characters present.
-> * Sixth, run [[#The Morning Gate]], followed by [[#U3h. The Lonely Maid]] and [[#U3i. Lake Zarovich]]. Allow the players in the Whispering Wall to control any NPCs at the Morning Gate, but require them to obey the commands of any player characters present.
+> * Nejprve veďte oba boje v [[#U3b. Ulice Vallaki|U3b. Ulice Vallaki]] současně.
+> * Zadruhé veďte [[#Příchod k bráně|Příchod k bráně]] a po něm [[#U3c. Zeď|U3c. Zeď]]
+> * Zatřetí veďte [[#Organizace obrany|Organizace obrany]] a po něm [[#U3d. Noční můry|U3d. Noční můry]]
+> * Začtvrté veďte [[#Zarovichova brána|Zarovichova brána]] a po něm [[#U3e. Sestup Mlh|U3e. Sestup Mlh]] a [[#U3f. Pád Požírače|U3f. Pád Požírače]]. Hráčům uvnitř Šeptající zdi dovolte ovládat jakékoli NPC v [[#Zarovichova brána|Zarovichova brána]], ale vyžadujte, aby uposlechly rozkazů všech přítomných hráčských postav.
+> * Zapáté veďte [[#Jižní hradba|Jižní hradba]] a po něm [[#U3g. Útok na Bažinnou svatyni|U3g. Útok na Bažinnou svatyni]]. Hráčům uvnitř Šeptající zdi dovolte ovládat jakékoli NPC na Jižní hradbě a naopak, ale vyžadujte, aby uposlechly rozkazů všech přítomných hráčských postav.
+> * Zašesté veďte [[#Jitřní brána|Jitřní brána]] a po něm [[#U3h. Osamělá panna|U3h. Osamělá panna]] a [[#U3i. Jezero Zarovich|U3i. Jezero Zarovich]]. Hráčům uvnitř Šeptající zdi dovolte ovládat jakékoli NPC u Jitřní brány, ale vyžadujte, aby uposlechly rozkazů všech přítomných hráčských postav.
 >
-> If the players fail to send a player character to defend the Zarovich Gate, Morning Gate, or Southern Wall, a party NPC companion (such as Ezmerelda or Ireena) or friendly NPC (such as Lady Wachter) leads that location’s defense instead. If this occurs, you can have one of the players control that location’s commander, or use challengerated.com to estimate that location’s losses. (In the latter case, cut the Vallakians’ losses by half to account for the protections offered by the town walls.)
-## U3b. Vallaki Streets
-As they travel to [[#U3c. The Wall]] or [[#U3j. The Morning Gate]], the players face the following encounters:
+> Pokud hráči nepošlou žádnou hráčskou postavu bránit Zarovichovu bránu, Jitřní bránu nebo Jižní hradbu, povede obranu daného místa místo nich NPC společník družiny (například Ezmerelda nebo Ireena) nebo spřátelená NPC (například lady Wachter). Pokud k tomu dojde, můžete jednomu z hráčů svěřit velitele daného místa, nebo k odhadu ztrát na daném místě použít challengerated.com. (V druhém případě snižte ztráty obyvatel Vallaki na polovinu, abyste zohlednili ochranu, kterou poskytují městské hradby.)
+## U3b. Ulice Vallaki
+Cestou k [[#U3c. Zeď|U3c. Zeď]] nebo k [[#U3j. Jitřní brána|U3j. Jitřní brána]] čelí hráči následujícím střetnutím:
 
-* **The Wall.** While traveling to the Whispering Wall, the players are attacked by three **winged harbingers** (use the statistics below) and six **zombies**. In battle, one **winged harbinger** and two **zombies** prefer to fight one another, rather than the players.
-* **The Gate.** While travelling to the Morning Gate, the players are attacked by six **zombies**.
+* **Zeď.** Cestou k Šeptající zdi na hráče zaútočí tři okřídlení zvěstovatelé (**winged harbingers**; použijte statistiky níže) a šest zombie (**zombies**). V boji jeden okřídlený zvěstovatel (**winged harbinger**) a dvě zombie (**zombies**) raději bojují mezi sebou než s hráči.
+* **Brána.** Cestou k Jitřní bráně na hráče zaútočí šest zombie (**zombies**).
 
-> [!combat]- **Combat - The Vallakian Streets Wall**  
-> **Combat Level**: Mild
-> **Expected Character Level**: 10
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
-> **Expected HP Consumption:** 17%
+> [!combat]- **Boj – Vallacké ulice: zeď**  
+> **Úroveň boje**: Mírný
+> **Očekávaná úroveň postav**: 10
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Očekávaná ztráta HP:** 17 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |1 Player | 2 Players | 3 Players | 4 Players | 5 Players | 6 Players |
+> | |1 hráč | 2 hráči | 3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|-|-|
 > | Winged Harbinger | 2 | 3 | 3 | 4 | 5 | 5 |
 > | Zombie | 6 | 6 | 9 | 9 | 9 | 12 |
 > 
-> ### **Balancing:**
-> If you have fewer or more than 2 players, modify the encounter in the following ways:
+> ### **Vyvážení:**
+> Pokud máte méně nebo více než 2 hráče, upravte střetnutí následujícím způsobem:
 >
-> | Number of Players | Modification |
+> | Počet hráčů | Úprava |
 > |-|-|-|-|
-> | 1 | Reduce the number of harbingers to two. In battle, one winged harbinger and two zombies prefer to fight one another, rather than the players. |
-> | 3 | Increase the number of zombies to nine. In battle, one winged harbinger and two zombies prefer to fight one another, rather than the players. |
-> | 4 | Increase the number of harbingers to four and the number of zombies to nine. In battle, one winged harbinger and two zombies prefer to fight one another, rather than the players. |
-> | 5 | Increase the number of harbingers to five and the number of zombies to nine. In battle, one winged harbinger and two zombies prefer to fight one another, rather than the players. |
-> | 6 | Increase the number of harbingers to five and the number of zombies to twelve. In battle, one winged harbinger and two zombies prefer to fight one another, rather than the players. |
+> | 1 | Snižte počet zvěstovatelů na dva. V boji jeden okřídlený zvěstovatel a dvě zombie raději bojují mezi sebou než s hráči. |
+> | 3 | Zvyšte počet zombie na devět. V boji jeden okřídlený zvěstovatel a dvě zombie raději bojují mezi sebou než s hráči. |
+> | 4 | Zvyšte počet zvěstovatelů na čtyři a počet zombie na devět. V boji jeden okřídlený zvěstovatel a dvě zombie raději bojují mezi sebou než s hráči. |
+> | 5 | Zvyšte počet zvěstovatelů na pět a počet zombie na devět. V boji jeden okřídlený zvěstovatel a dvě zombie raději bojují mezi sebou než s hráči. |
+> | 6 | Zvyšte počet zvěstovatelů na pět a počet zombie na dvanáct. V boji jeden okřídlený zvěstovatel a dvě zombie raději bojují mezi sebou než s hráči. |
 
-> [!combat]- **Combat - The Vallakian Streets Gate**  
-> **Combat Level**: Mild
-> **Expected Character Level**: 10
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
-> **Expected HP Consumption:** 10%
+> [!combat]- **Boj – Vallacké ulice: brána**  
+> **Úroveň boje**: Mírný
+> **Očekávaná úroveň postav**: 10
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Očekávaná ztráta HP:** 10 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |1 Player | 2 Players | 3 Players | 4 Players | 5 Players | 6 Players |
+> | |1 hráč | 2 hráči | 3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|-|-|
 > | Zombie | 2 | 4 | 6 | 8 | 10 | 12 |
 
-> [!info]+ **Winged Harbinger**
-> A **winged harbinger**, which appears as a six-foot-tall butterfly made of frigid fog and mist, uses the statistics of a **specter**, with the following changes:
-> * It’s a fey instead of an undead.
-> * It lacks the *incorporeal movement* and *sunlight sensitivity* features.
-> * It isn’t immune to necrotic damage, is immune to cold damage, and is vulnerable to fire damage.
-> * Its Life Drain attack deals cold damage instead of necrotic damage.
-## U3c. The Wall
-When the players arrive at the base of the Whispering Wall, read:
+> [!info]+ **Okřídlený zvěstovatel**
+> Okřídlený zvěstovatel (**winged harbinger**), který vypadá jako šest stop vysoký motýl z mrazivé mlhy a oparu, používá statistiky strašidla (**specter**) s následujícími změnami:
+> * Je typu fey namísto undead.
+> * Nemá vlastnosti *incorporeal movement* a *sunlight sensitivity*.
+> * Není imunní vůči necrotic zranění, je imunní vůči cold zranění a je zranitelný vůči fire zranění.
+> * Jeho útok Life Drain způsobuje cold zranění namísto necrotic.
+## U3c. Zeď
+Když hráči dorazí k úpatí Šeptající zdi, přečtěte:
 
 <div class="description">
-<p>As you approach the wall of fog, the wind rises to a screaming howl. The temperature plummets, too, forming a frigid gale that whips with shards of frozen ice. Your breath fogs on the air, and the warmth saps from your extremities into the wintry air beyond.</p>
-<p>Soon, you stand before it: a towering plume of impenetrable white that reaches far into the skies. Each second, it crawls forward once more—a few inches, then a foot—inexorably reaching eastward as it swallows up Vallaki within its opaque depths.</p>
+<p>Jak se blížíte ke stěně mlhy, vítr zesílí v ječící vytí. Teplota se rovněž prudce propadne a zvedne se mrazivá vichřice, která šlehá úlomky zmrzlého ledu. Váš dech se ve vzduchu sráží v páru a teplo vám prchá z končetin do zimního vzduchu za nimi.</p>
+<p>Brzy před ní stojíte: tyčící se chochol neproniknutelné bělosti, který sahá vysoko do nebe. Každou vteřinu se opět posune kupředu – o několik palců, pak o stopu – a neúprosně se natahuje k východu, zatímco pohlcuje Vallaki ve svých neprůhledných hlubinách.</p>
 </div>
 
-If a player enters the wall, proceed to [[#U3d. The Nightmares]].
-## U3d. The Nightmares
-A player who enters the Whispering Wall finds themselves within a new location, indistinguishable from reality. The location is a reflection of that player character's deepest desire, sculpted to be as real and alluring as possible. The location is populated by any inhabitants necessary for that character's desire. Both the location and any inhabitants are illusory, but appear solid and real to those who enter.
+Pokud hráč do zdi vstoupí, pokračujte k [[#U3d. Noční můry|U3d. Noční můry]].
+## U3d. Noční můry
+Hráč, který vstoupí do Šeptající zdi, se ocitne na novém místě, k nerozeznání od skutečnosti. Místo je odrazem nejhlubší touhy dané hráčské postavy, vytvarovaným tak, aby bylo co nejskutečnější a nejsvůdnější. Místo obývají všichni obyvatelé, které touha dané postavy vyžaduje. Místo i jeho obyvatelé jsou iluzorní, ale těm, kdo do něj vstoupí, se jeví pevní a skuteční.
 
-After a period of time—which may be subjective minutes, hours, or even years after they entered—the “dream" becomes nightmarish, using the player’s greatest fears to terrorize and threaten them. (For example, a deceased spouse may become a monstrous version of themselves, and accuse the player of killing them or allowing them to die while attempting to kill the player themselves.)
+Po nějaké době – která může subjektivně trvat minuty, hodiny, nebo dokonce roky od chvíle, kdy hráč vstoupil – se „sen“ změní v noční můru a využije hráčovy největší strachy, aby ho děsil a ohrožoval. (Například zesnulý manžel či manželka se mohou proměnit ve zrůdnou verzi sebe sama a obvinit hráče, že je zabil nebo je nechal zemřít, zatímco se ho sami pokoušejí zabít.)
 
-Should a player successfully survive their nightmare, a crack of rumbling thunder announces the appearance of a tall arch formed of fog and swirling mist, which appears ten feet before them—opposite the direction from whence they came.
+Pokud hráč svou noční můru úspěšně přežije, ohlásí rachot dunivého hromu, že se deset stop před ním objevil vysoký oblouk z mlhy a vířícího oparu – na opačné straně, než odkud přišel.
 
-A player who enters the arch proceeds to [[#U3e. Descent of the Mists]].
-## U3e. Descent of the Mists
-When the players emerge from [[#U3d. The Nightmares]], read:
+Hráč, který vstoupí do oblouku, pokračuje do [[#U3e. Sestup Mlh|U3e. Sestup Mlh]].
+## U3e. Sestup Mlh
+Když hráči vyjdou z [[#U3d. Noční můry|U3d. Noční můry]], přečtěte:
 
 <div class="description">
-<p>You pass through the arch—and emerge atop the terraced peak of Yester Hill. Below it, the valley of Barovia stretches out before you—but, no Mists encircle it, the valley <em>continues</em>, extending into unfamiliar mountain ranges, boundless woods, and glittering rivers that snake miles into the distance.</p>
-<p>One object dominates the horizon: a shadowed wall of impenetrable fog that stretches forth to meet the heavens far above. Above it, the skies are stained blood-red, a wounded crimson that stretches across the valley.</p>
-<p>The sky itself seems to boil, occasionally taking the form of countless cloaked and hooded figures. Their fingers seem to reach down to the wall of fog below, tearing strips away from it, like vultures ripping at a corpse’s flesh. Each time they do, the wall of fog writhes, the earth rumbling as it seems to cry out in pain.</p>
-<p>The sky-figures pay no heed to the wall’s agony, weaving the torn strips to form a tall ring that encircles the land below. Slowly, a curtain of Mist descends from the fog-like ring, encircling the valley—and entrapping it.</p>
-<p>A lone arch of swirling mist stands ten feet before you, leading west—toward the writhing wall.</p>
+<p>Projdete obloukem – a vynoříte se na terasovitém vrcholu Yesterského vrchu. Pod ním se před vámi rozprostírá barovské údolí – ale neobepínají ho žádné Mlhy; údolí <em>pokračuje</em> dál, do neznámých horských hřebenů, nekonečných lesů a třpytivých řek, které se vinou na míle do dálky.</p>
+<p>Obzoru vévodí jediná věc: zastíněná stěna neproniknutelné mlhy, která se vzpíná až k nebesům vysoko nahoře. Nad ní je nebe zbarvené krvavě rudě, raněnou karmínovou barvou, která se táhne přes celé údolí.</p>
+<p>Samotné nebe jako by vřelo a chvílemi na sebe bere podobu nesčetných postav v pláštích a kápích. Jejich prsty jako by sahaly dolů ke stěně mlhy pod nimi a trhaly z ní pruhy jako supi rvoucí maso mrtvoly. Pokaždé, když tak učiní, stěna mlhy se svíjí a země duní, jako by křičela bolestí.</p>
+<p>Nebeské postavy si agónie zdi nevšímají a z vyrvaných pruhů splétají vysoký prstenec, který obepíná zemi pod nimi. Z mlžného prstence se pomalu spouští opona Mlhy, obepíná údolí – a uvězní ho.</p>
+<p>Deset stop před vámi stojí osamělý oblouk z vířící mlhy, který vede na západ – ke svíjející se zdi.</p>
 </div>
 
-A player who saw the blood-red skies in [[Arc O - Dinner with the Devil#O8f. Krvavý hrad|O8. Varushka’s Nightmare]] recognizes them as the same color of sky that appeared on the day that Strahd died and became a vampire.
+Hráč, který viděl krvavě rudé nebe v [[Arc O - Dinner with the Devil#O8f. Krvavý hrad|O8. Varuščina noční můra]], v něm pozná tutéž barvu nebe, která se objevila v den, kdy Strahd zemřel a stal se upírem.
 
-If the players proceed through the arch, they emerge into [[#U3f. Fall of the Devourer]].
-## U3f. Fall of the Devourer
-When the players emerge from [[#U3e. Descent of the Mists]], read:
+Pokud hráči projdou obloukem, vynoří se v [[#U3f. Pád Požírače|U3f. Pád Požírače]].
+## U3f. Pád Požírače
+Když hráči vyjdou z [[#U3e. Sestup Mlh|U3e. Sestup Mlh]], přečtěte:
 
 <div class="description">
-<p>You pass through the arch—and emerge onto a snowy mountain cliff top beneath a familiar white-capped peak. The winds whip and howl about you, shards of frozen ice whirling through the gale. Above you, a great black stormcloud covers the entirety of the valley. Within its roiling depths, you see a pair of great and terrible wings, its wingspan stretching from the northern mountains to the south. Trembles quake the earth, and lightning thunders across the sky.</p>
-<p>To the south, a small group of huddled figures trudges through the snow behind you. They wear animal hides and carry simple spears. They seem to be headed toward a sheer cliff face from which two frozen waterfalls plummet.</p>
-<p>One of them—a woman—breaks from the group, only to be caught by an older man beside her. “No!" she screams. “Zia is still out there! My Zia, my girl—" She collapses to her knees, sobbing.</p>
+<p>Projdete obloukem – a vynoříte se na zasněženém horském útesu pod známým vrcholem s bílou čepicí. Vítr kolem vás šlehá a skučí a vichřicí víří úlomky zmrzlého ledu. Nad vámi pokrývá celé údolí obrovský černý bouřkový mrak. V jeho vířících hlubinách spatříte pár obrovských a strašlivých křídel, jejichž rozpětí sahá od severních hor až k jižním. Zemí otřásají záchvěvy a oblohou hřmí blesky.</p>
+<p>Na jihu se za vámi sněhem brodí malá skupinka schoulených postav. Mají na sobě zvířecí kůže a nesou prostá kopí. Zdá se, že míří k příkré skalní stěně, z níž se řítí dva zamrzlé vodopády.</p>
+<p>Jedna z nich – žena – se od skupiny odtrhne, ale starší muž po jejím boku ji zachytí. „Ne!“ křičí. „Zia je pořád venku! Moje Zia, moje holčička—“ Klesne na kolena a vzlyká.</p>
 </div>
 
-Any player who has previously visited Soldav recognizes the cliff as [[Arc R - Trials of the Mountain#R5a. Dvojité vodopády|R5a. The Twin Falls]], and the figures as a group of Mountain Folk.
+Každý hráč, který již dříve navštívil Soldav, pozná útes jako [[Arc R - Trials of the Mountain#R5a. Dvojité vodopády|R5a. Dvojité vodopády]] a postavy jako skupinu příslušníků Horského lidu.
 
-The Mountain Folk, who call themselves the Tauta and don’t recognize the term “Mountain Folk," can share the following information:
+Příslušníci Horského lidu, kteří si říkají Tauta a výraz „Horský lid“ neznají, mohou prozradit následující:
 
-* The woman’s name is Sargetia. The man is Tarbus, her father.
-* The Tauta are retreating to Soldav to take shelter from the Devourer—a great beast of cold and darkness that arose from the Balinok Mountains three days ago and swallowed the valley in shadow.
-* In their haste to escape, Sargetia lost her daughter, Zia, in the blizzard. Sargetia last saw Zia with her on the mountain path to Soldav, only a few minutes prior.
-* The blizzard is growing fiercer, the lightning strikes are growing more frequent, and great boulders and snowdrifts are beginning to plummet from the mountain peaks. Tarbus, though grieving for his granddaughter, believes that Zia is lost to them, and wants to ensure Sargetia and the rest of the group make it safely to the shelter of Soldav.
+* Žena se jmenuje Sargetia. Muž je Tarbus, její otec.
+* Tauta ustupují do Soldavu, aby se ukryli před Požíračem – velikou bestií chladu a temnoty, která se před třemi dny zvedla z pohoří Balinok a pohltila údolí ve stínu.
+* Ve spěchu útěku ztratila Sargetia ve vánici svou dceru Ziu. Naposledy byla Zia se Sargetií na horské stezce do Soldavu, jen před několika minutami.
+* Vánice sílí, blesky udeří stále častěji a z horských štítů se začínají řítit obrovské balvany a sněhové závěje. Tarbus, ačkoli truchlí pro vnučku, věří, že Zia je pro ně ztracena, a chce zajistit, aby se Sargetia a zbytek skupiny bezpečně dostali do úkrytu v Soldavu.
 
-Sargetia and Tarbus are deeply grateful if the players offer to search for Zia and return her to Soldav. Tarbus promises to wait for the players “beneath the eastern waterfall, until the tenth lightning strike," but no longer. As the players move to depart, Tarbus performs a quick, reverent gesture—touching his right hand to his eye, his mouth, and his heart—and tells them: “May the Seeker guide your step, the Huntress guide your hand, and the Weaver bring you home." (The gesture, called the Sign of the Rozana, is a sign of supplication and prayer to the Ladies Three.)
+Sargetia a Tarbus jsou hluboce vděční, pokud hráči nabídnou, že Ziu vyhledají a přivedou do Soldavu. Tarbus slíbí, že na hráče počká „pod východním vodopádem, až do desátého úderu blesku“, ale ne déle. Když se hráči chystají odejít, Tarbus udělá rychlé, uctivé gesto – dotkne se pravou rukou oka, úst a srdce – a řekne jim: „Kéž Hledačka vede váš krok, Lovkyně vaši ruku a Tkadlena vás přivede domů.“ (Gesto, zvané Znamení Rozany, je znamením prosby a modlitby k Třem paním.)
 
-As she travelled with her mother, Zia lost her grip on Sargetia’s hand and wandered through the blizzard alone, soon falling off the cliff and catching herself on a root that protruded from the icy bluff. As they explore the trail, the players might find Zia using any of the following methods, or in any other reasonable way:
+Cestou s matkou se Zia nedopatřením pustila Sargetiiny ruky a bloudila vánicí sama, až brzy spadla z útesu a zachytila se kořene, který trčel z ledového srázu. Při průzkumu stezky mohou hráči Ziu najít kterýmkoli z následujících způsobů nebo jakkoli jinak rozumně:
 
-* Hearing Zia’s weak cries for help with a successful DC 10 Wisdom (Perception) check.
-* Following the Mountain Folks’ tracks back through the snow, which soon split from a smaller, single child-sized set of footprints that lead off the edge of the cliff.
-* Looking over the cliff’s edge, either of their own initiative or by succeeding on a DC 14 Intelligence (Investigation) check.
+* Uslyší Ziino slabé volání o pomoc díky úspěšnému ověření Wisdom (Perception) se DC 10.
+* Půjdou zpět po stopách Horského lidu ve sněhu, od nichž se brzy oddělí menší, jednotlivá stopa dětských šlépějí, která vede přes okraj útesu.
+* Podívají se přes okraj útesu, buď z vlastní iniciativy, nebo díky úspěšnému ověření Intelligence (Investigation) se DC 14.
 
-When the players find Zia, read:
+Když hráči Ziu najdou, přečtěte:
 
 <div class="description">
-<p>A small child—a girl, no older than five or six years old—dangles precariously from a thick root that protrudes from the cliffside.</p>
-<p>"Help," she whimpers, her voice nearly lost amidst the screaming winds.</p>
+<p>Malé dítě – holčička, které není víc než pět nebo šest let – se nebezpečně houpe na silném kořeni, který trčí ze stěny útesu.</p>
+<p>„Pomoc,“ zakňourá a její hlas se téměř ztrácí v ječícím větru.</p>
 </div>
 
-Zia is too scared, cold, and weak to climb a rope or otherwise ascend the cliff under her own power. The players might rescue her by descending the cliff and carrying her up on their backs, or by any other reasonable means.
+Zia je příliš vyděšená, prochladlá a slabá, než aby vyšplhala po laně nebo jinak vlastními silami vylezla na útes. Hráči ji mohou zachránit tím, že slezou po útesu a vynesou ji nahoru na zádech, nebo jakýmkoli jiným rozumným způsobem.
 
-Zia is deeply grateful to the players for rescuing her, though her hands are near-frostbitten from exposure to the cold. As she huddles to them for warmth, she suddenly looks toward the valley’s basin below and raises a shivering hand to point. If the players follow her gaze, read:
+Zia je hráčům za záchranu hluboce vděčná, ačkoli ruce má od chladu téměř omrzlé. Když se k nim tiskne, aby se zahřála, náhle pohlédne dolů do údolní kotliny a zvedne roztřesenou ruku, aby ukázala. Pokud hráči sledují její pohled, přečtěte:
 
 <div class="description">
-<p>At the center of the valley, at a place where the trees, mountains, and rivers come together, three glowing figures rise into the air. Their distant forms shine with bright, verdant light, and a trio of voices emanate from them in fierce, yet mournful song.</p>
-<p>The storm cloud above roils, lightning crackling across its terrible mass. A great funnel of smoke-black fog whirls down toward them—but the figures’ song mounts in strength and defiance. Their light grows brighter, then brighter again—and send three radiant arrows soaring through the air.</p>
-<p>With a sound like thunder, the arrows pierce the storm cloud’s heart. It <em>screams</em>. The darkness seeps from its depths until only a mass of gray-white fog remains, and it plummets westward, until it vanishes beyond a mountain peak and vanishes at the edge of the valley below.</p>
+<p>Uprostřed údolí, v místě, kde se setkávají stromy, hory a řeky, se do vzduchu vznesou tři zářící postavy. Jejich vzdálené podoby září jasným, svěže zeleným světlem a z nich zaznívá trojice hlasů v divokém, a přece truchlivém zpěvu.</p>
+<p>Bouřkový mrak nad nimi se zavíří a jeho strašlivou masou praskají blesky. Obrovský trychtýř kouřově černé mlhy se k nim stáčí dolů – ale zpěv postav sílí v moci i vzdoru. Jejich světlo zjasní, pak ještě víc – a vyšlou vzduchem tři zářivé šípy.</p>
+<p>Se zvukem podobným hromu šípy probodnou srdce bouřkového mraku. Mrak <em>zaječí</em>. Temnota z jeho hlubin vyprchává, až zbude jen masa šedobílé mlhy, která se zřítí k západu, až zmizí za horským štítem a ztratí se na okraji údolí pod ním.</p>
 </div>
 
-When the Devourer is defeated, an archway of swirling mist appears before the players, pointing west—toward the place where the storm cloud fell. If the players pass through it, they emerge into [[#U3g. Attack on the Swamp Fane]].
-## U3g. Attack on the Swamp Fane
-When the players emerge from [[#U3f. Fall of the Devourer]], read:
+Když je Požírač poražen, objeví se před hráči oblouk z vířící mlhy, obrácený k západu – k místu, kam se bouřkový mrak zřítil. Pokud jím hráči projdou, vynoří se v [[#U3g. Útok na Bažinnou svatyni|U3g. Útok na Bažinnou svatyni]].
+## U3g. Útok na Bažinnou svatyni
+Když hráči vyjdou z [[#U3f. Pád Požírače|U3f. Pád Požírače]], přečtěte:
 
 <div class="description">
-<p>You pass through the arch—and emerge onto the edge of a quiet swamp. Nearby, a sluggish river drifts lazily through the earth, with small, verdant islands blooming with life thrusting forth from the mire.</p>
-<p>You stand at the center of a familiar circle of standing stones—but they are newly carved, clear of lichen, moss, or dirt. Beside you, a circle of three individuals wearing animal hides and deer’s antlers stand with their hands held together. Their eyes are closed, and they sway as they chant in reverent song—but fall silent as a distant howl cuts through the air, thick clouds of shadowed fog descending to cover the terrain around you.</p>
-<p>"Ready your arms," one says to you, fearfully. “The beasts of Lady Winter approach."</p>
+<p>Projdete obloukem – a vynoříte se na okraji tiché bažiny. Nedaleko se zemí líně vine pomalá řeka a z bahniska se zvedají malé, svěže zelené ostrůvky kypící životem.</p>
+<p>Stojíte uprostřed známého kruhu vztyčených kamenů – jsou však čerstvě vytesané, bez lišejníku, mechu či špíny. Vedle vás stojí v kruhu tři postavy ve zvířecích kůžích a s jelením parožím a drží se za ruce. Oči mají zavřené, pohupují se a pějí uctivou píseň – ale zmlknou, když vzduch protne vzdálené vytí a okolní krajinu začnou zahalovat hustá mračna zastíněné mlhy.</p>
+<p>„Připravte zbraně,“ řekne vám jeden z nich ustrašeně. „Blíží se bestie Paní Zimy.“</p>
 </div>
 
-The three individuals are Tauta **druids** of the Weaver named Calabaeus, Acmonia, and Drasdea. They can share the following information:
+Ty tři postavy jsou druidové (**druids**) Tauta zasvěcení Tkadleně, kteří se jmenují Calabaeus, Acmonia a Drasdea. Mohou prozradit následující:
 
-* They are faithful servants of the Weaver, one of the Ladies Three who brought their people to the valley of Girvisa a generation ago. 
-* In the Weaver’s honor, they have erected a fane—a shrine of standing stones—in her place of power, at the center of the swamps of Girvisa.
-* Lady Winter is a rival of the Ladies Three. Her domain is the chill of winter and the terror of nightmares.
-* The howling beasts are not true wolves, but wolves of winter—servants of the Huntress that Lady Winter has twisted, corrupted, and enslaved as her own. (The druids believe that Lady Winter, envious of the Weaver’s power and devotion, has sent these beasts to destroy her holy place before it may be consecrated.)
+* Jsou věrnými služebníky Tkadleny, jedné ze Tří paní, které před generací přivedly jejich lid do údolí Girvisa. 
+* Na Tkadleninu počest vztyčili svatyni – svatostánek ze vztyčených kamenů – v místě její moci, uprostřed girviských bažin.
+* Paní Zima je sokyní Tří paní. Její říší je zimní chlad a hrůza nočních můr.
+* Vyjící bestie nejsou skuteční vlci, nýbrž vlci zimy – služebníci Lovkyně, které Paní Zima zvrátila, zkazila a zotročila jako své vlastní. (Druidové věří, že Paní Zima, závistivá vůči Tkadlenině moci a oddanosti, kterou jí lid prokazuje, poslala tyto bestie, aby zničily její svaté místo dřív, než bude vysvěceno.)
 
-Shortly after the players hear the howls, four **winter wolves** leap forth from the clouds of mist and attack.
+Krátce poté, co hráči uslyší vytí, vyrazí z mračen mlhy čtyři zimní vlci (**winter wolves**) a zaútočí.
 
-When the wolves are defeated, an archway of swirling mist appears before the players, pointing west. If the players pass through it, they emerge into [[#U3h. The Lonely Maid]].
+Když jsou vlci poraženi, objeví se před hráči oblouk z vířící mlhy, obrácený k západu. Pokud jím hráči projdou, vynoří se v [[#U3h. Osamělá panna|U3h. Osamělá panna]].
 
-> [!combat]- **Combat - The Attack on the Swamp Fane**  
-> **Combat Level**: Bruising
-> **Expected Character Level**: 10
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
-> **Expected HP Consumption:** 29%
+> [!combat]- **Boj – Útok na Bažinnou svatyni**  
+> **Úroveň boje**: Bolestivý
+> **Očekávaná úroveň postav**: 10
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Očekávaná ztráta HP:** 29 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |1 Player | 2 Players | 3 Players | 4 Players | 5 Players | 6 Players |
+> | |1 hráč | 2 hráči | 3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|-|-|
 > | Winter Wolf | 3 | 4 | 5 | 6 | 7 | 8 |
 
 
-## U3h. The Lonely Maid
-When the players emerge from [[#U3g. Attack on the Swamp Fane]], read:
+## U3h. Osamělá panna
+Když hráči vyjdou z [[#U3g. Útok na Bažinnou svatyni|U3g. Útok na Bažinnou svatyni]], přečtěte:
 
 <div class="description">
-<p>You pass through the arch—and emerge into a woodland clearing beneath a starry, night-time sky. In the distance, tents of wood and animal hide encircle a roaring bonfire. The bonfire’s light illuminates dozens of men, women, and children who sing, dance, and laugh beneath it.</p>
-<p>Not far away, a young woman sits atop a boulder half-tucked into the woods. She hugs her legs to her chest, her chin resting upon her knees. Her gaze seems fixed on the fire in the distance.</p>
+<p>Projdete obloukem – a vynoříte se na lesní mýtině pod hvězdnou noční oblohou. V dálce obklopují stany ze dřeva a zvířecích kůží plápolající vatru. Její světlo ozařuje desítky mužů, žen a dětí, kteří kolem ní zpívají, tančí a smějí se.</p>
+<p>Nedaleko sedí na balvanu napůl skrytém v lese mladá žena. Kolena si tiskne k hrudi a bradu má opřenou o kolena. Její pohled se zdá upřený na oheň v dálce.</p>
 </div>
 
-The woman is the Dreamer, the younger sister of the Ladies of the Fanes, and the goddess of winter, rest, hope, and the chill of the grave. If the players approach her, read:
+Žena je Snící, mladší sestra Paní svatyní a bohyně zimy, odpočinku, naděje a hrobového chladu. Pokud k ní hráči přistoupí, přečtěte:
 
 <div class="description">
-<p>Your feet crunch through the grass, which has grown frigid and icy. As you draw closer, you can see that a thin layer of frost covers the woman’s boulder, and your breath mists in the chill air. A small patch of wildflowers surrounds her, each one frozen and glittering with ice.</p>
+<p>Pod vašima nohama křupe tráva, která je zmrzlá a pokrytá ledem. Když se přiblížíte, vidíte, že ženin balvan pokrývá tenká vrstva jinovatky a váš dech se v chladném vzduchu sráží v páru. Obklopuje ji malý trs lučních květin, z nichž každá je zmrzlá a třpytí se ledem.</p>
 </div>
 
-The Dreamer, though melancholy and wistful, doesn’t object to the players’ presence. If spoken to, she can share the following information:
+Snící, ačkoli melancholická a zasněná, přítomnosti hráčů nebrání. Pokud ji hráči osloví, může prozradit následující:
 
-* She has had many names, but most call her “Dreamer." (If asked, the Dreamer can also bitterly confirm that she is also sometimes called “Lady Winter," though she winces at the name.)
-* She is the youngest of her sisters. “They"—she nods toward the dancers by the fire—have always loved her three elder sisters for the growth, life, and harvest they provide. “I am not welcome at their fires," she says bitterly. “Not like my sisters are."
-* If the players ask, she confirms that her sisters’ names are Weaver, Huntress, and Seeker, though her eyes grow stony at the mention of their names.
+* Měla mnoho jmen, ale většina jí říká „Snící“. (Pokud se jí hráči zeptají, Snící může trpce potvrdit, že se jí někdy říká také „Paní Zima“, ačkoli sebou při tom jménu trhne.)
+* Je nejmladší ze svých sester. „Oni“ – kývne k tanečníkům u ohně – vždy milovali její tři starší sestry pro růst, život a úrodu, které přinášejí. „U jejich ohňů nejsem vítána,“ praví trpce. „Ne tak jako mé sestry.“
+* Pokud se jí hráči zeptají, potvrdí, že její sestry se jmenují Tkadlena, Lovkyně a Hledačka, ačkoli při zmínce o jejich jménech jí oči ztvrdnou jako kámen.
 
-At a suitable point in the conversation, read:
+Ve vhodné chvíli rozhovoru přečtěte:
 
 <div class="description">
-<p>A small butterfly, with pale violet wings, flutters down from the trees above. The young woman holds out a finger, and the butterfly clings to it, perched delicately on her knuckle.</p>
-<p>Her eyes linger on the butterfly, then flicker wistfully to the fire in the distance. “Why do they hate me so?" she asks. Her voice is ragged—as if choking back a sob—and small, frozen tears gather at the corners of her eyes.</p>
+<p>Ze stromů nad vámi se snese malý motýl s bledě fialovými křídly. Mladá žena natáhne prst a motýl se na něj zachytí a jemně usedne na kloub jejího prstu.</p>
+<p>Její oči spočinou na motýlovi a pak teskně zabloudí k ohni v dálce. „Proč mě tolik nenávidí?“ zeptá se. Její hlas je rozedraný – jako by potlačovala vzlyk – a v koutcích očí se jí shromažďují drobné zmrzlé slzy.</p>
 </div>
 
-If the players provide the Dreamer comfort and reassurance, an archway of swirling mist appears nearby, pointing north. If the players pass through it, they emerge into [[#U3i. Lake Zarovich]].
-## U3i. Lake Zarovich
-When the players emerge from [[#U3h. The Lonely Maid]], read:
+Pokud hráči Snící poskytnou útěchu a povzbuzení, objeví se nedaleko oblouk z vířící mlhy, obrácený k severu. Pokud jím hráči projdou, vynoří se v [[#U3i. Jezero Zarovich|U3i. Jezero Zarovich]].
+## U3i. Jezero Zarovich
+Když hráči vyjdou z [[#U3h. Osamělá panna|U3h. Osamělá panna]], přečtěte:
 
 <div class="description">
-<p>You pass through the arch—and emerge at the mouth of a familiar river, where the waters of a dark mountain lake flow southward into dark woods. A small, crudely built shack stands tucked away near the water’s edge, its timbers worn and weathered with age. Not far away lies an old stone slab, resting on a cracked, mossy stone circle beneath a light dusting of snow. The area lies encircled by a cylinder of shadowed fog, which stretches a quarter-mile in width. In the skies overhead, thirteen stars stand in perfect alignment amidst an array of impossible heavens.</p>
-<p>The river and lake have both frozen over, and a thick layer of ice covers both. In the distance, past the fog’s edge, you can hear a howling gale—but the winds are quiet here, like the eye of a storm.</p>
-<p>An enormous butterfly, made of fog and swirling mist, hovers above the frozen lake to the north. The butterfly faces east—and as a pulse of crimson light flares through the eastern fog, the air seems to <em>tremble</em> around it, a deep, resonant hum echoing from the butterfly’s wings as it flares a deep, angry violet.</p>
+<p>Projdete obloukem – a vynoříte se u ústí známé řeky, kde vody temného horského jezera odtékají na jih do temných lesů. Nedaleko břehu stojí schovaná malá, hrubě stlučená chatrč, jejíž trámy jsou věkem opotřebované a ošlehané. Nepříliš daleko leží stará kamenná deska, spočívající na popraskaném, mechem porostlém kamenném kruhu pod tenkým poprašem sněhu. Oblast obepíná válec zastíněné mlhy, široký čtvrt míle. Na nebi nad vámi stojí třináct hvězd v dokonalé řadě uprostřed nemožných nebes.</p>
+<p>Řeka i jezero zamrzly a obojí pokrývá silná vrstva ledu. V dálce, za okrajem mlhy, slyšíte kvílet vichřici – ale tady je vítr tichý jako v oku bouře.</p>
+<p>Nad zamrzlým jezerem na severu se vznáší obrovský motýl z mlhy a vířícího oparu. Motýl hledí na východ – a když východní mlhou probleskne pulz karmínového světla, vzduch kolem něj jako by se <em>zachvěl</em> a z motýlích křídel, která vzplanou sytou, rozhněvanou fialovou, se rozlehne hluboký, zvučný bzukot.</p>
 </div>
 
-Players who have previously visited this location in [[Arc E - The Missing Vistana#E4. Lake Zarovich|Arc E - The Missing Vistana]] recognize it as the mouth of the Luna River, which flows from Lake Zarovich beside Szoldar and Yevgeni’s shack. The players can also recognize the stars and skies as the sight of the Grand Conjunction in the present day.
+Hráči, kteří toto místo již dříve navštívili v [[Arc E - The Missing Vistana#E4. Lake Zarovich|Oblouku E – Pohřešovaná Vistanka]], v něm poznají ústí řeky Luny, která vytéká z jezera Zarovich u chatrče Szoldara a Jevgeniho. Hráči také mohou poznat, že hvězdy a nebe odpovídají pohledu na Velkou konjunkci v současnosti.
 
-If the players investigate the slab, they find that it bears a carving of a butterfly, its grooves lined with lichen and moss.
+Pokud hráči desku prozkoumají, zjistí, že je na ní vytesán motýl a její rýhy jsou vystlané lišejníkem a mechem.
 
-If the players investigate the shack, they find that it contains hunter’s gear and assorted animal pelts, but is otherwise empty.
+Pokud hráči prozkoumají chatrč, zjistí, že obsahuje loveckou výstroj a různé zvířecí kožešiny, ale jinak je prázdná.
 
-The butterfly is the heart of the Dreamer. Although the Dreamer’s vestige was taken from her corpse and sealed in the Amber Temple millenia ago, the butterfly still retains some of the Dreamer’s power, especially now that Strahd is using the Dreamer’s vestige to channel the power stores within the Heart of Sorrow.
+Motýl je srdce Snící. Přestože pozůstatek Snící byl před tisíciletími vyňat z její mrtvoly a zapečetěn v Jantarovém chrámu, motýl si dosud uchovává část moci Snící – zejména nyní, kdy Strahd používá pozůstatek Snící k usměrňování moci nashromážděné v Srdci žalu.
 
-The Dreamer’s heart has the statistics of an **aboleth** (2024), with the following changes:
+Srdce Snící má statistiky aboletha (**aboleth**; verze 2024) s následujícími změnami:
 
-* It has resistance to bludgeoning, piercing, and slashing damage from nonmagical weapons, and immunity to cold damage.
-* It has a fly speed of 40 ft., and no swim speed.
-* It understands Sylvan, but can’t speak it, and doesn’t speak Deep Speech.
-* It can understand the spoken language of any creature it communicates with telepathically, but can communicate telepathically only by sending images, emotions, and sensations.
-* It lacks the aboleth’s **amphibious**, **mucus cloud**, and **eldritch restoration** features.
-* It can make three Tentacle attacks on its turn, rather than two.
-* It can’t use its legendary actions. Instead, it can use each legendary reaction only as a reaction, with the following trigger: A hostile creature ends its turn.
-* It can take up to three reactions per round, but only one per turn. If an effect or condition would prevent it from taking reactions, it loses one reaction instead.
-* It gains the following reaction: ***Indomitable.*** **Trigger:** A hostile creature ends its turn. **Effect:** The Dreamer’s heart can repeat the saving throw against one effect or condition currently affecting it. (This reaction has no effect if the effect or condition didn’t originally require it to fail a saving throw.)
-* A target that loses its memories to the heart’s ***consume memories*** action regains its memories when the heart dies.
+* Má odolnost vůči bludgeoning, piercing a slashing zranění od nemagických zbraní a imunitu vůči cold zranění.
+* Má rychlost letu 40 stop a žádnou rychlost plavání.
+* Rozumí sylvánštině (Sylvan), ale neumí jí mluvit, a nemluví hlubinnou řečí (Deep Speech).
+* Rozumí mluvené řeči kteréhokoli tvora, s nímž telepaticky komunikuje, ale telepaticky dokáže komunikovat jen tak, že vysílá obrazy, emoce a vjemy.
+* Nemá vlastnosti aboletha **amphibious**, **mucus cloud** a **eldritch restoration**.
+* Ve svém tahu může provést tři útoky Tentacle namísto dvou.
+* Nemůže používat své legendární akce. Místo toho může každou legendární akci použít pouze jako reakci s tímto spouštěčem: Nepřátelský tvor ukončí svůj tah.
+* Může provést až tři reakce za kolo, ale jen jednu za tah. Pokud by mu nějaký účinek nebo stav zabránil provádět reakce, přijde místo toho o jednu reakci.
+* Získává následující reakci: ***Indomitable.*** **Spouštěč:** Nepřátelský tvor ukončí svůj tah. **Účinek:** Srdce Snící může zopakovat záchranný hod proti jednomu účinku či stavu, který na ně právě působí. (Tato reakce nemá žádný účinek, pokud daný účinek či stav původně nevyžadoval neúspěšný záchranný hod.)
+* Cíl, který přijde o své vzpomínky akcí srdce ***consume memories***, získá své vzpomínky zpět, když srdce zemře.
 
-If the players address the Dreamer’s heart by the Dreamer’s name and show it compassion, the Dreamer sends them the following telepathic vision:
+Pokud hráči osloví srdce Snící jménem Snící a projeví mu soucit, Snící jim telepaticky sešle následující vidinu:
 
 <div class="description">
-<p><em>Flicker.</em> You see in your mind’s eye a dark tower’s landing. A crimson, crystalline heart the size of a man floats beyond it, generating a pillar of crimson light that floods through the windows and thrusts toward the skies. Within the heart, the light refracts through a wisp of fragile darkness. It writhes in agony and despair, its suffering watched intently by a tall, gaunt shadow cloaked in darkness.</p>
+<p><em>Záblesk.</em> Ve své mysli spatříte odpočívadlo temné věže. Za ním se vznáší karmínové krystalické srdce velikosti muže a vytváří sloup karmínového světla, který se valí okny a vzpíná se k nebesům. Uvnitř srdce se světlo láme skrze chomáč křehké temnoty. Ten se svíjí v agónii a zoufalství a jeho utrpení upřeně sleduje vysoký, vychrtlý stín zahalený temnotou.</p>
 </div>
 
-The wisp of darkness is the vestige of the Dreamer. The gaunt shadow is Strahd.
-### Persuading the Dreamer’s Heart
-If the players successfully communicate with the Dreamer’s heart and promise to free the Dreamer’s vestige from its torment, read:
+Chomáč temnoty je pozůstatek Snící. Vychrtlý stín je Strahd.
+### Přesvědčení srdce Snící
+Pokud hráči se srdcem Snící úspěšně navážou spojení a slíbí, že pozůstatek Snící vysvobodí z jeho muk, přečtěte:
 
 <div class="description">
-<p>The great butterfly lets forth a low, keening hum. Slowly, the fog of its form begins to dissipate, even as the fog that surrounds you swirls, then slowly retreats. As you watch, the walls of fog melt away, falling west, as the dark waters of Lake Zarovich and the distant lights of Vallaki return once more. Nothing remains but the silence of the darkened night, the lapping of the waves against the shore, and a faint glimmer of violet light.</p>
-<p>The glimmer of light descends through the air before you, its form resolving into a swarm of tiny, ethereal butterflies. They hang patiently in the air before you—as if waiting to be claimed.</p>
+<p>Obrovský motýl vydá hluboký, kvílivý bzukot. Mlha jeho podoby se pomalu začíná rozplývat a zároveň mlha, která vás obklopuje, zavíří a pak pomalu ustupuje. Zatímco přihlížíte, stěny mlhy se rozplývají a opadávají k západu a temné vody jezera Zarovich i vzdálená světla Vallaki se opět vracejí. Nezbývá nic než ticho zatemnělé noci, šplouchání vln o břeh a slabý záblesk fialového světla.</p>
+<p>Záblesk světla se před vámi snese vzduchem a jeho podoba se rozloží v roj drobných, éterických motýlů. Trpělivě visí ve vzduchu před vámi – jako by čekali, až si je někdo vezme.</p>
 </div>
 
-Each butterfly is a *boon of the Dreamer.* There are enough boons for each character that helped calm the Dreamer.
+Každý motýl je *dar Snící* (*boon of the Dreamer*). Darů je dost pro každou postavu, která pomohla Snící uklidnit.
 
-A player can claim their *boon of the Dreamer* by grasping or touching it, or inviting it to enter them. If they do, read:
+Hráč si může svůj *dar Snící* vzít tím, že ho uchopí nebo se ho dotkne, nebo ho vyzve, aby do něj vstoupil. Pokud tak učiní, přečtěte:
 
 <div class="description">
-<p>A small, black tattoo in the shape of a butterfly appears in the palm of your hand.</p>
+<p>Na vaší dlani se objeví malé černé tetování v podobě motýla.</p>
 </div>
 
-> [!item]+ **Boon of the Dreamer**
-> A character who claims the *boon of the Dreamer* immediately regains all of their hit points and maximum hit points. In addition, while in Barovia, each time a character who possesses the *boon of the Dreamer* would be reduced to 0 hit points but not killed outright, they can drop to 1 hit point instead. They can’t use this feature again until they finish a long rest.
+> [!item]+ **Dar Snící (Boon of the Dreamer)**
+> Postava, která si vezme *dar Snící*, okamžitě získá zpět všechny své HP a maximum HP. Navíc kdykoli by postava, která má *dar Snící*, v Barovii klesla na 0 HP, aniž by byla přímo zabita, může místo toho klesnout na 1 HP. Tuto schopnost nemůže znovu použít, dokud nedokončí dlouhý odpočinek.
 
-When the wall of fog recedes, all Barovians consumed by it are returned to their original locations, awake and unharmed.
-### Fighting the Dreamer’s Heart
-If the players attack the Dreamer’s Heart or otherwise anger it, it attacks them and fights to the death. 
+Když stěna mlhy ustoupí, všichni Barované, které pohltila, se vrátí na svá původní místa, probuzení a nezranění.
+### Boj se srdcem Snící
+Pokud hráči na srdce Snící zaútočí nebo ho jinak rozzlobí, srdce na ně zaútočí a bojuje až do smrti. 
 
-If the players defeat the Dreamer’s Heart, read:
+Pokud hráči srdce Snící porazí, přečtěte:
 
 <div class="description">
-<p>The great butterfly lets forth a high, pained cry. Slowly, the fog of its form begins to dissipate, even as the fog that surrounds you swirls, then slowly retreats. As you watch, the walls of fog melt away, falling west, as the dark waters of Lake Zarovich and the distant lights of Vallaki return once more. Nothing remains but the silence of the darkened night and the lapping of the waves against the shore.</p>
+<p>Obrovský motýl vydá vysoký, bolestný výkřik. Mlha jeho podoby se pomalu začíná rozplývat a zároveň mlha, která vás obklopuje, zavíří a pak pomalu ustupuje. Zatímco přihlížíte, stěny mlhy se rozplývají a opadávají k západu a temné vody jezera Zarovich i vzdálená světla Vallaki se opět vracejí. Nezbývá nic než ticho zatemnělé noci a šplouchání vln o břeh.</p>
 </div>
 
-When the wall of fog recedes, all Barovians consumed by it are returned to their original locations, awake and unharmed.
-## U3j. The Morning Gate
-### Arrival at the Gate
-If any players join Lady Wachter to aid in Vallaki’s defense against the undead horde, read the following when they arrive at the eastern Morning Gate:
+Když stěna mlhy ustoupí, všichni Barované, které pohltila, se vrátí na svá původní místa, probuzení a nezranění.
+## U3j. Jitřní brána
+### Příchod k bráně
+Pokud se někteří hráči připojí k lady Wachter, aby pomohli bránit Vallaki před hordou nemrtvých, přečtěte po jejich příchodu k východní Jitřní bráně následující text:
 
 <div class="description">
-<p>A small sea of grim- and anxious-looking Vallakians stands by the eastern gate. Some are familiar. All are armed.</p>
+<p>U východní brány stojí malé moře zachmuřených a úzkostlivě vyhlížejících obyvatel Vallaki. Někteří jsou vám povědomí. Všichni jsou ozbrojení.</p>
 </div>
 
-Shortly after the players’ arrival, Lady Wachter announces their presence. Read:
+Krátce po příchodu hráčů lady Wachter oznámí jejich přítomnost. Přečtěte:
 
 <div class="description">
-<p>Lady Wachter clears her throat, then steps atop a wooden crate. “Your attention, please!" As heads turn toward her, she holds out a hand toward you. “These warriors—no, <em>heroes</em>—will be leading our defense. We have little time before the undead arrive, so I expect you to obey them without question. Am I understood?"</p>
-<p>A sea of nods and a chorus of affirmative grunts answer him. She nods in satisfaction, then turns toward you, hefting her mace, then bowing. “I leave them in your capable hands. They—and I—are at your disposal."</p>
+<p>Lady Wachter si odkašle a vystoupí na dřevěnou bednu. „Prosím o pozornost!“ Když se k ní hlavy obrátí, natáhne ruku k vám. „Tito válečníci – ne, <em>hrdinové</em> – povedou naši obranu. Do příchodu nemrtvých nám zbývá málo času, a proto od vás očekávám, že je budete bez otázek poslouchat. Rozuměli jste?“</p>
+<p>Odpoví jí moře přikyvujících hlav a sbor souhlasného bručení. Spokojeně kývne, pak se obrátí k vám, pozvedne palcát a ukloní se. „Svěřuji je do vašich schopných rukou. Oni – i já – jsme vám k dispozici.“</p>
 </div>
 
-Shortly after Lady Wachter’s announcement, she and the players are approached by the **cult fanatic** Andrej, accompanied by Szoldar Szoldarovich and Yevgeni Krushkin. They can share the following information:
+Krátce poté, co lady Wachter domluví, přistoupí k ní a k hráčům kultistický fanatik (**cult fanatic**) Andrej v doprovodu Szoldara Szoldaroviche a Jevgeniho Krushkina. Mohou prozradit následující:
 
-* According to Andrej, the town guard has struck down roughly a dozen zombies so far, but shadows in the woods suggest that more are approaching.
-* According to Szoldar and Yevgeni, who have just returned from scouting the eastern woods, several dozen more undead are fast approaching, but have split into three groups. One group appears to be headed for the eastern Morning Gate, another is headed for the northern Zarovich Gate, and another is headed for the southeastern wall of Vallaki, by Arasek Stockyard.  All undead bear the same crimson red eyes, and the same glowing insignia on their foreheads.
-* According to Szoldar and Yevgeni, the horde as a whole is led by a pale-fleshed zombie breathing red smoke (a **zombie plague spreader**). This zombie appears to be headed for the Morning Gate.
-* According to Szoldar and Yevgeni, several of the zombies appear to be mutated in strange ways, with hulking, bloated frames or long, spindly limbs.
-* According to Andrej, he’s gathered the following force to aid in the town’s defense: six **guards**, six **cultists** (whom Andrej calls “members of Lady Wachter’s militia"), two other **cult fanatics** (Boris and Miruna, whom Andrej calls “Lady Wachter’s associates"), twelve **commoners** (whom Andrej calls “citizens"), and assorted others, including Nikolai and Karl Wachter (**nobles**), Victor Vallakovich, Father Lucian Petrovich, Urwin Martikov, Danika Dorakova, Gadof Blinsky, and (if they’re still alive and in Vallaki) Milivoj and Henrik van der Voort.
-### Organizing the Defense
-After Andrej, Szoldar, and Yevgeni have delivered their reports, Lady Wachter invites the players to divide the Vallakians in any way they choose. Once they’ve done so, Lady Wachter invites the players to lead or direct the groups they’ve made to the three points where the undead are expected to attack: the Morning Gate, the Zarovich Gate, and the southeastern wall.
+* Podle Andreje městská stráž zatím pobila zhruba tucet zombie, ale stíny v lesích naznačují, že se blíží další.
+* Podle Szoldara a Jevgeniho, kteří se právě vrátili z průzkumu východních lesů, se rychle blíží několik desítek dalších nemrtvých, kteří se však rozdělili do tří skupin. Jedna skupina zřejmě míří k východní Jitřní bráně, další k severní Zarovichově bráně a další k jihovýchodní hradbě Vallaki u Arasekova dvora.  Všichni nemrtví mají stejné karmínově rudé oči a stejný zářící znak na čele.
+* Podle Szoldara a Jevgeniho vede celou hordu zombie s bledou plotí, která dýchá rudý kouř (zombie šiřitel nákazy (**zombie plague spreader**)). Tato zombie zřejmě míří k Jitřní bráně.
+* Podle Szoldara a Jevgeniho se zdá, že několik zombie je podivně zmutovaných – mají mohutná, nafouklá těla nebo dlouhé, vřetenovité údy.
+* Podle Andreje shromáždil na pomoc s obranou města následující síly: šest strážných (**guards**), šest kultistů (**cultists**; Andrej jim říká „členové milice lady Wachter“), dva další kultistické fanatiky (**cult fanatics**; Borise a Mirunu, jimž Andrej říká „společníci lady Wachter“), dvanáct prostých obyvatel (**commoners**; Andrej jim říká „občané“) a další, mimo jiné Nikolaie a Karla Wachterovy (**nobles**), Victora Vallakoviche, otce Luciana Petroviche, Urwina Martikova, Daniku Dorakova, Gadofa Blinského a (pokud jsou stále naživu a ve Vallaki) Milivoje a Henrika van der Voorta.
+### Organizace obrany
+Poté, co Andrej, Szoldar a Jevgeni podají svá hlášení, vyzve lady Wachter hráče, aby si obyvatele Vallaki rozdělili, jak uznají za vhodné. Jakmile tak učiní, vyzve je lady Wachter, aby vytvořené skupiny vedli nebo nasměrovali ke třem místům, kde se očekává útok nemrtvých: k Jitřní bráně, k Zarovichově bráně a k jihovýchodní hradbě.
 
-Before the players depart, Lady Wachter warns them that, while Vallaki’s immediate defense is of the utmost importance, they may wish to preserve the bulk of their strength for any battles that may follow. “I may be wrong," she says softly. “But this fights feels like a harbinger of horrors to come."
+Než hráči odejdou, lady Wachter je varuje, že ačkoli je bezprostřední obrana Vallaki nanejvýš důležitá, možná budou chtít ušetřit většinu svých sil na bitvy, které mohou následovat. „Možná se mýlím,“ řekne tiše. „Ale tento boj mi připadá jako předzvěst hrůz, které teprve přijdou.“
 
-> [!info]+ **Vallakians at War**
-> Use the following names and descriptions for the unnamed members of Vallaki’s defense force:
+> [!info]+ **Vallačané ve válce**
+> Pro nepojmenované členy vallacké obrany použijte následující jména a popisy:
 >
-> * Yelena and Vesna, twin **guard** sisters in their early twenties
-> * Dunja, a middle-aged baker **commoner** and widow
-> * Faina & Bronislav, young **commoner** parents of a pair of toddlers, currently watched by Bronislav’s parents
-> * Milosh, Dobroslav & Radovan, three **cultist** young men who crave adventure and glory
-> * Volodimeru, a quiet and somewhat awkward middle-aged tailor and bachelor **commoner**
-> * Dmitrei & Chestirad, married adoptive **commoner** parents of a pair of Barovian orphans
-> * Aleksandru & Darya, a **guard** and his **commoner** fiance
-> * Yaromir, Svetlana, Vlastimir & Darya, two middle-aged **commoner** parents and their two **guard** adult children
-> * Koladin, an ornery and gruff **guard** captain in his early twenties
-> * Adomir and Shalana, a sociable pair of engaged **cultists**
-> * Sadek, a middle-aged, sharp-tongued **cultist** tanner
-> * Raisa & Radomi & Iskra, three **commoner** siblings in their late teens with sickly parents
+> * Jelena a Vesna, dvojčata, sestry strážné (**guard**), kterým je něco přes dvacet
+> * Dunja, pekařka středního věku a vdova, prostá obyvatelka (**commoner**)
+> * Faina a Bronislav, mladí rodiče (**commoner**) dvou batolat, která momentálně hlídají Bronislavovi rodiče
+> * Miloš, Dobroslav a Radovan, tři mladí muži, kultisté (**cultist**), kteří touží po dobrodružství a slávě
+> * Volodimeru, tichý a poněkud nemotorný krejčí středního věku a starý mládenec, prostý obyvatel (**commoner**)
+> * Dmitrei a Chestirad, manželé a adoptivní rodiče (**commoner**) dvou barovských sirotků
+> * Aleksandru a Darja, strážný (**guard**) a jeho snoubenka, prostá obyvatelka (**commoner**)
+> * Jaromir, Světlana, Vlastimir a Darja, dva rodiče středního věku (**commoner**) a jejich dvě dospělé děti, strážní (**guard**)
+> * Koladin, nevrlý a drsný kapitán stráže (**guard**), kterému je něco přes dvacet
+> * Adomir a Shalana, společenský pár snoubenců, kultistů (**cultists**)
+> * Sadek, koželuh středního věku s ostrým jazykem, kultista (**cultist**)
+> * Raisa, Radomi a Iskra, tři sourozenci (**commoner**) na konci dospívání s nemocnými rodiči
 
-> [!info]+ **Gates and Walls**
-> Vallaki’s town walls are as described in <span class="citation">Approaching the Town (p. 95)</span>. Each gate is as described in <span class="citation">Town Gates (p. 95)</span>, and has AC 19 and 20 hit points.
+> [!info]+ **Brány a hradby**
+> Městské hradby Vallaki odpovídají popisu v <span class="citation">Approaching the Town (p. 95)</span>. Každá brána odpovídá popisu v <span class="citation">Town Gates (p. 95)</span> a má AC 19 a 20 hit pointů.
 
-> [!info]+ **The Zombies’ Approach**
-> In combat, a thick shroud of mist surrounds the walls of eastern Vallaki at a distance of thirty feet. Creatures within this mist are heavily obscured, and can’t be seen until they emerge.
-### The Zarovich Gate
-The Zarovich Gate is attacked by the following undead:
+> [!info]+ **Postup zombie**
+> V boji obklopuje hradby východního Vallaki ve vzdálenosti třiceti stop hustý příkrov mlhy. Tvorové v této mlze jsou silně zakrytí (heavily obscured) a nelze je spatřit, dokud z ní nevystoupí.
+### Zarovichova brána
+Na Zarovichovu bránu útočí následující nemrtví:
 
-* Twenty **zombies**
-* Two **zombie hulks** (use the statistics of an **ogre zombie**)
-* Two **swarms of bats**
+* Dvacet zombie (**zombies**)
+* Dva zombie obři (**zombie hulks**) (použijte statistiky zlobří zombie (**ogre zombie**))
+* Dva roje netopýrů (**swarms of bats**)
 
-In combat, the hulks attempt to batter down the gate, while the ordinary zombies attempt to pile atop one another in order to breach the nearby walls. (To do so, three zombies must stand atop one another’s shoulders.)
+V boji se obři snaží bránu vyrazit, zatímco obyčejné zombie se snaží šplhat jedna na druhou, aby prolomily okolní hradby. (K tomu musí tři zombie stát jedna druhé na ramenou.)
 
-> [!combat]- **Combat - The Zarovich Gate**  
-> **Combat Level**: Crushing
-> **Expected Character Level**: 10
-> **Allies:** Assorted Vallakians
-> **Expected HP Consumption:** 127%
+> [!combat]- **Boj – Zarovichova brána**  
+> **Úroveň boje**: Drtivý
+> **Očekávaná úroveň postav**: 10
+> **Spojenci:** Různí Vallačané
+> **Očekávaná ztráta HP:** 127 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |0 Players | 1 Player | 2 Players|
+> | |0 hráčů | 1 hráč | 2 hráči|
 > |-|-|-|-|
 > | Swarm of Bats | 1 | 2 | 5 |
 > | Zombie | 2 | 20 | 24 |
 > | Zombie Hulk | 0 | 2 | 3 | 
 
 
-### The Southern Wall
-Vallaki’s southeastern wall is attacked by the following undead:
+### Jižní hradba
+Na jihovýchodní hradbu Vallaki útočí následující nemrtví:
 
-* Twenty **zombies**
-* Three **zombie leapers** (use the statistics of **chokers** (<span class="citation">Monsters of the Multiverse, p. 76)</span>
-* Two **swarms of bats**
+* Dvacet zombie (**zombies**)
+* Tři zombie skokani (**zombie leapers**) (použijte statistiky škrtičů (**chokers**) (<span class="citation">Monsters of the Multiverse, p. 76)</span>
+* Dva roje netopýrů (**swarms of bats**)
 
-In combat, the three leapers attempt to climb the wall directly, while the ordinary zombies attempt to pile atop one another in order to reach the top. (To do so, three zombies must stand atop one another’s shoulders.)
+V boji se tři skokani snaží šplhat přímo po hradbě, zatímco obyčejné zombie se snaží šplhat jedna na druhou, aby se dostaly nahoru. (K tomu musí tři zombie stát jedna druhé na ramenou.)
 
-> [!combat]- **Combat - The Southern Wall**  
-> **Combat Level**: Crushing
-> **Expected Character Level**: 10
-> **Allies:** Assorted Vallakians
-> **Expected HP Consumption:** 135%
+> [!combat]- **Boj – Jižní hradba**  
+> **Úroveň boje**: Drtivý
+> **Očekávaná úroveň postav**: 10
+> **Spojenci:** Různí Vallačané
+> **Očekávaná ztráta HP:** 135 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |0 Players | 1 Player | 2 Players|
+> | |0 hráčů | 1 hráč | 2 hráči|
 > |-|-|-|-|
 > | Swarm of Bats | 2 | 2 | 5 |
 > | Zombie | 15 | 20 | 25 |
 > | Zombie Leapers | 1 | 2 | 4 | 
 
-### The Morning Gate
-The Morning Gate is attacked by the following undead:
+### Jitřní brána
+Na Jitřní bránu útočí následující nemrtví:
 
-* Sixteen **zombies**
-* One **zombie plague spreader**
+* Šestnáct zombie (**zombies**)
+* Jeden zombie šiřitel nákazy (**zombie plague spreader**)
 
-In combat, the zombies attempt to mass around the gates and walls, drawing fire until the plague spreader can reach the defenders with its ***virulent miasma***.
+V boji se zombie snaží shromáždit kolem bran a hradeb a přitahovat na sebe palbu, dokud šiřitel nákazy nedosáhne na obránce svým ***virulent miasma***.
 
-> [!combat]- **Combat - The Morning Gate**  
-> **Combat Level**: Brutal
-> **Expected Character Level**: 10
-> **Allies:** Assorted Vallakians
-> **Expected HP Consumption:** 73%
+> [!combat]- **Boj – Jitřní brána**  
+> **Úroveň boje**: Brutální
+> **Očekávaná úroveň postav**: 10
+> **Spojenci:** Různí Vallačané
+> **Očekávaná ztráta HP:** 73 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |0 Players | 1 Player | 2 Players|
+> | |0 hráčů | 1 hráč | 2 hráči|
 > |-|-|-|-|
 > | Zombie | 9 | 16 | 18 |
 > | Zombie Plague Spreader | 1 | 1 | 2 | 
 
-## U3k. Aftermath
-Shortly after the players reunite following [[#U3i. Lake Zarovich]] and [[#U3j. The Morning Gate]], after they and their companions have had an opportunity to celebrate, a grim Urwin Martikov—or Danika Dorakova, if Urwin is dead—visits the players and shares the following information, as relayed by his raven scouts:
+## U3k. Dohra
+Krátce poté, co se hráči po [[#U3i. Jezero Zarovich|U3i. Jezero Zarovich]] a [[#U3j. Jitřní brána|U3j. Jitřní brána]] znovu sejdou a co oni i jejich společníci měli příležitost oslavit vítězství, navštíví hráče zachmuřený Urwin Martikov – nebo Danika Dorakova, je-li Urwin mrtvý – a sdělí jim následující, jak mu to vyřídili jeho havraní zvědové:
 
-* An undead army one hundred times the size of the last one—or larger—is approaching Vallaki from the east, traveling along the Old Svalich Road.
-* Other hordes of undead have arisen across Barovia, from the terraces of Yester Hill to the cliffs of Mount Ghakis, the depths of Lake Zarovich, and the base of Tser Falls. Several of the other hordes appear to be shambling toward the villages of Krezk and Barovia.
-* Each army is led by at least one **zombie plague spreader**—a pale-fleshed undead exhaling crimson mist—and all of the undead bear red eyes and the same glowing crimson symbol on their foreheads: the crest of Castle Ravenloft.
-* By Urwin’s estimates, the slow-moving eastern army will arrive in approximately five hours, though its forerunners will arrive earlier and its reserves will arrive last. (The journey to Castle Ravenloft is just under four hours on foot, giving the players just over an hour to rest before the bulk of the army arrives.)
+* Od východu se k Vallaki po Staré svalichské cestě blíží armáda nemrtvých stokrát větší než ta minulá – nebo ještě větší.
+* Po celé Barovii povstaly další hordy nemrtvých, od teras Yesterského vrchu po útesy hory Ghakis, hlubiny jezera Zarovich a úpatí Tserských vodopádů. Několik dalších hord se zřejmě šourá k vesnicím Krezk a Barovie.
+* Každou armádu vede alespoň jeden zombie šiřitel nákazy (**zombie plague spreader**) – nemrtvý s bledým masem, který vydechuje karmínovou mlhu – a všichni nemrtví mají rudé oči a na čele stejný zářící karmínový symbol: erb hradu Ravenloft.
+* Podle Urwinova odhadu dorazí pomalu postupující východní armáda zhruba za pět hodin, ačkoli její předvoj dorazí dřív a její zálohy naposledy. (Cesta na hrad Ravenloft trvá pěšky necelé čtyři hodiny, takže hráčům zbývá něco přes hodinu na odpočinek, než dorazí hlavní část armády.)
 
-> [!abstract]+ **The Walking Dead**
-> The armies of undead are animated by the power Strahd is channeling from the Heart of Sorrow, as indicated by their red eyes and the symbols upon their foreheads. To stop them, the players must kill Strahd before Barovia’s settlements are destroyed. If the players fail to reach this conclusion themselves, Lady Wachter, Father Lucian, Victor Vallakovich, Ezmerelda d’Avenir, or a similar character can suggest it instead.
+> [!abstract]+ **Chodící mrtví**
+> Armády nemrtvých oživuje moc, kterou Strahd čerpá ze Srdce žalu, jak naznačují jejich rudé oči a symboly na čelech. Aby je zastavili, musí hráči zabít Strahda dřív, než budou osady Barovie zničeny. Pokud k tomuto závěru hráči nedojdou sami, může ho místo nich navrhnout lady Wachter, otec Lucian, Victor Vallakovich, Ezmerelda d’Avenir nebo podobná postava.
 
-> [!info]+ **Free Stuff**
-> Should the players require any equipment before departing Vallaki, Lady Wachter and the other Vallakians are glad to obtain it for them swiftly, free of charge, in gratitude for their heroism and in support of their efforts to defeat Strahd.
+> [!info]+ **Něco zadarmo**
+> Pokud hráči před odchodem z Vallaki potřebují jakékoli vybavení, lady Wachter a ostatní Vallačané jim ho rádi rychle a zdarma obstarají z vděčnosti za jejich hrdinství a na podporu jejich úsilí porazit Strahda.
 
-> [!abstract]+ **Recruiting Allies**
-> The players can recruit no allies other than Ireena Kolyana and Ezmerelda d’Avenir for their journey to Castle Ravenloft. All other characters, though grateful and honored for the invitation, insist on remaining behind to defend their homes, families, friends, and neighbors from the undead incursion. (As Victor Vallakovich says if asked—pale, but determined—“If we all went with you to Castle Ravenloft, who would be left to protect everyone else while you fight? Go—we’ll stay here to make sure everyone is still alive when you get back.")
-# U4. The Old Svalich Road
-## U4a. Old Bonegrinder
-At the time Urwin first notifies the players of its existence, the eastern undead army is located at <span class="citation">I. Black Carriage (p. 37)</span>. If the players take a short rest before departing Vallaki, they and the undead army cross paths at or near <span class="citation">Chapter 6: Old Bonegrinder (p. 125)</span>.
-The eastern army contains the following creatures:
+> [!abstract]+ **Získávání spojenců**
+> Na cestu na hrad Ravenloft nemohou hráči získat žádné spojence kromě Ireeny Kolyany a Ezmereldy d’Avenir. Všechny ostatní postavy, ačkoli jsou za pozvání vděčné a poctěné, trvají na tom, že zůstanou, aby bránily své domovy, rodiny, přátele a sousedy před vpádem nemrtvých. (Jak na požádání řekne Victor Vallakovich – bledý, ale odhodlaný: „Kdybychom s vámi všichni šli na hrad Ravenloft, kdo by tu zůstal chránit všechny ostatní, zatímco budete bojovat? Jděte – zůstaneme tady a postaráme se, aby byli všichni naživu, až se vrátíte.“)
+# U4. Stará svalichská cesta
+## U4a. Starý Kostimlýn
+Ve chvíli, kdy Urwin hráčům o existenci východní armády nemrtvých poprvé řekne, nachází se tato armáda v <span class="citation">I. Black Carriage (p. 37)</span>. Pokud si hráči před odchodem z Vallaki dají krátký odpočinek, střetnou se s armádou nemrtvých u <span class="citation">Chapter 6: Old Bonegrinder (p. 125)</span> nebo poblíž.
+Východní armádu tvoří následující tvorové:
 
-* Three thousand **zombies**
-* Twenty-five **zombie clots** (<span class="citation">Van Richten’s Guide to Ravenloft (p. 255)</span>
-* Four **zombie plague spreaders**
+* Tři tisíce zombie (**zombies**)
+* Dvacet pět zombie shluků (**zombie clots**) (<span class="citation">Van Richten’s Guide to Ravenloft (p. 255)</span>
+* Čtyři zombie šiřitelé nákazy (**zombie plague spreaders**)
 
-The undead are under strict orders to ignore the players unless attacked. If the players attack them, the zombies fight to knock them unconscious, then bring their unconscious bodies to Castle Ravenloft. (The zombies cease their attack if the players retreat.)
-## U4b. The Svalich Wood
-If the players attempt to circumvent the army by cutting through the Svalich Wood instead, they encounter a pack of thirteen **dire wolves**. If they do, read:
-
-<div class="description">
-<p>A rustling draws your attention to an underbrush—and, several dozen yards beyond it, a pack of thirteen wolves the size of grizzly bears.</p>
-</div>
-
-The players can attempt to sneak past the dire wolves by succeeding on a DC 16 Dexterity (Stealth) check. If dire wolves detect them, read:
+Nemrtví mají přísný rozkaz hráče ignorovat, pokud na ně nezaútočí. Pokud na ně hráči zaútočí, zombie bojují s cílem uvést je do bezvědomí a pak jejich bezvládná těla odnést na hrad Ravenloft. (Zombie útok přeruší, pokud hráči ustoupí.)
+## U4b. Svalichský les
+Pokud se hráči pokusí armádu obejít tím, že místo toho projdou Svalichským lesem, narazí na smečku třinácti obřích vlků (**dire wolves**). Pokud se tak stane, přečtěte:
 
 <div class="description">
-<p>The wolf at the head of the pack—a hulking brute a head taller than a warhorse—glances in your direction. For a moment, its eyes narrow—and then a glimmer of recognition alights in its eyes. It tilts its head, regarding you briefly with mild fascination—and then turns and continues on its path, leading its companions away into the shadows of the wood.</p>
+<p>Šustění vám přitáhne pozornost k podrostu – a několik desítek sáhů za ním ke smečce třinácti vlků velikosti medvědů grizzly.</p>
 </div>
 
-The wolves, like the zombies, attack only in self-defense, and cease their attacks if the players retreat. In combat, the wolves fight to knock the players unconscious, then bring their unconscious bodies to Castle Ravenloft.
-## U4c. The Black Carriage
-As the players pass through the crossroads to Castle Ravenloft, the area is as described in <span class="citation">I. Black Carriage (p. 37)</span>, including Strahd’s black carriage.
-
-Shortly after the players depart the crossroads, whether the players take the carriage or not, they are passed overhead by a small army of several dozen **swarms of ravens** sent by Muriel Vinshaw to reinforce Vallaki. Read:
+Hráči se mohou pokusit obřím vlkům proplížit, pokud uspějí v ověření Dexterity (Stealth) se DC 16. Pokud je obří vlci odhalí, přečtěte:
 
 <div class="description">
-<p>The Moon’s silvery light is briefly blotted from view as a cloud of small, feathered black forms fills the sky above. Hundreds, if not thousands of ravens cross overhead toward the west, their whooping cries echoing through the chill air like the sound of an army gathering for war.</p>
+<p>Vlk v čele smečky – mohutný surovec o hlavu vyšší než válečný kůň – pohlédne vaším směrem. Na okamžik přimhouří oči – a pak se v nich zablýskne poznání. Nakloní hlavu, krátce si vás s mírnou zvědavostí prohlíží – a pak se otočí a pokračuje v cestě a odvádí své společníky do stínů lesa.</p>
 </div>
 
-The ravens don’t stop to interact with the players, and won’t be diverted from their course. However, if a player calls out to the flock through the use of *speak with animals* or similar magic, a solitary raven descends to share the following information:
+Vlci, stejně jako zombie, útočí jen v sebeobraně a útoky přeruší, pokud hráči ustoupí. V boji se vlci snaží hráče uvést do bezvědomí a pak jejich bezvládná těla odnést na hrad Ravenloft.
+## U4c. Černý kočár
+Když hráči projdou rozcestím k hradu Ravenloft, oblast odpovídá popisu v <span class="citation">I. Black Carriage (p. 37)</span>, včetně Strahdova černého kočáru.
 
-* The flock has been sent by “the blue-winged raven" (Muriel) to “the two-legged home surrounded by dead, sharpened trees" (Vallaki, surrounded by its palisade wall).
-* There, they will join “the keepers of wisdom and courage" (the Keepers of the Feather) to “defend the two-leggeds from the dead who walk."
-
-“The Shadow’s Reckoning comes," the raven squawks, “as the Storm Mother foresaw, long ago. The Shadow’s Reckoning comes, and we fly to delay it, so that the reckoning shall come for the Shadow, and the Light shall come again." Before it departs, the raven bows clumsily, nodding its head and neck with one wing tucked against its chest. “Fate guide you, Lightseekers," it prays, then departs into the air.
-# U5. Castle Ravenloft
-## U5a. The Castle Gates
-The journey from the crossroads to the castle gates is two and one-half miles long and takes fifty minutes.
-
-The gates of Ravenloft are as described in <span class="citation">J. Gates of Ravenloft (p. 38)</span>, with the castle’s drawbridge down. The players’ approach is largely as described in [[Arc O - Dinner with the Devil#O4. Příjezd na hrad Ravenloft|O4. Arrival at Castle Ravenloft]], except Rahadin and Anastrasya are not waiting in the courtyard to greet them. In addition, thirteen **swarms of bats** fill the skies around Castle Ravenloft, with a trio of **bats** reporting to Strahd each time a swarm observes the players’ location.
-
-Whether the players arrive via Strahd’s black carriage or on foot, the main doors to the castle are guarded by four **wights**, while two **vampire spawn** cling to the inner walls of the keep. If Volenta Popofsky, Anastraya Karelova, or Ludmilla Vilisevic still live, they are also present, leading and commanding the wights and other spawn.
-
-The wights and vampires attack any players who enter the courtyard. In combat, the undead aim to knock all of the players unconscious, then bring their unconscious bodies to Strahd.
-## U5b. Ascending the Keep
-If Strahd’s bats detect the players’ approach, he sends the **vampire spawn** Sasha Ivliskova to greet them. After the players dispatch or avoid the vampire spawn and wights, read:
+Krátce poté, co hráči rozcestí opustí, ať už kočár využijí, nebo ne, přeletí nad nimi malá armáda několika desítek rojů havranů (**swarms of ravens**), které poslala Muriel Vinshaw na posílení Vallaki. Přečtěte:
 
 <div class="description">
-<p>A pale-skinned woman in an old wedding gown steps forward from the shadows, her black hair rustling softly across her shoulders. Though two fine-pointed fangs poke past her lips, her eyes are bloodshot and swollen, with blotchy, tear-stained cheeks beneath them.</p>
-<p>"The Master is expecting you," Sasha Ivliskova whispers, choking back a sob. “Please, will you follow me?</p>
+<p>Stříbřité měsíční světlo na okamžik zastře oblak malých, opeřených černých postav, který zaplní nebe nad vámi. Stovky, ne-li tisíce havranů přelétají nad vámi na západ a jejich houkavé výkřiky se nesou chladným vzduchem jako zvuk armády, která se shromažďuje k válce.</p>
 </div>
 
-Strahd has given Sasha the following strict orders, which she is powerless to disobey while Strahd lives:
+Havrani se nezastaví, aby s hráči komunikovali, a nedají se odklonit z kurzu. Pokud však hráč na hejno zavolá pomocí *speak with animals* nebo podobné magie, sestoupí osamělý havran a sdělí následující:
 
-* She is to meet the players and lead them safely to the top landing of <span class="ciation">K20. Heart of Sorrow (p. 59)</span>.
-* She is forbidden to speak of Strahd’s plans, although she may share that his “Great Work" is nearly complete.
-* She is forbidden to share anything that she knows about Strahd’s history, abilities, knowledge, or weaknesses. (Sasha also believes that Strahd is impossible to defeat. If asked, she merely replies, tiredly, “The Master is all-powerful. He cannot be defeated.")
-* She is forbidden from aiding the players in any way.
-* She is forbidden from harming herself. (Because Sasha can’t step into the radius of the *Sunsword*’s sunlight without harming herself, she softly asks the players to deactivate its light while travelling with her.)
+* Hejno poslal „modrokřídlý havran“ (Muriel) do „dvounohého domova obklopeného mrtvými, zašpičatělými stromy“ (Vallaki obklopené palisádovou hradbou).
+* Tam se připojí ke „strážcům moudrosti a odvahy“ (Strážcům pera), aby „bránili dvounohé před mrtvými, kteří chodí“.
 
-If permitted, Sasha guides the players to Strahd by the following routes:
+„Stínovo zúčtování přichází,“ zakráká havran, „jak to Matka bouří kdysi dávno předvídala. Stínovo zúčtování přichází a my letíme, abychom ho oddálili, aby si zúčtování přišlo pro Stín a Světlo znovu přišlo.“ Než odletí, havran se neohrabaně ukloní, kývne hlavou a krkem a jedno křídlo si přitiskne k hrudi. „Ať vás vede osud, Hledači světla,“ pomodlí se a vznese se do vzduchu.
+# U5. Hrad Ravenloft
+## U5a. Hradní brány
+Cesta od rozcestí k hradním branám je dlouhá dvě a půl míle a trvá padesát minut.
 
-* If she meets the players at or near <span class="citation">K7. Entry (p. 54)</span>, Sasha leads them into <span class="citation">K8. Great Entry (p. 55)</span>, up <span class="citation">K19. Grand Landing (p. 58)</span> to <span class="citation">K25. Audience Hall (p. 61)</span>, through the secret door of <span class="citation">K26. Guards’ Post (p. 61)</span>, through the northern secret door at the foot of <span class="citation">K33. King’s Apartment Stair (p. 64)</span>, and onto the landing of <span class="citation">K20. Heart of Sorrow (p. 59)</span>.
-* If she meets the players at or near <span class="citation">K23. Servants’ Entrance (p. 59)</span>, Sasha leads them into <span class="citation">K24. Servants’ Quarters (p. 61)</span>, up the stairs to <span class="citation">K34. Servants’ Upper Floor (p. 64)</span>, and through the secret door into <span class="citation">K20. Heart of Sorrow (p. 59)</span>.
-* If she meets the players on <span class="citation">K46. Parapets (p. 68)</span>, Sasha leads them directly to <span class="citation">K20. Heart of Sorrow (p. 59)</span>
+Brány Ravenloftu odpovídají popisu v <span class="citation">J. Gates of Ravenloft (p. 38)</span> a padací most hradu je spuštěný. Příchod hráčů do značné míry odpovídá popisu v [[Arc O - Dinner with the Devil#O4. Příjezd na hrad Ravenloft|O4. Příjezd na hrad Ravenloft]], s tím rozdílem, že na nádvoří je nečekají Rahadin ani Anastrasya. Navíc oblohu kolem hradu Ravenloft zaplňuje třináct rojů netopýrů (**swarms of bats**) a trojice netopýrů (**bats**) Strahdovi podá hlášení pokaždé, když některý roj zpozoruje, kde se hráči nacházejí.
 
-> [!abstract]+ **Sasha and the *Sunsword***
-> If the players attempt to reassure Sasha with the *Sunsword*, she shudders, her gaze lingering on it longingly before she squeezes her eyes shut. “It’s beautiful," she says dully, “but like all beautiful things in my Master’s domain, it will not survive this night. The true dawn will not come, and its like shall never be seen again."
-## U5c. The Heart of Sorrow
-### Approaching the Heart
-The Heart of Sorrow is largely as described in <span class="citation">K20. Heart of Sorrow (p. 59)</span>. However, the spiral staircase doesn’t shake as the players ascend the tower, the halberds don't animate if the players attack the Heart of Sorrow, and no **vampire spawn** arrive if the players attack the Heart. In addition, revise this area’s description as follows:
+Ať hráči dorazí Strahdovým černým kočárem, nebo pěšky, hlavní dveře hradu střeží čtyři mátohy (**wights**), zatímco na vnitřních zdech pevnosti visí dva upíří zplozenci (**vampire spawn**). Pokud jsou Volenta Popofsky, Anastrasya Karelova nebo Ludmilla Vilisevic stále naživu, jsou přítomny také a vedou mátohy a další zplozence a velí jim.
+
+Mátohy a upíři zaútočí na každého hráče, který vstoupí na nádvoří. V boji se nemrtví snaží uvést všechny hráče do bezvědomí a pak jejich bezvládná těla přinést Strahdovi.
+## U5b. Výstup do pevnosti
+Pokud Strahdovi netopýři příchod hráčů odhalí, pošle jim Strahd naproti upíří zplozenkyni (**vampire spawn**) Sashu Ivliskovou. Poté, co se hráči vypořádají s upířími zplozenci a mátohami nebo se jim vyhnou, přečtěte:
 
 <div class="description">
-<p>This tall, cold tower is bathed in a pulsing crimson light. Glowing red runes have been carved into every inch of the tower’s inner walls, which bear a faint crimson sheen.</p>
-<p>One hundred feet off the ground, the corpse of a night-black horse hovers in the air at the tower’s center. Its leathery hide is carved with hundreds of small, bloody runes, which glimmer with a faint crimson light. Its belly has been cut open from neck to groin, its stomach, heart, and other organs removed from the bloody cavity and placed into the air around it, still connected to the beast by arteries, veins, and bloated tubes of flesh. The entire gruesome display swirls slowly in the air, occasionally crackling with red sparks.</p>
-<p>Far overhead, at the pinnacle of the hollow tower, an enormous crystal heart pulsates with red light.</p>
+<p>Ze stínů vystoupí bledá žena ve starých svatebních šatech a černé vlasy jí tiše šustí na ramenou. Ačkoli jí mezi rty vykukují dva jemně zašpičatělé tesáky, oči má podlité krví a opuchlé a pod nimi skvrnité tváře zmáčené slzami.</p>
+<p>„Pán vás očekává,“ zašeptá Sasha Ivliskova a potlačí vzlyk. „Prosím, půjdete za mnou?</p>
 </div>
 
-Players who inspect the dead horse can immediately recognize it as the remains of Strahd’s **nightmare**, Beucephalus. Beucephalus’s remains are protected by a spherical *wall of force*, augmented with a *private sanctum* spell limited to the area protected by the wall. The wall briefly crackles with harmless red sparks if damaged or touched. 
+Strahd dal Sashe následující přísné rozkazy, jimž nemůže, dokud Strahd žije, odporovat:
 
-> [!warning]+ **No Dispelling**
-> As described in the description of *wall of force*, nothing can physically pass through the wall, it is immune to all damage, can’t be dispelled by *dispel magic*, and extends into the Ethereal Plane. As described in the description of *private sanctum*, nothing can teleport into or out of the warded area.
+* Má hráče potkat a bezpečně je dovést na horní podestu <span class="ciation">K20. Heart of Sorrow (p. 59)</span>.
+* Je jí zakázáno mluvit o Strahdových plánech, ačkoli smí prozradit, že jeho „Velké dílo“ je téměř dokončeno.
+* Je jí zakázáno prozradit cokoli, co ví o Strahdově historii, schopnostech, vědění nebo slabinách. (Sasha také věří, že Strahda nelze porazit. Pokud se jí hráči zeptají, jen unaveně odpoví: „Pán je všemocný. Nelze ho porazit.“)
+* Je jí zakázáno hráčům jakkoli pomáhat.
+* Je jí zakázáno ublížit sama sobě. (Protože Sasha nemůže vstoupit do dosahu slunečního světla *Slunečního meče*, aniž by si ublížila, tiše požádá hráče, aby jeho světlo po dobu cesty s ní zhasli.)
 
-When the players first enter this area, Strahd is in <span class="citation">K60. North Tower Peak (p. 74)</span>. If Sasha didn’t go to greet the players in [[#U5b. Ascending the Keep]], she is standing on the Heart of Sorrow’s fourth-floor landing, just below the stairs leading to the North Tower Peak, waiting for Strahd to return.
+Pokud jí to hráči dovolí, Sasha je ke Strahdovi vede následujícími cestami:
 
-When the players arrive at the fourth-floor landing, read:
+* Pokud hráče potká v <span class="citation">K7. Entry (p. 54)</span> nebo poblíž, Sasha je vede do <span class="citation">K8. Great Entry (p. 55)</span>, nahoru po <span class="citation">K19. Grand Landing (p. 58)</span> do <span class="citation">K25. Audience Hall (p. 61)</span>, tajnými dveřmi <span class="citation">K26. Guards’ Post (p. 61)</span>, severními tajnými dveřmi u paty <span class="citation">K33. King’s Apartment Stair (p. 64)</span> a na podestu <span class="citation">K20. Heart of Sorrow (p. 59)</span>.
+* Pokud hráče potká v <span class="citation">K23. Servants’ Entrance (p. 59)</span> nebo poblíž, Sasha je vede do <span class="citation">K24. Servants’ Quarters (p. 61)</span>, nahoru po schodech do <span class="citation">K34. Servants’ Upper Floor (p. 64)</span> a tajnými dveřmi do <span class="citation">K20. Heart of Sorrow (p. 59)</span>.
+* Pokud hráče potká na <span class="citation">K46. Parapets (p. 68)</span>, Sasha je vede přímo do <span class="citation">K20. Heart of Sorrow (p. 59)</span>
+
+> [!abstract]+ **Sasha a *Sluneční meč***
+> Pokud se hráči pokusí Sashu *Slunečním mečem* uklidnit, otřese se a její pohled na něm toužebně spočine, než pevně zavře oči. „Je nádherný,“ řekne bezvýrazně, „ale jako všechny krásné věci v panství mého Pána tuto noc nepřežije. Pravý úsvit nepřijde a nic takového už nikdy nikdo neuvidí.“
+## U5c. Srdce žalu
+### Přiblížení k Srdci
+Srdce žalu do značné míry odpovídá popisu v <span class="citation">K20. Heart of Sorrow (p. 59)</span>. Točité schodiště se však při výstupu hráčů věží neotřásá, halapartny neožijí, pokud hráči zaútočí na Srdce žalu, a pokud hráči na Srdce zaútočí, nedorazí žádní upíří zplozenci (**vampire spawn**). Popis této oblasti navíc upravte takto:
 
 <div class="description">
-<p>The crystal heart looms above you. It pulses with the regularity of a heartbeat, its depths thrumming with a brilliant scarlet light. The light seems to refract through a sliver of utter darkness, no more than a few inches long, which writhes and twists at the heart’s core, as though in agony.</p>
-<p>A shroud of shrieking, ethereal souls surrounds the heart, their screams muted to a dull, distant hum. Beneath them, flashes of images dance across the crystalline surface: treetops; snow-capped mountains; a dark-watered lake; rooftops silvered by the Moon’s light far above.</p>
+<p>Tuto vysokou, studenou věž zalévá pulzující karmínové světlo. Do každého palce vnitřních stěn věže, které mají slabý karmínový lesk, jsou vytesány zářící rudé runy.</p>
+<p>Sto stop nad zemí se uprostřed věže vznáší ve vzduchu mrtvola koně černého jako noc. Do jeho kožené kůže jsou vyřezány stovky malých krvavých run, které se třpytí slabým karmínovým světlem. Břicho má rozříznuté od krku až k slabinám a žaludek, srdce a další orgány byly z krvavé dutiny vyňaty a umístěny do vzduchu kolem něj, stále spojené se zvířetem tepnami, žilami a nafouklými trubicemi masa. Celá ta příšerná podívaná pomalu krouží ve vzduchu a občas zapraská rudými jiskrami.</p>
+<p>Vysoko nad hlavou, na vrcholu duté věže, pulzuje rudým světlem obrovské křišťálové srdce.</p>
 </div>
 
-Any player who has previously observed an amber sarcophagus in [[Arc S - A Sword of Sunlight]] recognizes the sliver of darkness as an amber vestige.
-### Strahd’s Descent
-Almost immediately after the players arrive at the landing, Strahd descends from the North Tower Peak to meet them. Read:
+Hráči, kteří si mrtvého koně prohlédnou, v něm okamžitě poznají ostatky Strahdovy můry (**nightmare**) Beucefala. Beucefalovy ostatky chrání kulovitá *wall of force*, posílená kouzlem *private sanctum* omezeným na oblast chráněnou stěnou. Pokud je stěna poškozena nebo se jí někdo dotkne, krátce zapraská neškodnými rudými jiskrami. 
+
+> [!warning]+ **Žádné rozptýlení**
+> Jak je uvedeno v popisu *wall of force*, nic nemůže stěnou fyzicky projít, je imunní vůči všem zraněním, nelze ji rozptýlit kouzlem *dispel magic* a zasahuje do Éterické roviny. Jak je uvedeno v popisu *private sanctum*, nic se nemůže do chráněné oblasti ani z ní teleportovat.
+
+Když hráči poprvé vstoupí do této oblasti, je Strahd v <span class="citation">K60. North Tower Peak (p. 74)</span>. Pokud Sasha nešla hráčům naproti v [[#U5b. Výstup do pevnosti|U5b. Výstup do pevnosti]], stojí na podestě čtvrtého patra Srdce žalu, těsně pod schody vedoucími na vrchol severní věže, a čeká na Strahdův návrat.
+
+Když hráči dorazí na podestu čtvrtého patra, přečtěte:
 
 <div class="description">
-<p>The sound of footsteps draws your eye to the top of the stairs above. Slowly, moving with a near-inhuman grace, Strahd von Zarovich descends from the chamber beyond.</p>
-<p>A crimson ruby hangs at his throat, and a gleaming steel sword is sheathed at his side. His long, sharp nails seem bloodstained in the Heart’s scarlet light, and his fangs glint like daggers. Above them, not a shred of life lingers in his eyes—no drop of pride, nor excitement, nor rage. Only death, and quiet darkness, lurk within them.</p>
+<p>Nad vámi se tyčí křišťálové srdce. Pulzuje pravidelně jako tlukot srdce a jeho hlubiny pulzují jasným šarlatovým světlem. Světlo se zdá lámat skrze úlomek naprosté temnoty, ne delší než několik palců, který se v jádru srdce svíjí a kroutí jako v agónii.</p>
+<p>Srdce obklopuje příkrov ječících, éterických duší, jejichž křik je ztlumený na tupé, vzdálené hučení. Pod nimi se po krystalickém povrchu míhají záblesky obrazů: koruny stromů, zasněžené hory, jezero s temnou vodou, střechy postříbřené měsíčním světlem vysoko nad nimi.</p>
 </div>
 
-If the players have not previously removed it, and if Sasha is present, Strahd carries with him his father’s crown. Add:
+Každý hráč, který dříve viděl jantarový sarkofág v [[Arc S - A Sword of Sunlight|Oblouk S – Meč slunečního světla]], v úlomku temnoty pozná jantarový pozůstatek.
+### Strahdův sestup
+Téměř okamžitě poté, co hráči dorazí na podestu, sestoupí Strahd z vrcholu severní věže, aby se s nimi setkal. Přečtěte:
 
 <div class="description">
-<p>In his hands, Strahd cradles a red silk pillow, which bears a gold crown adorned with diamonds and rubies. It shines in the crimson illumination, seeming to emit a shadowed, malevolent light of its own.</p>
+<p>Zvuk kroků vám přitáhne pohled k vrcholu schodiště nad vámi. Pomalu, s téměř nelidskou ladností, sestupuje z komnaty nahoře Strahd von Zarovich.</p>
+<p>Na hrdle mu visí karmínový rubín a po boku má v pochvě zasunutý lesklý ocelový meč. Jeho dlouhé ostré nehty se ve šarlatovém světle Srdce zdají potřísněné krví a jeho tesáky se lesknou jako dýky. Nad nimi mu v očích neprodlévá ani špetka života – ani kapka pýchy, vzrušení či zuřivosti. Číhá v nich jen smrt a tichá temnota.</p>
 </div>
 
-Upon descending the stairs fully, Strahd presents Sasha the pillow to hold, which she accepts with trembling hands. 
-
-Strahd greets the players with a small, hollow smile, with no emotion coloring his voice. If the players do not immediately attack him, their conversation may proceed as follows:
-
-* Strahd welcomes the players back to Castle Ravenloft, and congratulates them on their “exploits" across the valley. “You’ve certainly been busy," he notes, raising an eyebrow slightly. 
-* If the players bear the *Sunsword*, Strahd bares his teeth in a cold, mirthless smile. “I see you’ve found half of my brother’s old sword," he says. “I had thought it destroyed long ago, but no matter. Do you mean to enchant me with nostalgia for the past, or do you truly believe that this trinket poses some threat to me?"
-
-If the players ask about Beucephalus’s corpse, inquire into Strahd’s plans, or inquire about the crown, he can share any or all of the following information, pausing occasionally to invite the players to “fill in the gaps" and amuse him with their deductions:
-
-* Once, Strahd was a conqueror—a man who razed kingdoms and forged an empire of blood and steel. So long as the Mists surround him, however, he can conquer no new lands, nor can he restore the empire he once lost. To escape the Mists, he needed three things: a pacified kingdom, a host of loyal servants, and—most importantly—an escape plan.
-* When Strahd awoke from his century-long slumber, he found that much had changed. The people of Barovia had forgotten why they feared him, and their burgomasters no longer served him faithfully. His servants and consorts had dispersed across the valley in pursuit of their own schemes and whims, and the Fane of Yester Hill had been stolen by “a mewling witch that believed herself the harbinger of a god." “These things, I knew," he said, “must be addressed."
-* He moved quickly to reclaim the Forest Fane as his own, restoring its bond to the Heart of Sorrow once more. He bade Rahadin to find staff and attendants for Castle Ravenloft, and to ensure that each of the keep’s occupants served their master’s will. And he summoned his brides and spawn to Castle Ravenloft, commanding them to spread his shadow across the valley once more. He broke the village of Barovia, brought the werewolf pack to heel, and brought his forces to bear against the settlements of Barovia.
-* Before his slumber, through the reluctant aid of the Vistani seer Madam Eva, Strahd learned of the Grand Conjunction—a time when the barriers between worlds would be thinned, and the energies of the stars aligned. “She is bound to read the fortunes of all who seek them," Strahd says amusedly. “When I awoke, I returned to her to find what Fate required of me to fulfill her ancient foretelling. It must have been Fate, however, that brought me there that day—for it was then that I first encountered a group of strange outsiders to my lands—newcomers whom the old woman had said foretold “the dusk of an era": the end of my imprisonment."
-* To this end, Strahd crafted an ambitious and dangerous ritual to escape the Mists, using the Heart of Sorrow as its conduit and anchor. (“A curious relic," Strahd observes, eyeing the floating Heart. “It appeared on the day of my resurrection, seemingly forged from the blood I had spilled. I do not doubt it was placed here by my would-be jailers, but it is most ironic that it should become my greatest weapon against them.") Strahd’s ritual has four necessary components: a power source, a control mechanism, a catalyst, and a sacrifice.
-* Regarding the power source: Strahd’s plan requires a substantial amount of power—far more than he can supply himself. So long as he remains bonded to the Fanes of Barovia, however, he can channel their power directly into the Heart of Sorrow for use in the ritual. Using the Fanes in the ritual will also allow Strahd to bring the valley itself—and all of its inhabitants—along with him to the Material Plane. Given that Barovia was his final conquest and the centerpiece of his power, Strahd will not relinquish it so easily.
-* Regarding the control mechanism: The raw power of the leylines beneath the Fanes is wild and near-impossible to control. Even as their master, only a token of the Ladies’ divinity can allow Strahd to direct them. Although he initially learned that a child with the blood of the Seeker resided somewhere within the valley, his spies proved unable to locate them in [[Arc E - The Missing Vistana]]—and thus, he was forced to obtain a token of divinity from the Whispering Wall instead in [[Arc J - The Stolen Gem]], sacrificing his **animated armor**—his royal armor, the symbol of his early conquests and might, which he had once enchanted with the aid of the archmage Khazan himself—exchanging a piece of his past for a promise of his future.
-* Regarding the catalyst: While power and control are all well and good, in order to break through a wall, all good conquerors need a point of attack. To this end, Strahd plans to forge a battering ram capable of piercing through the Mists—a siege weapon forged from the souls of the Barovians themselves. The Mists, as creations of the Dark Powers, are born of apathy, fear, and despair. To escape the Mists without drawing their ire, therefore, Strahd intends to surround the Heart of Sorrow with a shell of wailing, hopeless souls. He believes that, by brutally reasserting his dominion over Barovia, his subjects will lose themselves to fear and despair, darkening their souls to meet his needs. (By consuming the Barovians’ souls, Strahd can also use the energies of his escape to repurpose their soulless husks as undead soldiers, forging a new army for his conquests to come.)
-* To manipulate the Barovians’ souls, Strahd needed a master in the ways of soul magic—and found one in an innocuous sarcophagus tucked away in the Amber Temple. He extracted the vestige from its prison, containing it in the Heart’s crystalline depths, and extracted the knowledge of soul bondage from its mind. (“It resisted," Strahd remarks, “though not for long.")
-* Regarding the sacrifice: The energies of the Mists are attuned to darkness. To escape their clutches, Strahd needed to find a suitable replacement—an accursed creature, whose soul is stained with evil—and sacrifice them as his scapegoat, their soul offered to the Dark Powers as bait as Strahd makes his escape. Although Strahd had intended to use Dr. Rudolph van Richten as a sacrifice, he proved similarly unable to locate the vampire hunter, and so sacrificed Beuceaphalus, his **nightmare**, instead. (“Ah, Beucephalus," Strahd croons softly, without a touch of regret to his voice. “The ever-loyal steed. Even into death, he serves me.")
-
-Strahd can further share that he did not expect the players to discover the secret of the Fanes, let alone reclaim them from him. “Nevertheless," he says, smiling, “it is fortunate that—how does the saying go? Ah: Each cloud has its silver lining." By becoming the champions of the Fanes, Strahd shares, the players made themselves into conduits for the Fanes’ power—thereby allowing Strahd to access their energies once more. 
-
-To lure them to him, he needed only bait. He drew upon the power he had stored in the Heart of Sorrow for over a century, then channelled it through the nameless vestige he had plundered from the Amber Temple—which, to his delight, proved “remarkably resonant to the energies of the valley’s leylines." He used this power to plunge Barovia into eternal night, raise the deceased from their graves, and send a plague of undead against Barovia’s settlements—a siege that would end only if Strahd himself were defeated. “It is said that the gods praise the selfless and heroic," Strahd says, flashing his teeth. “I praise them, too—for they are nothing if not predictable, and wonderfully easy to direct."
-### Strahd Attacks
-Combat with Strahd might begin in any one of the following ways:
-
-* If the players activate the Sunsword’s radiant blade and refuse to deactivate it so that he and the players can “speak, like civilized individuals," Strahd bares his teeth in a snarl. “A quaint, if futile gesture. Perhaps it is time I taught you a lesson I should have long ago."
-* If the players attack or invite him to do so, Strahd curls his left hand around the ruby at his neck. “Eager," he hisses, his eyes flashing. “Very well. Let us begin."
-* If Strahd tires of their conversation or finishes sharing his plan, his eyes flicker toward the unseen sky above, then back to the players. “I have waited nearly four hundred years for this moment," he says. “At last, I shall wait no longer."
-
-Before or as combat begins, Strahd commands Sasha to return with his crown to <span class="citation">K60. North Tower Peak (p. 74)</span> to await his summons. If given sufficient time, Strahd strokes her cheek gently, and says: “First of my wives—long have you waited for the day of my triumph. When you return, I shall have dispatched the ones you once thought saviors, and you shall look upon the first night of my everlasting reign."
-## U5d. The Final Battle
-### The Battle Begins
-When the final battle begins, read:
+Pokud ji hráči dříve neodnesli a pokud je přítomna Sasha, nese Strahd s sebou korunu svého otce. Doplňte:
 
 <div class="description">
-<p>A great shudder runs through the keep. The crystal heart pulses with a brilliant, blinding light—and from the mountain below comes a great and terrible rumble, echoing with the groans of crumbling stone. The floor abruptly <em>lurches</em>, then lurches the other way. An awful roar of air batters the tower’s walls, a gale ripping through the skies as lightning splits the clouds. For a moment, you feel as though your weight has doubled—until, in the distance, past the outer walls of the keep, you see it:</p>
-<p>The mountains are falling—even drifting away.</p>
-<p>But no—the castle is <em>rising</em>.</p>
-<p>In the distance, thirteen stars shine across a bloodstained sky.</p>
-<p>"The time has come," Strahd intones solemnly. “The hour of my deliverance is finally at hand—and this keep shall be the weapon that shatters the chains that bind me."</p>
+<p>Strahd v rukou chová polštář z rudého hedvábí, na němž spočívá zlatá koruna zdobená diamanty a rubíny. Září v karmínovém světle a zdá se, že vydává vlastní stinné, zlovolné světlo.</p>
 </div>
 
-A player who inspects the castle’s surroundings from outside the tower can confirm that the castle has split from the Pillarstone of Ravenloft and is rising into the air.
+Jakmile Strahd sestoupí ze schodů, podá Sashe polštář, aby ho držela, a ona ho přijme třesoucíma se rukama. 
 
-> [!combat]- **Combat - The Ancient**  
-> **Combat Level**: Bloody (phase one), Bloody (phase two), Bloody (phase three)
-> **Expected Character Level**: 10
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
-> **Expected HP Consumption:** 45% (phase one), 45% (phase two), 45% (phase three) for a total of 136%
+Strahd hráče pozdraví malým, prázdným úsměvem a jeho hlas nezabarvuje žádný cit. Pokud na něj hráči okamžitě nezaútočí, může jejich rozhovor probíhat takto:
+
+* Strahd hráče vítá zpět na hradě Ravenloft a blahopřeje jim k jejich „činům“ po celém údolí. „Rozhodně jste nezaháleli,“ poznamená a mírně povytáhne obočí. 
+* Pokud mají hráči *Sluneční meč*, vycení Strahd zuby v chladném, bezradostném úsměvu. „Vidím, že jste našli polovinu starého meče mého bratra,“ řekne. „Myslel jsem, že byl dávno zničen, ale na tom nesejde. Chcete mě okouzlit nostalgií po minulosti, nebo opravdu věříte, že mi tahle cetka představuje nějakou hrozbu?“
+
+Pokud se hráči zeptají na Beucefalovu mrtvolu, na Strahdovy plány nebo na korunu, může sdělit kteroukoli nebo všechny z následujících informací a občas se odmlčí, aby hráče vyzval, ať „doplní mezery“ a pobaví ho svými dedukcemi:
+
+* Kdysi byl Strahd dobyvatelem – mužem, který srovnával království se zemí a ukoval říši z krve a oceli. Dokud ho však obklopují Mlhy, nemůže dobýt žádné nové země ani obnovit říši, kterou kdysi ztratil. Aby z Mlh unikl, potřeboval tři věci: zpacifikované království, zástup věrných služebníků a – což je nejdůležitější – plán útěku.
+* Když se Strahd probudil ze svého stoletého spánku, zjistil, že se mnohé změnilo. Lid Barovie zapomněl, proč se ho bojí, a jejich purkmistři mu už věrně nesloužili. Jeho služebníci a družky se rozprchli po údolí za vlastními plány a rozmary a svatyni na Yesterském vrchu ukradla „kňourající čarodějnice, která se považovala za zvěstovatelku boha“. „Tyto věci,“ řekl, „bylo třeba vyřešit.“
+* Rychle se pohnul, aby si Lesní svatyni opět přivlastnil a obnovil její pouto se Srdcem žalu. Uložil Rahadinovi, aby pro hrad Ravenloft našel personál a sloužící a zajistil, aby každý z obyvatel pevnosti sloužil vůli svého pána. A povolal své nevěsty a zplozence na hrad Ravenloft a přikázal jim, aby znovu rozprostřeli jeho stín nad údolím. Zlomil vesnici Barovie, zkrotil vlkodlačí smečku a obrátil své síly proti osadám Barovie.
+* Před svým spánkem se Strahd díky neochotné pomoci vistanské věštkyně madam Evy dozvěděl o Velké konjunkci – době, kdy se bariéry mezi světy ztenčí a energie hvězd se seřadí. „Je vázána věštit osud všem, kdo o to žádají,“ řekne Strahd pobaveně. „Když jsem se probudil, vrátil jsem se k ní, abych zjistil, co ode mě Osud žádá k naplnění jejího prastarého proroctví. Muselo to však být řízení Osudu, co mě tam toho dne přivedlo – neboť právě tehdy jsem se poprvé setkal se skupinou podivných cizinců v mých zemích – s příchozími, o nichž stařena řekla, že předznamenávají ‚soumrak jednoho věku‘: konec mého uvěznění.“
+* Za tím účelem vytvořil Strahd ctižádostivý a nebezpečný rituál k útěku z Mlh, v němž Srdce žalu slouží jako jeho vodič a kotva. („Zvláštní relikvie,“ poznamená Strahd a pohlédne na vznášející se Srdce. „Objevilo se v den mého vzkříšení, zdánlivě ukuté z krve, kterou jsem prolil. Nepochybuji, že ho sem umístili mí rádoby žalářníci, ale je nanejvýš ironické, že se má stát mou největší zbraní proti nim.“) Strahdův rituál má čtyři nezbytné složky: zdroj moci, ovládací mechanismus, katalyzátor a oběť.
+* Co se týče zdroje moci: Strahdův plán vyžaduje značné množství moci – mnohem víc, než dokáže dodat sám. Dokud však zůstává spjat se svatyněmi Barovie, může jejich moc vést přímo do Srdce žalu a použít ji v rituálu. Použití svatyní v rituálu také Strahdovi umožní vzít s sebou na Materiální rovinu samotné údolí – i všechny jeho obyvatele. Jelikož Barovie byla jeho posledním dobytím a středobodem jeho moci, Strahd se jí tak snadno nevzdá.
+* Co se týče ovládacího mechanismu: Syrová moc siločar pod svatyněmi je divoká a téměř neovladatelná. I jako jejich pánovi mu je umožní řídit jen znamení božství Paní. Ačkoli se zprvu dozvěděl, že někde v údolí žije dítě s krví Hledačky, jeho špehové ho v [[Arc E - The Missing Vistana|Oblouk E – Pohřešovaná Vistanka]] nedokázali najít – a tak byl nucen v [[Arc J - The Stolen Gem|Oblouk J – Ukradený drahokam]] získat znamení božství ze Šeptající zdi a obětovat přitom své oživlé brnění (**animated armor**) – svou královskou zbroj, symbol svých raných výbojů a moci, kterou kdysi očaroval s pomocí samotného arcimága Khazana –, a vyměnit tak kus své minulosti za příslib své budoucnosti.
+* Co se týče katalyzátoru: Moc a kontrola jsou sice dobrá věc, ale aby prolomil zeď, potřebuje každý dobrý dobyvatel bod útoku. Za tím účelem hodlá Strahd ukout beranidlo schopné prorazit Mlhy – obléhací stroj ukutý z duší samotných Barovanů. Mlhy, jakožto výtvory Temných mocností, se rodí z lhostejnosti, strachu a zoufalství. Aby z Mlh unikl, aniž by vyvolal jejich hněv, hodlá proto Strahd obklopit Srdce žalu skořápkou naříkajících, beznadějných duší. Věří, že když brutálně znovu prosadí svou vládu nad Barovií, jeho poddaní propadnou strachu a zoufalství a jejich duše potemní tak, jak potřebuje. (Pohlcením duší Barovanů může Strahd také využít energii svého útěku k tomu, aby jejich bezduché schránky proměnil v nemrtvé vojáky, a ukout tak novou armádu pro své budoucí výboje.)
+* K manipulaci s dušemi Barovanů potřeboval Strahd mistra magie duší – a našel ho v nenápadném sarkofágu ukrytém v Jantarovém chrámu. Vyňal pozůstatek z jeho vězení, uzavřel ho v krystalických hlubinách Srdce a z jeho mysli vytrhl znalost poutání duší. („Vzpíral se,“ poznamená Strahd, „i když ne dlouho.“)
+* Co se týče oběti: Energie Mlh jsou naladěny na temnotu. Aby unikl z jejich spárů, musel Strahd najít vhodnou náhradu – prokletého tvora, jehož duše je poskvrněna zlem – a obětovat ho jako svého obětního beránka, jehož duše bude Temným mocnostem nabídnuta jako návnada, zatímco Strahd uprchne. Ačkoli Strahd zamýšlel obětovat dr. Rudolpha van Richtena, ani lovce upírů se mu nepodařilo najít, a tak místo něj obětoval Beucefala, svou můru (**nightmare**). („Ach, Beucefale,“ zapěje Strahd tiše, bez jediné stopy lítosti v hlase. „Navždy věrný oř. I ve smrti mi slouží.“)
+
+Strahd může dále sdělit, že nečekal, že hráči odhalí tajemství svatyní, natož že mu je vezmou. „Nicméně,“ řekne s úsměvem, „je štěstí, že – jak se to říká? Ach ano: Každý mrak má stříbrný okraj.“ Tím, že se hráči stali šampiony svatyní, sdělí Strahd, se z nich staly vodiče moci svatyní – což Strahdovi umožnilo znovu získat přístup k jejich energiím. 
+
+Aby je k sobě přilákal, potřeboval jen návnadu. Sáhl po moci, kterou přes sto let ukládal v Srdci žalu, a pak ji vedl skrze bezejmenný pozůstatek, který uloupil z Jantarového chrámu – a který se k jeho potěšení ukázal jako „pozoruhodně rezonující s energiemi siločar údolí“. Touto mocí uvrhl Barovii do věčné noci, vyzvedl zesnulé z hrobů a vyslal proti osadám Barovie mor nemrtvých – obléhání, které skončí jen tehdy, bude-li poražen sám Strahd. „Říká se, že bohové chválí nesobecké a hrdinné,“ řekne Strahd a blýskne zuby. „Já je chválím také – neboť nejsou-li nic jiného, jsou předvídatelní a úžasně snadno se dají řídit.“
+### Strahd útočí
+Boj se Strahdem může začít kterýmkoli z následujících způsobů:
+
+* Pokud hráči aktivují zářivou čepel Slunečního meče a odmítnou ji deaktivovat, aby si s nimi Strahd mohl „promluvit jako civilizovaní lidé“, Strahd vycení zuby a zavrčí. „Roztomilé, byť marné gesto. Možná je čas, abych vám dal lekci, kterou jsem vám měl dát už dávno.“
+* Pokud hráči zaútočí nebo ho k tomu vyzvou, Strahd sevře levou rukou rubín na krku. „Dychtiví,“ zasyčí a oči se mu zablesknou. „Dobrá tedy. Začněme.“
+* Pokud Strahda jejich rozhovor omrzí nebo dokončí výklad svého plánu, jeho oči zalétnou k neviditelnému nebi nahoře a pak zpět k hráčům. „Na tuto chvíli jsem čekal téměř čtyři sta let,“ řekne. „Konečně už čekat nebudu.“
+
+Před začátkem boje nebo s jeho začátkem přikáže Strahd Sashe, aby se s jeho korunou vrátila do <span class="citation">K60. North Tower Peak (p. 74)</span> a čekala, až ji zavolá. Pokud má dost času, Strahd ji jemně pohladí po tváři a řekne: „První z mých žen – dlouho jsi čekala na den mého triumfu. Až se vrátíš, budu mít ty, které jsi kdysi považovala za zachránce, odbyté a pohlédneš na první noc mé věčné vlády.“
+## U5d. Poslední bitva
+### Bitva začíná
+Když začne poslední bitva, přečtěte:
+
+<div class="description">
+<p>Pevností projede mohutné zachvění. Křišťálové srdce pulzuje oslnivým, oslepujícím světlem – a z hory pod vámi se ozve mohutné a strašlivé dunění, které se rozléhá sténáním drolícího se kamene. Podlaha se náhle <em>zhoupne</em> a pak se zhoupne na druhou stranu. Do stěn věže buší strašlivý řev vzduchu, oblohou se žene vichřice a mraky trhají blesky. Na okamžik máte pocit, jako by se vaše váha zdvojnásobila – dokud to v dálce, za vnějšími hradbami pevnosti, neuvidíte:</p>
+<p>Hory padají – ba dokonce se vzdalují.</p>
+<p>Ale ne – hrad <em>stoupá</em>.</p>
+<p>V dálce září na krví potřísněném nebi třináct hvězd.</p>
+<p>„Čas nadešel,“ pronese Strahd vážně. „Hodina mého vysvobození je konečně tu – a tato pevnost bude zbraní, která roztříští okovy, jež mě poutají.“</p>
+</div>
+
+Hráč, který si okolí hradu prohlédne zvenčí věže, může potvrdit, že se hrad odtrhl od Skalního pilíře Ravenloftu a stoupá do vzduchu.
+
+> [!combat]- **Boj – Prastarý**  
+> **Úroveň boje**: Krvavý (první fáze), Krvavý (druhá fáze), Krvavý (třetí fáze)
+> **Očekávaná úroveň postav**: 10
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Očekávaná ztráta HP:** 45 % (první fáze), 45 % (druhá fáze), 45 % (třetí fáze), celkem 136 %
 > 
-> ### **Balancing:**
-> If you have fewer or more than 5 players, modify the encounter in the following ways:
+> ### **Vyvážení:**
+> Pokud máte méně nebo více než 5 hráčů, upravte střetnutí následovně:
 >
-> | Number of Players | Modification |
+> | Počet hráčů | Úprava |
 > |-|-|
-> | 3 | Reduce Strahd's hit points in each phase to 247. <ul><li>In his first phase, reduce the damage of his ***Vampiric Touch*** attack to 2d6 necrotic damage. Reduce the damage of his ***Lightning Bolt*** and ***Circle of Sickness*** to 6d6 damage. Reduce the damage of his ***Blindness/Deafness*** reaction to 1d10. </li><li>In his second phase, reduce his ***Longsword*** attack to 1d10+5 slashing damage and 1d4 necrotic damage. Reduce the damage of his ***Umbral Net*** to 1d10. Reduce the damage of his ***Thunderous Wave*** to 2d8. Reduce the damage of his ***Dark Volley*** to 3d8.</li> <li>In his third phase, reduce his ***Unarmed Strike*** attack to 1d8+5 piercing damage and 2d6 necrotic damage. Reduce his ***Bats' Frenzy*** to 4d4 necrotic damage. Reduce his ***Predator's Fury*** to 1d10+5 force damage. </li></ul>|
-> | 4 | Reduce Strahd's hit points in each phase to 289. <ul><li> In his first phase, reduce his Multiattack to only one use of ***Vampiric Touch*** and one use of ***Telekinetic Grasp***. Reduce the damage of his ***Lightning Bolt*** and ***Circle of Sickness*** to 5d6 damage. Reduce the damage of his ***Blindness/Deafness*** reaction to 1d12. </li><li> In his second phase, reduce his ***Longsword*** attack to 1d10+5 slashing damage and 1d8 necrotic damage. Reduce the damage of his ***Umbral Net*** to 1d12. Reduce the damage of his ***Thunderous Wave*** to 2d10. Reduce the damage of his ***Dark Volley*** to 3d10. </li><li> In his third phase, reduce his ***Unarmed Strike*** attack to 1d8+5 piercing damage and 3d6 necrotic damage. Reduce his ***Bats' Frenzy*** to 2d12 necrotic damage. Reduce his ***Predator's Fury*** to 2d8+5 force damage. </li></ul>|
-> | 6 | Increase Strahd's hit points in each phase to 373. <ul><li> In his first phase, increase his ***multiattack*** to either two attacks with ***Vampiric Touch*** or one attack of ***Vampiric Touch*** and two uses of ***Telekinetic Grasp***. Increase the damage of his ***Lightning Bolt*** and ***Circle of Sickness*** to 9d6 damage. Increase the damage of his ***Blindness/Deafness*** reaction to 2d8. </li><li> In his second phase, increase his ***Longsword*** attack to 1d10+5 slashing damage and 2d8 necrotic damage. Increase the damage of his ***Umbral Net*** to 2d8. Increase the damage of his ***Thunderous Wave*** to 3d10. Increase the damage of his ***Dark Volley*** to 4d10. </li><li> In his third phase, increase his ***Unarmed Strike*** attack to 1d8+5 piercing damage and 5d6 necrotic damage. Increase his ***Bats' Frenzy*** to 4d8 necrotic damage. Increase his ***Predator's Fury*** to 2d12+5 force damage. </li></ul>|
+> | 3 | Snižte Strahdovy hit pointy v každé fázi na 247. <ul><li>V první fázi snižte zranění jeho útoku ***Vampiric Touch*** na 2d6 necrotic damage. Snižte zranění jeho ***Lightning Bolt*** a ***Circle of Sickness*** na 6d6 damage. Snižte zranění jeho reakce ***Blindness/Deafness*** na 1d10. </li><li>Ve druhé fázi snižte jeho útok ***Longsword*** na 1d10+5 slashing damage a 1d4 necrotic damage. Snižte zranění jeho ***Umbral Net*** na 1d10. Snižte zranění jeho ***Thunderous Wave*** na 2d8. Snižte zranění jeho ***Dark Volley*** na 3d8.</li> <li>Ve třetí fázi snižte jeho útok ***Unarmed Strike*** na 1d8+5 piercing damage a 2d6 necrotic damage. Snižte jeho ***Bats' Frenzy*** na 4d4 necrotic damage. Snižte jeho ***Predator's Fury*** na 1d10+5 force damage. </li></ul>|
+> | 4 | Snižte Strahdovy hit pointy v každé fázi na 289. <ul><li> V první fázi snižte jeho Multiattack na jedno použití ***Vampiric Touch*** a jedno použití ***Telekinetic Grasp***. Snižte zranění jeho ***Lightning Bolt*** a ***Circle of Sickness*** na 5d6 damage. Snižte zranění jeho reakce ***Blindness/Deafness*** na 1d12. </li><li> Ve druhé fázi snižte jeho útok ***Longsword*** na 1d10+5 slashing damage a 1d8 necrotic damage. Snižte zranění jeho ***Umbral Net*** na 1d12. Snižte zranění jeho ***Thunderous Wave*** na 2d10. Snižte zranění jeho ***Dark Volley*** na 3d10. </li><li> Ve třetí fázi snižte jeho útok ***Unarmed Strike*** na 1d8+5 piercing damage a 3d6 necrotic damage. Snižte jeho ***Bats' Frenzy*** na 2d12 necrotic damage. Snižte jeho ***Predator's Fury*** na 2d8+5 force damage. </li></ul>|
+> | 6 | Zvyšte Strahdovy hit pointy v každé fázi na 373. <ul><li> V první fázi zvyšte jeho ***multiattack*** buď na dva útoky ***Vampiric Touch***, nebo na jeden útok ***Vampiric Touch*** a dvě použití ***Telekinetic Grasp***. Zvyšte zranění jeho ***Lightning Bolt*** a ***Circle of Sickness*** na 9d6 damage. Zvyšte zranění jeho reakce ***Blindness/Deafness*** na 2d8. </li><li> Ve druhé fázi zvyšte jeho útok ***Longsword*** na 1d10+5 slashing damage a 2d8 necrotic damage. Zvyšte zranění jeho ***Umbral Net*** na 2d8. Zvyšte zranění jeho ***Thunderous Wave*** na 3d10. Zvyšte zranění jeho ***Dark Volley*** na 4d10. </li><li> Ve třetí fázi zvyšte jeho útok ***Unarmed Strike*** na 1d8+5 piercing damage a 5d6 necrotic damage. Zvyšte jeho ***Bats' Frenzy*** na 4d8 necrotic damage. Zvyšte jeho ***Predator's Fury*** na 2d12+5 force damage. </li></ul>|
 
-> [!info]+ **Strahd’s Statistics**
-> See [[Strahd von Zarovich#Strahd’s Tactics|Strahd’s Tactics]] for more information about Strahd’s statistics and tactics in battle.
+> [!info]+ **Strahdovy statistiky**
+> Další informace o Strahdových statistikách a taktice v boji najdete v [[Strahd von Zarovich#Strahd’s Tactics|Strahdova taktika]].
 
-> [!info]+ **The Heart of Sorrow**
-> The Heart of Sorrow can’t be moved and is immune to all damage while Strahd lives. It’s held aloft by the will of Strahd, and isn’t affected by *dispel magic* or similar magic. In addition, it has the following properties while channeling its stores of power:
+> [!info]+ **Srdce žalu**
+> Dokud Strahd žije, Srdcem žalu nelze pohnout a je imunní vůči všem zraněním. Ve vzduchu ho drží Strahdova vůle a nepůsobí na něj *dispel magic* ani podobná magie. Navíc má, dokud vede své zásoby moci, následující vlastnosti:
 >
-> ***Sanguine Bond.*** When combat begins, Strahd can cause a spectral network of crimson veins to emanate from the Heart, connecting it to each creature within 100 feet. If a connected creature would deal damage to the Heart, that creature takes that much damage instead. Additionally, on initiative count 20 of each round of combat, Strahd can force any number of connected creatures to succeed on a DC 19 Constitution saving throw or have their maximum hit points each reduced by 2 (1d4), or 5 (2d4) if it’s raining blood. If this effect reduces a creature's maximum hit points to 0, the creature dies.
+> ***Krevní pouto (Sanguine Bond).*** Když začne boj, může Strahd ze Srdce vyslat přízračnou síť karmínových žil, která ho spojí s každým tvorem do 100 stop. Pokud by spojený tvor způsobil Srdci zranění, utrpí toto zranění místo něj on sám. Navíc na iniciativě 20 každého kola boje může Strahd přinutit libovolný počet spojených tvorů, aby uspěli v záchranném hodu na Constitution se DC 19, jinak se maximum hit pointů každého z nich sníží o 2 (1d4), nebo o 5 (2d4), pokud prší krev. Pokud tento účinek sníží maximum hit pointů tvora na 0, tvor zemře.
 >
-> ***Evil's Heart.*** While he’s connected to the Heart, being in sunlight doesn't cause Strahd to have disadvantage on attack rolls and ability checks. (Strahd still takes radiant damage when he starts his turn in sunlight.)
+> ***Srdce zla (Evil's Heart).*** Dokud je Strahd spojen se Srdcem, sluneční světlo mu nezpůsobuje nevýhodu (disadvantage) k hodům na útok a ověřením vlastností. (Strahd stále utrpí radiant damage, když začne svůj tah na slunečním světle.)
 >
-> In addition, while connected to the Heart, Strahd can use the Heart to take one of the following lair actions on initiative count 20 of each round of combat, depending on his phase:
+> Navíc, dokud je se Srdcem spojen, může Strahd pomocí Srdce na iniciativě 20 každého kola boje provést jednu z následujících akcí doupěte (lair actions), v závislosti na své fázi:
 >
-> ***Baneful Curse (Mage Phase Only)***. Up to three creatures connected to the Heart must make a DC 19 Charisma saving throw. Whenever a target that fails this saving throw makes an attack roll or a saving throw before the start of the Heart's next turn, the target must roll a d4 and subtract the number rolled from the attack roll or saving throw.
+> ***Zhoubná kletba (Baneful Curse) (jen fáze Mága)***. Až tři tvorové spojení se Srdcem musí provést záchranný hod na Charisma se DC 19. Kdykoli cíl, který v tomto záchranném hodu neuspěl, provede před začátkem příštího tahu Srdce hod na útok nebo záchranný hod, musí hodit d4 a hozené číslo od hodu na útok či záchranného hodu odečíst.
 > 
-> ***Baleful Command (Soldier Phase Only).*** The Heart telepathically speaks a one-word command to a creature connected to it. The target must succeed on a DC 19 Wisdom saving throw or be charmed by Strahd until the end of its next turn. While charmed in this way, the target must use its action to follow the command. The target automatically succeeds on the saving throw if the Heart's command is directly harmful to it.
+> ***Zlověstný povel (Baleful Command) (jen fáze Vojáka).*** Srdce telepaticky vysloví jednoslovný povel tvoru, který je s ním spojen. Cíl musí uspět v záchranném hodu na Wisdom se DC 19, jinak je až do konce svého příštího tahu Strahdem okouzlen (charmed). Dokud je takto okouzlen, musí cíl svou akcí uposlechnout povel. Cíl v záchranném hodu automaticky uspěje, pokud je povel Srdce pro něj přímo škodlivý.
 > 
-> ***Arterial Binding (Vampire Phase Only).*** Up to two creatures connected to the Heart must succeed on a DC 19 Strength saving throw or be grappled by the Heart (escape DC 19) until initiative count 20 of the next round of combat.
+> ***Tepenné spoutání (Arterial Binding) (jen fáze Upíra).*** Až dva tvorové spojení se Srdcem musí uspět v záchranném hodu na Strength se DC 19, jinak je Srdce uchvátí (grappled; únik DC 19) až do iniciativy 20 příštího kola boje.
 >
-> ***Tower's Fury.*** The tower around the Heart shakes and pitches violently. Any creature on the stairs or hanging on a tower wall must succeed on a DC 10 Dexterity saving throw or fall to the base of the tower. Creatures with the Spider Climb feature, as well as creatures crawling on the staircase or lying prone on the stairs, succeed automatically.
+> ***Zuřivost věže (Tower's Fury).*** Věž kolem Srdce se prudce otřásá a kymácí. Každý tvor na schodech nebo zavěšený na stěně věže musí uspět v záchranném hodu na Dexterity se DC 10, jinak spadne až na úpatí věže. Tvorové s vlastností Spider Climb a tvorové, kteří se po schodišti plazí nebo na schodech leží (prone), uspějí automaticky.
 >
-> Each time Strahd uses one of these lair actions, read:
+> Pokaždé, když Strahd použije jednu z těchto akcí doupěte, přečtěte:
 >
 > ---
 > 
-> *The Heart’s beat skips, and a small crack appears across its surface. A line of blood weeps from the wound, the light surrounding it flickering, then briefly dimming.*
+> *Tlukot Srdce zakolísá a po jeho povrchu se objeví malá prasklina. Z rány vytéká pramínek krve a světlo kolem ní zabliká a pak nakrátko zeslábne.*
 > 
 > ---
 >
-> Each crack has AC 15 and 10 hit points, and is immune to psychic and poison damage. If the players reduce a crack to 0 hit points, Strahd takes 20 psychic damage and can’t use the Heart’s lair actions for one round.
+> Každá prasklina má AC 15 a 10 hit pointů a je imunní vůči psychic a poison damage. Pokud hráči sníží prasklinu na 0 hit pointů, Strahd utrpí 20 psychic damage a jedno kolo nemůže používat akce doupěte Srdce.
 > 
-> Otherwise, on initiative counts 15, 10, and 5 of each round that Strahd uses one of these lair actions, read or paraphrase:
+> Jinak na iniciativě 15, 10 a 5 každého kola, v němž Strahd použije jednu z těchto akcí doupěte, přečtěte nebo převyprávějte:
 > 
 > ---
 > 
-> *The Heart’s crack grows smaller, its cascade of blood growing thinner.*
+> *Prasklina v Srdci se zmenšuje a proud krve slábne.*
 > 
 > ---
 >
-> The crack vanishes entirely on initiative count 0.
+> Prasklina na iniciativě 0 úplně zmizí.
 
-> [!info]+ **Unnatural Weather**
-> When the battle begins, Castle Ravenloft is pelted by light precipitation. When Strahd’s first phase is defeated, this increases to <span class="citation">heavy precipitation (Dungeon Master’s Guide, p. 110)</span>. When Strahd’s second phase is defeated, the precipitation continues, but rains blood instead of water.
+> [!info]+ **Nepřirozené počasí**
+> Když bitva začne, bičuje hrad Ravenloft slabý déšť. Když je poražena Strahdova první fáze, zesílí na <span class="citation">heavy precipitation (Dungeon Master’s Guide, p. 110)</span>. Když je poražena Strahdova druhá fáze, liják pokračuje, ale místo vody prší krev.
 
-Strahd begins the battle in his Mage form. While in this phase, Strahd prefers to fight within <span class="citation">K20. Heart of Sorrow (p. 59)</span>, using his *misty step* spell to avoid the reach of melee combatants.
-### Visions of Death
-When Strahd’s Mage phase is reduced to 0 hit points, read the following, modifying the text as necessary to reflect each non-player character’s current status:
-
-<div class="description">
-<p>Ruby shards scatter across the ancient stones of Castle Ravenloft, catching the faint light of flickering torches. With a wave of his hand, Strahd rips the broken focus from his throat and casts it to the ground. His voice, a low, cold, echo, fills the silence.</p>
-<p>“Well played—but you’re too late," he says, tone dripping with amusement and scorn. His lips curl into the faintest of smiles. “The end has finally begun."</p>
-<p>A sickening throb pulses from the Heart of Sorrow through the tendrils that bind you, and your vision swims. For a moment, the castle walls dissolve—and in their place comes a flood of harrowing images intertwining with reality.</p>
-<p>The visions flicker—and you recognize the village of Barovia, its slouching buildings shrouded in gloom. A chaotic melee fills its streets: villagers wielding axes, swords, and even torches pitchforks as they fight back against the oncoming tide. A flood of undead pushes back from every direction, dozens of the shambling dead throwing themselves forward against the few pockets of resistance. “Fall back!" comes a voice, desperate and hoarse as it cuts through the din of steel and screams. “Fall back!"</p>
-<p>The vision flickers again, and you see the town of Vallaki, its palisade walls groaning beneath the weight of the oncoming siege. The dead climb atop one another in mounds ten feet high, decaying hands grasping for purchase as the town’s guards try to frantically fight back. The undead lay siege in every direction, from every angle; for every guard that defends the walls, two hordes go ignored, hollow eyes peering down at the bleeding town below. From within the walls, a chorus of screams rings out through the air.</p>
-<p><em>Flicker</em>. The defenders of Krezk bellow in fury and fear as the undead tide threatens to drown their stone walls. The village’s mighty wooden gates splinter and quake as a pack of decaying direwolves slam against them with all their might. Black arrows fly down through the air, but the beasts press forward, unharmed. Somewhere in the distance, a bell is ringing.</p>
-<p><em>Flicker</em>. The inside of the Wizard of Wines. Adrian Martikov clutches a sword to his chest—and roars as a pale-skinned ghoul barrels against the door, its poisonous claws reaching for his throat. Ten feet away, Stefania and Dag, their flesh covered in black raven’s feathers, do battle with two others—but each blow brings them one step back. Not far behind them, Claudiu pulls his young siblings close and loads a bolt into his crossbow, his face ashen and hands trembling with fear.</p>
-<p>Flicker. The towering crater of Soldav—but with no mountain-mist to protect it. Undead spill from the cliff’s walls like a waterfall, pouring forth and tearing through the encampment. Chief Diegia fights at the vanguard, but is soon surrounded by a half-dozen of the dead. With horror, she watches as her people are separated, exhausted, and overwhelmed. “To me!" she howls. “Warriors, to me!"</p>
-<p><em>Flicker</em>.</p>
-<p>The stone of Castle Ravenloft returns. Strahd smiles, but there is no joy in it—only quiet satisfaction. His ruby clasp removed, the cape falls from his back and collapses onto the ground. With a practiced ease, he draws his longsword from its sheath, its cruel edge glinting with anticipation.</p>
-<p>“You wish to dance?" he says. “Then let us dance."</p>
-</div>
-
-In his Soldier phase, Strahd moves freely between <span class="citation">K20. Heart of Sorrow (p. 59)</span> and <span class="citation">K57. Tower Roof (p. 72)</span>, though he prefers to linger upon <span class="citation">K58. Bridge (p. 73)</span> and use his ***longsword*** and ***thunderous wave*** features to push players off of the bridge onto <span class="citation">K53. Rooftop (p. 71)</span>.
-
-> [!info]+ **Ascending the Walls**
-> A character attempting to ascend or descend the exterior walls of <span class="citation">K20. Heart of Sorrow (p. 59)</span> or <span class="citation">K57. Tower Roof (p. 72)</span> must make a DC 17 Strength (Athletics) check. If the check succeeds, the character moves at half speed up or down the wall, as desired. On a check result of 8-16, the character neither gains nor loses ground; on a result of 5 or less, the character falls and takes 1d6 bludgeoning damage per 10 feet fallen, landing prone on the rooftop below.
-
-### Visions of Life
-When Strahd’s Soldier phase is reduced to 0 hit points, read the following, modifying the text as necessary to reflect each non-player character’s current status:
+Strahd začíná bitvu ve své podobě Mága. V této fázi Strahd raději bojuje v <span class="citation">K20. Heart of Sorrow (p. 59)</span> a kouzlem *misty step* se vyhýbá dosahu bojovníků na blízko.
+### Vize smrti
+Když fáze Mága klesne na 0 hit pointů, přečtěte následující text a upravte ho podle potřeby tak, aby odpovídal aktuálnímu stavu každé cizí postavy:
 
 <div class="description">
-<p>With a thunderous shriek, Strahd’s sword shatters into pieces, sending echoes that reverberate off the castle walls. Strahd eyes the broken hilt with disgust, and lets it slip from his grasp. He turns to you and sneers.</p>
-<p>“You fight well," he says, his voice hollow and cold. His nostrils pull back, becoming batlike slits; his claws grow longer, and his fangs even sharper. His eyes glint with crimson light. “But your doom is nigh, and your friends have surely fallen."</p>
-<p>He raises a hand—and snaps his fingers.</p>
-<p>The world flickers once more.</p>
-<p>You’re back in Soldav. The icy mists roil, and blood stains the snow. There’s no sign of Diegia—and the Mountain Folk have fallen back. Corpses litter the crater in every direction. In the distance, you can see the battle raging on.</p>
-<p>And then—the frontline opens, and a new band of warriors marches forth.</p>
-<p>Diona, mounted upon a mighty elk, raises her stone spear in the air and bellows defiance. Beside and towering above them, the ethereal form of Chief Kavan, mounted upon a ghostly giant elk of his own, leads a train of whooping spirits marching forward. Bestial spirits—a giant bear, an enormous eagle, and ravenous wolf—raze the undead before them as Chief Diegia raises a rallying cry. Overhead, a sky-splitting shriek pierces the air—and the great shadow of the roc of Mount Ghakis plunges through the clouds.</p>
-<p><em>Flicker</em>. The Wizard of Wines returns—and the Martikovs are no longer alone. Gleaming shades, clad in shining mail, step forth from the shadows to rend the grotesque horde. The wereravens crow with gleeful defiance as two radiant spirits—the familiar forms of Vladimir Horngaard and Sir Godfrey Gwilym—fight side-by-side, leading the Order of the Silver Dragon to battle once more.</p>
-<p><em>Flicker</em>. The stone walls of Kezk—and a lone figure soaring high above the fray. With a note of purity and grace, Ithuriel plunges from the sky, his wings shining with divine light. His radiant mace cleaves through the undead masses as, below, the Belviews rip and tear with ferocious tenacity. An undead direwolf roars and stumbles back as two massive wolves, their eyes alight with human intelligence, tackle it to the ground.</p>
-<p><em>Flicker</em>. Grim-faced figures, their blades burning with baneful fire, begin to turn back the lurching tide. Fiona Wachter stands above them, commanding their fury with deadly precision. Father Lucian stands beside her, a storm of swirling suns filling the air around them as the arrows of the dusk elves fall like a black cloud to meet their victims far below.</p>
-<p>You hear a child’s voice cut through the chaos—“The northern gate! It’s about to fall!"—and see Arabelle not far away, Luvash and Arrigal destroying any shadow that dares step too close. As her warning rings through the air, a pair of cloaked figures take to the skies—and Victor Vallakovich and Kasimir Velikov begin to rain fire down upon the monsters below.</p>
-<p><em>Flicker</em>. The villagers of Barovia fight fiercely from their barricades—and Dr. Rudolph van Richten shouts orders from the vanguard. As his blade cleaves an elegant dance, rusted nails and broken boards whirl through the air in an unseen wind, the spirit of Erasmus van Richten flickering through the streets. At the backlines, Father Donavich kneels before the wounded, his hands alight with golden life as Doru, fangs bared and claws outstretched, cuts down undead with fierce abandon.</p>
-<p>And then, as Ismark fights his way forward beside them, a shimmering, spectral figure joins the fray: the spirit of Sergei von Zarovich, his armor and sword shining like the sun. “To arms!" Ismark shouts, his deep voice ringing across the din. “For light! For freedom! For Barovia!"</p>
-<p><em>Flicker</em>. <em>Flicker</em>. <em>Flicker</em>. The visions blur together, forming a seamless whole. A radiant beacon that shines with glorious hope. Three shrines that shake with vengeful joy. A land that has heard your call, again and again—and listened.</p>
-<p>The visions melt away—and the castle returns once more.</p>
-<p>Strahd’s sneer has given way to a snarl, his face stony and cold. “This changes nothing," he whispers—and throws himself forward like a beast.</p>
+<p>Po prastarých kamenech hradu Ravenloft se rozletí rubínové střepy a zachytí slabé světlo mihotavých pochodní. Mávnutím ruky si Strahd strhne zlomené ohnisko z hrdla a odhodí ho na zem. Ticho naplní jeho hlas, tichá, chladná ozvěna.</p>
+<p>„Dobře zahráno – ale přicházíte příliš pozdě,“ řekne tónem, z něhož kape pobavení a pohrdání. Rty se mu zkřiví v nepatrném úsměvu. „Konec konečně začal.“</p>
+<p>Ze Srdce žalu projde úponky, které vás poutají, nechutné pulzování a zrak se vám rozmaže. Na okamžik se hradní zdi rozplynou – a na jejich místo vtrhne záplava drásavých obrazů, které se proplétají se skutečností.</p>
+<p>Vize zablikají – a poznáváte vesnici Barovie, jejíž shrbené domy halí šero. Její ulice zaplňuje chaotická vřava: vesničané se sekerami, meči, ba i pochodněmi a vidlemi se brání blížícímu se přívalu. Záplava nemrtvých se tlačí ze všech stran a desítky šourajících se mrtvých se vrhají proti několika málo ohniskům odporu. „Ustupte!“ ozve se hlas, zoufalý a chraplavý, který proniká rachotem oceli a křikem. „Ustupte!“</p>
+<p>Vize znovu zabliká a vidíte město Vallaki, jehož palisádové hradby sténají pod tíhou blížícího se obléhání. Mrtví šplhají jeden na druhého v hromadách deset stop vysokých a rozkládající se ruce hledají oporu, zatímco se městská stráž zoufale snaží bránit. Nemrtví obléhají ze všech stran, ze všech úhlů; na každého strážného, který brání hradby, připadají dvě hordy, kterým se nikdo nebrání, a jejich duté oči shlížejí na krvácející město pod sebou. Zevnitř hradeb se vzduchem nese sbor výkřiků.</p>
+<p><em>Záblesk</em>. Obránci Krezku řvou zuřivostí a strachem, zatímco příval nemrtvých hrozí zaplavit jejich kamenné hradby. Mohutné dřevěné brány vesnice se tříští a chvějí, jak do nich vší silou buší smečka rozkládajících se obřích vlků. Vzduchem létají černé šípy, ale bestie se valí vpřed bez úhony. Kdesi v dálce zvoní zvon.</p>
+<p><em>Záblesk</em>. Nitro Čaroděje vín. Adrian Martikov si tiskne meč k hrudi – a zařve, když se do dveří vřítí ghúl s bledou kůží a sápe se mu jedovatými drápy po hrdle. Deset stop od něj bojují Stefania a Dag, s tělem pokrytým černým havraním peřím, se dvěma dalšími – ale každá rána je zatlačí o krok zpět. Nedaleko za nimi si Claudiu přitahuje své mladší sourozence k sobě a nabíjí šipku do kuše, tvář popelavou a ruce roztřesené strachem.</p>
+<p>Záblesk. Tyčící se kráter Soldavu – ale bez horské mlhy, která by ho chránila. Nemrtví se valí ze stěn útesu jako vodopád, řinou se dolů a prodírají se táborem. Náčelnice Diegia bojuje v předním voji, ale brzy ji obklopí půl tuctu mrtvých. S hrůzou přihlíží, jak je její lid rozdělován, vyčerpáván a přemáhán. „Ke mně!“ zavyje. „Bojovníci, ke mně!“</p>
+<p><em>Záblesk</em>.</p>
+<p>Kámen hradu Ravenloft se vrátí. Strahd se usměje, ale není v tom žádná radost – jen tiché zadostiučinění. Jelikož mu rubínová spona chybí, plášť mu sklouzne ze zad a složí se na zem. S nacvičenou lehkostí vytáhne z pochvy dlouhý meč a jeho krutá čepel se dychtivě zaleskne.</p>
+<p>„Chcete tančit?“ řekne. „Tak si zatančeme.“</p>
 </div>
 
-In his Vampire phase, Strahd prefers to fight on and around <span class="citation">K57. Tower Roof (p. 72)</span>, using his ***night’s retreat*** to cling to its exterior walls before returning to the fray.
-## U5e. The Collapsing Castle
-When Strahd dies, read:
+Ve své fázi Vojáka se Strahd volně pohybuje mezi <span class="citation">K20. Heart of Sorrow (p. 59)</span> a <span class="citation">K57. Tower Roof (p. 72)</span>, ačkoli se nejraději zdržuje na <span class="citation">K58. Bridge (p. 73)</span> a svým ***longsword*** a ***thunderous wave*** shazuje hráče z mostu na <span class="citation">K53. Rooftop (p. 71)</span>.
+
+> [!info]+ **Šplhání po zdech**
+> Postava, která se pokouší vyšplhat nebo slézt po vnějších zdech <span class="citation">K20. Heart of Sorrow (p. 59)</span> nebo <span class="citation">K57. Tower Roof (p. 72)</span>, musí provést ověření Strength (Athletics) se DC 17. Pokud ověření uspěje, postava se po zdi pohybuje poloviční rychlostí nahoru či dolů, jak si přeje. Při výsledku 8–16 postava ani nepostoupí, ani neztratí; při výsledku 5 či nižším postava spadne, utrpí 1d6 bludgeoning damage za každých 10 stop pádu a přistane ležící (prone) na střeše pod sebou.
+### Vize života
+Když fáze Vojáka klesne na 0 hit pointů, přečtěte následující text a upravte ho podle potřeby tak, aby odpovídal aktuálnímu stavu každé cizí postavy:
 
 <div class="description">
-<p>Strahd stiffens, then staggers back. A shudder seems to go through him, followed by a flash of surprise. Surprise turns to rage, and the keep trembles with fury, shaking dust from the ceiling.</p>
-<p>"I am the Ancient," he gasps. "I am the Land. I am—"</p>
-
-<p>The dark orbs of his eyes wither and sink into his skull as his corpse deteriorates before you, his limbs, then his torso, crumbling to ash. In a matter of moments, only bones, dust, and noble garb remain.</p>
-<p>Strahd von Zarovich, the dark lord of Barovia, is dead and gone.</p>
+<p>S hromovým zaječením se Strahdův meč roztříští na kusy a ozvěna se odráží od hradních zdí. Strahd se na zlomený jílec zhnuseně podívá a nechá ho vyklouznout z ruky. Otočí se k vám a ušklíbne se.</p>
+<p>„Bojujete dobře,“ řekne dutým, chladným hlasem. Chřípí se mu stáhne a promění v netopýří štěrbiny; drápy se mu prodlouží a tesáky ještě zostří. Oči mu zazáří karmínovým světlem. „Ale vaše zkáza je blízko a vaši přátelé jistě padli.“</p>
+<p>Zvedne ruku – a luskne prsty.</p>
+<p>Svět znovu zabliká.</p>
+<p>Jste zpátky v Soldavu. Ledové mlhy se valí a sníh je potřísněný krví. Po Diegii není ani stopy – a Horský lid ustoupil. Kráter je na všech stranách posetý mrtvolami. V dálce vidíte, že bitva stále zuří.</p>
+<p>A pak – přední linie se otevře a vpřed vyrazí nová skupina válečníků.</p>
+<p>Diona v sedle mohutného losa zvedne do vzduchu své kamenné kopí a zařve vzdorem. Vedle nich a vysoko nad nimi vede přízračná podoba náčelníka Kavana, v sedle vlastního přízračného obřího losa, průvod jásajících duchů, kteří kráčejí vpřed. Zvířecí duchové – obří medvěd, obrovský orel a hladový vlk – srovnávají nemrtvé před sebou se zemí, zatímco náčelnice Diegia vydá shromažďovací pokřik. Nad hlavami protne vzduch skřek, který jako by rozpoltil nebe – a velký stín roka z hory Ghakis se střemhlav vrhne skrze mraky.</p>
+<p><em>Záblesk</em>. Čaroděj vín se vrátí – a Martikovovi už nejsou sami. Ze stínů vystupují zářící přízraky oděné v lesklé kroužkové zbroji, aby rozsápaly groteskní hordu. Havranodlaci krákají v rozjařeném vzdoru, zatímco dva zářiví duchové – povědomé podoby Vladimíra Horngaarda a sira Godfreyho Gwilyma – bojují bok po boku a znovu vedou Řád stříbrného draka do bitvy.</p>
+<p><em>Záblesk</em>. Kamenné hradby Krezku – a osamělá postava, která se vznáší vysoko nad vřavou. S tónem čistoty a ladnosti se Ithuriel vrhne z nebe a jeho křídla září božským světlem. Jeho zářivý palcát rozráží masy nemrtvých, zatímco dole Belviewovi trhají a rvou se zuřivou houževnatostí. Nemrtvý obří vlk zařve a zapotácí se dozadu, když ho dva mohutní vlci, jejichž oči září lidskou inteligencí, strhnou k zemi.</p>
+<p><em>Záblesk</em>. Zachmuřené postavy, jejichž čepele hoří zhoubným ohněm, začínají vrávoravý příval obracet zpět. Nad nimi stojí Fiona Wachter a se smrtící přesností řídí jejich zuřivost. Vedle ní stojí otec Lucian a vzduch kolem nich zaplňuje bouře vířících sluncí, zatímco šípy soumračných elfů padají jako černý mrak na své oběti hluboko dole.</p>
+<p>Vřavou pronikne dětský hlas – „Severní brána! Už padá!“ – a nedaleko vidíte Arabelle, zatímco Luvash a Arrigal ničí každý stín, který se odváží přiblížit. Jak se její varování nese vzduchem, vznese se do nebe dvojice postav v pláštích – a Victor Vallakovich a Kasimir Velikov začnou na nestvůry dole snášet déšť ohně.</p>
+<p><em>Záblesk</em>. Vesničané z Barovie zuřivě bojují ze svých barikád – a dr. Rudolph van Richten udílí z předního voje rozkazy. Zatímco jeho čepel krouží v elegantním tanci, vzduchem víří v neviditelném větru rezavé hřebíky a rozlámaná prkna a ulicemi se mihotá duch Erasma van Richtena. V zadních řadách klečí otec Donavich nad raněnými, ruce mu září zlatým životem, zatímco Doru s vyceněnými tesáky a roztaženými drápy s divokou bezuzdností kosí nemrtvé.</p>
+<p>A pak, jak se vedle nich vpřed probojovává Ismark, přidá se k vřavě třpytivá, přízračná postava: duch Sergeie von Zarovich, jehož zbroj a meč září jako slunce. „Do zbraně!“ zakřičí Ismark a jeho hluboký hlas se nese vřavou. „Za světlo! Za svobodu! Za Barovii!“</p>
+<p><em>Záblesk</em>. <em>Záblesk</em>. <em>Záblesk</em>. Vize se slévají v jeden plynulý celek. Zářivý maják, který svítí slavnou nadějí. Tři svatyně, které se chvějí pomstychtivou radostí. Země, která slyšela vaše volání, znovu a znovu – a naslouchala.</p>
+<p>Vize se rozplynou – a hrad se znovu vrátí.</p>
+<p>Strahdův úšklebek ustoupil zavrčení a jeho tvář je kamenná a chladná. „To nic nemění,“ zašeptá – a vrhne se vpřed jako šelma.</p>
 </div>
 
-One round after Strahd dies, read:
+Ve své fázi Upíra Strahd nejraději bojuje na <span class="citation">K57. Tower Roof (p. 72)</span> a kolem ní a svým ***night’s retreat*** se přichytí na její vnější zdi, než se vrátí do boje.
+## U5e. Hroutící se hrad
+Když Strahd zemře, přečtěte:
 
 <div class="description">
-<p>The shroud of souls around the crystalline heart dissipates. Blood pours from the heart’s surface, its light flickering, then extinguishing as its crystalline mass melts away. The crimson light that illuminated the keep dims, then vanishes, leaving the tower a hollow, empty husk.</p>
-<p>The floor of the keep trembles—then lurches. For a moment, you feel near-weightless—then the sensation comes again as a terrible, deep <em>groan</em> echoes through the tower.</p>
-<p>Beyond the walls of the keep, you see it: the peaks of the mountains are rising once more.</p>
-<p>And the castle is falling.</p>
+<p>Strahd ztuhne a pak se zapotácí dozadu. Zdá se, že jím projede zachvění, po němž následuje záblesk překvapení. Překvapení se změní v zuřivost a pevnost se chvěje vztekem, až se ze stropu sype prach.</p>
+<p>„Já jsem Prastarý,“ zalapá po dechu. „Já jsem Země. Já jsem–“</p>
+
+<p>Temné koule jeho očí uvadnou a propadnou se do lebky, zatímco se jeho mrtvola před vámi rozpadá; jeho končetiny a pak trup se drolí v popel. Během několika okamžiků zbudou jen kosti, prach a šlechtický oděv.</p>
+<p>Strahd von Zarovich, temný pán Barovie, je mrtev a pryč.</p>
 </div>
 
-If any players remain on <span class="citation">K57. Tower Roof (p. 72)</span> or <span class="citation">K58. Bridge (p. 73)</span>, add:
+Jedno kolo poté, co Strahd zemře, přečtěte:
 
 <div class="description">
-<p>The sound of wings draws your eye to the east, where, in the distance, a black cloud steadily grows on the horizon. It’s only as it approaches that you realize that it’s a flock of hundreds of ravens—led by a single, blue-winged raven at their head.</p>
+<p>Příkrov duší kolem křišťálového srdce se rozplyne. Z povrchu srdce se řine krev, jeho světlo bliká a pak hasne, zatímco jeho krystalická hmota taje. Karmínové světlo, které osvětlovalo pevnost, slábne a pak zmizí a věž zůstane dutou, prázdnou schránkou.</p>
+<p>Podlaha pevnosti se zachvěje – a pak se zhoupne. Na okamžik se cítíte téměř beztíže – a pak ten pocit přijde znovu, zatímco se věží rozlehne strašlivé, hluboké <em>zasténání</em>.</p>
+<p>Za zdmi pevnosti to vidíte: vrcholky hor znovu stoupají.</p>
+<p>A hrad padá.</p>
 </div>
 
-The blue-winged raven is Muriel Vinshaw, joined by twenty **swarms of ravens**.
-
-In the rounds after the castle begins to fall, the following events occur:
-
-* On initiative count 20 of the first round, the castle lurches again, forcing each creature standing upon it that isn’t anchored to a surface to succeed on a DC 15 Dexterity (Acrobatics) check or fall prone and slide 10 feet to the south. If a creature would fall off the edge of the keep in this way, it can catch itself by succeeding on a DC 10 Strength or Dexterity saving throw. On a failure, the creature is caught instead by Sasha Ivliskova, who sensed Strahd’s death and emerged to aid them.
-* On initiative count 20 of the second round, the castle plummets 10 feet, forcing each creature standing upon it that isn’t anchored to a surface to fall 10 feet, take 1d6 bludgeoning damage, and fall prone. If she hasn’t already emerged from <span class="citation">K60. North Tower Peak (p. 74)</span>, Sasha Ivliskova descends the wall into <span class="citation">K20. Heart of Sorrow (p. 59)</span> using her ***spider climb***, but cries out when she’s hit by and pinned to the fourth-floor landing beneath a large chunk of rubble. (The rubble has AC 17, 10 hit points, immunity to poison, psychic, necrotic, and piercing damage, and resistance to fire damage. A player can also lift the rubble by succeeding on a DC 18 Strength check.)
-* On initiative count 20 of the third round, the castle, as well as any creatures standing upon it, fall 500 feet toward the Svalich Wood below.
-* On initiative count 20 of the fourth round, the castle, as well as any creatures standing upon it, fall 500 feet and crash in the Svalich Wood below. When this occurs, each creature still in or on the castle takes 242 (44d10) bludgeoning damage.
-
-If the players beckon to Muriel or otherwise catch the flock’s attention, the ravens arrive on initiative count 0 of the second round of combat, descending to carry the players—and any other characters they designate—away. (Although initially reluctant to take Sasha, Muriel is easily convinced to do so.)
-# U6. The Sun Rises
-The players and Muriel’s ravens can most safely land on the cliff that once held the western edge of Castle Ravenloft’s drawbridge, which has now fallen into the chasm between the cliff and the Pillarstone of Ravenloft. After returning to her human form, Muriel can share the following information:
-
-* Urwin sent her to gather raven allies in the eastern Svalich Woods, anticipating that “something bad" might happen soon.
-* After sending her first wave of ravens to Vallaki, Muriel received a report of undead massing on the western road, and immediately led the second wave westward herself, hoping to arrive before any fighting occurred.
-* Upon seeing the castle floating in the sky, she guided the flock toward it, concerned about what it might mean. (“I may not know much," she says, chuckling tiredly. “But I *do* know that castles aren’t supposed to fly.")
-
-If rescued, Sasha is deeply grateful to the players for doing so.
-
-Shortly after the players land, read:
+Pokud někteří hráči zůstali na <span class="citation">K57. Tower Roof (p. 72)</span> nebo <span class="citation">K58. Bridge (p. 73)</span>, doplňte:
 
 <div class="description">
-<p>Thick clouds fill the sky. Through the chilly mists, the land of Barovia is visible far below. There is peacefulness here. Rest has come to the valley for the first time you can remember.</p>
-<p>In the distance, the clouds begin to thin—and then, a single shaft of molten gold breaks the shadowed grey. It is followed by a second, then a third—and the clouds suddenly break open, letting shafts of perfect sunlight flood through.</p>
-<p>In the valley below, now bathed in the light of a glorious sunrise, the mists dissolve, the ashen husks of the Svalich Wood and the pale grey of the River Ivlis turning to greens, blues, reds, and yellows so deep and filled with life that they seem to burn, an inferno of vivid and beautiful color that takes your breath away.</p>
-<p>You can barely remember how long you’ve been in Barovia. Only now do you realize that you’d nearly forgotten what beauty looked like.</p>
-<p>You feel the wind sweep through your hair—no longer stagnant and cold, but warm, as for a moment, autumn’s icy chill recedes.</p>
-<p>Far below, in the tiny village of Barovia, you think you can see tiny figures stirring—moving through the streets, congregating, looking like so many ants from this far above.</p>
-<p>In the distance, you think you can hear music—at first of mortal instruments, then joined by a trio of ethereal female voices, ancient and serene and proud, intertwining with a fierceness and joy that you can scarcely comprehend.</p>
-<p>And then—all is quiet. All is whole. All is peace.</p>
+<p>Zvuk křídel vám přitáhne pohled na východ, kde se v dálce na obzoru neustále zvětšuje černý mrak. Teprve když se přiblíží, uvědomíte si, že je to hejno stovek havranů – v jehož čele letí jediný havran s modrými křídly.</p>
 </div>
 
-If Sasha is present, shortly after the sun rises, read:
+Havran s modrými křídly je Muriel Vinshaw, kterou doprovází dvacet rojů havranů (**swarms of ravens**).
+
+V kolech poté, co hrad začne padat, nastanou následující události:
+
+* Na iniciativě 20 prvního kola se hrad znovu zhoupne a každý tvor, který na něm stojí a není ukotven k povrchu, musí uspět v ověření Dexterity (Acrobatics) se DC 15, jinak upadne (prone) a sklouzne 10 stop na jih. Pokud by takto tvor spadl přes okraj pevnosti, může se zachytit, pokud uspěje v záchranném hodu na Strength nebo Dexterity se DC 10. Při neúspěchu ho místo toho zachytí Sasha Ivliskova, která vycítila Strahdovu smrt a vyšla jim na pomoc.
+* Na iniciativě 20 druhého kola se hrad propadne o 10 stop a každý tvor, který na něm stojí a není ukotven k povrchu, spadne o 10 stop, utrpí 1d6 bludgeoning damage a upadne (prone). Pokud již nevyšla z <span class="citation">K60. North Tower Peak (p. 74)</span>, sleze Sasha Ivliskova pomocí svého ***spider climb*** po zdi do <span class="citation">K20. Heart of Sorrow (p. 59)</span>, ale vykřikne, když ji zasáhne velký kus sutě a přišpendlí ji k podestě čtvrtého patra. (Suť má AC 17, 10 hit pointů, imunitu vůči poison, psychic, necrotic a piercing damage a odolnost (resistance) vůči fire damage. Hráč může suť také zvednout, pokud uspěje v ověření Strength se DC 18.)
+* Na iniciativě 20 třetího kola spadne hrad i všichni tvorové, kteří na něm stojí, o 500 stop směrem ke Svalichskému lesu pod sebou.
+* Na iniciativě 20 čtvrtého kola spadne hrad i všichni tvorové, kteří na něm stojí, o 500 stop a zřítí se do Svalichského lesa pod sebou. Když se tak stane, utrpí každý tvor, který je stále v hradě nebo na něm, 242 (44d10) bludgeoning damage.
+
+Pokud hráči na Muriel zakývají nebo jinak upoutají pozornost hejna, havrani dorazí na iniciativě 0 druhého kola boje a sestoupí, aby hráče – a jakékoli další postavy, které určí – odnesli pryč. (Ačkoli Muriel zpočátku nechce vzít Sashu, snadno se dá přesvědčit.)
+# U6. Slunce vychází
+Hráči a Muriel s havrany mohou nejbezpečněji přistát na útesu, na němž kdysi spočíval západní okraj padacího mostu hradu Ravenloft, který se nyní zřítil do propasti mezi útesem a Skalním pilířem Ravenloftu. Poté, co se Muriel vrátí do lidské podoby, může sdělit následující:
+
+* Urwin ji poslal shromáždit havraní spojence ve východním Svalichském lese, protože předpokládal, že by se brzy mohlo stát „něco zlého“.
+* Poté, co poslala první vlnu havranů do Vallaki, dostala Muriel zprávu o nemrtvých, kteří se shromažďují na západní cestě, a okamžitě sama vedla druhou vlnu na západ v naději, že dorazí dřív, než dojde k boji.
+* Když spatřila hrad vznášející se na nebi, nasměrovala k němu hejno, znepokojená tím, co by to mohlo znamenat. („Možná toho moc nevím,“ řekne a unaveně se uchechtne. „Ale *vím*, že hrady by létat neměly.“)
+
+Pokud je Sasha zachráněna, je hráčům hluboce vděčná.
+
+Krátce poté, co hráči přistanou, přečtěte:
 
 <div class="description">
-<p>As the sun crests the eastern mountains, its rays pierce like golden arrows through the sky. The warm breeze sweeps across the clifftop, casting Sasha’s tattered veil aside and dancing through her hair.</p>
-<p>"It’s magnificent," she whispers—and, as flames wreathe her dress and her form dissolves into ash, smiles in long-awaited relief. With a contented sigh, she slowly exhales—and then she’s gone, dust carried away on the wind.</p>
+<p>Nebe zaplňují husté mraky. Skrze chladné mlhy je hluboko dole vidět země Barovie. Je tu klid. Do údolí přišel odpočinek poprvé, co si pamatujete.</p>
+<p>V dálce začnou mraky řídnout – a pak šedivou temnotu protne jediný paprsek roztaveného zlata. Následuje ho druhý, pak třetí – a mraky se náhle rozestoupí a dovnitř se vlijí paprsky dokonalého slunečního světla.</p>
+<p>V údolí dole, nyní zalitém světlem slavného východu slunce, se mlhy rozplynou a popelavé schránky Svalichského lesa i bledá šeď řeky Ivlis se mění v zelenou, modrou, červenou a žlutou, tak sytou a plnou života, že jako by hořela – peklo živých a krásných barev, které vám vezme dech.</p>
+<p>Sotva si pamatujete, jak dlouho jste v Barovii. Teprve teď si uvědomujete, že jste téměř zapomněli, jak vypadá krása.</p>
+<p>Cítíte, jak vám vítr čechrá vlasy – už ne stojatý a studený, ale teplý, neboť na okamžik ustoupí ledový chlad podzimu.</p>
+<p>Hluboko dole, v maličké vesnici Barovie, se vám zdá, že vidíte drobné postavy, jak se hýbou – procházejí ulicemi, shromažďují se a z té výšky vypadají jako mravenci.</p>
+<p>V dálce se vám zdá, že slyšíte hudbu – nejprve smrtelných nástrojů, k nimž se pak přidá trojice éterických ženských hlasů, prastarých, klidných a hrdých, které se proplétají s divokostí a radostí, již stěží dokážete pochopit.</p>
+<p>A pak – vše je tiché. Vše je celé. Vše je mír.</p>
 </div>
 
-***Milestone.*** Defeating Strahd completes the final campaign milestone. When the sun rises, award each player 25,000 XP.
+Pokud je přítomna Sasha, krátce po východu slunce přečtěte:
 
+<div class="description">
+<p>Jak slunce stoupá nad východní hory, jeho paprsky protínají nebe jako zlaté šípy. Teplý vánek se přežene přes vrchol útesu, odhrne Sashin roztrhaný závoj a tančí jí ve vlasech.</p>
+<p>„Je to nádherné,“ zašeptá – a zatímco jí šaty zachvátí plameny a její podoba se rozpadá v popel, usměje se s dlouho očekávanou úlevou. Se spokojeným povzdechem pomalu vydechne – a pak je pryč, prach odnášený větrem.</p>
+</div>
+
+***Milník.*** Porážka Strahda završuje poslední milník kampaně. Když vyjde slunce, udělte každému hráči 25 000 XP.

@@ -262,7 +262,7 @@ If the players follow the butterfly, read:
 <p>A figure, wearing a cloak of pale blue, stands at the end of the alley, the ground beneath its feet frozen solid. The butterfly alights upon its shoulder, settling comfortably beside the figure’s neck.</p>  
 </div>
 
-The figure is a manifestation of the Dreamer. If she speaks, a player who spoke with her in [[Arc U - Dreams of Dawn#U3h. The Lonely Maid|The Lonely Maid]] recognizes her voice.
+The figure is a manifestation of the Dreamer. If she speaks, a player who spoke with her in [[Arc U - Dreams of Dawn#U3h. Osamělá panna|The Lonely Maid]] recognizes her voice.
 
 If not addressed first, the Dreamer greets the players and apologizes for watching them. She then removes the hood to her cloak, revealing a young woman’s features, pale violet eyes, slightly pointed ears, and snow-white hair that falls past her shoulders.
 
