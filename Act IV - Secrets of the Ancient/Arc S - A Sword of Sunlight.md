@@ -1,1133 +1,1133 @@
-_An adventure for five 8th-level characters._
+_Dobrodružství pro pět postav 8. úrovně._
 
-In this arc, the players delve into the depths of the frozen Amber Temple in search of the long-lost hilt of the *Sunsword*: the one weapon that can help them defeat Strahd. But the Amber Temple is protected—by a scheming arcanaloth in disguise, a trio of maddened flameskulls, and a pair of deadly amber golems—and occupied by a host of other threats, from a recently arrived death slaad to the Dark Powers' first prisoner: the traitorous wizard Vilnius.
+V tomto oblouku hráči sestoupí do hlubin zamrzlého Jantarového chrámu, aby hledali dávno ztracený jílec *Slunečního meče*: jediné zbraně, která jim může pomoci Strahda porazit. Jantarový chrám však střeží úskočný převlečený arkanalot, trojice šílených plamenných lebek a dvojice smrtonosných jantarových golemů – a obývá ho celá řada dalších hrozeb, od nedávno příchozího slaada smrti až po prvního vězně Temných mocností: zrádného čaroděje Vilniuse.
 
-As the players uncover the temple's ancient secrets, one question dominates their minds: Where did Patrina Velikovna, the dusk elf archmage and failed lich, hide the *Sunsword*'s hilt? Their search will take them to a group of meditating Mountain Folk, a maddened nothic, a table of wary spirits, and—eventually—the amber sarcophagus of the vestige of the Vampyr, where Strahd first accepted the dark gift of vampirism. But the *Sunsword*'s hilt, hidden in a secret demiplane within the Vampyr's prison, conceals a deadly secret: the disembodied spirit of Patrina Velikovna, who sought to use it as her phylactery. Can the players defeat Patrina and reignite the *Sunsword*—before Strahd's trials defeat them first?
+Zatímco hráči odhalují prastará tajemství chrámu, jejich mysl ovládne jediná otázka: Kam ukryla Patrina Velikovna, soumrační elfí arcimágyně, jíž se nezdařilo stát se lichem, jílec *Slunečního meče*? Pátrání je zavede ke skupině meditujících příslušníků Horského lidu, k šílenému nothicovi, ke stolu ostražitých duchů a – nakonec – k jantarovému sarkofágu pozůstatku Vampyra, kde Strahd poprvé přijal temný dar upírství. Jílec *Slunečního meče*, ukrytý v tajném poloplánu uvnitř Vampyrova vězení, však skrývá smrtonosné tajemství: netělesného ducha Patriny Velikovna, která se ho pokusila využít jako své fylakterium. Dokážou hráči Patrinu porazit a znovu zažehnout *Sluneční meč* – dřív, než je přemohou Strahdovy zkoušky?
 
-> [!warning]+ **Beacon of Protection**
-> Don’t forget: whilst Argynvost’s beacon is lit, any NPCs who oppose Strahd also gain a +1 bonus to AC and saving throws. 
+> [!warning]+ **Maják ochrany**
+> Nezapomeňte: dokud Argynvostův maják svítí, získávají všechny NPC, které stojí proti Strahdovi, také bonus +1 k AC a k záchranným hodům.
 
-> [!lore]+ **Operations of the Amber Temple**
-> More than two thousand years ago, a secret society of good-aligned wizards built the Amber Temple as described in <span class="citation">Chapter 13: The Amber Temple (p. 181)</span>. The society, first founded by an **archmage** and three **mages**, eventually came to include twenty-four **apprentice wizards** (<span class="citation"><em>Monsters of the Multiverse</em>, p. 259</span>), whom the founders trained to expand and continue their work.
+> [!lore]+ **Chod Jantarového chrámu**
+> Před více než dvěma tisíci lety vybudovalo tajné společenství čarodějů dobrého přesvědčení Jantarový chrám, jak je popsáno v <span class="citation">Chapter 13: The Amber Temple (p. 181)</span>. Společenství, které původně založil jeden arcimág (**archmage**) a tři mágové (**mages**), se časem rozrostlo o dvacet čtyři čarodějné učně (**apprentice wizards**) (<span class="citation"><em>Monsters of the Multiverse</em>, p. 259</span>), které zakladatelé vycvičili, aby jejich dílo rozšiřovali a pokračovali v něm.
 > 
-> In the temple’s early days, the senior members of the society frequently departed its walls to capture and transport additional vestiges, described further in [[Lore of Barovia#Amber Vestiges|Lore of Barovia]]. Once brought to the temple, vestiges were taken to [[#S7e. Ritual Chamber]], where they were sealed inside amber sarcophagi. Once sealed, vestiges were locked away in the [[#S5b. Eastern Temple, Lower Floor|East Vaults]], [[#West Vaults]], or—for vestiges of considerable lingering power—the [[#S6c. Amber Vault|Amber Vault]].
+> V raných dobách chrámu jeho starší členové často opouštěli jeho zdi, aby lapali a přiváželi další pozůstatky (podrobněji viz [[Lore of Barovia#Amber Vestiges|Barovské legendy]]). Přivezené pozůstatky byly odneseny do místnosti [[#S7e. Rituální komnata|S7e. Rituální komnata]], kde je zapečetili do jantarových sarkofágů. Zapečetěné pozůstatky pak byly uzamčeny ve [[#S5b. Východní chrám, dolní podlaží|Východních klenbách]], v oblasti [[#Západní klenby|Západní klenby]], nebo – šlo-li o pozůstatky se značnou přetrvávající mocí – v [[#S6c. Jantarová klenba|Jantarové klenbě]].
 >
-> While residing at the temple, the society’s **archmage** stayed in [[#S7. Archmage’s Quarters]], while its senior **mages** kept separate chambers in the [[#West Quarters]] and [[#East Quarters]]. One senior **mage** was always present to supervise the society’s **apprentice wizards**, who slept in bunk beds in the [[#West Barracks]] and [[#East Barracks]]. Senior **mages** and the **archmage** took meals in their own rooms.
+> Během pobytu v chrámu sídlil arcimág (**archmage**) společenství v oblasti [[#S7. Arcimágovy komnaty|S7. Arcimágovy komnaty]], zatímco jeho starší mágové (**mages**) měli oddělené komnaty v oblastech [[#Západní komnaty|Západní komnaty]] a [[#Východní komnaty|Východní komnaty]]. Vždy byl přítomen jeden starší mág (**mage**), který dohlížel na čarodějné učně (**apprentice wizards**) společenství; ti spali na palandách v oblastech [[#Západní kasárna|Západní kasárna]] a [[#Východní kasárna|Východní kasárna]]. Starší mágové (**mages**) a arcimág (**archmage**) jedli ve svých vlastních pokojích.
 >
-> Members of the society guarded the temple from the [[#West Guard Post]] and [[#East Guard Post]] in eight-hour shifts, with four **apprentice wizards** and one **mage** assigned to each shift. Apprentices shared bunk beds, ate in the [[#Dining Hall]], and took guard duty on alternating days. When not guarding the temple, apprentices either gathered in the [[#Lecture Hall]] to learn from a senior mage, practiced spellcasting in the [[#Training Hall]], or helped with cleaning, cooking in the [[#Architect’s Room]] (then a kitchen), scribing scrolls in the [[#West Scroll Repository]] and East Scroll Repository, brewing potions in the [[#Brewing Room]], and otherwise assisting senior mages with their work.
+> Členové společenství střežili chrám z oblastí [[#Západní strážnice|Západní strážnice]] a [[#Východní strážnice|Východní strážnice]] v osmihodinových směnách; každé směně byli přiděleni čtyři čarodějní učni (**apprentice wizards**) a jeden mág (**mage**). Učni sdíleli palandy, jedli v místnosti [[#Jídelní síň|Jídelní síň]] a drželi stráž ob den. Když chrám nestřežili, buď se scházeli v místnosti [[#Posluchárna|Posluchárna]], aby se učili od staršího mága, cvičili sesílání kouzel v místnosti [[#Cvičná síň|Cvičná síň]], nebo pomáhali s úklidem, vařili v místnosti [[#Architektova komnata|Architektova komnata]] (tehdy kuchyni), opisovali svitky v místnostech [[#Západní archiv svitků|Západní archiv svitků]] a Východní archiv svitků, vařili lektvary v místnosti [[#Varna lektvarů|Varna lektvarů]] a jinak pomáhali starším mágům s jejich prací.
 >
-> The temple contained two treasuries—[[#S6a. West Treasury]] and [[#S6b. East Treasury]]—which contained magical artifacts guarded by one **amber golem** each. Above them, rear balconies in [[#S2b. Atrium]] led to two shrines to the temple’s god of secrets. Apprentices advanced through the society’s ranks by undergoing trials at these shrines: those who resisted the terror roused by the *antipathy* spell of the [[#Shrine of Fear]] were promoted to journeymen and given authority over the other apprentices, while journeymen who resisted the *sympathy* spell of the [[#Shrine of Temptation]] became full-fledged wizards, permitted to journey with senior **mages** abroad to capture and transport new vestiges for the temple.
+> Chrám měl dvě pokladnice – [[#S6a. Západní pokladnice|S6a. Západní pokladnice]] a [[#S6b. Východní pokladnice|S6b. Východní pokladnice]] –, v nichž byly uloženy magické artefakty a každou z nich střežil jeden jantarový golem (**amber golem**). Nad nimi vedly zadní balkony v oblasti [[#S2b. Atrium|S2b. Atrium]] ke dvěma svatyním boha tajemství, jemuž byl chrám zasvěcen. Učni stoupali v hierarchii společenství tím, že v těchto svatyních podstupovali zkoušky: ti, kdo odolali hrůze, kterou probouzelo kouzlo *antipathy* v oblasti [[#Svatyně strachu|Svatyně strachu]], byli povýšeni na tovaryše a získali pravomoc nad ostatními učni, a tovaryši, kteří odolali kouzlu *sympathy* v oblasti [[#Svatyně pokušení|Svatyně pokušení]], se stali plnoprávnými čaroději a směli se staršími mágy (**mages**) cestovat do ciziny, aby pro chrám lapali a přiváželi nové pozůstatky.
 
-> [!lore]+ **Downfall of the Temple**
-> The first generation of wizards within the Amber Temple dedicated themselves not only to the vestiges’ imprisonment, but also to the study of their essence and power, such that the wizards could continue to devise and improve rituals to capture, transport, and imprison them. As they died, the first generation—who knew too much dangerous information to risk interrogation under a *speak with dead* spell—were buried in [[#S3. Catacombs]], many beside treasures, relics, or magic items they had obtained in life.
+> [!lore]+ **Pád chrámu**
+> První generace čarodějů Jantarového chrámu se věnovala nejen věznění pozůstatků, ale i studiu jejich podstaty a moci, aby mohla dál vymýšlet a zdokonalovat rituály k jejich lapání, převážení a věznění. Když členové první generace umírali – věděli příliš mnoho nebezpečných věcí, než aby mohli riskovat výslech kouzlem *speak with dead* –, byli pohřbíváni v oblasti [[#S3. Katakomby|S3. Katakomby]], mnozí vedle pokladů, relikvií či magických předmětů, které za života získali.
 >
-> The second generation of wizards at the temple included many recruits raised from youth to fear the vestiges’ power, as well as several mages born and raised in the Amber Temple itself. With the temple’s amber vaults now largely filled, the second generation grew far more zealous than the first, withdrawing from study of the vestiges in favor of strict imprisonment. Any member suspected of studying the vestiges was severely punished.
+> Druhou generaci chrámových čarodějů tvořilo mnoho rekrutů, které od mládí vychovávali ke strachu z moci pozůstatků, a také několik mágů zrozených a vychovaných přímo v Jantarovém chrámu. Jelikož jantarové klenby chrámu už byly z velké části zaplněné, byla druhá generace mnohem horlivější než první: od studia pozůstatků upustila a soustředila se výhradně na jejich přísné věznění. Každý člen podezřelý ze studia pozůstatků byl tvrdě potrestán.
 >
-> As the third generation of temple wizards came into power, a number of rising members secretly rejected the second generation’s zealotry. Instead, their curiosity drove them to seek out knowledge of the beings they had long imprisoned, yet rarely seen. Study of the vestiges resumed sparingly, and in secret, with only a few members daring to take advantage of growing lapses in security. 
+> Když se k moci dostala třetí generace chrámových čarodějů, řada nastupujících členů horlivost druhé generace tajně odmítla. Zvědavost je naopak hnala k poznání bytostí, které tak dlouho věznili, a přesto je jen zřídka spatřili. Studium pozůstatků se obnovilo – střídmě a v tajnosti; jen několik členů se odvážilo využít rostoucích mezer v zabezpečení. 
 >
-> One day, however, one of the senior **mages** of the temple—convinced that no harm could come from doing so, and driven mad by long-standing curiosity—disarmed the *arcane lock* protecting <span class="citation">X33a. Vault of Shalx (p. 191)</span> in the [[#Southeast Vaults]] and accepted the dark gift of Zrin-Hala, the Howling Storm. Zrin-Hala’s power, however, corrupted the mage, and he used the vestige’s dark gift to kill a rival **mage** soon thereafter.
+> Jednoho dne však jeden ze starších mágů (**mages**) chrámu – přesvědčený, že to nemůže nijak uškodit, a dohnaný k šílenství dlouholetou zvědavostí – zneškodnil *arcane lock* chránící <span class="citation">X33a. Vault of Shalx (p. 191)</span> v oblasti [[#Jihovýchodní klenby|Jihovýchodní klenby]] a přijal temný dar Zrin-Haly, Vyjící bouře. Moc Zrin-Haly však mága zkazila a on brzy nato temným darem pozůstatku zabil soupeřícího mága (**mage**).
 >
-> Although the perpetrator was caught and executed, the murder left the wizards of the Amber Temple insular and fearful. As the security wards continued to weaken, the vestiges reached out from their dreamless sleep within their sarcophagi and whispered to their captors in their sleep, driving them further into delusion and paranoia. 
+> Ačkoli byl pachatel dopaden a popraven, vražda zanechala čaroděje Jantarového chrámu uzavřené do sebe a ustrašené. Jak ochranné zábrany dál slábly, pozůstatky se natahovaly ze svého bezesného spánku v sarkofázích a šeptaly svým věznitelům v jejich snech, čímž je hnala stále hlouběji do bludů a paranoie. 
 >
-> The leader of the society, an archmage named Exethanter, adopted a habit of drinking only out of an enchanted ewer, described further in <span class="citation">X22. Northwest Annex (p. 187)</span>. However, Exethanter’s apprentice, a paranoid man named Vilnius, grew convinced that Exethanter conspired to kill him, and secretly switched out the ewer with a disguised one filled with poison. When drunk, the poison killed both Exethanter and several other mages and apprentices, whose restless spirits still linger as **wraiths** and **specters** in the [[#Dining Hall]].
+> Vůdce společenství, arcimág jménem Exethanter, si zvykl pít jen z očarovaného džbánu, podrobněji popsaného v <span class="citation">X22. Northwest Annex (p. 187)</span>. Exethanterův učeň, paranoidní muž jménem Vilnius, však nabyl přesvědčení, že ho chce Exethanter zabít, a džbán tajně vyměnil za napodobeninu naplněnou jedem. Jakmile byl jed vypit, zabil Exethantera i několik dalších mágů a učňů, jejichž neklidní duchové dosud přetrvávají jako přízraky (**wraiths**) a strašidla (**specters**) v místnosti [[#Jídelní síň|Jídelní síň]].
 >
-> The society fractured. Wizards barricaded themselves in their rooms, and battles erupted in the halls. Some looted the catacombs or treasuries, then fled. In the end, only one wizard remained: Vilnius. Driven mad by his paranoia, Vilnius became terrified that enemies lurked everywhere outside of the temple, and hid himself away in the [[#Lecture Hall]] until he starved to death. The Dark Powers—born from the vestiges’ dark miasma, the clash of powerful magics, and the psychic resonance of so many violent deaths—entrapped his soul there, taking sustenance from his terror and despair.
+> Společenství se rozpadlo. Čarodějové se zabarikádovali ve svých pokojích a v síních propukaly boje. Někteří vyplenili katakomby či pokladnice a uprchli. Nakonec zůstal jediný čaroděj: Vilnius. Šílený paranoiou nabyl Vilnius hrůzného přesvědčení, že všude mimo chrám číhají nepřátelé, a ukryl se v místnosti [[#Posluchárna|Posluchárna]], dokud nezemřel hlady. Temné mocnosti – zrozené z temného miasmatu pozůstatků, ze střetu mocných magií a z psychické ozvěny tolika násilných smrtí – tam uvěznily jeho duši a živily se jeho hrůzou a zoufalstvím.
 >
-> Several years after the society fell apart, arcane thieves—tipped off by former members who had fled the chaos—attempted to raid the temple for magical relics and treasure. Although they dug a shaft into the <span class="citation">X33a. Vault of Shalx (p. 191)</span> in [[#S5b. Eastern Temple, Lower Floor|East Vaults]] and successfully broke into [[#S6a. West Treasury]], all but one were killed by the **amber golem** that dwelled in the latter; their souls, entrapped by the Dark Powers, became **poltergeists**. The sole survivor fled with a pouch full of amber shards, which soon spread through the valley below and the lands far beyond. 
+> Několik let po rozpadu společenství se magičtí zloději – navedení bývalými členy, kteří z toho chaosu uprchli – pokusili chrám vyloupit a odnést magické relikvie a poklady. Ačkoli vyhloubili šachtu do <span class="citation">X33a. Vault of Shalx (p. 191)</span> ve [[#S5b. Východní chrám, dolní podlaží|Východních klenbách]] a úspěšně se vloupali do pokladnice [[#S6a. Západní pokladnice|S6a. Západní pokladnice]], všechny kromě jednoho zabil jantarový golem (**amber golem**), který v ní sídlil; jejich duše, uvězněné Temnými mocnostmi, se staly poltergeisty (**poltergeists**). Jediný přeživší uprchl s váčkem plným jantarových střepů, které se brzy rozšířily po údolí pod horami i po zemích daleko za ním. 
 >
-> The temple, broken, shadowed, and hollow, slumbered forgotten in the mountains—until the dusk elf mage Patrina Velikovna stumbled upon the secret of its existence nearly two thousand years later. Escorted to the valley by a Vistani caravan after Strahd crushed the dusk elves’ rebellion, Patrina found her way to the temple, where she disarmed its arcane wards and sought the secrets that lay within. Disregarding the weaker vestiges that dwelled in the [[#S5b. Eastern Temple, Lower Floor|East Vaults]] and [[#West Vaults]], it wasn’t long before Patrina uncovered her true prize: the ocean of arcane knowledge that dwelled in [[#S7b. Archmage’s Library]]—as well as the ghost of the **archmage** Exethanter who dwelled there.
+> Zlomený, zastíněný a prázdný chrám dřímal zapomenut v horách – dokud na tajemství jeho existence téměř o dva tisíce let později nenarazila soumrační elfí mágyně Patrina Velikovna. Poté, co Strahd rozdrtil povstání soumračných elfů, ji do údolí doprovodila karavana Vistani; Patrina si našla cestu k chrámu, zneškodnila jeho magické zábrany a pátrala po tajemstvích, která skrýval. Slabší pozůstatky sídlící ve [[#S5b. Východní chrám, dolní podlaží|Východních klenbách]] a v oblasti [[#Západní klenby|Západní klenby]] ponechala stranou a netrvalo dlouho, než objevila svou skutečnou kořist: oceán magického vědění v oblasti [[#S7b. Arcimágova knihovna|S7b. Arcimágova knihovna]] – a také ducha arcimága (**archmage**) Exethantera, který tam přebýval.
 >
-> Moved by Patrina’s tale of the dusk elves’ persecution, Exethanter reluctantly agreed to take her on as an apprentice. Unbeknownst to him, however, Patrina secretly obtained forbidden tomes from the temple’s shelves and studied the dark arts, even as she communed with the vestige of Tenebrous within [[#S6c. Amber Vault]], hoping to grow powerful enough to become a lich. When Exethanter learned of her duplicity, he attempted to banish her from the temple—but Patrina overpowered him instead, binding his spirit and sealing it away within [[#S7e. Ritual Chamber]], where he could trouble her no more.
+> Exethanter, dojatý Patrininým vyprávěním o pronásledování soumračných elfů, ji zdráhavě přijal za učednici. Bez jeho vědomí si však Patrina z chrámových polic tajně opatřovala zapovězené foliany a studovala temná umění, a přitom rozmlouvala s pozůstatkem Tenebrous v oblasti [[#S6c. Jantarová klenba|S6c. Jantarová klenba]] v naději, že získá dost moci, aby se stala lichem. Když Exethanter její dvojakost odhalil, pokusil se ji z chrámu vyhnat – Patrina ho však přemohla, spoutala jeho ducha a zapečetila ho v místnosti [[#S7e. Rituální komnata|S7e. Rituální komnata]], kde ji už nemohl obtěžovat.
 >
-> With Exethanter’s ghost dispatched, Patrina set out to reshape the temple in her own image. She raised the society’s long-dead wizards as **flameskulls**, reprogrammed the **amber golems** to obey her commands, and keyed the temple’s wards to admit her alone. 
+> Když se zbavila Exethanterova ducha, začala Patrina přetvářet chrám k obrazu svému. Dávno mrtvé čaroděje společenství pozvedla jako plamenné lebky (**flameskulls**), přeprogramovala jantarové golemy (**amber golems**), aby poslouchali její rozkazy, a chrámové zábrany naladila tak, aby propouštěly jen ji. 
 >
-> When Strahd conquered Barovia and began to gather mages to raise Castle Ravenloft, it was Patrina who brought him to the Amber Temple to tempt him with the power of Tenebrous—followed soon thereafter by the **archmage** Khazan, who Patrina reluctantly allowed to study the temple’s wealth of knowledge to avoid Strahd’s suspicion. There, Khazan, Strahd, and the great architect Artimus developed a plan for how Castle Ravenloft would be built: no ordinary keep, but a fortress hewn from the stone of the Pillarstone of Ravenloft itself, filled with protective enchantments and magical traps that would defend it from any invader. 
+> Když Strahd dobyl Barovii a začal shromažďovat mágy, aby vystavěli hrad Ravenloft, byla to Patrina, kdo ho přivedl do Jantarového chrámu, aby ho pokoušela mocí Tenebrous – a brzy nato za ním přišel i arcimág (**archmage**) Khazan, kterému Patrina zdráhavě dovolila studovat bohatství chrámového vědění, aby nevzbudila Strahdovo podezření. Tam Khazan, Strahd a velký architekt Artimus vypracovali plán, jak bude hrad Ravenloft postaven: ne jako obyčejná tvrz, nýbrž jako pevnost vytesaná přímo z kamene Skalního pilíře Ravenloftu, plná ochranných očarování a magických pastí, které ji ubrání před každým vetřelcem. 
 >
-> The Dark Powers, however, grew entranced by Strahd’s capacity for selfishness and cruelty—and, when Strahd grew envious of Tatyana’s love for Sergei, offered him the *amber shard of the Vampyr*. From their pact, the Dark Powers gained a foothold beyond the temple’s walls—and, when Strahd died and became a vampire, spirited him (and, due to his connection to the Fanes, the valley of Barovia) away into their eternal clutches. Although the Dark Powers now dwell all through and around Barovia, the Amber Temple is where their presence can be most strongly felt—and, as the umbilical cord from which Strahd’s prison was born, the place where the boundaries between worlds are weakest.
-# S1. Temple Exterior
+> Temné mocnosti však Strahdova schopnost sobectví a krutosti uchvátila – a když Strahd začal Taťáně závidět její lásku k Sergeiovi, nabídly mu *jantarový střep Vampyra*. Díky tomuto paktu získaly Temné mocnosti oporu za zdmi chrámu – a když Strahd zemřel a stal se upírem, odnesly ho (a díky jeho spojení se svatyněmi i barovské údolí) do svého věčného sevření. Ačkoli Temné mocnosti nyní prostupují celou Barovii i její okolí, nejsilněji je lze pocítit právě v Jantarovém chrámu – který je jako pupeční šňůra, z níž se zrodilo Strahdovo vězení, místem, kde jsou hranice mezi světy nejslabší.
+# S1. Vnějšek chrámu
 <span class="citation">This scene takes place in Chapter 13, Area X1.</span>
 
-> [!info]+ **Why Amber?**
-> A player who succeeds on a DC 15 Intelligence (Arcana) check recalls that amber has a unique magical property: it is a magical “insulator," and cannot be damaged or crossed by any kind of energy, be it magical or divine. On a result of 20 or more, the player further recalls that magical energies can pass through amber only very slowly, on a timescale of years to decades.
+> [!info]+ **Proč jantar?**
+> Hráč, který uspěje v ověření Intelligence (Arcana) se DC 15, si vybaví, že jantar má jedinečnou magickou vlastnost: je magickým „izolantem“ a žádný druh energie, ať už magické, nebo božské, ho nemůže poškodit ani jím proniknout. Při výsledku 20 a více si hráč navíc vybaví, že magické energie dokážou jantarem pronikat jen velmi pomalu, v řádu let až desetiletí.
 
-> [!lore]+ **The Dark Miasma**
-> The founders of the Amber Temple built the temple, its sarcophagi, and its golems out of amber to leverage the substance’s unique insulative properties. The first generation of wizards believed that, by doing so, the vestiges’ influence could not reach beyond their sarcophagus prisons, the temple’s golems would be protected from their corrupting touch, and no evildoer could divine the temple’s location simply by following the trail of dark energies.
+> [!lore]+ **Temné miasma**
+> Zakladatelé Jantarového chrámu postavili chrám, jeho sarkofágy i golemy z jantaru, aby využili jedinečných izolačních vlastností této látky. První generace čarodějů věřila, že díky tomu vliv pozůstatků nepronikne za jejich sarkofágová vězení, chrámoví golemové budou chráněni před jejich zkázonosným dotykem a žádný zloduch nedokáže určit polohu chrámu pouhým sledováním stopy temných energií.
 >
-> The founding generation, however, failed to realize that they had sown the seeds of the later generations’ undoing—for, as the vestiges’ corruption seeped slowly from their amber prisons, the temple’s amber walls trapped those energies within the wizards’ living spaces, forming a “greenhouse effect" that, over time, exposed the wizards to increasing amounts of vestige corruption. By the time of the third generation, this corruption had congealed into a dark, invisible miasma that suffused the very air of the temple itself—one that twisted the minds of the wizards that dwelled there. Like primordial soup, it was this miasma that—as the society tore itself apart—birthed the Dark Powers. Now, more than two thousand years later, this miasma has thickened and grown so much that the temple itself is inimical to natural life.
+> Zakládající generace si však neuvědomila, že zasela símě zkázy pozdějších generací – neboť jak zkaženost pozůstatků pomalu prosakovala z jejich jantarových vězení, jantarové zdi chrámu tyto energie zadržovaly v obytných prostorách čarodějů a vytvořily tak „skleníkový efekt“, který čaroděje postupem času vystavoval stále větší míře zkaženosti pozůstatků. V době třetí generace se tato zkaženost srazila v temné, neviditelné miasma, které prostoupilo samotný vzduch chrámu – a které pokřivilo mysl čarodějů, kteří v něm žili. Právě z tohoto miasmatu se jako z prapolévky zrodily – když se společenství rvalo na kusy – Temné mocnosti. Nyní, o více než dva tisíce let později, miasma zhoustlo a vzrostlo natolik, že je samotný chrám nepřátelský přirozenému životu.
 
-> [!info]+ **Rests in the Amber Temple**
-> Due to the dark miasma, any humanoid or beast that takes a long rest in the Amber Temple has dreadful visions and hears the vestiges’ whispers as it rests. That creature gains no benefit from its rest and, when it finishes its rest, must succeed on a DC 15 Constitution saving throw or gain 1 level of exhaustion.
+> [!info]+ **Odpočinek v Jantarovém chrámu**
+> Kvůli temnému miasmatu má každý humanoid či zvíře, které si v Jantarovém chrámu dopřeje dlouhý odpočinek, během odpočinku děsivá vidění a slyší šepot pozůstatků. Takový tvor ze svého odpočinku nezíská žádný užitek a po jeho skončení musí uspět v záchranném hodu na Constitution se DC 15, jinak získá 1 úroveň exhaustion.
 
-> [!info]+ **Following the Shards**
-> Each amber shard longs to return to the sarcophagus from whence it came. While within the Amber Temple, or while within 100 feet of the temple, an amber shard glows and gently pulls in the direction of its parent sarcophagus. Both effects end when the shard comes within 5 feet of its sarcophagus.
+> [!info]+ **Po stopě střepů**
+> Každý jantarový střep touží vrátit se do sarkofágu, z něhož pochází. Dokud se nachází v Jantarovém chrámu nebo do 100 stop od něj, jantarový střep září a jemně táhne směrem ke svému mateřskému sarkofágu. Oba účinky skončí, jakmile se střep dostane do 5 stop od svého sarkofágu.
 >
-> If a player possessing a vestige’s amber shard approaches that vestige’s vault, the vestige whispers the password to its vault, as described in <span class="citation">X33. Amber Vaults (p. 191)</span>, into the player’s ear.
+> Pokud se hráč, který vlastní jantarový střep některého pozůstatku, přiblíží ke klenbě tohoto pozůstatku, pozůstatek mu do ucha zašeptá heslo ke své klenbě, jak je popsáno v <span class="citation">X33. Amber Vaults (p. 191)</span>.
 
-> [!info]+ **The Tyrant’s Third Trial**
-> Each night the players spent in or near the Amber Temple, Strahd scries or tracks them as described in [[Arc R - Trials of the Mountain#R3b. Tyranova první zkouška|Arc R - Trials of the Mountain]]. If his _scrying_ fails, he also personally visits the Amber Temple to determine whether the players are there.
+> [!info]+ **Tyranova třetí zkouška**
+> Každou noc, kterou hráči strávili v Jantarovém chrámu nebo v jeho blízkosti, je Strahd magicky pozoruje nebo stopuje, jak je popsáno v [[Arc R - Trials of the Mountain#R3b. Tyranova první zkouška|Oblouku R – Zkoušky hory]]. Pokud jeho _scrying_ selže, navštíví Jantarový chrám i osobně, aby zjistil, zda tam hráči jsou.
 >
-> When he first finds the players, Strahd dismounts Beucephalus, greets them, and asks “where they disappeared to" during the time they spent in Soldav. (Strahd isn’t aware of Soldav’s existence or protections). If the players refuse to disclose their knowledge of Soldav, Strahd smiles coldly, then assures them that he’ll find out—sooner or later.
+> Když hráče poprvé najde, sesedne Strahd z Beucephala, pozdraví je a zeptá se, „kam se mu ztratili“ v době, kterou strávili v Soldavu. (Strahd o existenci Soldavu ani o jeho ochraně neví.) Pokud hráči odmítnou své znalosti o Soldavu prozradit, Strahd se chladně usměje a ujistí je, že to zjistí – dříve či později.
 >
-> Regardless of the players’ answer, Strahd demands that his first victim—the one he first drained or chose during [[Arc R - Trials of the Mountain#R3b. Tyranova první zkouška|R3b. The Tyrant’s First Trial]]—submit themselves to be bitten again. If the player allows themselves to be bitten, Strahd bites them as described in [[Arc R - Trials of the Mountain#R3b. Tyranova první zkouška|Strahd’s Game]].
+> Bez ohledu na odpověď hráčů Strahd požaduje, aby se jeho první oběť – ta, z níž poprvé pil nebo kterou si vybral během [[Arc R - Trials of the Mountain#R3b. Tyranova první zkouška|R3b. Tyranovy první zkoušky]] – znovu podvolila jeho kousnutí. Pokud se hráč nechá kousnout, Strahd ho kousne, jak je popsáno ve [[Arc R - Trials of the Mountain#R3b. Tyranova první zkouška|Strahdově hře]].
 >
-> ***Summoning the Roc.*** If the players summon the **roc** of Mt. Ghakis using the *whistle of the Keepers*, the roc arrives from its nest atop the mountain’s peak within three rounds. When it does, read:
+> ***Přivolání roka.*** Pokud hráči přivolají roka (**roc**) z hory Ghakis pomocí *píšťalky Strážců*, rok přiletí ze svého hnízda na vrcholu hory do tří kol. Až se tak stane, přečtěte:
 >
 > ---
 > 
-> *A great shadow blocks out the moonlight—and Strahd looks up, his eyes widening slightly.*
+> *Měsíční svit zakryje obrovský stín – a Strahd vzhlédne, oči lehce rozšířené.*
 >
-> *Above, a gargantuan raven as tall as the Blue Water Inn, with a wingspan twice as long, descends upon the mountainside. Great gusts of wind blow from each errant twitch of its wings, sending eddies of powdered snow whipping across the ice. With grace that belies its massive size, it alights onto the jagged crags below, its cart-sized talons crushing and gouging the stone beneath them.*
+> *Shora se na horský svah snáší obrovitý havran, vysoký jako hostinec U Modré vody, s rozpětím křídel dvakrát delším. Každé nahodilé škubnutí jeho křídel zvedá mocné poryvy větru, které hnají přes led víry práškového sněhu. S ladností, jež popírá jeho mohutnou velikost, usedne na rozeklané útesy pod sebou a jeho pařáty velké jako vůz drtí a rozrývají kámen.*
 >
-> *With a single, jerking motion, it throws its head forward toward Strahd and **shrieks** in warning and defiance. A thunderous wave of sound sweeps out across the mountain, the raven’s sonorous, booming cry ringing in your ears.*
+> *Jediným trhavým pohybem vymrští hlavu ke Strahdovi a varovně a vzdorně **vykřikne**. Po hoře se přežene hromová vlna zvuku a zvučný, burácivý křik havrana vám zní v uších.*
 > 
 > ![[The_Roc_of_Mt._Ghakis_night_hires.jpg]]
-> <span class="credit">"The Roc of Mount Ghakis" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+> <span class="credit">„Rok z hory Ghakis“ – autor: Caleb Cleveland. Podpořte ho na <a href="https://patreon.com/calebisdrawing/">Patreonu!</a></span>
 > 
 > ---
 >
-> Pause to allow the players to respond. If none do, the roc’s interaction with Strahd proceeds as follows, assuming no players interrupt:
+> Odmlčte se, aby hráči mohli zareagovat. Pokud nikdo nezareaguje, odehraje se střet roka se Strahdem takto (za předpokladu, že ho žádný hráč nepřeruší):
 >
-> * Strahd’s face darkens. “I have no quarrel with you," he warns the roc, his eyes glancing over its wingspan. “If you pursue this course, I cannot assure it shall end happily for you." His voice lowers to scarcely more than a whisper, and he murmurs: “Are you sure you wish to play this game?"
-> * The roc lowers its gaze and nods, its eyes glowering down at him. 
-> * “As you wish," Strahd says. He then whistles for Beucephalus, which appears beside him.
+> * Strahdova tvář potemní. „Nemám s vámi žádný spor,“ varuje roka a očima přelétne rozpětí jeho křídel. „Vydáte-li se touto cestou, nemohu vám zaručit, že pro vás skončí šťastně.“ Jeho hlas se ztiší sotva na šepot a zamumlá: „Jste si jist, že chcete hrát tuto hru?“
+> * Rok skloní pohled a přikývne; jeho oči na Strahda zachmuřeně shlížejí. 
+> * „Jak si přejete,“ praví Strahd. Pak hvízdne na Beucephala, který se objeví po jeho boku.
 >
-> Strahd then turns to the players. “You seem to have made interesting allies indeed," he remarks. “Do not mistake this inconvenience for might—but I presume you know that you cannot stay atop this mountain forever." He smiles coldly, and, for a moment, his crimson eyes seem to glow in the darkness. “Such a shame it would be, of course, if your friends at lower altitudes required your assistance, and you were not there to aid them."
+> Pak se Strahd obrátí k hráčům. „Zdá se, že jste si získali vskutku zajímavé spojence,“ poznamená. „Nezaměňujte tuto nepříjemnost za moc – předpokládám však, že víte, že na vrcholu této hory nemůžete zůstat navěky.“ Chladně se usměje a jeho karmínové oči se na okamžik zdají ve tmě žhnout. „Byla by to ovšem taková škoda, kdyby vaši přátelé v nižších polohách potřebovali vaši pomoc, a vy jste tam nebyli, abyste jim pomohli.“
 >
-> Unless the players intervene, Strahd then inclines his head in a mocking bow—first to the roc, then to the players. “Another time, then," he says. He then mounts Beucephalus, bids the players and roc “good evening," and vanishes into the Ethereal Plane. (Strahd doesn’t again return while the players are at Mt. Ghakis. See [[Arc T - The Three Fanes]] for more information about Strahd’s further machinations.)
+> Pokud hráči nezasáhnou, Strahd pak skloní hlavu v posměšné úkloně – nejprve před rokem, pak před hráči. „Tedy jindy,“ řekne. Pak nasedne na Beucephala, popřeje hráčům i rokovi „dobrý večer“ a zmizí v Ethereal Plane. (Dokud jsou hráči na hoře Ghakis, Strahd se už nevrátí. Více o Strahdových dalších machinacích viz [[Arc T - The Three Fanes|Oblouk T – Tři svatyně]].)
 >
-> Once Strahd departs, the roc can confirm the following information using nods and shakes of its head (though it won’t volunteer information the players don’t already know or suspect):
+> Jakmile Strahd odejde, může rok kýváním a vrtěním hlavou potvrdit následující informace (sám od sebe však neprozradí nic, co hráči už nevědí nebo netuší):
 >
-> * It is the roc of Mt. Ghakis.
-> * Its true name is Turul, and it was once the familiar of the Seeker, who is now Madam Eva.
-> * Its nest lies upon the peak of Mt. Ghakis.
-> * It is no friend of Strahd’s.
-> * It was the raven encountered in [[Arc M - The Dragon's Manor]] (if the party did in fact encounter it there).
-> * It stole the third enchanted gem from the Wizard of Wines winery at Madam Eva’s instructions. (The roc won’t explain why, or disclose the gem’s location.)
-> * It can’t (and won’t) follow the players to the valley below to aid them in their fight against Strahd. (Its place is Mt. Ghakis.)
+> * Je to rok z hory Ghakis.
+> * Jeho pravé jméno je Turul a kdysi byl familiárem Hledačky, z níž je nyní madam Eva.
+> * Jeho hnízdo leží na vrcholu hory Ghakis.
+> * Se Strahdem se nepřátelí.
+> * Je to ten havran, kterého družina potkala v [[Arc M - The Dragon's Manor|Oblouk M – Dračí sídlo]] (pokud ho tam družina skutečně potkala).
+> * Na pokyn madam Evy ukradl třetí očarovaný drahokam z vinařství Čaroděj vín. (Rok nevysvětlí proč, ani neprozradí, kde drahokam je.)
+> * Nemůže (a nebude) následovat hráče dolů do údolí, aby jim pomohl v boji proti Strahdovi. (Jeho místo je na hoře Ghakis.)
 >
-> The roc remains by the players’ sides until dawn, standing watch through the night.
+> Rok zůstane po boku hráčů až do úsvitu a celou noc drží stráž.
 
-> [!abstract]+ **The Spirit Guide**
-> If a player befriends the roc, it appears in their dreams while it watches over their rest, hoping to convey a clue to the *Sunsword’s* location. When the player falls asleep, read:
+> [!abstract]+ **Duchovní průvodce**
+> Pokud se s rokem některý hráč spřátelí, rok se mu zjeví ve snech, zatímco bdí nad jeho odpočinkem, a doufá, že mu předá vodítko k umístění *Slunečního meče*. Když hráč usne, přečtěte:
 >
 > ---
 >
-> *As you drift off into sleep, you feel the darkness wrap around you, like a warm, comfortable blanket. You feel yourself falling, sinking into unconsciousness—until, finally, your eyes flicker open once again.*
+> *Jak se propadáte do spánku, cítíte, jak vás obklopuje temnota jako teplá, pohodlná přikrývka. Cítíte, jak padáte, klesáte do bezvědomí – až se vám konečně oči znovu zachvějí a otevřou.*
 >
-> *Rather than your resting place, you stand amidst a graveyard of amber headstones, the air choked by a thick, sluggish mist. The sound of wings pierces the silence, and a raven touches down upon a nearby headstone, its white eyes flashing in the dim light. It inclines its head toward you, then caws softly in greeting.*
->
-> ---
->
-> The raven is a spiritual representation of the roc of Mt. Ghakis. If the player greets it, it takes off, then caws again, attempting to encourage the player to follow it.
->
-> If the player follows the raven, read:
+> *Místo na svém nocležišti stojíte uprostřed hřbitova jantarových náhrobků; vzduch dusí hustá, líná mlha. Ticho protne zvuk křídel a na nedaleký náhrobek usedne havran, jehož bílé oči se v šeru zablýsknou. Nakloní k vám hlavu a pak na pozdrav tiše zakráká.*
 >
 > ---
 >
-> *The dead grass of the graveyard crunches beneath your feet as you follow, the mists curling hungrily around your ankles. At times, the raven is little more than a shadow in the fog—until the fog peels away, revealing a tall, gnarled black tree surrounded by a dark, fetid mire. The muck is strewn with bones—thousands of them.*
+> Havran je duchovním zpodobněním roka z hory Ghakis. Pokud ho hráč pozdraví, vzlétne a znovu zakráká ve snaze pobídnout hráče, aby ho následoval.
 >
-> *The raven touches down upon the tree’s lowest branch and directs its gaze to a point near the mire’s banks. There, beneath the bones, a faint golden light flickers deep below the mire.*
->
-> ---
->
-> If the player wades into the mire and attempts to retrieve the source of the light, read:
+> Pokud hráč havrana následuje, přečtěte:
 >
 > ---
 >
-> *The bones stir—and a figure bursts from the muck, its flesh sunken and gaunt, with pointed ears and deep, violet eyes. Its hands move to wrap around your neck—and you wake up.*
-## S1a. Facade
-This area is largely as described in <span class="citation">X1. Temple Facade (p. 183)</span>. However, add the following sentence to the end of this area’s description:
+> *Mrtvá tráva hřbitova vám křupe pod nohama, jak jdete za ním, a mlhy se vám lačně ovíjejí kolem kotníků. Chvílemi je havran jen o málo víc než stín v mlze – až se mlha rozestoupí a odhalí vysoký, pokroucený černý strom obklopený temným, páchnoucím bahniskem. Bahno je poseté kostmi – tisíci kostí.*
+>
+> *Havran usedne na nejnižší větev stromu a upře pohled na místo poblíž břehu bahniska. Tam, pod kostmi, hluboko pod hladinou bahna, mihotá slabé zlaté světlo.*
+>
+> ---
+>
+> Pokud hráč vstoupí do bahniska a pokusí se zdroj světla vytáhnout, přečtěte:
+>
+> ---
+>
+> *Kosti se pohnou – a z bahna vyrazí postava s propadlým, vychrtlým tělem, špičatýma ušima a hlubokýma fialovýma očima. Její ruce se natáhnou, aby vám sevřely hrdlo – a vy se probudíte.*
+## S1a. Průčelí
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X1. Temple Facade (p. 183)</span>. Na konec jejího popisu však doplňte následující větu:
 
 <div class="description">
-<p>A thin blanket of mist drifts lazily from the archway, then splits, forming a low perimeter around the temple.</p>
+<p>Z oblouku vchodu líně splývá tenký závoj mlhy, pak se rozdělí a obtočí chrám nízkým prstencem.</p>
 </div>
 
-As the players approach, Kasimir quietly reminds them of Patrina’s cryptic message: that she hid the weapon they seek “beneath the roots of Strahd’s power, in the one place he feared to tread." (If the players appear uncertain how to interpret Patrina’s message, Kasimir, Ezmerelda, or Ireena encourage them to review the *Tome of Strahd* for clues.)
+Když se hráči blíží, Kasimir jim tiše připomene Patrinin záhadný vzkaz: že zbraň, kterou hledají, ukryla „pod kořeny Strahdovy moci, na jediném místě, kam se bál vkročit“. (Pokud se hráči zdají nejistí, jak Patrinin vzkaz vyložit, Kasimir, Ezmerelda nebo Ireena je povzbudí, aby hledali vodítka ve *Strahdově foliantu*.)
 
-> [!lore]+ **Patrina’s Riddle**
-> Fearful that Strahd might somehow eavesdrop on Kasimir’s dreams, Patrina concealed her message in a riddle. The “roots of Strahd’s power" refer to the gnarled black tree in [[#The Vampyr’s Sarcophagus]]. “The one place he feared to tread" refers to the canal of blood and souls around the tree, representing Strahd’s greatest fear: Death.
+> [!lore]+ **Patrinina hádanka**
+> Patrina se obávala, že by Strahd mohl Kasimirovy sny nějak vyslechnout, a proto svůj vzkaz ukryla do hádanky. „Kořeny Strahdovy moci“ odkazují na pokroucený černý strom v oblasti [[#Vampyrův sarkofág|Vampyrův sarkofág]]. „Jediné místo, kam se bál vkročit“, odkazuje na kanál krve a duší kolem stromu, který představuje Strahdův největší strach: Smrt.
 
-> [!lore]+ **Birthplace of the Dark Powers**
-> The vestiges’ miasma birthed the Dark Powers—and it was within the Amber Temple that the Dark Powers found their first prey: the **mage** Vilnius, whose paranoia and jealousy had driven him to murder his mentor, the **archmage** Exethanter. 
+> [!lore]+ **Rodiště Temných mocností**
+> Z miasmatu pozůstatků se zrodily Temné mocnosti – a právě v Jantarovém chrámu našly Temné mocnosti svou první kořist: mága (**mage**) Vilniuse, kterého paranoia a žárlivost dohnaly k vraždě vlastního učitele, arcimága (**archmage**) Exethantera. 
 >
-> Long before Strahd von Zarovich’s pact allowed the Dark Powers to spread their influence to the valley beyond, the Dark Powers kept Vilnius an immortal prisoner within the temple’s amber walls, locking away his soul—and that of every other spirit that dwelled there—as he spiraled further into madness, self-loathing, and hate. 
+> Dávno předtím, než pakt Strahda von Zarovich umožnil Temným mocnostem rozšířit svůj vliv do údolí pod horami, držely Temné mocnosti Vilniuse jako nesmrtelného vězně v jantarových zdech chrámu a uzamkly jeho duši – i duši každého dalšího ducha, který tam přebýval –, zatímco se on propadal stále hlouběji do šílenství, sebenenávisti a zášti. 
 
-> [!info]+ **Mists of the Amber Temple**
-> The mists that surround the Amber Temple possess none of the powers listed in <span class="citation">Mists of Ravenloft (p. 23)</span>. However, while the mists remain, Vilnius and incorporeal undead can’t leave the temple. (A **ghost** that possesses a victim ceases to be incorporeal while the possession remains.)
-## S1b. Fissure
-This area is largely as described in <span class="citation">X1a. Narrow Fissure (p. 183)</span>. However, a player with a passive Wisdom (Perception) score of 13 or greater hears voices echoing from the far side of the fissure. A successful DC 15 Wisdom (Perception) check allows a player to discern the following conversation:
+> [!info]+ **Mlhy Jantarového chrámu**
+> Mlhy, které obklopují Jantarový chrám, nemají žádnou z mocí uvedených v <span class="citation">Mists of Ravenloft (p. 23)</span>. Dokud však mlhy trvají, nemohou Vilnius ani netělesní nemrtví chrám opustit. (Duch (**ghost**), který posedne oběť, přestává být po dobu posednutí netělesný.)
+## S1b. Trhlina
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X1a. Narrow Fissure (p. 183)</span>. Hráč s pasivní hodnotou Wisdom (Perception) 13 nebo vyšší však uslyší hlasy, které se ozývají z druhého konce trhliny. Úspěšné ověření Wisdom (Perception) se DC 15 hráči umožní rozeznat následující rozhovor:
 
-* A male voice says: "Diona, you can't seriously want to go after them." (This is Coryllus, one of the three Mountain Folk who accompanied Chief Diegia’s daughter, Diona, to the Amber Temple.)
-* A female voice snaps back: "And what would we be if we abandoned them? They would go to any length to save us. We owe them nothing less." (This is Diona.)
+* Mužský hlas říká: „Diono, přece je nechceš doopravdy jít hledat.“ (To je Coryllus, jeden ze tří příslušníků Horského lidu, kteří doprovodili dceru náčelnice Diegie, Dionu, do Jantarového chrámu.)
+* Ženský hlas mu ostře odsekne: „A co bychom byli zač, kdybychom je opustili? Oni by pro naši záchranu udělali cokoli. Nic menšího jim nedlužíme.“ (To je Diona.)
 
-If the players make their presence known, Diona demands that they identify themselves and their purpose in visiting the Amber Temple. If reassured that the players are neither monsters nor power-seeking pilgrims, Diona warily invites them to enter—though more warmly if they claim to know her family. (Diona and Coryllus must remain within the temple to complete Diona's rite of passage, and won’t leave the temple willingly.)
+Pokud hráči dají najevo svou přítomnost, Diona bude žádat, aby se představili a prozradili, proč do Jantarového chrámu přišli. Pokud ji ujistí, že nejsou nestvůry ani poutníci bažící po moci, Diona je ostražitě pozve dál – a vřeleji, pokud tvrdí, že znají její rodinu. (Diona a Coryllus musí v chrámu zůstat, aby Diona dokončila svůj zasvěcovací obřad, a dobrovolně chrám neopustí.)
 
 ![[Diona_transparent.png]]
-<span class="credit">"Diona" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+<span class="credit">„Diona“ – autor: Caleb Cleveland. Podpořte ho na <a href="https://patreon.com/calebisdrawing/">Patreonu!</a></span>
 
-> [!lore]+ **The Missing Mountain Folk**
-> Four days ago, Chief Diegia’s eldest child and heir, Diona, departed Soldav for the Amber Temple, where she would spend six days and six nights in contemplation, thereby proving her resilience, strength, and will to resist temptation as per Mountain Folk tradition. Three friends accompanied Diona to the Amber Temple: the **berserkers** Coryllus and Meda, and the **scout** Duras.
+> [!lore]+ **Pohřešovaní z Horského lidu**
+> Před čtyřmi dny se nejstarší dítě a dědička náčelnice Diegie, Diona, vydala ze Soldavu do Jantarového chrámu, kde měla podle tradice Horského lidu strávit šest dní a šest nocí v rozjímání, a dokázat tak svou odolnost, sílu a vůli odolat pokušení. Dionu do Jantarového chrámu doprovázeli tři přátelé: berserkeři (**berserkers**) Coryllus a Meda a zvěd (**scout**) Duras.
 >
-> When the companions arrived at the temple and passed through <span class="citation">X2. Entrance (p. 183)</span> into <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>, they were surprised to find the temple’s three **flameskulls**—long thought to be dormant—guarding the temple from incursion. The Mountain Folk split, with Meda fleeing in panic for <span class="citation">X6. Southeast Annex (p. 185)</span>, while the others took shelter in <span class="citation">X15. Southwest Annex (p. 186)</span>.
+> Když společníci dorazili k chrámu a prošli přes <span class="citation">X2. Entrance (p. 183)</span> do <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>, k svému překvapení zjistili, že chrám před vetřelci střeží tři plamenné lebky (**flameskulls**), o nichž se dlouho mělo za to, že dřímají. Příslušníci Horského lidu se rozdělili: Meda v panice prchla do <span class="citation">X6. Southeast Annex (p. 185)</span>, zatímco ostatní se ukryli v <span class="citation">X15. Southwest Annex (p. 186)</span>.
 >
-> Separated from her friends and pursued by the sadistic **flameskull** Gaspar (see [[#S2e. West Gallery]] for more information about Gaspar), Meda took shelter in the eastern <span class="citation">X3. Empty Barracks (p.183)</span>, where she found a secret door leading to <span class="citation">X2b. Guard Room (p. 183)</span>. There, she found the frozen corpse of a **Barovian witch** clutching an *amber shard of Khirad*. (See [[#East Guard Post]] for more information about this witch.) Entranced by the shard’s allure, Meda took it for herself, hiding it away within her cloak.
+> Meda, odloučená od přátel a pronásledovaná sadistickou plamennou lebkou (**flameskull**) Gasparem (více o Gasparovi viz [[#S2e. Západní galerie|S2e. Západní galerie]]), se ukryla ve východních prázdných kasárnách (<span class="citation">X3. Empty Barracks (p.183)</span>), kde našla tajné dveře vedoucí do <span class="citation">X2b. Guard Room (p. 183)</span>. Tam objevila zmrzlou mrtvolu barovské čarodějnice (**Barovian witch**), která svírala *jantarový střep Khirada*. (Více o této čarodějnici viz [[#Východní strážnice|Východní strážnice]].) Meda, uhranutá vábením střepu, si ho vzala a ukryla pod plášť.
 >
-> Soon after the flameskulls’ attack, the **arcanaloth** Neferon—disguised as the human wizard Heinrich Stolt—emerged and ordered the flameskulls to stand down. After hearing the Mountain Folks’ story, “Heinrich" solemnly informed them that <span class="citation">X5. Temple of Lost Secrets (p. 183)</span> was off-limits to them, but agreed to allow them to remain in <span class="citation">X15. Southwest Annex (p. 186)</span> in exchange for a “donation" of suitable power or value. (Diona made this tribute reluctantly, relinquishing her *stone of good luck*: an heirloom she had received from her father on her eighteenth birthday.)
+> Brzy po útoku plamenných lebek se objevil arkanalot (**arcanaloth**) Neferon – převlečený za lidského čaroděje Heinricha Stolta – a přikázal plamenným lebkám, aby ustoupily. Když si „Heinrich“ vyslechl příběh příslušníků Horského lidu, vážně jim oznámil, že <span class="citation">X5. Temple of Lost Secrets (p. 183)</span> je pro ně zapovězený, ale svolil, aby zůstali v <span class="citation">X15. Southwest Annex (p. 186)</span>, výměnou za „dar“ přiměřené moci či hodnoty. (Diona tuto daň zaplatila neochotně – vzdala se svého *stone of good luck*: rodinného dědictví, které dostala od otce k osmnáctým narozeninám.)
 >
-> Each night since, as the Mountain Folk slept in <span class="citation">X15. Southwest Annex (p. 186)</span>, each suffered vivid, terrible nightmares as described in **Rests in the Amber Temple** above—but none more so than Meda. Through its shard, Khirad, the Star of Secrets spoke to her, showing her visions of the Grand Conjunction: of the veils between worlds torn asunder; a weapon born of a thousand shrieking souls; and the corpses of her friends and family, serving the Great Shadow—Strahd—in eternal undeath. Khirad promised Meda that it could show her a path to averting this terrible fate—if only she found her way to its sarcophagus and accepted its gift.
+> Každou noc od té doby, když příslušníci Horského lidu spali v <span class="citation">X15. Southwest Annex (p. 186)</span>, trpěl každý z nich živými, strašlivými nočními můrami, jak je popsáno výše v části **Odpočinek v Jantarovém chrámu** – nikdo však tolik jako Meda. Skrze svůj střep k ní promlouval Khirad, Hvězda tajemství, a ukazoval jí vidění Velké konjunkce: závoje mezi světy roztrhané na kusy, zbraň zrozenou z tisíce ječících duší a mrtvoly jejích přátel a rodiny, sloužící Velkému stínu – Strahdovi – ve věčné nemrtvosti. Khirad Medě slíbil, že jí ukáže cestu, jak tento strašlivý osud odvrátit – jen kdyby našla cestu k jeho sarkofágu a přijala jeho dar.
 >
-> Last night, when Khirad’s dream ended, Meda awoke and crept quietly away toward <span class="citation">X4. Overlook (p. 183)</span>. Although Diona and Coryllus continued to slumber, Duras—who had found himself unable to sleep—saw Meda slip out and resolved to follow her. Meda made it as far as <span class="citation">X6. Southeast Annex (p. 185)</span> before Duras caught her, and an argument ensued. Terrified of the fate she had foreseen and of Duras’s threats to reveal her duplicity to the others, Meda pushed Duras in a sudden attempt to flee—and, in doing so, accidentally pushed him down the wide stone shaft to <span class="citation">X33a. Vault of Shalx (p. 191)</span>. The thirty-foot fall broke Duras’s neck, killing him instantly. 
+> Minulou noc, když Khiradův sen skončil, se Meda probudila a tiše se vykradla k <span class="citation">X4. Overlook (p. 183)</span>. Diona a Coryllus spali dál, ale Duras – který nemohl usnout – viděl Medu vyklouznout a rozhodl se ji sledovat. Meda se dostala až do <span class="citation">X6. Southeast Annex (p. 185)</span>, než ji Duras dostihl, a strhla se hádka. Meda, vyděšená osudem, který spatřila, i Durasovými výhrůžkami, že její dvojakost prozradí ostatním, do Durase v náhlé snaze o útěk strčila – a nešťastnou náhodou ho přitom shodila do široké kamenné šachty vedoucí do <span class="citation">X33a. Vault of Shalx (p. 191)</span>. Pád z výšky třiceti stop Durasovi zlomil vaz a okamžitě ho zabil. 
 >
-> Meda fled, passing through <span class="citation">X8. Upper East Hall (p. 185)</span> and <span class="citation">X12. East Shrine (p. 186)</span>, then descending <span class="citation">X14. North Staircase (p. 186)</span> to <span class="citation">X33c. Ghastly Vault (p. 192)</span>. There, she accepted Khirad’s dark gift, which transformed into a **nothic**.
+> Meda uprchla přes <span class="citation">X8. Upper East Hall (p. 185)</span> a <span class="citation">X12. East Shrine (p. 186)</span> a pak sestoupila po <span class="citation">X14. North Staircase (p. 186)</span> do <span class="citation">X33c. Ghastly Vault (p. 192)</span>. Tam přijala Khiradův temný dar, který ji proměnil v nothica (**nothic**).
 >
-> When Diona and Coryllus awoke, they found no signs of their missing friends. Both believe that Meda and Duras have been abducted—or worse. While Diona is determined to rescue them both, Coryllus (ever a grim pragmatist) believes that doing so is a foolhardy effort, and that the missing two are now likely dead.
-# S2. Temple Defenses
-> [!info]+ **The Arrow Slits**
-> A creature positioned behind an Amber Temple arrow slit (e.g., the **flameskulls** in <span class="citation">X17. Upper West Hall (p. 187)</span>) can only see in a 200-foot cone extending from that arrow slit. It can't see other creatures unless they’re illuminated or visible to its sight (e.g., darkvision or truesight).
+> Když se Diona a Coryllus probudili, po svých pohřešovaných přátelích nenašli ani stopu. Oba věří, že Meda a Duras byli uneseni – nebo hůř. Zatímco Diona je odhodlaná oba zachránit, Coryllus (věčně zachmuřený pragmatik) považuje takovou snahu za pošetilost a soudí, že pohřešovaní jsou nejspíš už mrtví.
+# S2. Obrana chrámu
+> [!info]+ **Střílny**
+> Tvor stojící za střílnou Jantarového chrámu (např. plamenné lebky (**flameskulls**) v <span class="citation">X17. Upper West Hall (p. 187)</span>) vidí jen v kuželu o délce 200 stop, který se od střílny rozšiřuje. Jiné tvory nevidí, pokud nejsou osvětlení nebo jinak viditelní jeho zraku (např. díky darkvision či truesight).
 >
-> A creature looking into an Amber Temple arrow slit from the outside can only see in a 5-foot line extending from that arrow slit.
-## S2a. Entry Hall
+> Tvor, který se do střílny Jantarového chrámu dívá zvenčí, vidí jen v pětistopé přímce vedoucí od střílny.
+## S2a. Vstupní síň
 <span class="citation">This scene takes place in Chapter 13, Area X2.</span>
 
-This area is largely as described in <span class="citation">X2. Entrance (p. 183)</span>. If a player looks through either arrow slit, read:
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X2. Entrance (p. 183)</span>. Pokud se hráč podívá kteroukoli ze střílen, přečtěte:
 
 <div class="description">
-<p>Through the narrow slit, you catch a small, narrow glimpse of a cold, still chamber.</p>
+<p>Úzkou škvírou zahlédnete malý, úzký výsek chladné, tiché komnaty.</p>
 </div>
 
 ## S2b. Atrium
 <span class="citation">This scene takes place in Chapter 13, Area X4, X5, X5a, X11, and X23.</span>
 
-> [!warning]+ **Sight in the Temple**
-> The <span class="citation">X4. Overlook (p. 183)</span> is 50 feet from <span class="citation">X5d. Amber Reflections (p. 184)</span>, 100 feet from <span class="citation">X5a. God of Secrets (p. 184)</span>, and 110 feet from <span class="citation">X39. Plundered Treasury (p. 194)</span> and <span class="citation">X40 Sealed Treasury (p. 194)</span>. Players without sufficient darkvision or a sufficient light source can’t see them from <span class="citation">X4. Overlook (p. 183)</span>.
-### Overlook
-This area is largely as described in <span class="citation">X4. Overlook (p. 183)</span>. However, add the following text to the end of this area’s description:
+> [!warning]+ **Výhled v chrámu**
+> <span class="citation">X4. Overlook (p. 183)</span> je 50 stop od <span class="citation">X5d. Amber Reflections (p. 184)</span>, 100 stop od <span class="citation">X5a. God of Secrets (p. 184)</span> a 110 stop od <span class="citation">X39. Plundered Treasury (p. 194)</span> a <span class="citation">X40 Sealed Treasury (p. 194)</span>. Hráči bez dostatečného darkvision nebo dostatečného zdroje světla je z <span class="citation">X4. Overlook (p. 183)</span> nevidí.
+### Vyhlídka
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X4. Overlook (p. 183)</span>. Na konec jejího popisu však doplňte následující text:
 
 <div class="description">
-<p>A faint, fiery light flickers from a trio of arrow slits along the west wall.</p>
+<p>Z trojice střílen podél západní stěny mihotá slabé, ohnivé světlo.</p>
 </div>
 
-In addition, the first time the **arcanaloth** Neferon (described in <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>) notices the players, he casts *mind blank* on himself, then assumes the form of Heinrich Stolt as described in <span class="citation">X5a. God of Secrets (p. 184)</span>.
+Navíc když si arkanalot (**arcanaloth**) Neferon (popsaný v <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>) hráčů poprvé všimne, sešle na sebe *mind blank* a pak na sebe vezme podobu Heinricha Stolta, jak je popsáno v <span class="citation">X5a. God of Secrets (p. 184)</span>.
 
-> [!warning]+ **Neferon’s Senses**
-> Don’t forget that Neferon possesses truesight to a range of 120 feet. (See <span class="citation">Truesight (<em>Player’s Handbook</em>, p. 183 or <em>Player’s Handbook (2024)</em>, p. 377)</span> for more information about truesight.)
-#### Heinrich’s Greeting
-The first time the players make any move to depart <span class="citation">X4. Overlook (p. 183)</span> and pass further into the temple, such as by approaching the stairs descending to <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>, the door to the western <span class="citation">X3. Empty Barracks (p. 183)</span>, or the double doors to <span class="citation">X6. Southeast Annex (p. 185)</span> or <span class="citation">X15. Southwest Annex (p. 186)</span>, Neferon casts *dimension door* to teleport into the western <span class="citation">X3. Empty Barracks (p. 183)</span> or <span class="citation">X6. Southwest Annex (p. 183)</span>, whichever is closer to the players. Immediately after he does, read:
+> [!warning]+ **Neferonovy smysly**
+> Nezapomeňte, že Neferon má truesight na vzdálenost 120 stop. (Více o truesight viz <span class="citation">Truesight (<em>Player’s Handbook</em>, p. 183 or <em>Player’s Handbook (2024)</em>, p. 377)</span>.)
+#### Heinrichovo uvítání
+Ve chvíli, kdy hráči poprvé udělají jakýkoli pohyb, aby opustili <span class="citation">X4. Overlook (p. 183)</span> a pokračovali hlouběji do chrámu – například když se přiblíží ke schodům sestupujícím do <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>, ke dveřím do západních kasáren <span class="citation">X3. Empty Barracks (p. 183)</span> nebo k dvoukřídlým dveřím do <span class="citation">X6. Southeast Annex (p. 185)</span> či <span class="citation">X15. Southwest Annex (p. 186)</span> –, sešle Neferon *dimension door* a teleportuje se do západních kasáren <span class="citation">X3. Empty Barracks (p. 183)</span> nebo do <span class="citation">X6. Southwest Annex (p. 183)</span>, podle toho, co je hráčům blíž. Hned nato přečtěte:
 
 <div class="description">
-<p>You hear the sound of footsteps echoing across the frozen floor.</p>
+<p>Uslyšíte zvuk kroků, které se rozléhají po zamrzlé podlaze.</p>
 </div>
 
-Provide the players a moment to respond. If none do, or if any call out to the source of the footsteps, “Heinrich" exits onto the overlook to greet the players. When he emerges into view, read:
+Dejte hráčům chvilku na reakci. Pokud nikdo nezareaguje nebo pokud někdo na původce kroků zavolá, vyjde „Heinrich“ na vyhlídku, aby hráče pozdravil. Když se objeví, přečtěte:
 
 <div class="description">
-<p>An elderly, wizened man steps onto the overlook. He wears a pale, white robe decorated with numerous colorful patches, each depicting a different object. A pair of gold spectacles with pink crystal lenses rests atop the bridge of his nose, just above a long, white beard that descends past his chest.</p>
-<p>"Good day," he says cheerily. “Might I ask why you are trespassing upon my property?"</p>
+<p>Na vyhlídku vstoupí starý, vrásčitý muž. Má na sobě bledé bílé roucho ozdobené četnými barevnými záplatami, z nichž každá zobrazuje jiný předmět. Na kořeni nosu mu spočívají zlaté brýle s růžovými křišťálovými skly, těsně nad dlouhým bílým plnovousem, který mu sahá až pod hruď.</p>
+<p>„Dobrý den,“ řekne vesele. „Smím se zeptat, proč bez dovolení vstupujete na můj pozemek?“</p>
 </div>
 
 ![[Heinrich_Stolt_transparent.png]]
-<span class="credit">"Heinrich Stolt" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+<span class="credit">„Heinrich Stolt“ – autor: Caleb Cleveland. Podpořte ho na <a href="https://patreon.com/calebisdrawing/">Patreonu!</a></span>
 
-> [!abstract]+ **Neferon's Disguise**
-> While concentrating on *alter self*, Neferon can't cast another concentration spell (e.g., *detect thoughts*), and glows with an aura of transmutation magic under the scrutiny of a *detect magic* spell.
+> [!abstract]+ **Neferonův převlek**
+> Dokud se Neferon soustředí na *alter self*, nemůže seslat jiné kouzlo vyžadující soustředění (např. *detect thoughts*) a pod zkoumavým pohledem kouzla *detect magic* září aurou magie přeměny (transmutation).
 
-“Heinrich," who appears to be more curious and amused at the players' presence than hostile, can share the following information:
+„Heinrich“, kterého přítomnost hráčů zjevně spíš zajímá a baví, než že by byl nepřátelský, může prozradit následující:
 
-* He is Heinrich Stolt, a wizard responsible for caretaking and safeguarding the Amber Temple. (A DC 21 Wisdom (Insight) check reveals this to be a lie.)
-* He has resided in the temple for the past ten years, ever since he found himself "spirited away" to Barovia by the Mists. (A DC 21 Wisdom (Insight) check reveals this to be a lie.)
-* He is joined in his mission by three **flameskull** servants, who aid him in repelling incursions by unwanted trespassers. "They can be quite temperamental," Heinrich says cheerily. "A bit fiery, if you understand me. But they're good bones, the lot of them."
-* He believes the Temple to be a "historical relic," but doesn't mind allowing visitors to explore its vaulted halls—so long as they make an appropriate donation in consideration of his efforts to preserve and protect it.
+* Je Heinrich Stolt, čaroděj, který o Jantarový chrám pečuje a střeží ho. (Ověření Wisdom (Insight) se DC 21 odhalí, že je to lež.)
+* V chrámu přebývá posledních deset let, od té doby, co ho Mlhy „unesly“ do Barovie. (Ověření Wisdom (Insight) se DC 21 odhalí, že je to lež.)
+* V jeho poslání ho doprovázejí tři služebné plamenné lebky (**flameskull**), které mu pomáhají odrážet vpády nevítaných vetřelců. „Umějí být dost prchlivé,“ řekne Heinrich vesele. „Trochu ohnivé, chápete-li mě. Ale kosti jsou to dobré, jedna jako druhá.“
+* Chrám považuje za „historickou památku“, ale nevadí mu dovolit návštěvníkům prozkoumat jeho klenuté síně – pokud ovšem věnují přiměřený dar jako uznání jeho úsilí o jeho zachování a ochranu.
 
-If an opportune moment arises, “Heinrich" asks the players why they have come to the temple—and what they seek in its ancient vaults. If the players provide an unsatisfactory answer, "Heinrich" attempts to dig deeper, hoping to glean some insight into their intentions. If “Heinrich" believes a player to be lying, he gently chides them for "concealing the truth" and invites them to share the true reason for their presence.
+Naskytne-li se vhodná chvíle, „Heinrich“ se hráčů zeptá, proč do chrámu přišli – a co hledají v jeho prastarých klenbách. Pokud hráči odpoví neuspokojivě, „Heinrich“ se snaží proniknout hlouběji v naději, že odhalí něco z jejich úmyslů. Pokud „Heinrich“ věří, že hráč lže, jemně ho pokárá za „zatajování pravdy“ a vyzve ho, aby prozradil skutečný důvod své přítomnosti.
 
-> [!abstract]+ **Heinrich & Strahd**
-> “Heinrich" hopes to conceal his relationship with Strahd. If asked whether he’s met Strahd, “Heinrich" replies: “In the time I’ve spent here, I have never had the pleasure or displeasure to see his face at my doorstep." If asked his opinion of Strahd, “Heinrich" replies: “I feel it would be wrong to form an opinion of the man without meeting him." (Both responses are technically correct, but intended to obfuscate the truth. A DC 21 Wisdom (Insight) check suggests that “Heinrich" isn’t being entirely forthright.)
+> [!abstract]+ **Heinrich a Strahd**
+> „Heinrich“ doufá, že svůj vztah ke Strahdovi utají. Pokud se ho hráči zeptají, zda se se Strahdem setkal, „Heinrich“ odpoví: „Za dobu, co tu přebývám, jsem neměl to potěšení ani tu nelibost spatřit jeho tvář na svém prahu.“ Pokud se ho zeptají na jeho názor na Strahda, „Heinrich“ odpoví: „Myslím, že by nebylo správné utvářet si o tom muži názor, aniž bych se s ním setkal.“ (Obě odpovědi jsou formálně pravdivé, ale mají zastřít pravdu. Ověření Wisdom (Insight) se DC 21 naznačí, že „Heinrich“ není zcela upřímný.)
 
-> [!abstract]+ **Heinrich & the Miasma**
-> If the players ask “Heinrich" why the dark miasma within the temple doesn’t harm him, he responds (truthfully) that he has “never suffered any ill effects from sleeping within the temple," and questions whether they “simply have weak constitutions."
+> [!abstract]+ **Heinrich a miasma**
+> Pokud se hráči „Heinricha“ zeptají, proč mu temné miasma v chrámu neškodí, odpoví (po pravdě), že „spánek v chrámu na něm nikdy nezanechal žádné neblahé následky“, a zeptá se, zda „prostě nemají slabou konstituci“.
 
-> [!abstract]+ **Heinrich’s Discipline**
-> If the players threaten "Heinrich" or refuse to answer his questions to his satisfaction, “Heinrich" stands up straighter, adjusts his glasses, and warns them grimly that, although he is "a peaceful man by nature," he "will not hesitate" to call upon the aid of his flameskull allies should the players attempt to deceive him or force their way into the Temple. "I assure you," he says with a dry smile, "I may be old, but I am far from incapable."
+> [!abstract]+ **Heinrichova kázeň**
+> Pokud hráči „Heinrichovi“ vyhrožují nebo odmítnou odpovědět na jeho otázky k jeho spokojenosti, „Heinrich“ se napřímí, upraví si brýle a zachmuřeně je varuje, že ačkoli je „od přírody mírumilovný muž“, „nebude váhat“ povolat na pomoc své spojence, plamenné lebky, pokud se ho hráči pokusí oklamat nebo si do chrámu vynutit vstup. „Ujišťuji vás,“ řekne se suchým úsměvem, „že ač jsem starý, k bezmocnosti mám daleko.“
 > 
-> If the players attack "Heinrich" or disregard his warnings, "Heinrich" uses his fly speed to rise into the air, warns them that they "have made a terrible mistake," and retreats into <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>, using his ***teleport*** action to teleport into <span class="citation">X5a. God of Secrets (p. 184)</span> as soon as it comes within range. Neferon and the flameskulls in <span class="citation">X17. Upper West Hall (p. 187)</span> then attack as described in <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>.
+> Pokud hráči „Heinricha“ napadnou nebo nedbají jeho varování, „Heinrich“ se díky své rychlosti létání vznese do vzduchu, varuje je, že „udělali strašlivou chybu“, a stáhne se do <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>; jakmile se dostane na dosah, použije svou akci ***teleport***, aby se teleportoval do <span class="citation">X5a. God of Secrets (p. 184)</span>. Neferon a plamenné lebky v <span class="citation">X17. Upper West Hall (p. 187)</span> pak zaútočí, jak je popsáno v <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>.
 > ^heinrichsdiscipline
 
 ![[Neferon_transparent.png]]
-<span class="credit">"Neferon" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+<span class="credit">„Neferon“ – autor: Caleb Cleveland. Podpořte ho na <a href="https://patreon.com/calebisdrawing/">Patreonu!</a></span>
 
-> [!info]+ **Neferon’s Tactics**
-> In combat, Neferon begins by casting *chain lightning*, followed by *fireball*. If cornered or damaged, he casts *dimension door* to teleport to any of the following locations: <span class="citation">X13. East Archer Post (p. 186)</span>, <span class="citation">X25. West Archer Post (p. 188)</span>, or <span class="citation">X8. Upper East Hall (p. 185)</span>. He then uses the arrow slits there to continue the fight.
+> [!info]+ **Neferonova taktika**
+> V boji Neferon nejprve sešle *chain lightning* a poté *fireball*. Pokud je zahnán do kouta nebo zraněn, sešle *dimension door* a teleportuje se na kterékoli z následujících míst: <span class="citation">X13. East Archer Post (p. 186)</span>, <span class="citation">X25. West Archer Post (p. 188)</span> nebo <span class="citation">X8. Upper East Hall (p. 185)</span>. Pak v boji pokračuje skrze tamní střílny.
 >
-> Neferon doesn’t chase the players deeper into the temple, preferring to remain behind cover with a sightline to <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>. He knows they’ll have to return to <span class="citation">X5. Temple of Lost Secrets (p. 183)</span> in order to escape the temple.
+> Neferon hráče hlouběji do chrámu nepronásleduje; raději zůstává v krytu s výhledem na <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>. Ví, že aby mohli z chrámu uniknout, budou se muset do <span class="citation">X5. Temple of Lost Secrets (p. 183)</span> vrátit.
 >
-> If possible, Neferon uses his fly speed to remain hovering in the air at all times, preferring to remain near the ceiling of his current room whenever possible.
+> Pokud to jde, Neferon díky své rychlosti létání neustále visí ve vzduchu a kdykoli je to možné, drží se u stropu místnosti, v níž se právě nachází.
 >
-> If reduced to 62 hit points or fewer, Neferon casts *dimension door* to teleport to the skies above the Amber Temple, where he remains until nightfall. That night, if the players begin a long rest in or near the temple, Neferon casts *invisibility* and approaches their camp to weaken or destroy them, preferring to do so without engaging in open combat (e.g., by first casting *phantasmal force*, *detect thoughts*, or *suggestion*).
+> Pokud Neferonovi klesne počet HP na 62 nebo méně, sešle *dimension door* a teleportuje se na oblohu nad Jantarovým chrámem, kde zůstane až do setmění. Té noci, pokud hráči zahájí dlouhý odpočinek v chrámu nebo poblíž něj, sešle Neferon *invisibility* a přiblíží se k jejich tábořišti, aby je oslabil nebo zničil – nejraději tak, aby se nemusel pouštět do otevřeného boje (např. tím, že nejprve sešle *phantasmal force*, *detect thoughts* nebo *suggestion*).
 >
-> Neferon never confronts the players without reserving at least one 4th-level spell slot (to cast *dimension door* and escape) and one 3rd-level spell slot (to cast *counterspell* if *dimension door* is countered).
+> Neferon se s hráči nikdy nestřetne, aniž by si ponechal alespoň jednu pozici kouzla 4. úrovně (aby mohl seslat *dimension door* a uprchnout) a jednu pozici kouzla 3. úrovně (aby mohl seslat *counterspell*, pokud by někdo jeho *dimension door* zrušil).
 > ^neferonstactics
-#### Heinrich’s Request
-"Heinrich" is glad to allow the players to explore the Temple in exchange for "a small fee—a minor service, really." If the players express an interest in doing so, "Heinrich" shares the following information:
+#### Heinrichova žádost
+„Heinrich“ hráčům rád dovolí prozkoumat chrám výměnou za „malý poplatek – vlastně jen drobnou službu“. Pokud hráči projeví zájem, prozradí „Heinrich“ následující:
 
-* Ordinarily, the Amber Temple is isolated and quiet. However, last night, a creature arrived from another world by means of “some strange portal": a slaad, of the plane of Limbo. ("A death slaad, to be precise," “Heinrich" remarks grimly, pushing his spectacles up his nose—“one of the most dangerous members of slaadkind.")
-* Heinrich was, with some luck (and the use of an ancient *arcane lock* mechanism built by the temple’s original inhabitants), able to imprison the creature in the temple catacombs. However, he fears that the slaad may soon escape and wreak havoc across the temple—or the valley below. (A DC 21 Wisdom (Insight) check reveals that “Heinrich" is indeed concerned about the slaad—but doesn’t appear authentically concerned about the safety of the Barovian people.)
-* “Heinrich" is glad to allow the players to explore the temple if they descend into the catacombs and “remove" (i.e., kill) the death slaad for him. (The catacombs, he shares, lie beneath the overlook, at the southern end of <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>).
-* Heinrich is willing to teach the players the secret password, "Etherna", to open the magically sealed catacomb doors.
+* Za normálních okolností je Jantarový chrám odlehlý a tichý. Minulou noc však přes „jakýsi podivný portál“ dorazil z jiného světa tvor: slaad z roviny Limbo. („Slaad smrti, abych byl přesný,“ poznamená „Heinrich“ zachmuřeně a posune si brýle na nose – „jeden z nejnebezpečnějších příslušníků slaadího rodu.“)
+* Heinrichovi se s trochou štěstí (a s pomocí prastarého mechanismu *arcane lock*, který postavili původní obyvatelé chrámu) podařilo tvora uvěznit v chrámových katakombách. Obává se však, že slaad brzy unikne a způsobí zkázu v celém chrámu – nebo v údolí pod ním. (Ověření Wisdom (Insight) se DC 21 odhalí, že „Heinrich“ má ze slaada skutečně obavy – ale o bezpečí barovského lidu se zřejmě upřímně nestará.)
+* „Heinrich“ hráčům rád dovolí prozkoumat chrám, pokud sestoupí do katakomb a slaada smrti za něj „odstraní“ (tj. zabijí). (Katakomby, jak prozradí, leží pod vyhlídkou, na jižním konci <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>.)
+* Heinrich je ochoten hráče naučit tajné heslo „Etherna“, které otevírá magicky zapečetěné dveře katakomb.
 
-If the players refuse to carry out “Heinrich’s" task, he responds as described in [[#^heinrichsdiscipline|Heinrich's Discipline]] above. 
+Pokud hráči odmítnou „Heinrichův“ úkol splnit, reaguje, jak je popsáno výše v [[#^heinrichsdiscipline|Heinrichova kázeň]]. 
 
-> [!info]+ **Slaad Lore**
-> A player who succeeds on a DC 15 Intelligence (Arcana) check recalls the first paragraph of information provided in <span class="citation">*Monster Manual* "Slaadi," *Monster Manual* (p. 278)</span>. On a result of 20 or higher, the character recalls all additional lore listed in that entry. On a result of 25 or more, a player recalls a death slaad’s elemental resistances, shapechanging ability, magical resistance, regenerative abilities, blindsight, and ability to cast spells.
+> [!info]+ **Znalosti o slaadech**
+> Hráč, který uspěje v ověření Intelligence (Arcana) se DC 15, si vybaví první odstavec informací uvedených v <span class="citation">*Monster Manual* "Slaadi," *Monster Manual* (p. 278)</span>. Při výsledku 20 nebo vyšším si postava vybaví všechny další znalosti uvedené v tomto heslu. Při výsledku 25 nebo vyšším si hráč vybaví odolnosti slaada smrti vůči živlům, jeho schopnost měnit podobu, odolnost vůči magii, regenerační schopnosti, blindsight a schopnost sesílat kouzla.
 
-> [!info]+ **Neferon's Trickery**
-> As an arcanaloth, Neferon takes pride in holding to the letter of its word—but only the letter. Accordingly, while Neferon may allow the players to *explore* the Amber Temple, he has no intention of allowing them to depart with any items or knowledge of appreciable value.
+> [!info]+ **Neferonova lest**
+> Jako arkanalot si Neferon zakládá na tom, že dodržuje literu svého slova – ale jen literu. Přestože tedy Neferon může hráčům dovolit Jantarový chrám *prozkoumat*, nemá v úmyslu je nechat odejít s jakýmikoli předměty či věděním znatelné hodnoty.
 >
-> If the players ask “Heinrich" whether he will allow them to depart in peace, he promises that he “shall allow them to depart the temple with their belongings unmolested." If the players instead ask permission to keep any items they find, he smoothly promises to make “reasonable efforts" to negotiate the terms of any such exchange before they depart—"subject, of course, to reasonable disclosures of the item’s nature and value."
+> Pokud se hráči „Heinricha“ zeptají, zda je nechá odejít v míru, slíbí, že je „nechá opustit chrám s jejich majetkem nedotčeným“. Pokud místo toho požádají o svolení ponechat si předměty, které najdou, uhlazeně slíbí, že vyvine „přiměřené úsilí“ o vyjednání podmínek takové výměny, než odejdou – „samozřejmě s výhradou přiměřeného odhalení povahy a hodnoty předmětu“.
 
-> [!info]+ **Neferon's Eye**
-> Through the use of his truesight and *dimension door*, Neferon has deciphered the spellbooks held in <span class="citation">X30. Preserved Library (p. 189)</span>, and so replaced his *banishment* spell (which he has correctly deduced won’t work in Barovia—especially after it failed to banish the death slaad to its home plane of Limbo) with the *arcane eye* spell. 
+> [!info]+ **Neferonovo oko**
+> Díky svému truesight a *dimension door* rozluštil Neferon knihy kouzel uložené v <span class="citation">X30. Preserved Library (p. 189)</span>, a nahradil tak své kouzlo *banishment* (o němž správně usoudil, že v Barovii nebude fungovat – zvláště poté, co nedokázalo vypudit slaada smrti na jeho domovskou rovinu Limbo) kouzlem *arcane eye*. 
 >
-> If he sees or hears the players enter <span class="citation">X15. Southwest Annex (p. 186)</span>, <span class="citation">X14. North Staircase (p. 186)</span>, or any area within [[#S3. Catacombs]], [[#S6. Temple Vaults]], or [[#S7. Archmage’s Quarters]], Neferon casts *arcane eye* to follow them, taking careful note of their strengths, weaknesses, capabilities, interests, and discoveries. (Given his Intelligence score of 20, +7 bonus to Perception checks, and +11 bonus to Insight checks, Neferon is able to use his *arcane eye* to read lips, and can therefore “hear" the players’ spoken words if the *arcane eye* can see their lips.) Neferon renews the spell as-needed, but doesn’t renew it while the players are resting, or if he has only one 4th-level spell slot remaining.
+> Pokud uvidí nebo uslyší, že hráči vstupují do <span class="citation">X15. Southwest Annex (p. 186)</span>, <span class="citation">X14. North Staircase (p. 186)</span> nebo do kterékoli oblasti v [[#S3. Katakomby|S3. Katakomby]], [[#S6. Chrámové klenby|S6. Chrámové klenby]] či [[#S7. Arcimágovy komnaty|S7. Arcimágovy komnaty]], sešle Neferon *arcane eye*, aby je sledoval, a pečlivě si zaznamenává jejich silné a slabé stránky, schopnosti, zájmy a objevy. (Díky své hodnotě Intelligence 20, bonusu +7 k ověřením Perception a bonusu +11 k ověřením Insight dokáže Neferon prostřednictvím *arcane eye* odezírat ze rtů, a může tak „slyšet“ mluvená slova hráčů, pokud *arcane eye* vidí jejich rty.) Neferon kouzlo podle potřeby obnovuje, ale neobnovuje ho, když hráči odpočívají nebo pokud mu zbývá jen jedna pozice kouzla 4. úrovně.
 
-> [!lore]+ **Neferon's Arrival**
-> A native of the plane of Gehenna, home of the yugoloths, Neferon was whisked away to Barovia by the Mists ten days before the players’ arrival at the Amber Temple as he sought to travel from Gehenna to Avernus for a potential business deal. Irritated at the detour, but determined to seek opportunities in this new realm, Neferon swiftly moved to explore his surroundings, learn about its inhabitants, and loot any of its knowledge, riches, and magic for himself.
+> [!lore]+ **Neferonův příchod**
+> Neferona, rodáka z roviny Gehenna, domova yugolotů, unesly Mlhy do Barovie deset dní před příchodem hráčů do Jantarového chrámu, když se snažil cestovat z Gehenny do Avernu kvůli možnému obchodu. Rozladěný zacházkou, ale odhodlaný hledat v této nové říši příležitosti, se Neferon rychle pustil do průzkumu svého okolí, poznávání jeho obyvatel a drancování veškerého jejího vědění, bohatství a magie pro sebe.
 >
-> Neferon navigated the Amber Temple with ease, mentally documenting each vestige, treasure, and relic he came across. With his *dimension door*, no door was locked to him; with his *truesight*, no book in <span class="citation">X30. Preserved Library (p. 189)</span> was blank to him. He chose to lair in in <span class="citation">X5a. God of Secrets (p. 184)</span>, recognizing its tactical advantages, and spent a full night casting a ritual that cloaked its head in magical darkness.
+> Neferon procházel Jantarovým chrámem s lehkostí a v duchu si zaznamenával každý pozůstatek, poklad a relikvii, na které narazil. S jeho *dimension door* pro něj nebyly žádné dveře zamčené; s jeho *truesight* pro něj nebyla žádná kniha v <span class="citation">X30. Preserved Library (p. 189)</span> prázdná. Za své doupě si zvolil <span class="citation">X5a. God of Secrets (p. 184)</span>, protože rozpoznal jeho taktické výhody, a celou noc sesílal rituál, který zahalil jeho hlavu magickou tmou.
 > 
-> Although the **flameskulls** proved suspicious of his presence at first, Neferon used his silver tongue (and *detect thoughts* spell) to convince them that he was Patrina’s inheritor, sent to reclaim the temple in her name after centuries of abandonment. He informed them solemnly that she had passed away some years after befriending him, and presented a *minor illusion* copy of her “last will and testament," which stated:
+> Přestože plamenné lebky (**flameskulls**) byly zprvu vůči jeho přítomnosti podezíravé, Neferon využil svůj stříbrný jazyk (a kouzlo *detect thoughts*), aby je přesvědčil, že je Patrininým dědicem, vyslaným, aby po staletích opuštění převzal chrám jejím jménem. Vážně jim oznámil, že zemřela několik let poté, co se s ním spřátelila, a předložil kopii její „poslední vůle“ vytvořenou kouzlem *minor illusion*, v níž stálo:
 >
 > ---
 >
-> *I, Patrina Velikovna, being of sound mind and body,*
+> *Já, Patrina Velikovna, při zdravé mysli i těle,*
 >
-> *in consideration of his many years of friendship,*
+> *s ohledem na jeho mnohaleté přátelství*
 >
-> *and in consideration of my lack of any living blood relatives,*
+> *a s ohledem na to, že nemám žádné žijící pokrevní příbuzné,*
 >
-> *do hereby name Neferon of Gehenna my sole heir and beneficiary, inheritor of all lands, titles, properties, and fealties owed to me.*
+> *tímto jmenuji Neferona z Gehenny svým jediným dědicem a obmyšleným, dědicem všech zemí, titulů, majetků a poddanských povinností, jež mi náležejí.*
 > 
 > ---
 > 
-> (The original will, Neferon informed the flameskulls sadly, had since been destroyed.)
+> (Původní závěť, jak Neferon smutně oznámil plamenným lebkám, byla mezitím zničena.)
 >
-> With the Amber Temple now fully within his control, Neferon ranged further afield, flying invisibly above the crags of Mt. Ghakis and probing the properties and boundaries of the southern Mists. Finding the Mists impassible, Neferon turned his attention north, observing Berez, Argynvostholt, and Krezk from the skies above. In Vallaki, he assumed a human’s guise and lost himself in the crowds, learning of the vampire Strahd von Zarovich, Strahd’s hibernation and recent awakening, and the siege of the village of Barovia.
+> S Jantarovým chrámem nyní plně pod svou kontrolou se Neferon vydával dál; neviditelně létal nad skalisky hory Ghakis a zkoumal vlastnosti a hranice jižních Mlh. Když zjistil, že Mlhy jsou neprostupné, obrátil pozornost na sever a pozoroval z oblohy Berez, Argynvostholt a Krezk. Ve Vallaki na sebe vzal lidskou podobu a ztratil se v davech, kde se dozvěděl o upírovi Strahdu von Zarovichovi, o Strahdově spánku a nedávném probuzení a o obléhání vesnice Barovie.
 >
-> Curious to learn more of this land’s ruler, Neferon flew east, to Castle Ravenloft—but as he studied the keep from the skies, a lone bat pierced his invisibility with its blindsight and reported his presence to Strahd. When Strahd rode out upon Beucephalus and emerged from the Ethereal Plane to greet him, Neferon swiftly knelt and paid homage to Strahd as Barovia’s lord. Intrigued, but suspicious of Neferon’s interests, Strahd cordially interrogated Neferon as to his time and intentions in Barovia, even as Neferon attempted to subtly glean Strahd’s own intentions from the conversation’s opposite end.
+> Neferon, zvědavý, aby se o vládci této země dozvěděl víc, odletěl na východ, k hradu Ravenloft – ale zatímco si z oblohy prohlížel pevnost, osamělý netopýr prohlédl jeho neviditelnost svým blindsight a ohlásil jeho přítomnost Strahdovi. Když Strahd vyjel na Beucephalovi a vynořil se z Éterické roviny, aby ho pozdravil, Neferon rychle poklekl a vzdal Strahdovi hold jako pánovi Barovie. Strahd, zaujatý, ale podezíravý vůči Neferonovým zájmům, ho zdvořile vyslýchal o jeho pobytu a úmyslech v Barovii, zatímco se Neferon z druhé strany rozhovoru snažil nenápadně vyzvědět Strahdovy vlastní úmysly.
 >
-> As their conversation unfolded, however, Neferon soon realized that Strahd had no intention of remaining in Barovia. Ever one of the bolder members of his kind, Neferon offered his services as a diplomat and advisor—in exchange for dominion over the Amber Temple and “fair compensation." When Strahd, laughing, asked Neferon what use he might have for a diplomat, Neferon coolly noted Strahd’s history of conquest, the way the Mists had captured him while traveling between worlds, and the incredible arcane power he’d sensed flowing into the castle’s tallest tower. “The veils between worlds are growing thin," Neferon said carefully, adding: “Should you ever find yourself in a position to take advantage of such a thing, I do not doubt that your Grace may find himself in need of an agent to carry out his will, be it a diplomat, translator, or counselor." Impressed, but wary of Neferon’s insight, Strahd agreed to consider Neferon’s proposal, and Neferon returned to the Amber Temple, satisfied.
+> Jak se rozhovor odvíjel, Neferon si však brzy uvědomil, že Strahd nemá v úmyslu v Barovii zůstat. Neferon, vždy jeden z odvážnějších příslušníků svého druhu, nabídl své služby jako diplomat a rádce – výměnou za vládu nad Jantarovým chrámem a „spravedlivou odměnu“. Když se ho Strahd se smíchem zeptal, k čemu by mu mohl být diplomat, Neferon chladně poukázal na Strahdovu dobyvačnou minulost, na to, jak ho Mlhy chytily při cestě mezi světy, a na neuvěřitelnou arkánní moc, kterou cítil proudit do nejvyšší věže hradu. „Závoje mezi světy slábnou,“ řekl Neferon opatrně a dodal: „Pokud se kdy ocitnete v pozici, kdy toho budete moci využít, nepochybuji, že Vaše Milost bude potřebovat agenta, který vykoná jeho vůli, ať už diplomata, tlumočníka, či rádce.“ Strahd, ohromený, ale ostražitý vůči Neferonovu důvtipu, souhlasil, že Neferonův návrh zváží, a Neferon se spokojeně vrátil do Jantarového chrámu.
 >
-> Neferon, however, was not the only victim of the impending Grand Conjunction. That night, as Neferon rested within <span class="citation">X5a. God of Secrets (p. 184)</span>, the Mists spirited a **death slaad** from the plane of Limbo into <span class="citation">X8. Upper East Hall (p. 185)</span>. Although Neferon attempted to banish it from afar, the slaad’s blindsight and perceptive ears soon allowed it to detect his presence—whereupon its sadistic bloodlust drove it to attack.
+> Neferon však nebyl jedinou obětí blížící se Velké konjunkce. Té noci, když Neferon odpočíval v <span class="citation">X5a. God of Secrets (p. 184)</span>, unesly Mlhy slaada smrti (**death slaad**) z roviny Limbo do <span class="citation">X8. Upper East Hall (p. 185)</span>. Přestože se ho Neferon pokusil zdálky vypudit, slaadův blindsight a citlivé uši mu brzy umožnily odhalit jeho přítomnost – načež ho jeho sadistická krvežíznivost dohnala k útoku.
 >
-> Neferon fled, calling upon his new flameskull servants to defend him. However, he was dismayed to find their magic (as well as much of his own) did little to harm the slaad, whose wounds regenerated almost as quickly as they appeared. Thinking quickly, Neferon lured the slaad into [[#S3. Catacombs]], then used his ***teleport*** action to escape before sealing the slaad behind the ancient *arcane lock* enchanting the catacomb doors. Wary of the necromantic magic protecting the doors, the slaad withdrew to the catacombs and calmed its aggression—at least for a time.
+> Neferon uprchl a povolal své nové služebníky, plamenné lebky, aby ho bránili. Ke svému zděšení však zjistil, že jejich magie (stejně jako velká část té jeho) slaadovi příliš neublíží, protože se jeho rány zacelovaly téměř stejně rychle, jak se objevovaly. Neferon rychle zapřemýšlel, vylákal slaada do [[#S3. Katakomby|S3. Katakomby]], pak použil svou akci ***teleport***, aby unikl, a zapečetil slaada za prastarým *arcane lock*, který očarovává dveře katakomb. Slaad, ostražitý vůči nekromantské magii chránící dveře, se stáhl do katakomb a jeho agresivita opadla – alespoň na čas.
 >
-> Neferon knows the catacomb doors won’t hold the slaad forever. Although he’s confident the creature hasn’t yet escaped, he knows the slaad’s *plane shift* might allow it to escape its prison and return to kill him. Although Neferon has begun reprogramming the **amber golem** in <span class="citation">X8. Upper East Hall (p. 185(</span> to serve him, he has been unable to open the doors to <span class="citation">X40. Sealed Treasury (p. 194)</span> and thereby recruit the services of the **amber golem** that dwells therein. With each hour the slaad remains alive, Neferon fears he is running out of time.
+> Neferon ví, že dveře katakomb slaada navždy neudrží. Přestože si je jistý, že tvor ještě neunikl, ví, že slaadův *plane shift* by mu mohl umožnit uniknout z vězení a vrátit se, aby ho zabil. Přestože Neferon začal přeprogramovávat jantarového golema (**amber golem**) v <span class="citation">X8. Upper East Hall (p. 185(</span>, aby mu sloužil, nedokázal otevřít dveře do <span class="citation">X40. Sealed Treasury (p. 194)</span>, a získat tak služby jantarového golema (**amber golem**), který přebývá uvnitř. S každou hodinou, kdy slaad zůstává naživu, se Neferon obává, že mu dochází čas.
 
-> [!abstract]+ **Neferon's Deals**
-> If the players ask, Neferon is glad to strike additional bargains with the players, including (but not limited to) the following.
+> [!abstract]+ **Neferonovy obchody**
+> Pokud se hráči zeptají, Neferon s nimi rád uzavře další obchody, mimo jiné tyto.
 >
-> ***Temple Layout.*** Neferon can provide a simple map of the temple (excluding [[#S6. Temple Vaults]] and [[#S7. Archmage’s Quarters]], which he pretends not to know of) in exchange for one **rare** magic item in the players' possession, or three useful secrets that they know about the land or people of Barovia.
+> ***Plán chrámu.*** Neferon může poskytnout jednoduchou mapu chrámu (bez [[#S6. Chrámové klenby|S6. Chrámové klenby]] a [[#S7. Arcimágovy komnaty|S7. Arcimágovy komnaty]], o nichž předstírá, že neví) výměnou za jeden **vzácný** (**rare**) magický předmět, který hráči vlastní, nebo za tři užitečná tajemství, která znají o zemi či lidech Barovie.
 > 
-> ***Temple Inhabitants.*** Neferon can warn the players about the temple’s other inhabitants in exchange for one **rare** magic item in the players’ possession, or two useful secrets that they know about the land or people of Barovia. Specifically, Neferon can warn the players of the **amber golem** in <span class="citation">X8. Upper East Hall (p. 185)</span>, the **poltergeists** in <span class="citation">X38. Haunted Room (p. 194)</span> and <span class="citation">X39. Plundered Treasury (p. 194)</span>, the spirits in [[#Dining Hall]], and the "dreary apparition" that dwells in <span class="citation">X9. Lecture Hall (p. 185)</span>. 
+> ***Obyvatelé chrámu.*** Neferon může hráče varovat před ostatními obyvateli chrámu výměnou za jeden **vzácný** (**rare**) magický předmět, který hráči vlastní, nebo za dvě užitečná tajemství, která znají o zemi či lidech Barovie. Konkrétně může Neferon hráče varovat před jantarovým golemem (**amber golem**) v <span class="citation">X8. Upper East Hall (p. 185)</span>, poltergeisty (**poltergeists**) v <span class="citation">X38. Haunted Room (p. 194)</span> a <span class="citation">X39. Plundered Treasury (p. 194)</span>, duchy v [[#Jídelní síň|Jídelní síň]] a „ponurým zjevením“, které přebývá v <span class="citation">X9. Lecture Hall (p. 185)</span>. 
 >
-> (Neferon doesn't know of the true identities or intent of the **specters**, which sense his fiendish nature and refuse to interact with him. Although Neferon attempted to investigate Vilnius's presence, Vilnius shrieked in rage and terror at his presence and vanished into the shadows. Neferon has been unable to encounter Vilnius again, though he has sensed Vilnius's presence each time he has entered the lecture hall thereafter.)
+> (Neferon nezná pravou totožnost ani úmysly strašidel (**specters**), která vycítí jeho ďábelskou povahu a odmítají s ním jednat. Přestože se Neferon pokusil Vilniovu přítomnost prozkoumat, Vilnius při jeho přítomnosti zaječel vztekem a hrůzou a zmizel ve stínech. Neferon se s Vilniem znovu setkat nedokázal, ačkoli jeho přítomnost cítil pokaždé, když do posluchárny vstoupil.)
 
 ![[Heinrichs_Map.png]]
-<span class="credit">"Heinrich's Map by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+<span class="credit">„Heinrichova mapa“ – autor: Caleb Cleveland. Podpořte ho na <a href="https://patreon.com/calebisdrawing/">Patreonu!</a></span>
 
-> [!lore]+ **Neferon’s Phylactery**
-> When he first arrived in Barovia, Neferon had little fear of the dangers this new land might pose him. (See ***Back to Gehenna*** in <span class="citation">Arcanaloth (<em>Monster Manual</em>, p. 313</span>) for more information about Arcanaloth immortality.) He was dismayed, however, to find that his arrival in Barovia had done something extraordinary: severed his “spirit" from his demonic flesh and deposited it within a phylactery, which appears as described in <span class="citation">X28. Hidden Phylactery (p. 189)</span>. (See **Fiendish Phylacteries** below for more information about Neferon’s phylactery.) Realizing the phylactery’s importance, Neferon hid it away within <span class="citation">X28. Hidden Phylactery (p. 189)</span>, where it currently remains.
+> [!lore]+ **Neferonovo fylakterium**
+> Když Neferon poprvé dorazil do Barovie, příliš se neobával nebezpečí, která by mu tato nová země mohla přinést. (Více informací o nesmrtelnosti arkanalotů viz ***Back to Gehenna*** v <span class="citation">Arcanaloth (<em>Monster Manual</em>, p. 313</span>).) Ke svému zděšení však zjistil, že jeho příchod do Barovie způsobil něco mimořádného: oddělil jeho „ducha“ od jeho démonického masa a uložil ho do fylakteria, které vypadá, jak je popsáno v <span class="citation">X28. Hidden Phylactery (p. 189)</span>. (Více informací o Neferonově fylakteriu viz **Ďábelská fylakteria** níže.) Neferon si uvědomil důležitost fylakteria a ukryl ho v <span class="citation">X28. Hidden Phylactery (p. 189)</span>, kde dosud zůstává.
 
-> [!info]+ **Fiendish Phylacteries**
-> When a fiend enters the Mists, the Dark Powers split its being in two, thereby creating a way for it to return from death without escaping the Mists.^[Teeuwynn Woodruff, *Van Richten’s Guide to Fiends*, pp. 76-77 (TSR Inc., 1995)] Although the fiend’s intellect and physiology remain with its body, the Dark Powers place its vital essence into a phylactery (see <span class="citation">Lich (<em>Monster Manual</em>, p. 202)</span>). When the fiend’s body is slain, its mind transfers to its phylactery, where it may remain indefinitely awaiting a new body. (Unlike a **lich**, a fiend destroyed in this way must possess a living victim, and can’t create a new body for itself.)
+> [!info]+ **Ďábelská fylakteria**
+> Když ďábel (fiend) vstoupí do Mlh, Temné mocnosti rozštěpí jeho bytost ve dví, a vytvoří mu tak způsob, jak se vrátit ze smrti, aniž by Mlhám unikl.^[Teeuwynn Woodruff, *Van Richten’s Guide to Fiends*, pp. 76-77 (TSR Inc., 1995)] Přestože ďáblův intelekt a tělesná schránka zůstávají v jeho těle, Temné mocnosti vloží jeho životní podstatu do fylakteria (viz <span class="citation">Lich (<em>Monster Manual</em>, p. 202)</span>). Když je ďáblovo tělo zabito, jeho mysl se přenese do fylakteria, kde může neomezeně dlouho čekat na nové tělo. (Na rozdíl od licha (**lich**) musí ďábel takto zničený posednout živou oběť a nemůže si sám vytvořit nové tělo.)
 >
-> While the fiend remains in its phylactery, it and its phylactery gain effects largely identical to a *magic jar* spell, with the following changes:
+> Dokud ďábel zůstává ve fylakteriu, získá on i jeho fylakterium účinky převážně shodné s kouzlem *magic jar*, s těmito změnami:
 >
-> * The fiend can’t attempt to possess a creature for twenty-four hours after its body’s destruction.
-> * The act of possession consumes the possessed creature’s soul.
-> * While possessing a creature, the fiend retains the same number of hit dice. (See <span class="citation">Hit Points (<em>Monster Manual</em>, p. 7)</span> for more information about determining a creature’s hit dice by size, finding the creature’s average hit points per die, and calculating the creature’s hit points.)
-> * If the possessed body dies, the fiend’s mind returns to its phylactery, regardless of distance or location.
+> * Ďábel se nemůže pokusit posednout tvora po dobu dvaceti čtyř hodin od zničení svého těla.
+> * Akt posednutí stráví duši posednutého tvora.
+> * Při posednutí tvora si ďábel ponechá stejný počet kostek životů (hit dice). (Více informací o určení kostek životů tvora podle velikosti, zjištění průměrného počtu hit pointů na kostku a výpočtu hit pointů tvora viz <span class="citation">Hit Points (<em>Monster Manual</em>, p. 7)</span>.)
+> * Pokud posednuté tělo zemře, vrátí se ďáblova mysl do fylakteria bez ohledu na vzdálenost či místo.
 
-> [!lore]+ **Neferon & the Players**
-> As an arcanaloth, Neferon prefers to sell his skills to the highest bidder wherever possible. Although intrigued by the opportunity to strike deals with the players, he believes he can secure far more fruitful rewards by allying himself with Strahd—the position of grand vizier to an elder vampire lord with armies of undead and powerful magic, Neferon knows, is a bounty that any fiend would kill for.
+> [!lore]+ **Neferon a hráči**
+> Jako arkanalot prodává Neferon své schopnosti, kdykoli je to možné, nejvyšší nabídce. Přestože ho příležitost uzavírat obchody s hráči láká, věří, že si může zajistit mnohem štědřejší odměny spojenectvím se Strahdem – pozice velkovezíra prastarého upířího pána s armádami nemrtvých a mocnou magií je, jak Neferon ví, odměna, pro kterou by každý ďábel vraždil.
 >
-> Absent truly exceptional circumstances, no price will sway Neferon from his current loyalty to Strahd, and no assurance will convince Neferon of the players’ ability to defeat Strahd—not even an ignited *Sunsword*.  Furthermore, if Neferon learns of the *Sunsword*, he devotes his efforts to obtaining it—diplomatically if possible, but by trickery or force if necessary. (Although Neferon has no intention of giving Strahd the *Sunsword*, he views it as a potential bargaining chip in the future—and a hedge against Strahd’s failure or betrayal, when the two inevitably part in decades’ or centuries’ time.)
-### Nave
+> Bez skutečně výjimečných okolností nepřiměje Neferona žádná cena, aby opustil svou současnou loajalitu ke Strahdovi, a žádné ujištění ho nepřesvědčí o schopnosti hráčů Strahda porazit – ani zažehnutý *Sluneční meč*. Pokud se navíc Neferon o *Slunečním meči* dozví, věnuje veškeré úsilí tomu, aby ho získal – pokud možno diplomaticky, ale v případě nutnosti lstí či silou. (Přestože Neferon nemá v úmyslu dát *Sluneční meč* Strahdovi, považuje ho za možnou obchodní kartu do budoucna – a za pojistku proti Strahdovu selhání či zradě, až se jejich cesty za desítky či stovky let nevyhnutelně rozejdou.)
+### Hlavní loď
 <span class="citation">This scene takes place in areas X5, X5a, and X5c.</span>
 
-This area is largely as described in <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>, <span class="citation">X5a. God of Secrets (p. 184)</span>, and <span class="citation">X5c. Locked Doors (p. 184)</span>. 
-### Balconies
-This area is largely as described in <span class="citation">X11. Northeast Balcony (p. 186)</span>, and <span class="citation">X23. Northwest Balcony (p. 188)</span>. However, revise the last sentence of <span class="citation">X23. Northwest Balcony (p. 188)</span>'s description to read:
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>, <span class="citation">X5a. God of Secrets (p. 184)</span> a <span class="citation">X5c. Locked Doors (p. 184)</span>. 
+### Balkony
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X11. Northeast Balcony (p. 186)</span> a <span class="citation">X23. Northwest Balcony (p. 188)</span>. Poslední větu popisu <span class="citation">X23. Northwest Balcony (p. 188)</span> však upravte takto:
 
 <div class="description">
-<p>Nearly half of the balcony has fallen away, and the remainder sags toward the floor thirty feet below, with large cracks spiderwebbing across the joint where the balcony meets the northern wall.</p>
+<p>Téměř polovina balkonu se zřítila a zbytek se prohýbá k podlaze třicet stop pod ním; spoj, kde balkon přiléhá k severní zdi, pokrývá pavučina velkých trhlin.</p>
 </div>
 
-## S2c. West Garrison
+## S2c. Západní posádka
 <span class="citation">This scene takes place in Chapter 13, Areas X2a and X3.</span>
-### West Barracks
-This area is largely as described in <span class="citation">X3. Empty Barracks (p. 183)</span>. However, add the following text to the end of this area's description:
+### Západní kasárna
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X3. Empty Barracks (p. 183)</span>. Na konec popisu této oblasti však přidejte tento text:
 
 <div class="description">
-<p>Old carvings mark the walls in numerous places.</p>
+<p>Na mnoha místech jsou do stěn vyryté staré nápisy.</p>
 </div>
 
-A player who inspects the carvings finds the following messages engraved in the stone:
+Hráč, který si nápisy prohlédne, najde do kamene vyryté tyto vzkazy:
 
-* "Azalin was here."
-* "Viktra + Elise" (with a heart drawn around them)
-* "Why did Vladeska Drakov cross the classroom? To shout at the other side!"
-* "ANKHTEPOT SMELLS"
-* "Harkon ate my homework"
-* A clumsy array of arcane runes. (A DC 13 Intelligence (Arcana) check reveals that the runes appear to be a failed attempt to conjure an *unseen servant*, with a parameter changed to allow the servant to do the scriber's homework.)
-### West Guard Post
-This area is largely as described in <span class="citation">X2a. Guard Room (p. 183)</span>. However, when a player enters this room, read:
+* „Byl tu Azalin.“
+* „Viktra + Elise“ (se srdíčkem nakresleným kolem nich)
+* „Proč Vladeska Drakov přešla přes učebnu? Aby mohla řvát z druhé strany!“
+* „ANKHTEPOT SMRDÍ“
+* „Harkon mi sežral úkol“
+* Neohrabaná sestava arkánních run. (Ověření Intelligence (Arcana) se DC 13 odhalí, že runy jsou zřejmě nepovedeným pokusem vyvolat *unseen servant* se změněným parametrem, aby služebník za pisatele psal úkoly.)
+### Západní strážnice
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X2a. Guard Room (p. 183)</span>. Když však do této místnosti vstoupí hráč, přečtěte:
 
 <div class="description">
-<p>You find a cold, empty room. Two arrow slits are carved into the east wall. In the northeast corner, something glints beneath a thick layer of frost.</p>
+<p>Najdete studenou, prázdnou místnost. Do východní zdi jsou vytesány dvě střílny. V severovýchodním rohu se pod silnou vrstvou jinovatky cosi leskne.</p>
 </div>
 
-The glinting object is an old, bloodstained crystal orb, worth 10 gp if cleaned. Close inspection reveals ancient fingerprints scorched black into the orb’s surface.(The orb was once the arcane focus of an Amber Temple apprentice mage, who was murdered by a rival when the temple fell into chaos.)
-## S2d. West Annex
+Lesklý předmět je stará, krví potřísněná křišťálová koule, která má po očištění cenu 10 gp. Při bližším zkoumání se ukáže, že jsou do povrchu koule načerno vpálené prastaré otisky prstů. (Koule byla kdysi arkánním ohniskem čarodějného učně z Jantarového chrámu, kterého zavraždil soupeř, když chrám upadl do chaosu.)
+## S2d. Západní přístavek
 <span class="citation">This scene takes place in Chapter 13, Areas X15 and X16.</span>
 
-This area is largely as described in <span class="citation">X15. Southwest Annex (p. 186)</span>. However, no **dire wolf** or “bloodthirsty mountain folk" are present. Instead, add the following to the end of this area’s description:
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X15. Southwest Annex (p. 186)</span>. Není tu však žádný strašlivý vlk (**dire wolf**) ani „krvelačný horský lid“. Místo toho přidejte na konec popisu této oblasti následující:
 
 <div class="description">
-<p>A tall, broad-shouldered woman clad in wolfskin clutches a tall, single-bladed spear with a curved end, just beside a stocky man with thick, black stubble and a greataxe across his back. Dark bags hang under their bloodshot eyes.</p>
+<p>Vysoká žena širokých ramen, oděná do vlčí kůže, svírá vysoké kopí s jedinou zahnutou čepelí, hned vedle podsaditého muže s hustým černým strništěm a obouruční sekerou na zádech. Pod podlitýma očima jim visí tmavé kruhy.</p>
 </div>
 
-The woman is Diona, the eldest daughter of Chief Diegia (use the statistics of a **champion** with AC 14 (hide armor) and a glaive instead of a greatsword). The man is Coryllus, a **berserker**, and Diona’s most loyal friend. Both have three levels of exhaustion.
+Žena je Diona, nejstarší dcera náčelnice Diegie (použijte statistiky šampiona (**champion**) s AC 14 (hide armor) a glaive místo greatsword). Muž je Coryllus, berserkr (**berserker**) a Dionin nejvěrnější přítel. Oba mají tři úrovně vyčerpání (exhaustion).
 
-If the players enter without Diona or Coryllus’s invitation, the two Mountain Folk ready themselves for battle and demand, fiercely and warily, that the players identify themselves. “If you’re pilgrims of evil," Coryllus warns hoarsely, “or if you’ve done something to Meda and Duras, you won’t live long to regret it."
+Pokud hráči vstoupí bez pozvání Diony či Corylla, oba z Horského lidu se připraví k boji a divoce a ostražitě žádají, aby se hráči představili. „Pokud jste poutníci zla,“ varuje Coryllus chraplavě, „nebo pokud jste něco udělali Medě a Durasovi, nebudete toho dlouho litovat.“
 
-The players can reassure Diona and Coryllus by succeeding on a DC 14 Charisma (Persuasion or Deception) check, succeeding automatically if they mention their time spent in Soldav or their interest in defeating Strahd. On a failure, Diona and Coryllus demand that the players depart and leave them in peace. (The Mountain Folk don't attack except in self-defense, but won't speak with or aid the players if they consider them untrustworthy.)
+Hráči mohou Dionu a Corylla uklidnit, pokud uspějí v ověření Charisma (Persuasion nebo Deception) se DC 14; uspějí automaticky, pokud se zmíní o svém pobytu v Soldavu nebo o svém zájmu porazit Strahda. Při neúspěchu Diona a Coryllus žádají, aby hráči odešli a nechali je na pokoji. (Horský lid neútočí jinak než v sebeobraně, ale s hráči nepromluví ani jim nepomůže, pokud je považuje za nedůvěryhodné.)
 
-If reassured, Diona and Coryllus can share the following information if asked:
+Pokud je hráči uklidní, mohou Diona a Coryllus na dotaz prozradit následující:
 
-* Four days ago, Diona traveled to the Temple alongside three of her most trusted friends: Coryllus (a **berserker**), Meda (a **berserker**), and Duras (a **scout**), to complete the *Rite of Resilience* and prove her worthiness to take her mother’s place as chief. (To complete the trial, Diona must endure six days of meditation and contemplation within the Amber Temple.)
-* Ordinarily, the rite takes place upon the central floor of the temple, within the [[#Nave]]. This time, however, the companions were surprised when the temple’s three **flameskulls** (whom the Mountain Folk call “spirits of fire") attacked them without warning. (The Mountain Folk and flameskulls struck a bargain centuries ago: In exchange for sharing stories with the bored and lonely flameskulls, Rite participants would be allowed to visit the central [[#Nave]], but could travel no further into the temple. Unbeknownst to the Mountain Folk, Neferon has since directed the flameskulls to revoke that bargain.)
-* Three of them—Diona, Coryllus, and Duras—escaped into <span class="citation">X15. Southwest Annex (p. 186)</span>, but Meda was separated in the chaos. Only the arrival of “Heinrich"—an elderly man who claimed to be a wizard and the caretaker of the Amber Temple—convinced the flameskulls to cease their attack and allow the Mountain Folk to reunite. 
-* Heinrich, after hearing their story, agreed to allow them to carry out their Rite in the temple’s southwest annex, but declined to allow them to stay in the [[#Nave]]. In exchange for allowing them to remain, Heinrich demanded they donate an item of power or valuable secret as a tribute to the temple—a payment Diona made by relinquishing her *stone of good luck* (an heirloom she had received from her father).
-* Once the four reunited, Meda refused to speak of what she had seen in the deeper reaches of the temple. “That night, we all had nightmares," Diona says wearily, “but none worse than Meda," whose screams awoke the others twice that night.
-* This morning, Diona and Coryllus awoke to find Meda and Duras missing. Diona is determined to track them through the temple, while Coryllus is convinced that the two are “already as good as dead"—and that if he and Diona follow them, Heinrich and his flameskull cronies will see to it that they join Meda and Duras in death.
+* Před čtyřmi dny přišla Diona do chrámu se třemi ze svých nejdůvěryhodnějších přátel: Coryllem (berserkr (**berserker**)), Medou (berserkr (**berserker**)) a Durasem (zvěd (**scout**)), aby vykonala *Obřad odolnosti* a prokázala, že je hodna nahradit svou matku jako náčelnice. (Aby zkoušku dokončila, musí Diona vydržet šest dní rozjímání a přemítání v Jantarovém chrámu.)
+* Obvykle se obřad koná na hlavní podlaze chrámu, v [[#Hlavní loď|Hlavní loď]]. Tentokrát však společníky překvapilo, že je tři chrámové plamenné lebky (**flameskulls**) (které Horský lid nazývá „ohnivými duchy“) bez varování napadly. (Horský lid a plamenné lebky uzavřeli před staletími dohodu: výměnou za vyprávění příběhů znuděným a osamělým plamenným lebkám smějí účastníci obřadu navštívit středovou [[#Hlavní loď|Hlavní loď]], ale nesmějí jít do chrámu dál. Horský lid neví, že Neferon mezitím plamenným lebkám přikázal tuto dohodu zrušit.)
+* Tři z nich – Diona, Coryllus a Duras – unikli do <span class="citation">X15. Southwest Annex (p. 186)</span>, ale Meda se v tom zmatku od nich oddělila. Teprve příchod „Heinricha“ – postaršího muže, který tvrdil, že je čaroděj a správce Jantarového chrámu – přesvědčil plamenné lebky, aby útok zastavily a dovolily Horskému lidu se znovu shledat. 
+* Heinrich, když vyslechl jejich příběh, souhlasil, že jim dovolí vykonat obřad v jihozápadním přístavku chrámu, ale odmítl jim dovolit zůstat v [[#Hlavní loď|Hlavní loď]]. Výměnou za to, že je nechá zůstat, požadoval, aby chrámu věnovali jako poplatek předmět moci či cenné tajemství – a Diona tuto platbu zaplatila tím, že se vzdala svého *stone of good luck* (rodinného dědictví, které dostala od otce).
+* Když se všichni čtyři znovu shledali, Meda odmítla mluvit o tom, co viděla v hlubších částech chrámu. „Té noci jsme měli všichni noční můry,“ řekne Diona unaveně, „ale nikdo horší než Meda,“ jejíž křik ostatní té noci dvakrát probudil.
+* Dnes ráno se Diona a Coryllus probudili a zjistili, že Meda a Duras zmizeli. Diona je odhodlaná je chrámem vystopovat, zatímco Coryllus je přesvědčen, že ti dva jsou „už stejně mrtví“ – a že pokud je s Dionou budou následovat, Heinrich a jeho kumpáni, plamenné lebky, se postarají, aby se k Medě a Durasovi přidali i ve smrti.
 
-If the players seem inclined to do so, or if the players previously mentioned their friendship with Chief Diegia’s family: Diona asks the players to help her find Meda and Duras, while Coryllus asks the players to convince Diona that her plan is “insanity." (Neither of them, Coryllus notes darkly, are in any fit condition to sneak anywhere, let alone fight. Diona retorts that it’s her duty as heir to her mother’s seat to save them if she can—"and bury them if I can’t.")
+Pokud se k tomu hráči zdají být nakloněni, nebo pokud se již dříve zmínili o svém přátelství s rodinou náčelnice Diegie: Diona požádá hráče, aby jí pomohli najít Medu a Durase, zatímco Coryllus požádá hráče, aby Dionu přesvědčili, že její plán je „šílenství“. (Ani jeden z nich, poznamená Coryllus temně, není ve stavu, aby se kamkoli plížil, natož aby bojoval. Diona odsekne, že je její povinností jako dědičky matčina křesla je zachránit, pokud to půjde – „a pohřbít je, pokud to nepůjde“.)
 
-> [!warning]+ **Don't Sleep Here**
-> If the players express an interest in resting within the Amber Temple, Diona and Coryllus warn them against it, sharing that "terrible visions and nightmares" torment and exhaust anyone who dares to do so. "We may need to remain here for the rite," Diona says, "but that doesn't mean you must as well."
-### West Scroll Repository
-This area is largely as described in <span class="citation">X16. West Scroll Repository (p. 187)</span>. However, a search of the south wall reveals two spell scrolls: a *scroll of sending* and a *spell scroll of protection from energy*.
-## S2e. West Gallery
+> [!warning]+ **Tady nespěte**
+> Pokud hráči projeví zájem odpočívat v Jantarovém chrámu, Diona a Coryllus je varují a prozradí, že „strašlivá vidění a noční můry“ trýzní a vyčerpávají každého, kdo se o to odváží. „Možná tu musíme zůstat kvůli obřadu,“ řekne Diona, „ale to neznamená, že musíte i vy.“
+### Západní archiv svitků
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X16. West Scroll Repository (p. 187)</span>. Prohledání jižní zdi však odhalí dva svitky kouzel: *scroll of sending* a *spell scroll of protection from energy*.
+## S2e. Západní galerie
 <span class="citation">This scene takes place in Chapter 13, Area X17.</span>
 
-This area is largely as described in <span class="citation">X17. Upper West Hall (p. 187)</span>. However, remove the *staff of frost*.
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X17. Upper West Hall (p. 187)</span>. Odstraňte však *staff of frost*.
 
-> [!lore]+ **The Charred Corpse**
-> The corpse here was not Vilnius’s mentor, but an unknown mage that came to the temple two years ago seeking the vestiges’ power.
+> [!lore]+ **Ohořelá mrtvola**
+> Mrtvola zde nepatřila Vilniovu učiteli, ale neznámému mágovi, který přišel do chrámu před dvěma lety hledat moc pozůstatků.
 
-> [!lore]+ **The Flameskulls**
-> Patrina created the three **flameskulls** that dwell here approximately four centuries ago, shortly after sealing away Exethanter’s spirit. To do so, she used the skeletal remains of wizards killed in the temple’s downfall. The flameskulls, which are named Petra, Dominik, and Gaspar, retain the following hazy memories of their old lives:
+> [!lore]+ **Plamenné lebky**
+> Tři plamenné lebky (**flameskulls**), které tu přebývají, vytvořila Patrina přibližně před čtyřmi staletími, krátce poté, co zapečetila Exethanterova ducha. Použila k tomu kosterní pozůstatky čarodějů zabitých při pádu chrámu. Plamenné lebky, které se jmenují Petra, Dominik a Gaspar, si ze svých starých životů uchovávají tyto mlhavé vzpomínky:
 >
-> * In life, they were wizards, and members of a secret society. (None of the three remember why this secret society existed, or what it did.)
-> * Petra was killed when she attempted to “borrow" (i.e., steal) another’s property. (Petra doesn’t remember what she stole.)
-> * Dominik died by being stabbed in the back. (He believes, correctly, that the culprit was a rival who envied his magical prowess.)
-> * Gaspar died when he killed himself and an assailant in a fiery murder-suicide.
+> * Za života byli čaroději a členy tajné společnosti. (Ani jeden z nich si nepamatuje, proč tato tajná společnost existovala ani co dělala.)
+> * Petra byla zabita, když si pokusila „vypůjčit“ (tj. ukrást) cizí majetek. (Petra si nepamatuje, co ukradla.)
+> * Dominik zemřel bodnutím do zad. (Věří, správně, že pachatelem byl soupeř, který mu záviděl jeho magickou zdatnost.)
+> * Gaspar zemřel, když v ohnivé vraždě a sebevraždě zabil sebe i útočníka.
 >
-> The centuries alone have left the flameskulls bored, lonely, and insane. Although Patrina’s commands compel them to guard the temple from intruders, the three crave entertainment and companionship above all else. The three flameskulls also bear the following unique traits:
+> Staletí samoty nechala plamenné lebky znuděné, osamělé a šílené. Přestože je Patrininy příkazy nutí chránit chrám před vetřelci, touží všechny tři nade vše po zábavě a společnosti. Tři plamenné lebky mají také tyto jedinečné rysy:
 >
-> * **Petra’s** flames burn a delicate violet. She has wrapped her skull in copper, silver, and gold “chains’ of melted coins, which she constantly rearranges with her *mage hand.* She enjoys admiring her (distorted) reflection in the temple’s amber walls, and is drawn to handsomeness, beauty and other exceptional physical features. If a player catches her eye, she demands that they remain indefinitely as her “pet," attacking if openly defied. (The players can calm her, however, with a DC 11 Charisma (Persuasion or Deception) check and suitable promises or flattery.)
-> * **Dominik’s** flames burn a deep blue. He has fused a gold medallion bearing the Amber Temple’s symbol into his forehead, and has a monotonous, gravelly voice. He hates company and demands that the players depart his presence, threatening to burn them alive if they linger or approach him. The third time the players refuse Dominik’s demands, he attacks, though the players can calm him by empathizing with his discomfort and succeeding on a DC 11 Charisma (Persuasion) check.
-> * **Gaspar** is wreathed in a tangle of orange-white flames that spark and pop. His skull is blackened with multiple scorch marks, both ancient and fresh, and several of his teeth are missing. He giggles and laughs incessantly (especially at gruesome or painful things), and adores fire and suffering—both others’ and his own. He enjoys using his magic to “poke" and “investigate" others—with his *mage hand* if they’re lucky, and with his *fire ray* if they’re not. (When Gaspar uses his *fire ray* in this way, he can control its movements, as if it were a *flaming sphere*.)
+> * **Petřiny** plameny hoří jemnou fialovou. Lebku si ovinula měděnými, stříbrnými a zlatými „řetězy“ z roztavených mincí, které neustále přerovnává svou *mage hand.* Ráda obdivuje svůj (zkreslený) odraz v jantarových stěnách chrámu a přitahuje ji pohlednost, krása a další výjimečné tělesné rysy. Pokud ji některý hráč zaujme, žádá, aby u ní navždy zůstal jako její „mazlíček“, a pokud jí otevřeně vzdoruje, zaútočí. (Hráči ji však mohou uklidnit ověřením Charisma (Persuasion nebo Deception) se DC 11 a vhodnými sliby či lichotkami.)
+> * **Dominikovy** plameny hoří sytě modrou. Do čela si vtavil zlatý medailon se symbolem Jantarového chrámu a má monotónní, chraplavý hlas. Nenávidí společnost a žádá, aby hráči z jeho přítomnosti odešli, a vyhrožuje, že je zaživa upálí, pokud budou otálet nebo se k němu přiblíží. Když hráči Dominikovy požadavky odmítnou potřetí, zaútočí, ačkoli ho hráči mohou uklidnit, pokud projeví pochopení pro jeho nepohodlí a uspějí v ověření Charisma (Persuasion) se DC 11.
+> * **Gaspara** obklopuje spleť oranžovobílých plamenů, které jiskří a praskají. Jeho lebka je zčernalá četnými spáleninami, prastarými i čerstvými, a chybí mu několik zubů. Neustále se hihňá a směje (zvláště děsivým či bolestivým věcem) a zbožňuje oheň a utrpení – cizí i své vlastní. Rád používá svou magii, aby ostatní „šťouchal“ a „zkoumal“ – svou *mage hand*, pokud mají štěstí, a svým *fire ray*, pokud ne. (Když Gaspar takto používá *fire ray*, může ovládat jeho pohyb, jako by to byla *flaming sphere*.)
 >
-> If one flameskull attacks the players, the others don’t interfere. (If asked why, the flameskulls freely share that they can’t be permanently killed, and will resurrect shortly after their “deaths.") However, the flameskulls attack any player that attempts to permanently kill a flameskull using the means described in their ***undead restoration*** feature.
+> Pokud na hráče zaútočí jedna plamenná lebka, ostatní se nevměšují. (Na dotaz proč plamenné lebky ochotně prozradí, že je nelze trvale zabít a že krátce po své „smrti“ znovu ožijí.) Plamenné lebky však zaútočí na každého hráče, který se pokusí plamennou lebku trvale zabít prostředky popsanými v jejich vlastnosti ***undead restoration***.
 
 ![[Flameskulls.png]]
-<span class="credit">"Flameskulls" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+<span class="credit">„Plamenné lebky“ – autor: Caleb Cleveland. Podpořte ho na <a href="https://patreon.com/calebisdrawing/">Patreonu!</a></span>
 
-The flameskulls won’t attack the players if “Heinrich" previously granted them permission to explore the temple. Otherwise, the flameskulls warn the players not to proceed on pain of death, with Petra chirping that she would “hate to see a potential pet’s face charred and ruined." (Petra is, however, glad to invite any trespassers to remain indefinitely as her “pet"—so long as they promise not to leave her hall.)
+Plamenné lebky na hráče nezaútočí, pokud jim „Heinrich“ již dříve udělil svolení chrám prozkoumat. Jinak plamenné lebky hráče varují, aby pod trestem smrti nepokračovali, a Petra zacvrliká, že by „nerada viděla, jak se tvář možného mazlíčka ohoří a zničí“. (Petra však ráda pozve každého vetřelce, aby u ní navždy zůstal jako její „mazlíček“ – pokud slíbí, že její síň neopustí.)
 
-> [!abstract]+ **Heinrich's Greeting**
-> If the players enter this area without first encountering "Heinrich" in [[#S2a. Entry Hall]], he uses his ***teleport*** to appear behind the **flameskulls**, then greets the players as described in [[#Overlook]].
+> [!abstract]+ **Heinrichovo uvítání**
+> Pokud hráči vstoupí do této oblasti, aniž by se předtím setkali s „Heinrichem“ v [[#S2a. Vstupní síň|S2a. Vstupní síň]], použije svůj ***teleport***, objeví se za plamennými lebkami (**flameskulls**) a pozdraví hráče, jak je popsáno v [[#Vyhlídka|Vyhlídka]].
 
-If the players befriend them, the flameskulls are willing to share the following information if asked:
+Pokud se s nimi hráči spřátelí, jsou plamenné lebky ochotny na dotaz prozradit následující:
 
-* In life, they were wizards, and members of a secret society. (The flameskulls can’t agree whether they were members of the same secret society, or three different societies, with each flameskull taking a different position each time the argument arises.)
-* They were animated and bound by Patrina Velikovna, a dusk elf archmage, over four centuries ago. Patrina commanded them to guard the temple from all intruders.
-* Although Patrina occasionally brought guests to the temple, the flameskulls haven’t received any invited guests in centuries. A player who succeeds on a DC 15 Charisma (Persuasion) check can convince the flameskulls to divulge the identities of Patrina’s guests: a man named Strahd, an architect named Artimus, and a wizard whose name began with a “K." (“Kazoo?" Gaspar suggests helpfully.) 
-* Petra is bitter that Patrina wouldn’t allow her to keep Strahd as a pet—"tall and handsome, he was, if a bit mature"—while Dominik resents that Artimus claimed <span class="citation">X20. Architect’s Room (p. 187)</span> as his “workshop." Gasper, meanwhile, remembers “Kazoo’s" visit with fondness, and cheerfully recounts the time he convinced the wizard to cast *immolation* on him. (“You should try it," Gasper says. "Very cozy.")
-* Several years after Patrina first raised them, she abruptly vanished. The flameskulls haven’t heard from her since. “Since then," Dominik says coldly, “we’ve had no visitors but thieves." (If confronted, Dominik reluctantly concedes that the Mountain Folk have visited the temple in peace before, but notes, with some wistfulness, that Heinrich—the flameskulls’ current master—revoked the terms of their bargain.)
+* Za života byli čaroději a členy tajné společnosti. (Plamenné lebky se nemohou shodnout, zda byli členy téže tajné společnosti, nebo tří různých společností; pokaždé, když se spor rozhoří, zastává každá plamenná lebka jiný názor.)
+* Oživila a spoutala je Patrina Velikovna, arcimágyně ze soumračných elfů, před více než čtyřmi staletími. Patrina jim přikázala chránit chrám před všemi vetřelci.
+* Přestože Patrina občas přivedla do chrámu hosty, plamenné lebky už staletí nepřijaly žádné zvané hosty. Hráč, který uspěje v ověření Charisma (Persuasion) se DC 15, může plamenné lebky přesvědčit, aby prozradily totožnost Patrininých hostů: muže jménem Strahd, architekta jménem Artimus a čaroděje, jehož jméno začínalo na „K“. („Kazoo?“ navrhne Gaspar ochotně.) 
+* Petra je zahořklá, že jí Patrina nedovolila nechat si Strahda jako mazlíčka – „byl vysoký a pohledný, i když trochu zralejší“ –, zatímco Dominik nese nelibě, že si Artimus zabral <span class="citation">X20. Architect’s Room (p. 187)</span> jako svou „dílnu“. Gaspar zase vzpomíná na „Kazoovu“ návštěvu s láskou a vesele vypráví, jak čaroděje přesvědčil, aby na něj seslal *immolation*. („Měli byste to zkusit,“ řekne Gaspar. „Moc útulné.“)
+* Několik let poté, co je Patrina poprvé oživila, náhle zmizela. Plamenné lebky o ní od té doby neslyšely. „Od té doby,“ řekne Dominik chladně, „jsme tu neměli žádné návštěvníky kromě zlodějů.“ (Pokud ho s tím někdo konfrontuje, Dominik neochotně připustí, že Horský lid chrám již dříve v míru navštívil, ale s jistým steskem poznamená, že Heinrich – současný pán plamenných lebek – podmínky jejich dohody zrušil.)
 
-> [!abstract]+ **Loose Lips**
-> If the players have delighted Gaspar by indulging his love of fire, he excitedly adds that, ten days ago, a strange creature appeared in the [[#Nave]]: a humanoid jackal that claimed to be Patrina’s heir. Although Petra scolds Gaspar for sharing “the Master’s secrets," she can confirm that the creature, which called itself Neferon, produced a copy of a last will and testament declaring him to be Patrina’s heir. 
+> [!abstract]+ **Rozvázané jazyky**
+> Pokud hráči Gaspara potěšili tím, že vyhověli jeho lásce k ohni, nadšeně dodá, že se před deseti dny objevil v [[#Hlavní loď|Hlavní loď]] podivný tvor: humanoidní šakal, který tvrdil, že je Patrininým dědicem. Přestože Petra Gaspara hubuje, že vyzrazuje „Pánova tajemství“, může potvrdit, že tvor, který si říkal Neferon, předložil kopii poslední vůle, která ho prohlašovala za Patrinina dědice. 
 >
-> A player who succeeds on a DC 15 Charisma (Persuasion) check can convince Dominik to share the text of Patrina’s alleged will, which read: “I, Patrina Velikovna, being of sound mind and body, in consideration of his many years of friendship, and in consideration of my lack of any living blood relatives, do hereby name Neferon of Gehenna my sole heir and beneficiary, inheritor of all lands, titles, properties, and fealties owed to me."
+> Hráč, který uspěje v ověření Charisma (Persuasion) se DC 15, může Dominika přesvědčit, aby prozradil text údajné Patrininy závěti, který zněl: „Já, Patrina Velikovna, při zdravé mysli i těle, s ohledem na jeho mnohaleté přátelství a s ohledem na to, že nemám žádné žijící pokrevní příbuzné, tímto jmenuji Neferona z Gehenny svým jediným dědicem a obmyšleným, dědicem všech zemí, titulů, majetků a poddanských povinností, jež mi náležejí.“
 >
-> If asked, Petra reluctantly confirms that “Heinrich" is Neferon in disguise, but quietly wails that they “mustn’t tell him" that she told him so. (Her flames flaring a purplish red, she whispers dangerously that she’ll “make sure they regret it if they do.")
+> Na dotaz Petra neochotně potvrdí, že „Heinrich“ je převlečený Neferon, ale tiše naříká, že mu „nesmějí říct“, že jim to prozradila. (S plameny vzplanuvšími do purpurově rudé nebezpečně zašeptá, že „se postará, aby toho litovali, pokud to udělají“.)
 
-> [!abstract]+ **Patrina’s Heir**
-> If the players inform the flameskulls that Kasimir is Patrina’s brother, Dominik responds with surprise, noting such a thing would be “impossible." If asked why, Dominik gravely informs the players that they or Kasimir must be lying. (“Mistress Velikovna’s will clearly stated she had no living blood relatives," he rasps.)
+> [!abstract]+ **Patrinin dědic**
+> Pokud hráči plamenným lebkám oznámí, že Kasimir je Patrinin bratr, Dominik překvapeně odpoví, že něco takového je „nemožné“. Na dotaz proč Dominik vážně hráčům oznámí, že buď oni, nebo Kasimir musí lhát. („Závěť paní Velikovny jasně uváděla, že nemá žádné žijící pokrevní příbuzné,“ zachraptí.)
 >
-> The players can convince the flameskulls that Kasimir is Patrina’s brother by succeeding on a DC 23 Charisma (Persuasion) check. The players make the check with advantage if they provide some form of proof of their claims, and succeed automatically if their proof is indisputable. On a failure, Dominik informs the players that the flameskulls do not suffer insults to their master’s honor lightly, and that the players had best offer proof before making such accusations. (Dominik confirms, however, that if the players prove their story, their fealty would pass from Heinrich to Kasimir, as Patrina’s sole living blood relative.)
+> Hráči mohou plamenné lebky přesvědčit, že Kasimir je Patrinin bratr, pokud uspějí v ověření Charisma (Persuasion) se DC 23. Ověření se provádí s výhodou (advantage), pokud hráči předloží nějaký důkaz svých tvrzení, a uspějí automaticky, pokud je jejich důkaz nezpochybnitelný. Při neúspěchu Dominik hráčům oznámí, že plamenné lebky urážky cti své paní nesnášejí lehce a že hráči by měli předložit důkaz, než budou vznášet taková obvinění. (Dominik však potvrdí, že pokud hráči svůj příběh dokážou, přejde věrnost plamenných lebek z Heinricha na Kasimira jako Patrinina jediného žijícího pokrevního příbuzného.)
 >
-> If the players convince the flameskulls that Kasimir is Patrina’s heir, they cheerfully obey Kasimir as their new master. (Due to the enchantment animating them, the flameskulls can’t leave the temple.) However, if the flameskulls subsequently encounter Patrina’s spirit in [[#S6c. Amber Vault]], they turn on the players and serve Patrina’s commands faithfully.
+> Pokud hráči plamenné lebky přesvědčí, že Kasimir je Patrinin dědic, plamenné lebky vesele poslouchají Kasimira jako svého nového pána. (Kvůli kouzlu, které je oživuje, nemohou plamenné lebky chrám opustit.) Pokud se však plamenné lebky později setkají s Patrininým duchem v [[#S6c. Jantarová klenba|S6c. Jantarová klenba]], obrátí se proti hráčům a věrně plní Patrininy příkazy.
 
-If the players befriend the flameskulls, a player who asks about the *Sunsword* and succeeds on a DC 11 Charisma (Persuasion) check can convince the flameskulls to share the following additional information:
+Pokud se hráči s plamennými lebkami spřátelí, může hráč, který se zeptá na *Sluneční meč* a uspěje v ověření Charisma (Persuasion) se DC 11, plamenné lebky přesvědčit, aby prozradily tyto další informace:
 
-* Several months before her disappearance, Patrina brought a platinum sword hilt to the temple, its blade shattered and lost. The hilt was clearly magical, and power radiated from the sapphire set into its guard.
-* Patrina spent many weeks alone with the hilt in her workshop. The flameskulls don’t know what happened to it afterward, but recall that Patrina mentioned placing it “beneath the roots of evil," in an “amber home" where immortals feared to tread.
-## S2f. East Annex
+* Několik měsíců před svým zmizením přinesla Patrina do chrámu platinový jílec meče, jehož čepel byla roztříštěná a ztracená. Jílec byl zjevně magický a ze safíru zasazeného do jeho záštity vyzařovala moc.
+* Patrina strávila s jílcem mnoho týdnů sama ve své dílně. Plamenné lebky nevědí, co se s ním potom stalo, ale vzpomínají si, že se Patrina zmínila, že ho uložila „pod kořeny zla“, do „jantarového domova“, kam se nesmrtelní báli vkročit.
+## S2f. Východní přístavek
 <span class="citation">This scene takes place in Chapter 13, Area X6.</span>
 
-This area is largely as described in <span class="citation">X6. Southeast Annex (p. 185)</span>. However, there are no flameskulls in <span class="citation">X33a. Vault of Shalx (p. 191)</span> below.
-## S2g. East Gallery
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X6. Southeast Annex (p. 185)</span>. V <span class="citation">X33a. Vault of Shalx (p. 191)</span> pod ní však nejsou žádné plamenné lebky.
+## S2g. Východní galerie
 <span class="citation">This scene takes place in Chapter 13, Area X8.</span>
 
-This area is largely as described in <span class="citation">X8. Upper East Hall (p. 185)</span>. However, revise the third sentence to read:
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X8. Upper East Hall (p. 185)</span>. Třetí větu však upravte takto:
 
 <div class="description">
-<p>A trio of arrow slits cut into the western wall, directly across from a wide door that stands closed to the east. A thin carpet of mist rolls across the floor from beneath it.</p>
+<p>Do západní zdi jsou vyříznuty tři střílny, přímo naproti širokým dveřím, které jsou na východě zavřené. Zpod nich se po podlaze valí tenký koberec mlhy.</p>
 </div>
 
-A creature that passes through the mist feels as though it is being watched.
+Tvor, který projde mlhou, má pocit, že ho někdo pozoruje.
 
-> [!lore]+ **The Mist**
-> The mist that continuously flows from <span class="citation">X9. Lecture Hall (p. 185)</span> marks the lair of Vilnius, the Dark Powers’ first victim. As the mist flows forth from the temple via <span class="citation">X2. Entrance (p. 183)</span>, it becomes the circle of mist that traps souls within the Amber Temple’s walls.
-## S2h. East Garrison
+> [!lore]+ **Mlha**
+> Mlha, která nepřetržitě proudí z <span class="citation">X9. Lecture Hall (p. 185)</span>, označuje doupě Vilnia, první oběti Temných mocností. Jak mlha vytéká z chrámu skrze <span class="citation">X2. Entrance (p. 183)</span>, stává se kruhem mlhy, který uvězňuje duše ve zdech Jantarového chrámu.
+## S2h. Východní posádka
 <span class="citation">This scene takes place in Chapter 13, Areas X2b and X3.</span>
-### East Barracks
-This area is largely as described in <span class="citation">X3. Empty Barracks (p. 183)</span>. However, a player with a passive Wisdom (Perception) score of 12 or greater notices the faded outlines of an ancient magic circle carved into the floor at the room’s center. A player who succeeds on a DC 14 Intelligence (Arcana) check identifies it as a basic summoning circle, often used for conjuring familiars.
-### East Guard Post
-This area is largely as described in <span class="citation">X2b. Guard Room (p. 183)</span>. However, revise the second sentence of this area's description to read:
+### Východní kasárna
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X3. Empty Barracks (p. 183)</span>. Hráč s pasivní hodnotou Wisdom (Perception) 12 nebo vyšší si však všimne vybledlých obrysů prastarého magického kruhu vyrytého do podlahy uprostřed místnosti. Hráč, který uspěje v ověření Intelligence (Arcana) se DC 14, v něm rozpozná základní vyvolávací kruh, často používaný k vyvolávání familiárů.
+### Východní strážnice
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X2b. Guard Room (p. 183)</span>. Druhou větu popisu této oblasti však upravte takto:
 
 <div class="description">
-<p>Slumped in the northeast corner is a frozen, desiccated corpse wearing a black robe and pointed hat. Its right hand appears to be clutched around something at its neck.</p>
+<p>V severovýchodním rohu se krčí zmrzlá, vysušená mrtvola v černé róbě a špičatém klobouku. Pravou rukou jako by cosi svírala u krku.</p>
 </div>
 
-The corpse, which has pale, splotchy green skin, belongs to Dorina, a foul-tempered **Barovian witch** who came to the Amber Temple nine years ago bearing an *amber shard of Khirad*. A player who inspects the corpse finds that its right hand is empty, with two of its fingers snapped off. (A player who searches for the missing fingers finds them on the floor nearby.) A successful DC 15 Wisdom (Nature or Medicine) check reveals that the fingers were snapped off within the past several days. In addition, a player who searches the witch’s corpse finds a single frozen *potion of healing* within its cloak.
+Mrtvola, která má bledou, zeleně skvrnitou kůži, patří Dorině, zlostné barovské čarodějnici (**Barovian witch**), která přišla do Jantarového chrámu před devíti lety s *jantarovým střepem Khirada*. Hráč, který mrtvolu prozkoumá, zjistí, že její pravá ruka je prázdná a dva prsty má ulomené. (Hráč, který chybějící prsty hledá, je najde nedaleko na podlaze.) Úspěšné ověření Wisdom (Nature nebo Medicine) se DC 15 odhalí, že prsty byly ulomeny během posledních několika dní. Hráč, který mrtvolu čarodějnice prohledá, navíc najde v jejím plášti jediný zmrzlý *potion of healing*.
 
-Dorina’s **ghost** still haunts this room from the Ethereal Plane, and has the unfinished business: “I must bring my amber shard to Khirad’s amber sarcophagus and ask Khirad how to escape Barovia." If the players investigate her corpse, Dorina emerges from the Ethereal Plane using her *etherealness* feature. When she does, if any player has a passive Wisdom (Perception) score of 15 or greater, read:
+Dorinin duch (**ghost**) stále straší v této místnosti z Éterické roviny a má nedokončenou záležitost: „Musím přinést svůj jantarový střep ke Khiradovu jantarovému sarkofágu a zeptat se Khirada, jak uniknout z Barovie.“ Pokud hráči její mrtvolu prozkoumají, vynoří se Dorina z Éterické roviny pomocí své vlastnosti *etherealness*. Když tak učiní, pokud má některý hráč pasivní hodnotu Wisdom (Perception) 15 nebo vyšší, přečtěte:
 
 <div class="description">
-<p>An ethereal silhouette drifts forth from the wall behind you, resembling a green-skinned woman wearing a black robe and pointed hat.</p>
+<p>Ze zdi za vámi vyplyne éterická silueta, připomínající ženu se zelenou kůží v černé róbě a špičatém klobouku.</p>
 </div>
 
-Once she emerges, Dorina immediately attempts to use her ***possession*** to possess a member of the party, preferring to target a player that has already noticed her. If her attempt fails, she sullenly drifts back into the floor, her teeth bared in a defiant snarl.
+Jakmile se Dorina vynoří, okamžitě se pokusí pomocí své ***possession*** posednout člena družiny; nejraději se zaměří na hráče, který si jí už všiml. Pokud její pokus selže, zachmuřeně se vnoří zpět do podlahy se zuby vycenými ve vzdorovitém zavrčení.
 
-> [!info]+ **Roleplaying Dorina**
-> If Dorina successfully gains control of a player’s body, provide that player the following information: 
+> [!info]+ **Hraní role Doriny**
+> Pokud Dorina úspěšně získá kontrolu nad tělem hráče, poskytněte tomuto hráči následující informace: 
 > 
 > ---
 >  
-> You have been possessed by Dorina's ghost. While your body is possessed, you should roleplay as follows: 
-> * You want to deceive your companions into believing that you have not been possessed. 
-> * You want to slip away unseen, to head further into the Temple via the upper east hall. 
-> * You are ill-tempered, with a distaste for the Mountain Folk of Soldav. 
-> * You have a visceral aversion to the cold. If your deception fails, you attempt to flee.
+> Posedl tě Dorinin duch. Dokud je tvé tělo posednuté, hraj roli takto: 
+> * Chceš své společníky oklamat, aby uvěřili, že posednutý nejsi. 
+> * Chceš nepozorovaně vyklouznout a vydat se hlouběji do chrámu přes horní východní síň. 
+> * Jsi nevrlý a máš odpor k Horskému lidu ze Soldavu. 
+> * Máš niternou averzi vůči chladu. Pokud tvůj klam selže, pokusíš se uprchnout.
    
 
-> [!abstract]+ **Dorina’s Unfinished Business**
-If Dorina successfully possesses a character, she pretends to be that character but slips away at the first opportunity. If she does so successfully, or if confronted, she attempts to reach Khirad’s sarcophagus in <span class="citation">X33c. Ghastly Vault (p. 192)</span>. 
+> [!abstract]+ **Dorinina nedokončená záležitost**
+Pokud Dorina úspěšně posedne postavu, předstírá, že je onou postavou, ale při první příležitosti vyklouzne. Pokud se jí to podaří, nebo pokud ji někdo konfrontuje, pokusí se dostat ke Khiradovu sarkofágu v <span class="citation">X33c. Ghastly Vault (p. 192)</span>. 
 >
-> Unless prevented from doing so, Dorina (in the player’s body) then accepts the *dark gift of Khirad* and asks the vestige a single question: “How can Barovia be escaped?" A possessed player hears Khirad’s whispered reply: *When the stars align, and the veil grows thin, the door you seek shall be laid open.*
+> Pokud jí v tom nikdo nezabrání, přijme Dorina (v těle hráče) *temný dar Khirada* a položí pozůstatku jedinou otázku: „Jak lze uniknout z Barovie?“ Posednutý hráč uslyší Khiradovu šeptanou odpověď: *Až se hvězdy seřadí a závoj zeslábne, dveře, které hledáš, se otevřou.*
 >
-> A player who succeeds on a DC 15 Intelligence (Arcana) check recalls a ghost’s general weaknesses, which are as described in <span class="citation">Ghost (<em>Monster Manual</em>, p. 147)</span>. Due to her method of death, Dorina immediately flees a possessed target if that target suffers cold damage or fails a saving throw against the effects of <span class="citation">Extreme Cold (<em>Dungeon Master’s Guide</em>, p. 110)</span>. 
+> Hráč, který uspěje v ověření Intelligence (Arcana) se DC 15, si vybaví obecné slabiny duchů, které odpovídají popisu v <span class="citation">Ghost (<em>Monster Manual</em>, p. 147)</span>. Kvůli způsobu své smrti Dorina okamžitě opustí posednutý cíl, pokud tento cíl utrpí cold damage nebo selže v záchraně proti účinkům <span class="citation">Extreme Cold (<em>Dungeon Master’s Guide</em>, p. 110)</span>. 
 
-A player who notices Dorina’s ghost, or who attempts to speak with her after restraining her possessed target, can convince her to speak with them instead by succeeding on a DC 20 Charisma (Persuasion) check, or by claiming to be a servant of Strahd or Baba Lysaga and succeeding on a DC 12 Charisma (Deception) check. Dorina’s ghost can then share the following information if asked:
+Hráč, který si Dorinina ducha všimne nebo se s ní pokusí promluvit poté, co zadrží její posednutý cíl, ji může přesvědčit, aby s ním místo toho promluvila, pokud uspěje v ověření Charisma (Persuasion) se DC 20, nebo pokud tvrdí, že je služebníkem Strahda či Baby Lysagy, a uspěje v ověření Charisma (Deception) se DC 12. Dorinin duch pak může na dotaz prozradit následující:
 
-* Her name is Dorina. She came to the Amber Temple nine years ago bearing an *amber shard of Khirad*, the Star of Secrets, seeking an answer to how she could escape Barovia.
-* As she ascended Mt. Ghakis, she was attacked by a "monster" (an amber-touched **barlgura**) and lost most of her supplies, leaving her stranded in the Amber Temple with no food or shelter. She froze to death shortly thereafter. Her spirit has been trapped here ever since, though Dorina doesn’t know why. (“The Mist traps us," she hisses. “It binds and ensnares, oh yes.")
-* Several days ago, a young woman—"One of those Ghakis savages," Dorina sneers, her lip curling—"invaded" her place of rest, "looking to steal." The girl took Dorina's amber shard and fled.
+* Jmenuje se Dorina. Přišla do Jantarového chrámu před devíti lety s *jantarovým střepem Khirada*, Hvězdy tajemství, a hledala odpověď na to, jak uniknout z Barovie.
+* Když stoupala na horu Ghakis, napadla ji „nestvůra“ (jantarem poznamenaná barlgura (**barlgura**)) a přišla o většinu zásob, takže uvízla v Jantarovém chrámu bez jídla a přístřeší. Brzy nato umrzla. Její duch je tu od té doby uvězněn, ačkoli Dorina neví proč. („Mlha nás vězní,“ zasyčí. „Poutá a chytá do pasti, ó ano.“)
+* Před několika dny „vtrhla“ na místo jejího odpočinku mladá žena – „jedna z těch divochů z Ghakis,“ ušklíbne se Dorina a ohrne ret – „aby kradla“. Dívka vzala Dorinin jantarový střep a utekla.
 
-If her ***possession*** attempt fails, Dorina continues to haunt the players until turned or killed, but flees immediately if dealt cold damage. While haunting the players, she uses her ***incorporeal movement*** to end each of her turns outside of the players' line of sight, returning once her ***possession*** has recharged.
+Pokud její pokus o ***possession*** selže, Dorina dál hráče pronásleduje, dokud není odvrácena (turned) nebo zabita, ale okamžitě uprchne, pokud utrpí cold damage. Zatímco hráče pronásleduje, používá svůj ***incorporeal movement***, aby každý svůj tah ukončila mimo zorné pole hráčů, a vrací se, jakmile se její ***possession*** obnoví.
 
-If the players offer to aid her in fulfilling her unfinished business and succeed on a DC 15 Charisma (Persuasion) check, Dorina is willing to share the following additional information if asked:
+Pokud hráči nabídnou, že jí pomohou dokončit její nedokončenou záležitost, a uspějí v ověření Charisma (Persuasion) se DC 15, je Dorina ochotna na dotaz prozradit tyto další informace:
 
-* She doesn’t know anything about the *Sunsword*. However, the conclave of specters in the [[#Dining Hall]] has dwelled here far longer than she, and may know the secret to finding it.
-* The mage that recently arrived in the temple (“Heinrich") is not human, but a fiend of the Lower Planes. It possesses a small box made of bone, which seems to bear some incredible value to it. It has hidden this box away deep within the temple.
-# S3. Catacombs
+* O *Slunečním meči* nic neví. Konkláve strašidel v [[#Jídelní síň|Jídelní síň]] tu však přebývá mnohem déle než ona a možná zná tajemství, jak ho najít.
+* Mág, který nedávno dorazil do chrámu („Heinrich“), není člověk, ale ďábel z Nižších rovin. Vlastní malou krabičku z kosti, která pro něj zřejmě má nesmírnou cenu. Tuto krabičku ukryl hluboko v chrámu.
+# S3. Katakomby
 <span class="citation">This scene takes place in Chapter 13, Areas X31, X31a, and X31b.</span>
-## S3a. Central Catacombs
-This area is largely as described in <span class="citation">X31. Central Catacombs (p. 189)</span>. However, if the **death slaad** Nardag (currently located in [[#S3b. West Catacombs]]) hears the players enter, it uses its ***shapechange*** feature to assume the form of a young human woman and conceals its greatsword within one of the amber husks in the western catacomb alcoves. It then calls out to the players, hoping to lure them into a false sense of security. Read:
+## S3a. Střední katakomby
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X31. Central Catacombs (p. 189)</span>. Pokud však slaad smrti (**death slaad**) Nardag (který se právě nachází v [[#S3b. Západní katakomby|S3b. Západní katakomby]]) uslyší, že hráči vstupují, použije svou vlastnost ***shapechange***, aby na sebe vzal podobu mladé lidské ženy, a schová svůj obouruční meč do jedné z jantarových schránek ve výklencích západních katakomb. Pak na hráče zavolá v naději, že je ukolébá falešným pocitem bezpečí. Přečtěte:
 
 <div class="description">
-<p>A trembling woman's voice calls out from the western corridor. "H-hello? Is someone there?"</p>
+<p>Ze západní chodby se ozve rozechvělý ženský hlas. „H-haló? Je tam někdo?“</p>
 </div>
 
-> [!info]+ **The Slaad**
-On the night before the players’ arrival at the Amber Temple, a **death slaad** named Nardag came upon a cloud of mist drifting through the plane of Limbo. Intrigued, and sensing the evil of the Dark Powers through the mist, the death slaad eagerly leapt into the mist, whereupon it was spirited away to the Amber Temple in Barovia, where the boundary between worlds was weakest.
+> [!info]+ **Slaad**
+Noc před příchodem hráčů do Jantarového chrámu narazil slaad smrti (**death slaad**) jménem Nardag na oblak mlhy, který se vznášel rovinou Limbo. Zaujatý a vycítivší skrze mlhu zlo Temných mocností, skočil slaad smrti dychtivě do mlhy, načež byl unesen do Jantarového chrámu v Barovii, kde byla hranice mezi světy nejslabší.
 >
-> After initially appearing in <span class="citation">X8. Upper East Hall (p. 185)</span>, Nardag sensed Neferon’s presence and immediately attacked. Ultimately, after fleeing Nardag’s attack, Neferon lured the slaad into the catacombs and sealed it there.
+> Poté, co se Nardag nejprve objevil v <span class="citation">X8. Upper East Hall (p. 185)</span>, vycítil Neferonovu přítomnost a okamžitě zaútočil. Nakonec Neferon, prchající před Nardagovým útokem, vylákal slaada do katakomb a zapečetil ho tam.
 >
-> Nardag knows it can escape the catacombs by casting *plane shift* to enter the Ethereral Plane. It has decided to remain, however, for two reasons. First, it enjoys basking in the miasma that birthed the Dark Powers, which it has adopted as unholy “gods" of darkness and death. Second, when it arrived in Barovia, Nardag carried a **blue slaad tadpole**, which it has fed many of the cadavers resting in <span class="citation">X31b. East Catacombs (p. 191)</span>. The **blue slaad**, which Nardag has named “Bluetspur," grew rapidly to adulthood overnight, but obeys Nardag out of reverence for its greater strength.
-## S3b. West Catacombs
-This area is largely as described in <span class="citation">X31a. West Catacombs (p. 191)</span>. However, it is inhabited by Nardag, a **death slaad** that can speak Common. If Nardag is expecting the players, add the following to the end of this area’s description:
+> Nardag ví, že může z katakomb uniknout, pokud sešle *plane shift* a vstoupí na Éterickou rovinu. Rozhodl se však zůstat, a to ze dvou důvodů. Zaprvé se rád vyhřívá v miasmatu, které zrodilo Temné mocnosti, jež přijal za bezbožné „bohy“ temnoty a smrti. Zadruhé, když dorazil do Barovie, nesl Nardag pulce modrého slaada (**blue slaad tadpole**), kterého krmil mnoha mrtvolami, jež spočívají v <span class="citation">X31b. East Catacombs (p. 191)</span>. Modrý slaad (**blue slaad**), kterého Nardag pojmenoval „Bluetspur“, přes noc rychle dorostl do dospělosti, ale poslouchá Nardaga z úcty k jeho větší síle.
+## S3b. Západní katakomby
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X31a. West Catacombs (p. 191)</span>. Obývá ji však Nardag, slaad smrti (**death slaad**), který umí mluvit obecnou řečí. Pokud Nardag hráče očekává, přidejte na konec popisu této oblasti následující:
 
 <div class="description">
-<p>A young woman with long, braided hair sits on the floor, her back propped up against the wall behind her. One of her legs is twisted at an odd angle, and her teeth are gritted in pain.</p>
+<p>Na podlaze sedí mladá žena s dlouhými, spletenými vlasy, zády opřená o zeď za sebou. Jednu nohu má zkroucenou v podivném úhlu a zuby zatíná bolestí.</p>
 </div>
 
-If the players reveal themselves or greet her, the woman—who introduces herself as "Lorelei"—asks whether they're "friends of the creature that locked her here." "Lorelei" can share the following false information if asked:
+Pokud se jí hráči ukážou nebo ji pozdraví, žena – která se představí jako „Lorelei“ – se zeptá, zda jsou „přátelé toho tvora, který ji tu zamkl“. „Lorelei“ může na dotaz prozradit tyto nepravdivé informace:
 
-* Her name is Lorelei. She found herself abruptly spirited away from her home a day ago and found herself here—a place she’s never seen before, and without any food or supplies.
-* Upon her arrival, she was attacked by the "demon" that dwells in these amber halls. "It looks like a man," she croaks, "but it's not." She fled, twisting her ankle in the process, and the “demon" locked her in here. She's been trying to figure out how to escape ever since.
+* Jmenuje se Lorelei. Před dnem byla náhle unesena ze svého domova a ocitla se tady – na místě, které nikdy předtím neviděla, a bez jídla a zásob.
+* Po svém příchodu ji napadl „démon“, který přebývá v těchto jantarových síních. „Vypadá jako člověk,“ zachraptí, „ale není.“ Utekla, přitom si vyvrtla kotník, a „démon“ ji tu zamkl. Od té doby se snaží přijít na to, jak uniknout.
 
-A player with a passive Wisdom (Insight) score of 15 or greater notices that, despite the freezing temperatures, "Lorelei" isn't shivering, and doesn't appear to be cold despite her unseasonal clothes. A player with a passive Wisdom (Perception) score of 17 or greater notices a metallic glint in the alcove behind “Lorelei." (The glint belongs to Nardag’s greatsword.)
+Hráč s pasivní hodnotou Wisdom (Insight) 15 nebo vyšší si všimne, že se „Lorelei“ navzdory mrazivým teplotám netřese a navzdory oblečení, které se k ročnímu období nehodí, jí zřejmě není zima. Hráč s pasivní hodnotou Wisdom (Perception) 17 nebo vyšší si všimne kovového záblesku ve výklenku za „Lorelei“. (Záblesk patří Nardagovu obouručnímu meči.)
 
-"Lorelei" pretends to be a terrified, defenseless victim of the Mists, and thanks the players profusely for any aid or information they are willing to share with her. She releases her disguise, retrieves her greatsword, and attacks the players if the players attack her, reveal or challenge her true nature, attempt to take her greatsword, or discover the **blue slaad** in [[#S3c. East Catacombs]]. When Lorelei attacks, read:
+„Lorelei“ předstírá, že je vyděšenou, bezbrannou obětí Mlh, a hráčům hojně děkuje za jakoukoli pomoc či informace, které jsou ochotni jí poskytnout. Odhodí svůj převlek, vezme obouruční meč a zaútočí na hráče, pokud na ni hráči zaútočí, odhalí či zpochybní její pravou podstatu, pokusí se vzít její obouruční meč nebo objeví modrého slaada (**blue slaad**) v [[#S3c. Východní katakomby|S3c. Východní katakomby]]. Když Lorelei zaútočí, přečtěte:
 
 <div class="description">
-<p>The woman's form swells and bulges, her skin growing pallid, ash-grey scales. Her eyes lighten to a pale light-grey, her shoulders broadening as sharp, coal-black spines burst from the flesh beneath. Her stomach sags, clothes falling away, until a bulbous, flabby, clawed, toad-like creature stands before you.</p>
-<p>It bares its maw, revealing rows of shark-like, razor-sharp teeth beneath flat, slitted nostrils. "Finally!" it howls gleefully, and throws itself at you.</p>
+<p>Ženina postava se nadme a vyboulí a její kůže se pokryje sinalými, popelavě šedými šupinami. Oči jí zesvětlí do bledé světlé šedi a ramena se jí rozšíří, jak z masa pod nimi vyrazí ostré, uhlově černé ostny. Břicho jí poklesne, šaty spadnou, až před vámi stojí baňatý, ochablý tvor s drápy podobný ropuše.</p>
+<p>Vycení tlamu a odhalí řady žraločích, břitvě podobných zubů pod plochými, štěrbinovitými nozdrami. „Konečně!“ zavyje rozjařeně a vrhne se na vás.</p>
 </div>
 
-When Nardag attacks, the **blue slaad** in [[#S3c. East Catacombs]] emerges and joins the battle alongside it. Both slaad fight to the death.
+Když Nardag zaútočí, vynoří se modrý slaad (**blue slaad**) z [[#S3c. Východní katakomby|S3c. Východní katakomby]] a přidá se k boji po jeho boku. Oba slaadi bojují až do smrti.
 
-> [!info]+ **Nardag’s Tactics**
-> In combat, Nardag begins by casting *cloudkill*, then attacks with its ***greatsword*** and ***bite***. It prefers to attack whichever creature is most wounded or terrified; if no suitable target is available, it moves to attack a random creature it can see within 30 feet.
+> [!info]+ **Nardagova taktika**
+> V boji Nardag nejprve sešle *cloudkill* a pak útočí svým ***greatsword*** a ***bite***. Nejraději útočí na toho tvora, který je nejvíc zraněný nebo vyděšený; pokud není k dispozici vhodný cíl, vyrazí na náhodného tvora, kterého vidí do 30 stop.
 
-> [!warning]+ **Assymetric Blindness**
-> Remember that, because Nardag has blindsight, it attacks players blinded by its *cloudkill* with advantage, while imposing disadvantage on their attacks. In addition, don’t forget that a blinded spellcaster can’t cast spells that require sight (e.g., *polymorph*).
+> [!warning]+ **Nesouměrná slepota**
+> Pamatujte, že protože má Nardag blindsight, útočí na hráče oslepené jeho *cloudkill* s výhodou (advantage), zatímco jejich útokům uvaluje nevýhodu (disadvantage). Nezapomeňte také, že oslepený sesilatel nemůže sesílat kouzla, která vyžadují zrak (např. *polymorph*).
 
-> [!info]+ **Nardag’s Worship**
-> Nardag can sense the presence of the Dark Powers within the temple, and seeks to kill the players as offerings to them. As it fights, it gleefully asks the players whether they can “sense them—the powers of darkness that rule the twisting mists." If the players confuse the Dark Powers with the amber vestiges, Nardag angrily corrects them, snarling: “They are not as those weak, sniveling remnants. They are greater and above them. They suffuse each gulp of air you swallow; each thought that drips through your skulls. They are in your blood, in your veins, and in your hearts. They are Death incarnate—misery and pain and despair and *beauty*—and I will make you an offering to them!"
-## S3c. East Catacombs
-This area is largely as described in <span class="citation">X31b. East Catacombs (p. 191)</span>. However, it is strewn with broken amber husks and partially consumed, ancient cadavers. A **blue slaad** named Bluetspur stands on the eastern side of this chamber, disguised by Nardag's *major image* spell. While active, the *major image* disguises the blue slaad’s surroundings to appear as an empty corridor. 
+> [!info]+ **Nardagovo uctívání**
+> Nardag vycítí v chrámu přítomnost Temných mocností a snaží se hráče zabít jako oběť pro ně. Během boje se hráčů rozjařeně ptá, zda „je cítí – mocnosti temnoty, které vládnou svíjejícím se mlhám“. Pokud si hráči Temné mocnosti spletou s jantarovými pozůstatky, Nardag je rozzlobeně opraví a zavrčí: „Nejsou jako ty slabé, ufňukané zbytky. Jsou větší a stojí nad nimi. Prostupují každý doušek vzduchu, který polknete; každou myšlenku, která vám prokapává lebkou. Jsou ve vaší krvi, ve vašich žilách a ve vašich srdcích. Jsou vtělenou Smrtí – bídou a bolestí a zoufalstvím a *krásou* – a já z vás pro ně udělám oběť!“
+## S3c. Východní katakomby
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X31b. East Catacombs (p. 191)</span>. Je však posetá rozbitými jantarovými schránkami a částečně sežranými prastarými mrtvolami. Na východní straně této komnaty stojí modrý slaad (**blue slaad**) jménem Bluetspur, skrytý Nardagovým kouzlem *major image*. Dokud *major image* působí, maskuje okolí modrého slaada tak, že vypadá jako prázdná chodba. 
 
-A player with a passive Intelligence (Investigation) score of 15 or greater who approaches the illusion notices that the corridor’s contents don’t seem to obey the ordinary laws of parallax motion (almost as though the corridor is not three-dimensional, but flat).
+Hráč s pasivní hodnotou Intelligence (Investigation) 15 nebo vyšší, který se k iluzi přiblíží, si všimne, že se obsah chodby zřejmě neřídí běžnými zákony paralaxy (téměř jako by chodba nebyla trojrozměrná, ale plochá).
 
-Bluetspur attacks any creature that passes through the illusion, perceives it, or attacks it. If it attacks, the **death slaad** Nardag in [[#S3b. West Catacombs]] removes its disguise and joins it in battle. Both slaad fight to the death.
+Bluetspur zaútočí na každého tvora, který iluzí projde, prohlédne ji nebo na ni zaútočí. Pokud zaútočí, slaad smrti (**death slaad**) Nardag v [[#S3b. Západní katakomby|S3b. Západní katakomby]] odhodí svůj převlek a přidá se k němu v boji. Oba slaadi bojují až do smrti.
 
-> [!combat]- **Combat - The East Catacombs**  
-> **Combat Level**: Bruising 
-> **Expected Character Level**: 8
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
-> **Expected HP Consumption:** 27%
+> [!combat]- **Boj – Východní katakomby**  
+> **Úroveň boje**: Bolestivý 
+> **Očekávaná úroveň postav**: 8
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
+> **Očekávaná ztráta HP:** 27%
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Bluetspur | 1 | 1 | 1 | 1 |
 > | Nardag | 1 | 1 | 1 | 1 |
 > 
-> ### **Balancing:**
-> If you have fewer or more than 5 players, modify the encounter in the following ways:
+> ### **Vyvážení:**
+> Pokud máte méně nebo více než 5 hráčů, upravte střetnutí následovně:
 >
-> | Number of Players | Modification |
+> | Počet hráčů | Úprava |
 > |-|-|
-> | 3 | Change Nardag to a **green slaad**. |
-> | 4 | Change Bluetspur to a **red slaad**, except that its ***claw*** attack inflicts a **blue slaad's** Chaos Phage instead of a **red slaad's** egg. |
-> | 6 | Change Bluetspur to a **gray slaad**. |
+> | 3 | Změňte Nardaga na zeleného slaada (**green slaad**). |
+> | 4 | Změňte Bluetspura na rudého slaada (**red slaad**), jen jeho útok ***claw*** místo vajíčka rudého slaada (**red slaad**) přenáší Chaos Phage modrého slaada (**blue slaad**). |
+> | 6 | Změňte Bluetspura na šedého slaada (**gray slaad**). |
 
-> [!info]+ **Curing Chaos Phage**
-> The players can cure the ***chaos phage*** disease inflicted by the Blue Slaad’s ***claw*** attack by using Ithuriel's ***healing touch*** feature, a *lesser restoration* spell, or any other means of curing a disease.
-# S4. Western Temple
-## S4a. Western Temple, Main Floor
-### Brewing Room
+> [!info]+ **Léčení chaotické nákazy**
+> Hráči mohou vyléčit nemoc ***chaos phage***, kterou přenáší útok ***claw*** modrého slaada, pomocí Ithurielovy vlastnosti ***healing touch***, kouzla *lesser restoration* nebo jakýchkoli jiných prostředků k vyléčení nemoci.
+# S4. Západní chrám
+## S4a. Západní chrám, hlavní podlaží
+### Varna lektvarů
 <span class="citation">This scene takes place in Chapter 13, Area X19.</span>
 
-This area is as described in <span class="citation">X19. Potion Storage (p. 187)</span>.
-### Architect’s Room
+Tato oblast odpovídá popisu v <span class="citation">X19. Potion Storage (p. 187)</span>.
+### Architektova komnata
 <span class="citation">This scene takes place in Chapter 13, Area X20.</span>
 
-This area is largely as described in <span class="citation">X20. Architect’s Room (p. 187)</span>. However, a player with a passive Wisdom (Perception) score of 10 or greater observes faint scuff marks along the bottom of the chest. (The marks were left by opening the chest’s false bottom.)
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X20. Architect’s Room (p. 187)</span>. Hráč s pasivní hodnotou Wisdom (Perception) 10 nebo vyšší si však všimne slabých odřenin podél dna truhly. (Odřeniny vznikly otevíráním falešného dna truhly.)
 
-In addition, replace the *tome of understanding* with a set of *eyes of minute seeing*, two old parchment scrolls, a moldy ink bottle, and three old quill pens.
+Navíc nahraďte *tome of understanding* sadou *eyes of minute seeing*, dvěma starými pergamenovými svitky, zplesnivělou lahvičkou inkoustu a třemi starými brky.
 
-The first scroll contains a precise sketch of three amber sarcophagus, whose fronts are engraved with the following designs from left to right: (1) a gnarled tree encircled by a canal; (2) a tome upon a pedestal; and (3) an eye upon a hill. An arrow points to a circle around the leftmost sarcophagus (the one depicting the tree) from several lines of complex runes and arcane formulae. (A player who succeeds on a DC 18 Intelligence (Arcana) check identifies the runes and formulae as notes regarding some kind of conjuration magic—specifically, magic similar to the *demiplane* spell.) A scrawled note beneath the formulae reads: “Integrity parameter + duplication runes + inversion function = hidden physical demiplane within psychic manifestation. But who altered it, and why?"
+První svitek obsahuje přesnou skicu tří jantarových sarkofágů, na jejichž přední straně jsou zleva doprava vyryty tyto motivy: (1) pokroucený strom obklopený kanálem; (2) foliant na podstavci; a (3) oko na kopci. Z několika řádků složitých run a arkánních vzorců vede šipka ke kroužku kolem levého sarkofágu (toho se stromem). (Hráč, který uspěje v ověření Intelligence (Arcana) se DC 18, rozpozná, že runy a vzorce jsou poznámkami o jakési magii zaklínání (conjuration) – konkrétně magii podobné kouzlu *demiplane*.) Načmáraná poznámka pod vzorci zní: „Parametr celistvosti + duplikační runy + inverzní funkce = skrytý fyzický poloplán uvnitř psychického projevu. Ale kdo to pozměnil a proč?“
 
 ![[Khazan notes 1.png]]
-<span class="credit">"Khazan's Notes" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+<span class="credit">„Khazanovy poznámky“ – autor: Caleb Cleveland. Podpořte ho na <a href="https://patreon.com/calebisdrawing/">Patreonu!</a></span>
 
-The second scroll contains a similar sketch of Castle Ravenloft's <span class="citation">K60. North Tower Peak (p. 74)</span>, including <span class="citation">K20. Heart of Sorrow (p. 59)</span> below. A scrawled note at the bottom reads: “Composition: crystallized blood. Means of suspension: Unknown (nonmagical). Notes: Highly conductive to arcane energies, with potentially exceptional storage capacities. Arcane signature resonates with the mists around the valley. Why?" (The last word is underlined three times.)
+Druhý svitek obsahuje podobnou skicu <span class="citation">K60. North Tower Peak (p. 74)</span> hradu Ravenloft, včetně <span class="citation">K20. Heart of Sorrow (p. 59)</span> pod ní. Načmáraná poznámka dole zní: „Složení: krystalizovaná krev. Způsob zavěšení: neznámý (nemagický). Poznámky: vysoce vodivé pro arkánní energie, s potenciálně výjimečnou kapacitou uchování. Arkánní podpis rezonuje s mlhami kolem údolí. Proč?“ (Poslední slovo je třikrát podtrženo.)
 
 ![[Khazan notes 2.png]]
-<span class="credit">"Khazan's Notes" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+<span class="credit">„Khazanovy poznámky“ – autor: Caleb Cleveland. Podpořte ho na <a href="https://patreon.com/calebisdrawing/">Patreonu!</a></span>
 
-> [!lore]+ **Khazan’s Notes**
-> In the years between Strahd’s fall and Khazan’s own death, Khazan returned to the Amber Temple multiple times to investigate the secrets of lichdom and delve deeper into the knowledge that dwelled there. It was on one such visit that Khazan detected the subtle magical energies emanating from the amber sarcophagus of the Vampyr in <span class="citation">X42. Amber Vault (p. 195)</span>. Further investigation revealed the sarcophagus bore a complex and powerful enchantment—one capable of duplicating a sealed vestige’s psychic “mindspace," stabilizing it as a physical demiplane, and hiding it away within the vestige’s psychic link. However, Khazan never learned of the enchantment’s maker (Patrina) or purpose (to hide the hilt of the broken *Brightblade*).
+> [!lore]+ **Khazanovy poznámky**
+> V letech mezi Strahdovým pádem a Khazanovou vlastní smrtí se Khazan několikrát vrátil do Jantarového chrámu, aby zkoumal tajemství lichství a pronikl hlouběji do vědění, které tam přebývalo. Právě při jedné takové návštěvě Khazan odhalil jemné magické energie vyzařující z jantarového sarkofágu Vampyra v <span class="citation">X42. Amber Vault (p. 195)</span>. Další zkoumání odhalilo, že na sarkofágu spočívá složité a mocné kouzlo – kouzlo schopné zduplikovat psychický „prostor mysli“ zapečetěného pozůstatku, stabilizovat ho jako fyzický poloplán a ukrýt ho v psychickém spojení pozůstatku. Khazan se však nikdy nedozvěděl, kdo kouzlo vytvořil (Patrina) ani k čemu slouží (k ukrytí jílce zlomené *Zářivé čepele*).
 >
-> As Strahd’s arcane advisor, Khazan also returned to Castle Ravenloft on multiple occasions to analyze the Heart of Sorrow, which had mysteriously manifested within the North Tower when the Mists first fell. Centuries later, when Strahd first learned of the Grand Conjunction, Strahd used Khazan’s notes as the basis for his ultimate scheme to channel the Fanes’ power into the Heart of Sorrow —and thereby escape from Barovia.
-### West Temple Stair
+> Jako Strahdův arkánní rádce se Khazan také několikrát vrátil na hrad Ravenloft, aby zkoumal Srdce žalu, které se záhadně zhmotnilo v Severní věži, když poprvé padly Mlhy. O staletí později, když se Strahd poprvé dozvěděl o Velké konjunkci, použil Strahd Khazanovy poznámky jako základ svého konečného plánu usměrnit moc svatyní do Srdce žalu – a tak uniknout z Barovie.
+### Západní chrámové schodiště
 <span class="citation">This scene takes place in Chapter 13, Areas X18 and X21.</span>
 
-This area is as described in <span class="citation">X18. Hallway (p. 187)</span> and <span class="citation">X21. West Staircase (p. 187)</span>. 
-### Dining Hall
+Tato oblast odpovídá popisu v <span class="citation">X18. Hallway (p. 187)</span> a <span class="citation">X21. West Staircase (p. 187)</span>. 
+### Jídelní síň
 <span class="citation">This scene takes place in Chapter 13, Area X22.</span>
 
-This area is largely as described in <span class="citation">X22. Northwest Annex (p. 187)</span>. However, there are two ewers on the table: the green copper ewer described in <span class="citation">X22. Northwest Annex (p. 187)</span>, and an ordinary wooden pitcher. When the *programmed illusion* spell activates, the green copper ewer is disguised to resemble the wooden pitcher, and vice-versa.
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X22. Northwest Annex (p. 187)</span>. Na stole jsou však dva džbány: zelený měděný džbán popsaný v <span class="citation">X22. Northwest Annex (p. 187)</span> a obyčejný dřevěný džbán. Když se aktivuje kouzlo *programmed illusion*, je zelený měděný džbán zamaskován tak, aby připomínal dřevěný džbán, a naopak.
 
-In addition, replace two of the **specters** with **wraiths**. The spirits don’t attack if the players pick up the ewer. Instead, after entering this room, a player with a passive Wisdom (Perception) score of 15 or greater feels a prickling on the back of their neck, and feels as though they are being watched. A player with a passive Wisdom (Perception) score of 20 or greater senses an ethereal presence in the room with them. A player who attempts to sense this presence’s disposition and succeeds on a DC 20 Wisdom (Insight) check receives a feeling of wariness and curiosity.
+Navíc nahraďte dvě strašidla (**specters**) přízraky (**wraiths**). Duchové nezaútočí, pokud hráči džbán zvednou. Místo toho po vstupu do této místnosti pocítí hráč s pasivní hodnotou Wisdom (Perception) 15 nebo vyšší mravenčení v zátylku a má pocit, že ho někdo pozoruje. Hráč s pasivní hodnotou Wisdom (Perception) 20 nebo vyšší vycítí v místnosti éterickou přítomnost. Hráč, který se pokusí vycítit náladu této přítomnosti a uspěje v ověření Wisdom (Insight) se DC 20, vnímá ostražitost a zvědavost.
 
-The spirits emerge if a player picks up the ewer or greets the unseen presence and succeeds on a DC 10 Charisma (Persuasion) check. A player makes the check with advantage if they mention the *Sunsword* or forswear any interest in accepting the vestiges’ gifts. When the spirits appear, read:
+Duchové se vynoří, pokud hráč zvedne džbán nebo pozdraví neviditelnou přítomnost a uspěje v ověření Charisma (Persuasion) se DC 10. Hráč provádí ověření s výhodou (advantage), pokud se zmíní o *Slunečním meči* nebo se zřekne jakéhokoli zájmu o přijetí darů pozůstatků. Když se duchové objeví, přečtěte:
 
 <div class="description">
-<p>Seven ghostly figures emerge from the walls. Each wears a simple robe, and several carry staves, wands, or books wrapped under their arms. Bloated veins bulge from their pallid, translucent flesh, their faces sagging or frozen in expressions of ghastly horror.</p>
-<p>Two of the figures seem darker than the others, their eyes flashing with pale, yellow light. One floats forward, its voice rasping through the air: “Why do you intrude upon the prison of the damned?"</p>
+<p>Ze stěn se vynoří sedm přízračných postav. Každá má na sobě prostou róbu a několik z nich nese hole, hůlky či knihy zastrčené v podpaží. Z jejich sinalého, průsvitného masa vystupují nabobtnalé žíly a jejich tváře jsou pokleslé nebo ztuhlé ve výrazech příšerné hrůzy.</p>
+<p>Dvě z postav se zdají temnější než ostatní a jejich oči plají bledým, žlutým světlem. Jedna z nich se vznese vpřed a její hlas zachraptí vzduchem: „Proč vstupujete do vězení zatracených?“</p>
 </div>
 
-The two darker figures are the **wraiths**. The others are **specters**. Modify their statistics as follows:
+Dvě temnější postavy jsou přízraky (**wraiths**). Ostatní jsou strašidla (**specters**). Upravte jejich statistiky takto:
 
-* Each specter can cast *burning hands* once per day. When cast in this way, the spell deals necrotic damage instead of fire.
-* Each wraith can cast *counterspell* once per day and *dispel magic* twice per day. When another creature’s spell is countered in this way, the creature must succeed on a DC 14 Wisdom saving throw or be frightened until the end of its next turn.
+* Každé strašidlo může jednou denně seslat *burning hands*. Takto seslané kouzlo způsobuje necrotic damage místo fire.
+* Každý přízrak může jednou denně seslat *counterspell* a dvakrát denně *dispel magic*. Když je takto zrušeno kouzlo jiného tvora, musí tento tvor uspět v záchraně na Wisdom se DC 14, jinak je do konce svého příštího tahu vystrašený (frightened).
 
-> [!lore]+ **The Poisoned Mages**
-> When Vilnius poisoned his master, the **archmage** Exethanter, seven other mages—five apprentices and two senior mages—died alongside him. Their spirits live on as the **specters** and **wraiths** that haunt this room, bound to the Amber Temple for eternity by the will of the Dark Powers. 
+> [!lore]+ **Otrávení mágové**
+> Když Vilnius otrávil svého mistra, arcimága (**archmage**) Exethantera, zemřelo spolu s ním sedm dalších mágů – pět učňů a dva starší mágové. Jejich duchové žijí dál jako strašidla (**specters**) a přízraky (**wraiths**), které v této místnosti straší, připoutaní k Jantarovému chrámu na věčnost vůlí Temných mocností. 
 >
-> These spirits remember that they were once members of the secret society that built the Amber Temple, that this society existed to imprison evil vestiges, and that the society’s third generation—theirs—destroyed itself in a storm of paranoia, anger, and greed. The spirits also believe (correctly) that Vilnius, who dined but did not die with them, is the one who killed them. The spirits sense that Vilnius’s spirit is the anchor that traps them here, and wish to see him destroyed so that their souls might be freed. The spirits further know that Vilnius desires his master’s staff (see [[#Shrine of Temptation]]), and, due to their hatred of him, will do anything to stop him from obtaining it.
+> Tito duchové si pamatují, že kdysi byli členy tajné společnosti, která postavila Jantarový chrám, že tato společnost existovala, aby věznila zlé pozůstatky, a že třetí generace společnosti – ta jejich – se zničila v bouři paranoie, hněvu a chamtivosti. Duchové také věří (správně), že je zabil Vilnius, který s nimi večeřel, ale nezemřel. Duchové cítí, že Vilniův duch je kotvou, která je tu drží, a přejí si, aby byl zničen, aby jejich duše mohly být osvobozeny. Duchové dále vědí, že Vilnius touží po hůli svého mistra (viz [[#Svatyně pokušení|Svatyně pokušení]]), a ze své nenávisti k němu udělají cokoli, aby mu zabránili ji získat.
 
-The spirits are willing to share the following information if asked:
+Duchové jsou ochotni na dotaz prozradit následující:
 
-* They are the spirits of mages and apprentices who perished in the Amber Temple long ago.
-* The Amber Temple was founded by mages who lived a century before them, who sought to imprison the vestiges of powerful, evil beings so that they would not be resurrected. (The spirits can confirm that these founders’ remains are sealed in [[#S3. Catacombs]].)
-* The spirits were murdered by Vilnius, the apprentice to the leader of the Temple's secret order: an archmage named Exethanter. Vilnius did so by poisoning the wine in Exethanter’s ewer. (Although Exethanter was also a victim of Vilnius’s betrayal, his ghost vanished from the temple approximately a year after the arrival of the dusk elf mage Patrina Velikovna. The spirits aren’t sure what happened to him, but suspect Patrina was responsible.)
-* If asked why Vilnius killed them, the specters share their belief that he was corrupted by "the call of amber," as so many of their colleagues were "in those final days."
-* Since Vilnius’s betrayal, the temple has fallen into the grasp of dark powers, which the spirits believe were born from the evil miasma the vestiges exude. The spirits felt those Dark Powers in their nightmares while they lived, and feel those Dark Powers’ presence entrapping them within the temple now. “They belong to the mists," a wraith rasps, “and the mists belongs to them."
+* Jsou duchy mágů a učňů, kteří zahynuli v Jantarovém chrámu kdysi dávno.
+* Jantarový chrám založili mágové, kteří žili sto let před nimi a snažili se uvěznit pozůstatky mocných, zlých bytostí, aby nemohly být vzkříšeny. (Duchové mohou potvrdit, že ostatky těchto zakladatelů jsou zapečetěny v [[#S3. Katakomby|S3. Katakomby]].)
+* Duchy zavraždil Vilnius, učeň vůdce tajného řádu chrámu: arcimága jménem Exethanter. Vilnius to udělal tak, že otrávil víno v Exethanterově džbánu. (Přestože i Exethanter byl obětí Vilniovy zrady, jeho duch zmizel z chrámu přibližně rok po příchodu soumračné elfí mágyně Patriny Velikovny. Duchové si nejsou jistí, co se s ním stalo, ale mají podezření, že za to může Patrina.)
+* Na otázku, proč je Vilnius zabil, sdílejí strašidla svou víru, že ho zkazilo „volání jantaru“, stejně jako tolik jejich kolegů „v těch posledních dnech“.
+* Od Vilniovy zrady upadl chrám do sevření temných mocností, o nichž duchové věří, že se zrodily ze zlého miasmatu, které pozůstatky vyzařují. Duchové cítili tyto Temné mocnosti ve svých nočních můrách, dokud žili, a nyní cítí jejich přítomnost, která je v chrámu vězní. „Patří mlhám,“ zachraptí přízrak, „a mlhy patří jim.“
 
-> [!abstract]+ **The Spirits of Amber**
-> If any player possesses an amber shard, either openly or secretly, the wraiths sense its presence (though not its precise location) and challenge the players to justify why they carry “a shard of evil’s touch." 
+> [!abstract]+ **Jantaroví duchové**
+> Pokud má kterýkoli hráč jantarový střep, ať otevřeně, či tajně, přízraky vycítí jeho přítomnost (ačkoli ne jeho přesné umístění) a vyzvou hráče, aby zdůvodnili, proč nesou „střep dotčený zlem“. 
 >
-> The players can calm the spirits by succeeding on a DC 15 Charisma (Persuasion or Deception) check, made with advantage if they reveal an amber shard and offer it to the spirits, and made with disadvantage if any player has reached Stage Three of an amber shard’s Amber Corruption. On a failure, the spirits warn the players that they cannot allow any who seek the vestiges’ power to depart their chamber alive, and attack.
+> Hráči mohou duchy uklidnit, pokud uspějí v ověření Charisma (Persuasion nebo Deception) se DC 15, s výhodou (advantage), pokud jantarový střep ukážou a nabídnou ho duchům, a s nevýhodou (disadvantage), pokud kterýkoli hráč dosáhl třetí fáze jantarové zkaženosti jantarového střepu. Při neúspěchu duchové hráče varují, že nemohou dovolit nikomu, kdo hledá moc pozůstatků, odejít z jejich komnaty živý, a zaútočí.
 >
-> On initiative count 20 of the first round of combat, the doors leading from <span class="citation">X22. Northwest Annex (p. 187)</span> slam shut and magically lock, requiring a successful DC 20 Strength check to force open.
+> Na iniciativě 20 prvního kola boje se dveře vedoucí z <span class="citation">X22. Northwest Annex (p. 187)</span> zabouchnou a magicky se zamknou; k jejich vyražení je třeba úspěšné ověření Strength se DC 20.
 
-The spirits won’t share further information (e.g., the location of the *Sunsword*, or the password to open <span class="citation">X40. Sealed Treasury (p. 194)</span>) unless the players first destroy Vilnius’s spirit in <span class="citation">X9. Lecture Hall (p. 185)</span> and return with the amulet he wears, which is shaped like an upside-down “V." If the players agree to do so, the wraiths can share the following additional information:
+Duchové neprozradí další informace (např. umístění *Slunečního meče* nebo heslo k otevření <span class="citation">X40. Sealed Treasury (p. 194)</span>), dokud hráči nejprve nezničí Vilniova ducha v <span class="citation">X9. Lecture Hall (p. 185)</span> a nevrátí se s amuletem, který nosí a který má tvar obráceného „V“. Pokud hráči souhlasí, mohou přízraky prozradit tyto další informace:
 
-* Vilnius is no ordinary spirit. He is semi-corporeal and, as far as the wraiths know, may never have truly died.
-* Vilnius’s soul anchors the mists that surround the temple. If the players destroy him, the mists should disappear, freeing the trapped souls.
-* Vilnius’s soul, however, is anchored to his **quasit** familiar, Jakarion, and vice-versa. So long as either lives, the other cannot truly die, returning to life twenty-four hours after its “death." (The wraiths, if asked, can share all information regarding a **quasit’s** statistics, including its ***shapechanger*** and ***invisibility*** features.)
-* Vilnius’s amulet once belonged to his master, Exethanter, but Vilnius stole it from Exethanter’s corpse.
+* Vilnius není obyčejný duch. Je napůl hmotný a podle toho, co přízraky vědí, možná nikdy doopravdy nezemřel.
+* Vilniova duše ukotvuje mlhy, které obklopují chrám. Pokud ho hráči zničí, mlhy by měly zmizet a osvobodit uvězněné duše.
+* Vilniova duše je však ukotvena k jeho familiárovi, quasitovi (**quasit**) Jakarionovi, a naopak. Dokud žije jeden z nich, nemůže druhý doopravdy zemřít a vrátí se k životu dvacet čtyři hodin po své „smrti“. (Přízraky mohou na dotaz prozradit všechny informace o statistikách quasita (**quasit**), včetně jeho vlastností ***shapechanger*** a ***invisibility***.)
+* Vilniův amulet kdysi patřil jeho mistrovi Exethanterovi, ale Vilnius ho ukradl z Exethanterovy mrtvoly.
 
-> [!info]+ **The Grateful Dead**
-> If the players return with Vilnius’s amulet, the spirits are willing to share the following additional information if asked:
+> [!info]+ **Vděční mrtví**
+> Pokud se hráči vrátí s Vilniovým amuletem, jsou duchové ochotni na dotaz prozradit tyto další informace:
 >
-> * The wall between <span class="citation">X39. Plundered Treasury (p. 194)</span> and <span class="citation">X40. Sealed Treasury (p. 194)</span> conceals a secret door, as described in <span class="citation">X5b. Secret Door (p. 184)</span>.
-> * The doors to <span class="citation">X40. Sealed Treasury (p. 194)</span> can be unlocked with a password, which is as described in <span class="citation">X40. Sealed Treasury (p. 194)</span>.
-> * Nearly four centuries ago, the dusk elf Patrina Velikovna came to the temple seeking the tutelage of Exethanter’s spirit. However, she plotted against him in secret, and sealed his spirit away for as long as she lived. 
-> * Some years after claiming the temple as her own, Patrina brought other men to the temple, including a noble named Strahd von Zarovich, a powerful mage called Khazan, and an architect named Artimus.
-> * Patrina vanished a little over a year after Strahd’s first visit. However, a few days before she disappeared, one of the wraiths watched her place the platinum hilt of a shattered sword within the western sarcophagus of <span class="citation">X42. Amber Vault (p. 195)</span>. (“The amber rippled as though it were water," the wraith recalls, “and the hilt vanished within.")
+> * Zeď mezi <span class="citation">X39. Plundered Treasury (p. 194)</span> a <span class="citation">X40. Sealed Treasury (p. 194)</span> skrývá tajné dveře, jak je popsáno v <span class="citation">X5b. Secret Door (p. 184)</span>.
+> * Dveře do <span class="citation">X40. Sealed Treasury (p. 194)</span> lze odemknout heslem, které odpovídá popisu v <span class="citation">X40. Sealed Treasury (p. 194)</span>.
+> * Téměř před čtyřmi staletími přišla do chrámu soumračná elfka Patrina Velikovna a hledala vedení Exethanterova ducha. Tajně však proti němu kula pikle a zapečetila jeho ducha na tak dlouho, dokud žila. 
+> * Několik let poté, co si chrám přivlastnila, přivedla Patrina do chrámu další muže, mezi nimi šlechtice jménem Strahd von Zarovich, mocného mága zvaného Khazan a architekta jménem Artimus.
+> * Patrina zmizela o něco víc než rok po Strahdově první návštěvě. Několik dní předtím, než zmizela, ji však jeden z přízraků viděl, jak vkládá platinový jílec roztříštěného meče do západního sarkofágu v <span class="citation">X42. Amber Vault (p. 195)</span>. („Jantar se zavlnil, jako by to byla voda,“ vzpomíná přízrak, „a jílec v něm zmizel.“)
 
-> [!abstract]+ **An Icy Reception**
-> If the players return to this room bearing the *staff of frost* from the [[#Shrine of Temptation]], the spirits manifest and command them to return the staff to its “vault," where the “betrayer" (Vilnius) cannot reach it. If the players refuse, the spirits attack, as described above.
-### Shrine of Temptation
+> [!abstract]+ **Mrazivé přijetí**
+> Pokud se hráči vrátí do této místnosti s *staff of frost* ze [[#Svatyně pokušení|Svatyně pokušení]], duchové se zhmotní a přikážou jim, aby hůl vrátili do její „klenby“, kam na ni „zrádce“ (Vilnius) nedosáhne. Pokud hráči odmítnou, duchové zaútočí, jak je popsáno výše.
+### Svatyně pokušení
 <span class="citation">This scene takes place in Chapter 13, Area X24.</span>
 
-This area is largely as described in <span class="citation">X24. West Shrine (p. 188)</span>. However, add the following to the end of this area's description:
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X24. West Shrine (p. 188)</span>. Na konec popisu této oblasti však přidejte následující:
 
 <div class="description">
-<p>A tall, glittering staff shaped like a jagged icicle lies across the statue's arms.</p>
+<p>Přes paže sochy leží vysoká, třpytivá hůl ve tvaru zubatého rampouchu.</p>
 </div>
 
-The staff is a *staff of frost*, with the following changes:
+Hůl je *staff of frost* s těmito změnami:
 
-* It has a maximum of five charges.
-* Its wielder can spend two charges to cast *fabricate* with a casting time of 1 minute, requiring no raw materials to do so. When cast in this way, the object created is formed entirely of ice and lasts for 10 minutes, at which point it melts away.
-* If the staff touches or overlaps with the effects of a cantrip or 1st-level spell (e.g., *mage hand*, *entangle*, or *minor illusion*), that spell is dispelled. (*This doesn't affect spells with an instantaneous duration, such as lightning bolt, or spells that only affect a particular creature or object, such as hold person.*)
-* The staff is cursed. While attuned to the staff, a character gains the flaw described in <span class="citation">X42. Amber Vault, West Sarcophagus (p. 195)</span>. In addition, if a creature other than Vilnius removes the staff from the Amber Temple, the staff vanishes and returns to its original position in the [[#Shrine of Temptation]]. (The curse ends if Vilnius is destroyed.)
+* Má nejvýše pět nábojů (charges).
+* Její nositel může utratit dva náboje, aby seslal *fabricate* s dobou sesílání 1 minuta, k čemuž nepotřebuje žádné suroviny. Předmět takto vytvořený je celý z ledu a vydrží 10 minut, pak roztaje.
+* Pokud se hůl dotkne účinků triku (cantrip) či kouzla 1. úrovně nebo se s nimi překrývá (např. *mage hand*, *entangle* či *minor illusion*), toto kouzlo se rozptýlí. (*Netýká se to kouzel s okamžitým trváním, jako je lightning bolt, ani kouzel, která působí jen na určitého tvora či předmět, jako je hold person.*)
+* Hůl je prokletá. Dokud je postava s holí sladěná (attuned), získá vadu popsanou v <span class="citation">X42. Amber Vault, West Sarcophagus (p. 195)</span>. Pokud navíc hůl z Jantarového chrámu odnese jiný tvor než Vilnius, hůl zmizí a vrátí se na své původní místo ve [[#Svatyně pokušení|Svatyně pokušení]]. (Kletba skončí, pokud je Vilnius zničen.)
 
-The first time a player picks up the *staff of frost*, if they did so at Vilnius’s request, a soft woman’s voice whispers into their mind: “*Vilnius doesn’t deserve this staff. Use its power to deceive him, and take it for yourself.*"
+Když hráč poprvé zvedne *staff of frost*, pokud tak učinil na Vilniovu žádost, zašeptá mu do mysli jemný ženský hlas: „*Vilnius si tuto hůl nezaslouží. Použij její moc, abys ho oklamal, a vezmi si ji sám.*“
 
-> [!info]+ **The Whispering Voice**
-> The whispering voice belongs to the Dark Powers, who hope to prevent Vilnius from obtaining the *staff of frost*. A player with a passive Wisdom (Perception) score of 15 or greater discerns that the woman’s voice masks a cacophony of whispers that precede her words. If the player previously heard the whispers of the Dark Powers in [[Arc O - Dinner with the Devil#Varushčin žal|Arc O - Dinner with the Devil]] or [[Arc Q - A Shining Beacon#Opatovo vykoupení|Arc Q - A Shining Beacon]], they recognize the whispers as the same.
-## S4b. Western Temple, Lower Floor
-### West Hall
+> [!info]+ **Šeptající hlas**
+> Šeptající hlas patří Temným mocnostem, které doufají, že zabrání Vilniovi získat *staff of frost*. Hráč s pasivní hodnotou Wisdom (Perception) 15 nebo vyšší rozpozná, že ženský hlas maskuje kakofonii šepotů, které předcházejí jejím slovům. Pokud hráč již dříve slyšel šepoty Temných mocností v [[Arc O - Dinner with the Devil#Varushčin žal|Oblouk O – Večeře s ďáblem]] nebo [[Arc Q - A Shining Beacon#Opatovo vykoupení|Oblouk Q – Zářící maják]], pozná, že jde o tytéž šepoty.
+## S4b. Západní chrám, dolní podlaží
+### Západní síň
 <span class="citation">This scene takes place in Chapter 13, Areas X5d and X36.</span>
 
-This area is largely as described in <span class="citation">X5d. Amber Reflections (p. 184)</span> and <span class="citation">X36. Lower West Hall (p.194)</span>. However, remove the **death slaad**, and if any player inspects their reflection, read:
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X5d. Amber Reflections (p. 184)</span> a <span class="citation">X36. Lower West Hall (p.194)</span>. Odstraňte však slaada smrti (**death slaad**), a pokud si některý hráč prohlíží svůj odraz, přečtěte:
 
 <div class="description">
-<p>For a brief instant, a silhouette flickers across the reflection, mere inches behind yours.</p>
+<p>Na krátký okamžik se odrazem mihne silueta, jen pár palců za tou vaší.</p>
 </div>
 
-The player must then make a Wisdom (Perception) check. On a result of 15 or greater, add:
+Hráč pak musí provést ověření Wisdom (Perception). Při výsledku 15 nebo vyšším dodejte:
 
 <div class="description">
-<p>The silhouette resembles a tall, dusky-skinned woman, her dark eyes fixed upon yours.</p>
+<p>Silueta připomíná vysokou ženu s tmavou pletí, jejíž tmavé oči se upírají do vašich.</p>
 </div>
 
-On a result of 20 or greater, add:
+Při výsledku 20 nebo vyšším dodejte:
 
 <div class="description">
-<p>The tops of the woman’s ears rise above her raven-black hair, showing pointed tips.</p>
+<p>Vršky ženiných uší vystupují nad jejími havraně černými vlasy a končí špičkami.</p>
 </div>
 
-The silhouette vanishes as quickly as it appeared.
+Silueta zmizí stejně rychle, jako se objevila.
 
-> [!info]+ **The Amber Apparition**
-> The silhouette belongs to Patrina’s spirit, which has a limited capacity to observe events within the Amber Temple. If asked, Kasimir can confirm, with some surprise, that the silhouette’s features resemble Patrina’s. “But her body lies in Castle Ravenloft’s crypts," he notes, frowning. “Perhaps it was an echo—a reflection of the temple’s own memory?"
-### West Quarters
+> [!info]+ **Jantarové zjevení**
+> Silueta patří Patrinině duchu, který má omezenou schopnost pozorovat dění v Jantarovém chrámu. Na dotaz může Kasimir s jistým překvapením potvrdit, že rysy siluety připomínají Patrinu. „Ale její tělo leží v kryptách hradu Ravenloft,“ poznamená zamračeně. „Možná to byla ozvěna – odraz vlastní paměti chrámu?“
+### Západní komnaty
 <span class="citation">This scene takes place in Chapter 13, Areas X37 and X38.</span>
 
-This area is as described in <span class="citation">X37. Wizard’s Bedchamber (p. 194)</span> and <span class="citation">X38. Haunted Room (p. 194)</span>.
-### West Vaults
+Tato oblast odpovídá popisu v <span class="citation">X37. Wizard’s Bedchamber (p. 194)</span> a <span class="citation">X38. Haunted Room (p. 194)</span>.
+### Západní klenby
 
-> [!info]+ **The Amber Sarcophagi**
-> The amber sarcophagi throughout the Amber Temple are largely as described in <span class="citation">Amber Sarcophagi (p. 191)</span>. However, accepting a dark gift can’t change a creature’s alignment. In addition, only one creature can form a telepathic link with a particular vestige at a time.
+> [!info]+ **Jantarové sarkofágy**
+> Jantarové sarkofágy v celém Jantarovém chrámu do značné míry odpovídají popisu v <span class="citation">Amber Sarcophagi (p. 191)</span>. Přijetí temného daru však nemůže změnit přesvědčení (alignment) tvora. Navíc může s určitým pozůstatkem v jednu chvíli navázat telepatické spojení jen jeden tvor.
 
-> [!info]+ **Take One**
-> A player can’t accept more than one dark gift. Once a player accepts a vestige’s dark gift, all other vestiges within the temple refuse to offer them any additional dark gift, noting with distaste that their soul is “tainted" by another’s power.
+> [!info]+ **Jen jeden**
+> Hráč nemůže přijmout víc než jeden temný dar. Jakmile hráč přijme temný dar některého pozůstatku, všechny ostatní pozůstatky v chrámu mu odmítnou nabídnout jakýkoli další temný dar a s odporem poznamenají, že jeho duše je „poskvrněna“ cizí mocí.
 
-> [!info]+ **Stages of Corruption**
-> The first time a player fails a Charisma saving throw after using a vestige’s dark gift, that player immediately progresses to Stage Four of that vestige’s amber corruption, as described below. The player doesn’t receive the effects of Stage Three of that vestige’s [[Amber Shards#Třetí stupeň|amber corruption]], and loses the effects of the vestige’s Stage Three amber corruption if they already possessed them.
-#### Breached Vault
+> [!info]+ **Fáze zkaženosti**
+> Když hráč poprvé selže v záchraně na Charisma po použití temného daru pozůstatku, okamžitě postoupí do čtvrté fáze jantarové zkaženosti daného pozůstatku, jak je popsáno níže. Hráč nezíská účinky třetí fáze [[Amber Shards#Třetí stupeň|jantarové zkaženosti]] daného pozůstatku a pokud je již měl, o účinky třetí fáze jantarové zkaženosti pozůstatku přijde.
+#### Prolomená klenba
 <span class="citation">This scene takes place in Chapter 13, Area X33d</span>
 
-This area is largely as described in <span class="citation">X33d. Breached Vault (p. 192)</span> and <span class="citation">Amber Sarcophagi (p. 191)</span>. However, no **nothics** dwell in this chamber. In addition, modify the sarcophagi in this room (and their dark gifts) as described below.
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X33d. Breached Vault (p. 192)</span> a <span class="citation">Amber Sarcophagi (p. 191)</span>. V této komnatě však nepřebývají žádní nothicové (**nothics**). Navíc upravte sarkofágy v této místnosti (a jejich temné dary), jak je popsáno níže.
 
-> [!info]+ **West Sarcophagus (Tomb of Delban).** 
-> If a player touches this sarcophagus, read:
+> [!info]+ **Západní sarkofág (Hrobka Delbana).** 
+> Pokud se hráč dotkne tohoto sarkofágu, přečtěte:
 >
 > ---
 >
-> *As you touch the sarcophagus, the room melts away around you, to be replaced by a vast, frozen wasteland. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*
+> *Jakmile se sarkofágu dotknete, místnost kolem vás se rozplyne a nahradí ji nesmírná, zamrzlá pustina. Za vámi se proti krajině ostře rýsuje oblouk z krystalického jantaru, jehož průchod vyplňuje třpytivý, jantarový odraz místnosti, z níž jste přišli.*
 >
-> *Before you, strange, twisted monuments of ice arc unnaturally in leaping spirals and immense, impossible architectures, while shards of frost swirl on the wind, as thin and sharp as razors. Several hundred yards away, the earth falls away to reveal a deep, mile-wide pit, its sides rimmed in snow and frost. A constant column of red-hot magma rises in great, shifting blobs from the pit’s miles-deep base, swirling into the skies above as the pit’s bottom slowly darkens and cools. *The column of lava rises far into the atmosphere, turning black with cold until, finally, it is devoured by a frigid, blue-white star that hangs over the horizon.*
+> *Před vámi se nepřirozeně klenou podivné, zkroucené ledové monumenty ve skákajících spirálách a obrovských, nemožných stavbách, zatímco ve větru víří úlomky jinovatky, tenké a ostré jako břitvy. Několik set yardů odtud se země propadá a odhaluje hlubokou, míli širokou jámu, jejíž okraje lemuje sníh a jinovatka. Z míle hlubokého dna jámy neustále stoupá sloup rudě rozžhaveného magmatu ve velikých, přelévajících se kapkách a víří k nebi, zatímco dno jámy pomalu tmavne a chladne. *Sloup lávy stoupá vysoko do atmosféry, chladem černá, až ho nakonec pohltí mrazivá, modrobílá hvězda, která visí nad obzorem.*
 >
-> *The earth trembles and, as the star orbits through the skies, you feel a terrible gaze fall upon you. A rumbling voice echoes through the air: “I AM DELBAN, THE STAR OF ICE AND HATE. DO YOU COME TO SEEK MY GIFT?"*
+> *Země se otřese, a jak hvězda obíhá oblohou, ucítíte, jak na vás padá strašlivý pohled. Vzduchem se rozlehne dunivý hlas: „JSEM DELBAN, HVĚZDA LEDU A NENÁVISTI. PŘICHÁZÍŠ HLEDAT MŮJ DAR?“*
 >
 > ---
 > 
-> If the player expresses interest in Delban’s gift, Delban offers the player the power to unleash “the cold of the void beyond the stars." To accept, the player must enter the column of lava and allow Delban to devour them.
+> Pokud hráč projeví zájem o Delbanův dar, nabídne mu Delban moc rozpoutat „chlad prázdnoty za hvězdami“. Aby dar přijal, musí hráč vstoupit do sloupu lávy a nechat se Delbanem pohltit.
 > 
-> ***Delban’s Gift.*** Delban’s dark gift allows a player to cast _cone of cold_ without components three times per day. A player who accepts Delban’s dark gift instantly receives its disfiguring condition, as described in Stage Three of Delban’s [[Amber Shards#Jantarová zkaženost|Amber Corruption]].
+> ***Delbanův dar.*** Delbanův temný dar umožňuje hráči třikrát denně seslat _cone of cold_ bez komponent. Hráč, který Delbanův temný dar přijme, okamžitě získá jeho znetvořující stav, jak je popsáno ve třetí fázi Delbanovy [[Amber Shards#Jantarová zkaženost|jantarové zkaženosti]].
 >
-> Each time the player uses Delban’s dark gift, they must succeed on a DC 5 Charisma saving throw or gain an additional stage of Delban’s amber corruption, as described below. The DC increases by 5 each additional time the player uses Delban’s dark gift, and resets to 5 each time the player gains an additional stage of Delban’s amber corruption.
+> Pokaždé, když hráč Delbanův temný dar použije, musí uspět v záchraně na Charisma se DC 5, jinak získá další fázi Delbanovy jantarové zkaženosti, jak je popsáno níže. DC se zvyšuje o 5 při každém dalším použití Delbanova temného daru a vrací se na 5 pokaždé, když hráč získá další fázi Delbanovy jantarové zkaženosti.
 >
-> * **Stage Four.** The player gains a +3 bonus to their Constitution score and the flaw: “I burn with frigid fury at the meaningless of life." Their eyes emit a bright, spectral light, and the temperature is always frigid around them. 
-> * **Stage Five.** The player gains a **coldlight walker**’s (<span class="citation"><em>Icewind Dale: Rime of the Frostmaiden</em>, p. 284)</span> ***blinding light***, ***icy doom***, ***unusual nature***, and ***cold ray*** features, and the flaw: “I delight in reminding mortals of the fragility of their pathetic lives."
-> * **Stage Six.** The player transforms into a **coldlight walker** under the DM's control.
+> * **Čtvrtá fáze.** Hráč získá bonus +3 ke své hodnotě Constitution a vadu: „Hořím mrazivou zuřivostí nad nesmyslností života.“ Jeho oči vyzařují jasné, přízračné světlo a v jeho okolí je vždy mrazivá teplota. 
+> * **Pátá fáze.** Hráč získá vlastnosti ***blinding light***, ***icy doom***, ***unusual nature*** a ***cold ray*** tvora **coldlight walker** (<span class="citation"><em>Icewind Dale: Rime of the Frostmaiden</em>, p. 284)</span> a vadu: „Těší mě připomínat smrtelníkům křehkost jejich ubohých životů.“
+> * **Šestá fáze.** Hráč se promění v tvora **coldlight walker** pod kontrolou PJ.
 
-If the player passes through the amber archway or accepts Delban’s gift, the telepathic connection ends, and the player returns to their previous senses.
+Pokud hráč projde jantarovým obloukem nebo přijme Delbanův dar, telepatické spojení skončí a hráč se vrátí ke svým dřívějším smyslům.
 
-> [!info]+ **North Sarcophagus (Tomb of the Devourer).**  
-> If a player approaches this sarcophagus while in possession of the butterfly statuette from [[Arc J - The Stolen Gem#J4a. Kavanova mohyla|J4a. Kavan’s Cairn]], or the *twilight crest* from [[Arc J - The Stolen Gem#J6b. Šeptající zeď|J6b. The Whispering Wall]], the item glows purple and emits a soft, keening hum.  (The light and hum fade after 1 minute, or if the item is removed from the room.)
+> [!info]+ **Severní sarkofág (Hrobka Požírače).**  
+> Pokud se hráč přiblíží k tomuto sarkofágu se soškou motýla z [[Arc J - The Stolen Gem#J4a. Kavanova mohyla|J4a. Kavanova mohyla]] nebo se *soumračným erbem* (*twilight crest*) z [[Arc J - The Stolen Gem#J6b. Šeptající zeď|J6b. Šeptající zeď]], předmět fialově zazáří a vydá tiché, kvílivé bzučení.  (Světlo a bzučení po 1 minutě pohasnou, nebo pokud je předmět z místnosti odnesen.)
 
-> [!lore]+ **The Broken Sarcophagus**
-> When the wizards of the Amber Temple first set off to contain the vestiges of evil entities, the vestige of the Devourer—the youngest sister of the Ladies of the Fanes, once known as the Dreamer—was the first that they found. They extracted her divine soul from the Whispering Wall, her corpse, and sealed it away within an amber sarcophagus. Still inexperienced in the art of sealing vestiges, the wizards’ ritual overlooked a single parameter in the Devourer’s binding—and ever since, a thin layer of the Dreamer’s mist has blanketed the temple floor. When the Dark Powers first wove Vilnius’s prison, it was this mist, tinged with divine power, that they used to do so. Two millenia later, the Dark Powers, empowered by Strahd’s evil and the nourishment they had taken from the souls entrapped in the Amber Temple, spun Mists of their own, which they used to imprison the land of Barovia.
+> [!lore]+ **Rozbitý sarkofág**
+> Když se čarodějové Jantarového chrámu poprvé vydali uvěznit pozůstatky zlých bytostí, byl pozůstatek Požírače – nejmladší sestry Paní svatyní, kdysi známé jako Snící – první, který našli. Vyňali její božskou duši ze Šeptající zdi, její mrtvoly, a zapečetili ji v jantarovém sarkofágu. Čarodějové, dosud nezkušení v umění pečetění pozůstatků, ve svém rituálu přehlédli jediný parametr Požíračova spoutání – a od té doby pokrývá podlahu chrámu tenká vrstva mlhy Snící. Když Temné mocnosti poprvé spředly Vilniovo vězení, použily k tomu právě tuto mlhu, prodchnutou božskou mocí. O dvě tisíciletí později Temné mocnosti, posílené Strahdovým zlem a potravou, kterou získaly z duší uvězněných v Jantarovém chrámu, spředly Mlhy vlastní, jimiž uvěznily zemi Barovie.
 >
-> Since her sealing, the Devourer’s vestige slept silently in its sarcophagus . . . until, three months ago, Strahd von Zarovich came seeking its knowledge of soul magic. When the Devourer’s vestige refused to share its secrets with him, Strahd tore it from its sarcophagus and sealed it away within the Heart of Sorrow at the peak of Castle Ravenloft, where he could use the Fanes’ power to compel it to answer. Now, only scraps of the Devourer’s power cloak the shattered remnants of her millenia-old prison, echoing faintly with the tingues of the mantle she once wore.
+> Od svého zapečetění spal Požíračův pozůstatek tiše ve svém sarkofágu . . . dokud před třemi měsíci nepřišel Strahd von Zarovich hledat jeho vědění o magii duší. Když mu Požíračův pozůstatek odmítl svá tajemství prozradit, Strahd ho vyrval ze sarkofágu a zapečetil v Srdci žalu na vrcholu hradu Ravenloft, kde ho mohl mocí svatyní donutit odpovídat. Nyní halí roztříštěné zbytky jejího tisíciletého vězení jen útržky Požíračovy moci, slabě se ozývající nádechy pláště, který kdysi nosila.
 
-> [!info]+ **East Sarcophagus (Tomb of Drizlash)**  
-> If a creature touches this sarcophagus, read:  
+> [!info]+ **Východní sarkofág (Hrobka Drizlashe)**  
+> Pokud se tvor dotkne tohoto sarkofágu, přečtěte:  
 >  
 > ---
 >  
->  *As you touch the sarcophagus, the room melts away around you, to be replaced by a towering, decrepit stone hall. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*  
+>  *Jakmile se sarkofágu dotknete, místnost kolem vás se rozplyne a nahradí ji tyčící se, zchátralá kamenná síň. Za vámi se proti krajině ostře rýsuje oblouk z krystalického jantaru, jehož průchod vyplňuje třpytivý, jantarový odraz místnosti, z níž jste přišli.*  
 >  
-> *Thick webbing cloaks the vaulted halls and ceilings, each web bearing dozens of small, silk-woven sacs the size of a man’s head. Each sac bulges and writhes with thousands of tiny, unseen forms, which flicker with a pale, eerie blue light.*  
+> *Klenuté síně a stropy halí husté pavučiny a na každé visí desítky malých, z hedvábí upředených vaků velikosti lidské hlavy. Každý vak se vzdouvá a svíjí tisíci drobných, neviditelných tvorů, kteří mihotavě září bledým, přízračně modrým světlem.*  
 >  
-> *Before you, ancient gnawed bones cover the floor, surrounded by rusted weapons and armor. At the center of it all, resting upon a web that rises from floor to ceiling, stands an enormous arachnid, its bloated body covered with sharp, bluish-white spines. A humanoid torso rises from its back, ending in the head of an ancient, wizened crone. Eight eyes spread across her face; as she speaks, a ninth, gray eye opens atop her forehead.*  
+> *Před vámi pokrývají podlahu prastaré ohryzané kosti, obklopené zrezivělými zbraněmi a zbrojí. Uprostřed toho všeho, na pavučině, která se zvedá od podlahy až ke stropu, stojí obrovský pavoukovec, jehož nabubřelé tělo pokrývají ostré, modrobílé ostny. Z jeho hřbetu se zvedá lidský trup, zakončený hlavou prastaré, scvrklé babizny. Po její tváři se rozkládá osm očí; když promluví, otevře se na jejím čele deváté, šedé oko.*  
 >  
-> *“I am Drizlash," she rasps, “the Nine-Eyed Spider. Have you come to accept my gift?"*  
+> *„Jsem Drizlash,“ zachraptí, „Devítioký pavouk. Přišel jsi přijmout můj dar?“*  
 >  
 > ---
 >  
-> If the player expresses interest in Drizlash’s gift, she offers the player the power to “defy the pull of the world—to walk untethered from earthly binds." To accept, the player must swallow a fist-sized egg sac offered by one of Drizlash’s eight legs.  
+> Pokud hráč projeví zájem o Drizlashin dar, nabídne mu moc „vzepřít se tahu světa – kráčet nespoután pozemskými pouty“. Aby dar přijal, musí hráč spolknout pěstí velký vak s vajíčky, který mu podá jedna z Drizlashiných osmi nohou.  
 >  
-> If the player passes through the amber archway or accepts Drizlash’s gift, the telepathic connection ends, and the player returns to their previous senses.  
+> Pokud hráč projde jantarovým obloukem nebo přijme Drizlashin dar, telepatické spojení skončí a hráč se vrátí ke svým dřívějším smyslům.  
 >  
-> ***Drizlash’s Gift.*** Drizlash’s dark gift allows a player to cast, without components, _spider climb_ (at will) and _blink_ (three times per day). A player who accepts Drizlash’s dark gift instantly receives its disfiguring condition, as described in Stage Three of Drizlash’s [[Amber Shards#Jantarová zkaženost|Amber Corruption]].
+> ***Drizlashin dar.*** Drizlashin temný dar umožňuje hráči seslat bez komponent _spider climb_ (libovolně) a _blink_ (třikrát denně). Hráč, který Drizlashin temný dar přijme, okamžitě získá jeho znetvořující stav, jak je popsáno ve třetí fázi Drizlashiny [[Amber Shards#Jantarová zkaženost|jantarové zkaženosti]].
 >  
-> Each time the player uses Drizlash’s dark gift, they must succeed on a DC 5 Charisma saving throw or gain an additional stage of Drizlash’s amber corruption, as described below. The DC increases by 3 each additional time the player uses Drizlash’s dark gift, and resets to 5 each time the player gains an additional stage of Drizlash’s amber corruption.
+> Pokaždé, když hráč Drizlashin temný dar použije, musí uspět v záchraně na Charisma se DC 5, jinak získá další fázi Drizlashiny jantarové zkaženosti, jak je popsáno níže. DC se zvyšuje o 3 při každém dalším použití Drizlashina temného daru a vrací se na 5 pokaždé, když hráč získá další fázi Drizlashiny jantarové zkaženosti.
 >  
-> * **Stage Four.** The player gains a +3 bonus to their Dexterity score and the flaw: “Only raw flesh can satiate my hunger, and I am always hungry." Its skin becomes a pale white-blue, and fangs grow in its mouth.  
-> * **Stage Five.** The player gains a **phase spider’s** (2024) ***web walker***, ***multiattack***, ***bite***, and ***ethereal sight*** features, and the flaw: “I suffer from extreme paranoia, and am quick to anger."
-> * *Stage Six.* The player transforms into a **phase spider** under the DM’s control. 
-#### Vault of Harkotha
+> * **Čtvrtá fáze.** Hráč získá bonus +3 ke své hodnotě Dexterity a vadu: „Můj hlad dokáže ukojit jen syrové maso, a já mám hlad pořád.“ Jeho kůže zbledne do bělomodré a v ústech mu narostou tesáky.  
+> * **Pátá fáze.** Hráč získá vlastnosti ***web walker***, ***multiattack***, ***bite*** a ***ethereal sight*** tvora **phase spider** (2024) a vadu: „Trpím krajní paranoiou a snadno se rozzlobím.“
+> * *Šestá fáze.* Hráč se promění v tvora **phase spider** pod kontrolou PJ.
+#### Klenba Harkothy
 <span class="citation">This scene takes place in Chapter 13, Area X33e</span>
 
-This area is largely as described in <span class="citation">X33e. Vault of Harkotha (p. 193)</span> and <span class="citation">Amber Sarcophagi (p. 191)</span>. However, modify the sarcophagi in this room (and their dark gifts) as described below.
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X33e. Vault of Harkotha (p. 193)</span> a <span class="citation">Amber Sarcophagi (p. 191)</span>. Upravte však sarkofágy v této místnosti (a jejich temné dary), jak je popsáno níže.
 
-> [!info]+ **North Sarcophagus (Tomb of Yrrga).** 
-> If a player touches this sarcophagus, read:
+> [!info]+ **Severní sarkofág (Hrobka Yrrgy).** 
+> Pokud se hráč dotkne tohoto sarkofágu, přečtěte:
 > 
 > ---
 >
-> *As you touch this sarcophagus, the room melts away around you, to be replaced by a circular glass platform. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*
+> *Jakmile se tohoto sarkofágu dotknete, místnost kolem vás se rozplyne a nahradí ji kruhová skleněná plošina. Za vámi se proti krajině ostře rýsuje oblouk z krystalického jantaru, jehož průchod vyplňuje třpytivý, jantarový odraz místnosti, z níž jste přišli.*
 >
-> *This platform floats in an endless, shadowed void, with countless stars twinkling in the distance. At the platform’s center, upon a raised glass pillar, rests a spherical object covered in a fine red cloth.*
+> *Plošina se vznáší v nekonečné, zastíněné prázdnotě a v dálce se třpytí nesčetné hvězdy. Uprostřed plošiny, na vyvýšeném skleněném sloupu, spočívá kulovitý předmět přikrytý jemnou rudou látkou.*
 >
-> *The distant stars shimmer, then coalesce, forming a woman’s silhouette. Her eyes are a pair of swirling spiral galaxies, and when she speaks, the cosmos themselves seem to tremble.*
+> *Vzdálené hvězdy se zatřpytí a pak splynou v ženskou siluetu. Její oči jsou dvojicí vířících spirálních galaxií, a když promluví, jako by se chvěl sám vesmír.*
 >
-> “*I am Yrrga, the Eye of Shadows*," she intones. “Do you seek my gift?"
+> „*Jsem Yrrga, Oko stínů*,“ pronese. „Hledáš můj dar?“
 > 
 > ---
 >
-> If the player expresses interest in Yrrga’s gift, she offers the player the power to “see the true nature of things, without illusions or lies." To accept, the player must lift the cloth and gaze into the glass orb that lies beneath it.
+> Pokud hráč projeví zájem o Yrrgin dar, nabídne mu moc „vidět pravou podstatu věcí, bez iluzí a lží“. Aby dar přijal, musí hráč zvednout látku a pohlédnout do skleněné koule, která pod ní leží.
 >
-> If the player passes through the amber archway or accepts Yrrga’s gift, the telepathic connection ends, and the player returns to their previous senses.
+> Pokud hráč projde jantarovým obloukem nebo přijme Yrrgin dar, telepatické spojení skončí a hráč se vrátí ke svým dřívějším smyslům.
 > 
-> ***Yrrga’s Gift.*** Yrrga’s dark gift allows a player to cast _true seeing_ without components at will. A player who accepts Yrrga’s dark gift instantly receives its disfiguring condition, as described in Stage Three of Yrrga’s [[Amber Shards#Jantarová zkaženost|Amber Corruption]].
+> ***Yrrgin dar.*** Yrrgin temný dar umožňuje hráči libovolně seslat _true seeing_ bez komponent. Hráč, který Yrrgin temný dar přijme, okamžitě získá jeho znetvořující stav, jak je popsáno ve třetí fázi Yrrginy [[Amber Shards#Jantarová zkaženost|jantarové zkaženosti]].
 >
-> Each time the player uses Yrrga’s dark gift, they must succeed on a DC 5 Charisma saving throw or gain an additional stage of Yrrga’s amber corruption, as described below. The DC increases by 5 each additional time the player uses Yrrga’s dark gift, and resets to 5 each time the player gains an additional stage of Yrrga’s amber corruption.
+> Pokaždé, když hráč Yrrgin temný dar použije, musí uspět v záchraně na Charisma se DC 5, jinak získá další fázi Yrrginy jantarové zkaženosti, jak je popsáno níže. DC se zvyšuje o 5 při každém dalším použití Yrrgina temného daru a vrací se na 5 pokaždé, když hráč získá další fázi Yrrginy jantarové zkaženosti.
 >
-> * **Stage Four.** The player gains a +3 bonus to their Wisdom score and the flaw: “I loathe manifestations of order and trust." Their flesh grows pale and malleable, and their organs seem to twist and writhe beneath their skin.
-> * **Stage Five.** The player gains a **lesser star spawn emissary’s** ***unusual nature***, ***lashing maw***, and ***psychic orb*** features, and the flaw: “I seek to foment hatred and discord wherever I go."
-> * **Stage Six.** The player transforms into a **lesser star spawn emissary** under the DM’s control with no legendary resistances or legendary actions, and without its ***aberrant rejuvenation*** feature.
+> * **Čtvrtá fáze.** Hráč získá bonus +3 ke své hodnotě Wisdom a vadu: „Hnusí se mi projevy řádu a důvěry.“ Jeho maso zbledne a stane se tvárným a jeho orgány jako by se pod kůží kroutily a svíjely.
+> * **Pátá fáze.** Hráč získá vlastnosti ***unusual nature***, ***lashing maw*** a ***psychic orb*** tvora **lesser star spawn emissary** a vadu: „Kamkoli jdu, snažím se rozsévat nenávist a svár.“
+> * **Šestá fáze.** Hráč se promění v tvora **lesser star spawn emissary** pod kontrolou PJ, bez legendárních odolností (legendary resistances) a legendárních akcí a bez vlastnosti ***aberrant rejuvenation***.
 
-> [!info]+ **West Sarcophagus (Tomb of Taar Haak).**  
-> If a player touches this sarcophagus, read:  
+> [!info]+ **Západní sarkofág (Hrobka Taar Haaka).**  
+> Pokud se hráč dotkne tohoto sarkofágu, přečtěte:  
 >  
 > ---  
 >  
-> *As you touch the sarcophagus, the room melts away around you, to be replaced by a desolate wasteland. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*  
+> *Jakmile se sarkofágu dotknete, místnost kolem vás se rozplyne a nahradí ji pustá pláň. Za vámi se proti krajině ostře rýsuje oblouk z krystalického jantaru, jehož průchod vyplňuje třpytivý, jantarový odraz místnosti, z níž jste přišli.*  
 >  
-> *Mountainous canyons, ridges, and chasms cut through the earth like gaping wounds, bubbling with streams and geysers of churning lava. Each molten river flows into a large, central basin, framed by a semicircle of five great mountains that tower above the rest.*  
+> *Zemí se jako zející rány táhnou hornaté kaňony, hřebeny a propasti, v nichž bublají potoky a gejzíry vířící lávy. Každá roztavená řeka se vlévá do velké středové pánve, kterou rámuje půlkruh pěti velikých hor, jež se tyčí nad všemi ostatními.*  
 >  
-> *Rising from the surface of the lake of lava, far above the cracked black stone and spouts of impossible heat, is an immense hydra clad in dark, platinum scales. Instead of one head, it has five, each maw wide enough to devour an entire village.*  
+> *Z hladiny lávového jezera, vysoko nad popraskaným černým kamenem a chrliči nemožného žáru, se zvedá obrovská hydra pokrytá tmavými, platinovými šupinami. Místo jedné hlavy jich má pět a každá tlama je dost široká, aby pohltila celou vesnici.*  
 >  
-> ***“I am the Great Taar Haak,"*** *it rumbles,* ***“the Five-Headed Destroyer. Have you the strength to claim my gift?"***
+> ***„Jsem Velký Taar Haak,“*** *zaduní,* ***„Pětihlavý ničitel. Máš sílu vzít si můj dar?“***
 >  
 > ---  
 >  
-> If the player expresses interest in Taar Haak’s gift, Taar Haak offers the player the “strength of titans." To accept, the player must wade into the lake of fire and be baptized beneath Taar Haak’s monstrous claw.  
+> Pokud hráč projeví zájem o Taar Haakův dar, nabídne mu Taar Haak „sílu titánů“. Aby dar přijal, musí hráč vstoupit do ohnivého jezera a nechat se pokřtít pod Taar Haakovým obludným spárem.  
 >  
-> If the player passes through the amber archway or accepts Taar Haak’s gift, the telepathic connection ends, and the player returns to their previous senses.  
+> Pokud hráč projde jantarovým obloukem nebo přijme Taar Haakův dar, telepatické spojení skončí a hráč se vrátí ke svým dřívějším smyslům.  
 >  
-> ***Taar Haak’s Gift.*** Taar Haak’s dark gift allows a player to cast, without components, the *enlarge/reduce* spell (self only, at-will) and *enhance ability* (Strength and self only, at-will). A player who accepts Taar Haak’s dark gift instantly receives its disfiguring condition, as described in Stage Three of Taar Haak’s [[Amber Shards#Jantarová zkaženost|Amber Corruption]].  
+> ***Taar Haakův dar.*** Taar Haakův temný dar umožňuje hráči bez komponent seslat kouzlo *enlarge/reduce* (jen na sebe, libovolně) a *enhance ability* (jen Strength a jen na sebe, libovolně). Hráč, který Taar Haakův temný dar přijme, okamžitě získá jeho znetvořující stav, jak je popsáno ve třetí fázi Taar Haakovy [[Amber Shards#Jantarová zkaženost|jantarové zkaženosti]].  
 >
-> Each time the player uses Taar Haak’s dark gift, they must succeed on a DC 5 Charisma saving throw or gain an additional stage of Taar Haak’s amber corruption, as described below. The DC increases by 5 each additional time the player uses Taar Haak’s dark gift, and resets to 5 each time the player gains an additional stage of Taar Haak’s amber corruption.
+> Pokaždé, když hráč Taar Haakův temný dar použije, musí uspět v záchraně na Charisma se DC 5, jinak získá další fázi Taar Haakovy jantarové zkaženosti, jak je popsáno níže. DC se zvyšuje o 5 při každém dalším použití Taar Haakova temného daru a vrací se na 5 pokaždé, když hráč získá další fázi Taar Haakovy jantarové zkaženosti.
 >  
-> * **Stage Four.** The player gains a +3 bonus to their Strength score and the flaw: “I’m always hungry for a fight, and I love taking gruesome trophies from my victims." Its muscles swell to a larger size, and short, orange fur covers its body.  
-> * **Stage Five.** The player gains a **barlgura’s** ***reckless***, ***running leap***, ***multiattack***, ***bite***, and ***fist*** attacks, as well as its climbing speed, and the flaw: “I’d tear someone limb from limb with barely the slightest provocation."
-> * **Stage Six.** The player transforms into a **barlgura** under the DM’s control.  
+> * **Čtvrtá fáze.** Hráč získá bonus +3 ke své hodnotě Strength a vadu: „Vždycky lačním po boji a rád si od svých obětí beru děsivé trofeje.“ Jeho svaly nabobtnají do větší velikosti a tělo mu pokryje krátká, oranžová srst.  
+> * **Pátá fáze.** Hráč získá útoky ***reckless***, ***running leap***, ***multiattack***, ***bite*** a ***fist*** barlgury (**barlgura**) i její rychlost šplhání a vadu: „I při sebemenší provokaci bych někoho roztrhal na kusy.“
+> * **Šestá fáze.** Hráč se promění v barlguru (**barlgura**) pod kontrolou PJ.  
 
-> [!info]+ **South Sarcophagus (Tomb of Yog).**  
-> If a player touches this sarcophagus, read:  
+> [!info]+ **Jižní sarkofág (Hrobka Yoga).**  
+> Pokud se hráč dotkne tohoto sarkofágu, přečtěte:  
 >  
 > ---  
 >  
-> *As you touch the sarcophagus, the room melts away around you, to be replaced by a gargantuan, dark cavern. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*  
+> *Jakmile se sarkofágu dotknete, místnost kolem vás se rozplyne a nahradí ji gigantická, temná jeskyně. Za vámi se proti krajině ostře rýsuje oblouk z krystalického jantaru, jehož průchod vyplňuje třpytivý, jantarový odraz místnosti, z níž jste přišli.*  
 >  
-> *From the cavern’s arched ceiling, hundreds of feet overhead, six stone ridges extend like spirals along the walls of the cavern, descending in a twisted helix toward the floor far below. The six ridges meet at the cavern’s base, converging to encircle a deep, dark hole filled with thick, bubbling tar.*  
+> *Z klenutého stropu jeskyně, stovky stop nad vámi, se po stěnách jeskyně táhne šest kamenných hřebenů jako spirály, které sestupují ve zkroucené šroubovici k podlaze hluboko dole. Šest hřebenů se setkává u paty jeskyně a sbíhá se kolem hluboké, temné díry plné husté, bublající smoly.*  
 >  
-> *A shadow flickers from the highest stone ridge; as it steps into the dim, gray light, its features solidify, forming an enormous, black-furred hyena whose coat resembles dark, metallic spines. Thick tar oozes continually from its pores, and its yellow eyes gleam in the cavern’s darkness.*  
+> *Z nejvyššího kamenného hřebene se mihne stín; jak vstoupí do matného, šedého světla, jeho rysy zpevní a utvoří obrovskou hyenu s černou srstí, jejíž kožich připomíná tmavé, kovové ostny. Z jejích pórů neustále vytéká hustá smola a její žluté oči se lesknou ve tmě jeskyně.*  
 >  
-> *“I am Yog, the Invincible," it growls, looking down toward you. “Do you seek my gift?"*  
+> *„Jsem Yog, Neporazitelný,“ zavrčí a shlédne k vám. „Hledáš můj dar?“*  
 >  
 > ---  
 >  
-> If the player expresses interest in Yog’s gift, Yog offers the player the power of "unyielding endurance—to never fall, never falter." To accept, the player must step into the bubbling tar pit and allow themselves to be submerged.  
+> Pokud hráč projeví zájem o Yogův dar, nabídne mu Yog moc „neochvějné výdrže – nikdy nepadnout, nikdy nezakolísat“. Aby dar přijal, musí hráč vstoupit do bublající smolné jámy a nechat se ponořit.  
 >  
-> If the player passes through the amber archway or accepts Yog’s gift, the telepathic connection ends, and the player returns to their previous senses.
+> Pokud hráč projde jantarovým obloukem nebo přijme Yogův dar, telepatické spojení skončí a hráč se vrátí ke svým dřívějším smyslům.
 >  
-> ***Yog’s Gift.*** Yog’s dark gift allows a player to cast, without components, _stoneskin_ (three times per day). A player who accepts Yog’s dark gift instantly receives its disfiguring condition, as described in Stage Three of Yog’s [[Amber Shards#Jantarová zkaženost|Amber Corruption]].  
+> ***Yogův dar.*** Yogův temný dar umožňuje hráči bez komponent seslat _stoneskin_ (třikrát denně). Hráč, který Yogův temný dar přijme, okamžitě získá jeho znetvořující stav, jak je popsáno ve třetí fázi Yogovy [[Amber Shards#Jantarová zkaženost|jantarové zkaženosti]].  
 >  
-> Each time the player uses Yog’s dark gift, they must succeed on a DC 5 Charisma saving throw or gain an additional stage of Yog’s amber corruption, as described below. The DC increases by 5 each additional time the player uses Yog’s dark gift, and resets to 5 each time the player gains an additional stage of Yog’s amber corruption.
+> Pokaždé, když hráč Yogův temný dar použije, musí uspět v záchraně na Charisma se DC 5, jinak získá další fázi Yogovy jantarové zkaženosti, jak je popsáno níže. DC se zvyšuje o 5 při každém dalším použití Yogova temného daru a vrací se na 5 pokaždé, když hráč získá další fázi Yogovy jantarové zkaženosti.
 >  
-> * **Stage Four.** The player gains a +3 bonus to their Constitution score and the flaw: “Pain is meaningless to me, and I revel in suffering—mine or others." A line of jagged black spikes grows along their spine, and its eyes glow a bright, sickly yellow.
-> * **Stage Five.** The player gains a **shoosuva’s** ***rampage***, ***multiattack***, ***tail stinger***, and ***bite*** features, and the flaw: “Once I’ve entered battle, I can’t distinguish between friend and foe."
-> * **Stage Six.** The player transforms into a **shoosuva** under the DM’s control.  
-#### Vault of Thangob
+> * **Čtvrtá fáze.** Hráč získá bonus +3 ke své hodnotě Constitution a vadu: „Bolest pro mě nic neznamená a libuji si v utrpení – svém i cizím.“ Podél páteře mu naroste řada zubatých černých bodlin a jeho oči září jasnou, chorobně žlutou.
+> * **Pátá fáze.** Hráč získá vlastnosti ***rampage***, ***multiattack***, ***tail stinger*** a ***bite*** shoosuvy (**shoosuva**) a vadu: „Jakmile vstoupím do boje, nerozeznám přítele od nepřítele.“
+> * **Šestá fáze.** Hráč se promění v shoosuvu (**shoosuva**) pod kontrolou PJ.  
+#### Klenba Thangoba
 <span class="citation">This scene takes place in Chapter 13, Area X33f</span>
 
-This area is largely as described in <span class="citation">X33f. Vault of Thangob (p. 193)</span>. However, modify the sarcophagi in this room (and their dark gifts) as described below.
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X33f. Vault of Thangob (p. 193)</span>. Upravte však sarkofágy v této místnosti (a jejich temné dary), jak je popsáno níže.
 
-> [!info]+ **West Sarcophagus (Norganas).**  
-> If a player touches this sarcophagus, read:  
+> [!info]+ **Západní sarkofág (Norganas).**  
+> Pokud se hráč dotkne tohoto sarkofágu, přečtěte:  
 >  
 > ---  
 >  
-> *As you touch the sarcophagus, the room melts away around you, to be replaced by a vast, decrepit chapel. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*  
+> *Jakmile se sarkofágu dotknete, místnost kolem vás se rozplyne a nahradí ji obrovská, zchátralá kaple. Za vámi se proti krajině ostře rýsuje oblouk z krystalického jantaru, jehož průchod vyplňuje třpytivý, jantarový odraz místnosti, z níž jste přišli.*  
 >  
-> *Before you, stone coffins carved with pentagrams fill the sanctuary in long, perfect rows, their covers removed to reveal the ancient dead that lie within. At the chapel’s far end, atop a tall, granite dais, stands an additional coffin carved from pure obsidian.*  
+> *Před vámi vyplňují svatyni v dlouhých, dokonalých řadách kamenné rakve s vytesanými pentagramy; jejich víka jsou odstraněna a odhalují prastaré mrtvé, kteří v nich leží. Na druhém konci kaple, na vysokém žulovém stupni, stojí další rakev vytesaná z čistého obsidiánu.*  
 >  
-> *A living shadow floats above the obsidian coffin, clad in twisted darkness and an elaborate bone helm. Cold, gray eyes flicker beneath its visor; when the shadow speaks, its voice grinds like the sound of bone against bone.*  
+> *Nad obsidiánovou rakví se vznáší živý stín, oděný do zkroucené temnoty a zdobené kostěné přilby. Pod jejím hledím se mihotají chladné, šedé oči; když stín promluví, jeho hlas skřípe jako kost o kost.*  
 >  
-> *“I am Norganas, the Finger of Oblivion," it rasps. “Will you accept my gift?"*  
+> *„Jsem Norganas, Prst zapomnění,“ zachraptí. „Přijmeš můj dar?“*  
 >  
 > ---  
 >  
-> If the player expresses interest in Norganas’s gift, it offers the player the power to “turn life into undeath." To accept, the player must lie within the coffin and pull the cover shut over itself.  
+> Pokud hráč projeví zájem o Norganasův dar, nabídne mu moc „proměnit život v nesmrt“. Aby dar přijal, musí si hráč lehnout do rakve a přitáhnout nad sebou víko.  
 >  
-> If the player passes through the amber archway or accepts Norganas’s gift, the telepathic connection ends, and the player returns to their previous senses.  
+> Pokud hráč projde jantarovým obloukem nebo přijme Norganasův dar, telepatické spojení skončí a hráč se vrátí ke svým dřívějším smyslům.  
 >  
-> ***Norganas’s Gift.*** Norganas’s dark gift allows a player to cast _finger of death_ without components three times per day. A player who accepts Norganas’s dark gift instantly receives its disfiguring condition, as described in Stage Three of Norganas’s [[Amber Shards#Jantarová zkaženost|Amber Corruption]].  
+> ***Norganasův dar.*** Norganasův temný dar umožňuje hráči třikrát denně seslat _finger of death_ bez komponent. Hráč, který Norganasův temný dar přijme, okamžitě získá jeho znetvořující stav, jak je popsáno ve třetí fázi Norganasovy [[Amber Shards#Jantarová zkaženost|jantarové zkaženosti]].  
 >  
-> Each time the player uses Norganas’s dark gift, they must succeed on a DC 10 Charisma saving throw or gain an additional stage of Norganas’s amber corruption, as described below. The DC increases by 10 each additional time the player uses Norganas’s dark gift, and resets to 10 each time the player gains an additional stage of Norganas’s amber corruption.
+> Pokaždé, když hráč Norganasův temný dar použije, musí uspět v záchraně na Charisma se DC 10, jinak získá další fázi Norganasovy jantarové zkaženosti, jak je popsáno níže. DC se zvyšuje o 10 při každém dalším použití Norganasova temného daru a vrací se na 10 pokaždé, když hráč získá další fázi Norganasovy jantarové zkaženosti.
 >  
-> * **Stage Four.** The player gains a +3 bonus to their Constitution score and the flaw: “I do not feel joy, sorrow, or love—only hate, rage, and apathy." Its flesh becomes translucent and clouded in shadow, and its eyes glow yellow.
-> * **Stage Five.** The player gains a **wraith’s** ***incorporeal movement*** and ***life drain*** features, and the flaw: “I despise reminders of what I once was, and what I have become."
-> * **Stage Six.** The player transforms into a **wraith** under the DM’s control.
+> * **Čtvrtá fáze.** Hráč získá bonus +3 ke své hodnotě Constitution a vadu: „Necítím radost, žal ani lásku – jen nenávist, vztek a lhostejnost.“ Jeho maso zprůsvitní a zahalí se stínem a jeho oči září žlutě.
+> * **Pátá fáze.** Hráč získá vlastnosti ***incorporeal movement*** a ***life drain*** přízraku (**wraith**) a vadu: „Opovrhuji připomínkami toho, čím jsem býval a čím jsem se stal.“
+> * **Šestá fáze.** Hráč se promění v přízrak (**wraith**) pod kontrolou PJ.
 
-> [!info]+ **South Sarcophagus (Tomb of Vaund).**  
-> If a player touches this sarcophagus, read:  
+> [!info]+ **Jižní sarkofág (Hrobka Vaunda).**  
+> Pokud se hráč dotkne tohoto sarkofágu, přečtěte:  
 >  
 > ---  
 >  
-> *As you touch the sarcophagus, the room melts away around you, to be replaced by a vast, impenetrable void. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*  
+> *Jakmile se sarkofágu dotknete, místnost kolem vás se rozplyne a nahradí ji obrovská, neproniknutelná prázdnota. Za vámi se proti krajině ostře rýsuje oblouk z krystalického jantaru, jehož průchod vyplňuje třpytivý, jantarový odraz místnosti, z níž jste přišli.*  
 >  
-> *The ground beneath your feet shimmers with a thin layer of liquid water. Before you, a tall silver mirror stands alone amidst the darkness. Rather than your reflection, however, a golden mask hovers in the mirror’s depths, its surface carved to resemble a smiling human face.*  
+> *Zem pod vašima nohama se třpytí tenkou vrstvou vody. Před vámi stojí uprostřed temnoty osamocené vysoké stříbrné zrcadlo. Místo vašeho odrazu se však v hlubinách zrcadla vznáší zlatá maska, jejíž povrch je vytesán do podoby usmívající se lidské tváře.*  
 >  
-> *“I am Vaund, the Evasive," the mask whispers. “Have you come to seek my gift?"*  
+> *„Jsem Vaund, Nepolapitelný,“ zašeptá maska. „Přišel jsi hledat můj dar?“*  
 >  
 > ---  
 >  
-> If the player expresses interest in Vaund’s gift, Vaund offers the player the power to “flee from sight." To accept, the player must step through the surface of the mirror.  
+> Pokud hráč projeví zájem o Vaundův dar, nabídne mu Vaund moc „uniknout zrakům“. Aby dar přijal, musí hráč projít povrchem zrcadla.  
 >  
-> If the player passes through the amber archway or accepts Vaund’s gift, the telepathic connection ends, and the player returns to their previous senses.  
+> Pokud hráč projde jantarovým obloukem nebo přijme Vaundův dar, telepatické spojení skončí a hráč se vrátí ke svým dřívějším smyslům.  
 >  
-> ***Vaund’s Gift.*** Vaund’s dark gift allows a player to cast the _greater invisibility_ spell without components three times per day. A player who accepts Vaund’s dark gift instantly receives its disfiguring condition, as described in Stage Three of Vaund’s [[Amber Shards#Jantarová zkaženost|Amber Corruption]].  
+> ***Vaundův dar.*** Vaundův temný dar umožňuje hráči třikrát denně seslat kouzlo _greater invisibility_ bez komponent. Hráč, který Vaundův temný dar přijme, okamžitě získá jeho znetvořující stav, jak je popsáno ve třetí fázi Vaundovy [[Amber Shards#Jantarová zkaženost|jantarové zkaženosti]].  
 >  
-> Each time the player uses Vaund’s dark gift, they must succeed on a DC 5 Charisma saving throw or gain an additional stage of Vaund’s amber corruption, as described below. The DC increases by 5 each additional time the player uses Vaund’s dark gift, and resets to 5 each time the player gains an additional stage of Vaund’s amber corruption.
+> Pokaždé, když hráč Vaundův temný dar použije, musí uspět v záchraně na Charisma se DC 5, jinak získá další fázi Vaundovy jantarové zkaženosti, jak je popsáno níže. DC se zvyšuje o 5 při každém dalším použití Vaundova temného daru a vrací se na 5 pokaždé, když hráč získá další fázi Vaundovy jantarové zkaženosti.
 >  
-> * **Stage Four.** The player gains a +3 bonus to their Dexterity score and the flaw: “I do not feel joy, sorrow, or love—only hate, rage, and apathy." Its skin becomes a pale, ethereal blue, and its lips freeze into a permanent, ghoulish smile.  
-> * **Stage Five.** The player gains an **invisible stalker’s** (2024) ***air form***, ***multiattack***, and ***wind swipe*** features, and the flaw: “I despise reminders of what I once was, and what I have become."  
-> * **Stage Six.** The player transforms into an **invisible stalker** under the DM’s control.  
+> * **Čtvrtá fáze.** Hráč získá bonus +3 ke své hodnotě Dexterity a vadu: „Necítím radost, žal ani lásku – jen nenávist, vztek a lhostejnost.“ Jeho kůže zbledne do éterické modři a rty mu ztuhnou v trvalém, ghúlím úsměvu.  
+> * **Pátá fáze.** Hráč získá vlastnosti ***air form***, ***multiattack*** a ***wind swipe*** neviditelného slídiče (**invisible stalker**) (2024) a vadu: „Opovrhuji připomínkami toho, čím jsem býval a čím jsem se stal.“  
+> * **Šestá fáze.** Hráč se promění v neviditelného slídiče (**invisible stalker**) pod kontrolou PJ.  
 
-> [!info]+ **East Sarcophagus (Tomb of Seriach).**  
-> If a player touches this sarcophagus, read:  
+> [!info]+ **Východní sarkofág (Hrobka Seriacha).**  
+> Pokud se hráč dotkne tohoto sarkofágu, přečtěte:  
 >  
 > ---  
 >  
-> *As you touch the sarcophagus, the room melts away around you, to be replaced by an arid hellscape forged of black volcanic rock. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*  
+> *Jakmile se sarkofágu dotknete, místnost kolem vás se rozplyne a nahradí ji vyprahlá pekelná krajina z černé vulkanické horniny. Za vámi se proti krajině ostře rýsuje oblouk z krystalického jantaru, jehož průchod vyplňuje třpytivý, jantarový odraz místnosti, z níž jste přišli.*  
 >  
-> *From above, a crimson sky blazes with impossible heat; below, gouts of lava burst and flow from deep fissures that scar the rocky earth. Before you, two fiery hounds stand upon a tall stone ledge, smoke and embers steaming from their nostrils as magma drips from their maws like saliva.*  
+> *Nahoře plane karmínové nebe nemožným žárem; dole tryskají a tečou proudy lávy z hlubokých trhlin, které jizví skalnatou zem. Před vámi stojí na vysoké kamenné římse dva ohniví psi; z nozder jim stoupá kouř a jiskry a z tlam jim jako sliny kape magma.*  
 >  
-> *Between them stands a figure clad in black steel armor inlaid with crimson markings. Its shoulders are rimmed with spikes, and scarlet eyes burn from the shadows of its devil-horned helmet. It wields a chain-metal whip in either hand, their spiked lengths crackling with swirling flames.*  
+> *Mezi nimi stojí postava v černé ocelové zbroji vykládané karmínovými znaky. Její ramena lemují ostny a ze stínu její přilby s ďábelskými rohy žhnou šarlatové oči. V každé ruce třímá bič z kovových řetězů, jehož ostnaté délky praskají vířícími plameny.*  
 >  
-> *“I am Seriach, the Hell Hound Whisperer," the figure sneers. “Have you come to ask for my gift?"*  
+> *„Jsem Seriach, Našeptávač pekelných psů,“ ušklíbne se postava. „Přišel jsi požádat o můj dar?“*  
 >  
 > ---  
 >  
-> If the player expresses interest in Seriach’s gift, he offers the player the power to “call and command the hounds of the Nine Hells." To accept, the player must allow the two **hell hounds** to kill and devour them.  
+> Pokud hráč projeví zájem o Seriachův dar, nabídne mu moc „povolávat psy Devíti pekel a velet jim“. Aby dar přijal, musí hráč dovolit dvěma pekelným psům (**hell hounds**), aby ho zabili a sežrali.  
 >  
-> If the player passes through the amber archway or accepts Seriach’s gift, the telepathic connection ends, and the player returns to their previous senses.  
+> Pokud hráč projde jantarovým obloukem nebo přijme Seriachův dar, telepatické spojení skončí a hráč se vrátí ke svým dřívějším smyslům.  
 >  
-> ***Seriach’s Gift.*** Seriach’s dark gift allows a player to gain the effects of a ***summon fiend*** spell twice a day. (When cast in this way, the spell conjures a **hell hound**, rather than its ordinary fiendish spirit.) A player who accepts Seriach’s dark gift instantly receives its disfiguring condition, as described in Stage Three of Seriach’s [[Amber Shards#Jantarová zkaženost|Amber Corruption]].  
+> ***Seriachův dar.*** Seriachův temný dar umožňuje hráči dvakrát denně získat účinky kouzla ***summon fiend***. (Takto seslané kouzlo vyvolá pekelného psa (**hell hound**) místo obvyklého ďábelského ducha.) Hráč, který Seriachův temný dar přijme, okamžitě získá jeho znetvořující stav, jak je popsáno ve třetí fázi Seriachovy [[Amber Shards#Jantarová zkaženost|jantarové zkaženosti]].  
 >  
-> Each time the player uses Seriach’s dark gift, they must succeed on a DC 5 Charisma saving throw or gain an additional stage of Seriach’s amber corruption, as described below. The DC increases by 3 each additional time the player uses Seriach’s dark gift, and resets to 5 each time the player gains an additional stage of Seriach’s amber corruption.
+> Pokaždé, když hráč Seriachův temný dar použije, musí uspět v záchraně na Charisma se DC 5, jinak získá další fázi Seriachovy jantarové zkaženosti, jak je popsáno níže. DC se zvyšuje o 3 při každém dalším použití Seriachova temného daru a vrací se na 5 pokaždé, když hráč získá další fázi Seriachovy jantarové zkaženosti.
 >  
-> * **Stage Four.** The player gains a +3 bonus to their Strength score and the flaw: “I must regularly indulge my hunger for killing." A cloud of smoke and embers constantly emits from their mouth, which grows pronounced, canine fangs, and their fingers grow sharp, bestial claws.  
-> * **Stage Five.** The player gains a **hell hound’s** ***keen hearing and smell*** and ***bite*** features, as well as its movement speed, and the flaw: “A weakened ally is little better than prey."  
-> * **Stage Six.** The player transforms into a **hell hound** under the DM’s control.  
-# S5. Eastern Temple
-## S5a. Eastern Temple, Main Floor
-### Lecture Hall
+> * **Čtvrtá fáze.** Hráč získá bonus +3 ke své hodnotě Strength a vadu: „Musím pravidelně ukájet svůj hlad po zabíjení.“ Z jeho úst neustále vychází oblak kouře a jisker, narostou mu výrazné psí tesáky a z prstů mu vyrostou ostré, zvířecí drápy.  
+> * **Pátá fáze.** Hráč získá vlastnosti ***keen hearing and smell*** a ***bite*** pekelného psa (**hell hound**) i jeho rychlost pohybu a vadu: „Oslabený spojenec je jen o málo lepší než kořist.“  
+> * **Šestá fáze.** Hráč se promění v pekelného psa (**hell hound**) pod kontrolou PJ.
+# S5. Východní chrám
+## S5a. Východní chrám, hlavní podlaží
+### Posluchárna
 <span class="citation">This scene takes place in Chapter 13, Area X9.</span>
 
-This area is largely as described in <span class="citation">X9. Lecture Hall (p. 185)</span>. However, modify the first sentence of this area's description to replace "brightly lit" with "dimly lit." In addition, add the following sentence to the end of this area's description:
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X9. Lecture Hall (p. 185)</span>. Upravte však první větu popisu této oblasti a nahraďte v ní „brightly lit“ (jasně osvětlený) slovy „dimly lit“ (šeře osvětlený). Na konec popisu oblasti navíc doplňte následující větu:
 
 <div class="description">
-<p>A thick layer of mist rolls lazily across the floor of this chamber.</p>
+<p>Po podlaze této komnaty se líně převaluje hustá vrstva mlhy.</p>
 </div>
 
-A player with a passive Wisdom (Perception) score of 15 or greater notices that the mist flows *up* the stairs, rather than down—and that its source seems to be the lectern at the front of the room. 
+Hráč s pasivní hodnotou Wisdom (Perception) 15 nebo vyšší si všimne, že mlha proudí po schodech *vzhůru*, nikoli dolů – a že jejím zdrojem se zdá být řečnický pult v přední části místnosti. 
 
 > [!lore]+ **Vilnius**
-> The mage Exethanter first discovered Vilnius as a child in the streets of a distant city while away from the Amber Temple on a recruitment mission. Then, Exethanter was not the temple’s archmage, but a senior mage of the society, and Vilnius an orphaned urchin who learned to cast *mage hand* and *prestidigitation* from pilfered scrolls to steal from merchants in the city market. When he caught Vilnius attempting to steal his purse, Exethanter was not angered, but impressed by the boy’s aptitude for magic, and invited him to become his apprentice. Though Vilnius was suspicious of Exethanter’s generosity, he nonetheless accepted, too eager to escape the city streets.
+> Mág Exethanter poprvé objevil Vilniuse jako dítě v ulicích vzdáleného města, když byl mimo Jantarový chrám na náborové výpravě. Tehdy ještě Exethanter nebyl arcimágem chrámu, nýbrž jedním ze starších mágů společenství, a Vilnius byl osiřelý uličník, který se z nakradených svitků naučil sesílat *mage hand* a *prestidigitation*, aby mohl okrádat kupce na městském tržišti. Když Exethanter Vilniuse přistihl, jak se mu pokouší ukrást měšec, nerozhněval se – naopak na něj chlapcovo nadání pro magii udělalo dojem, a tak mu nabídl, aby se stal jeho učněm. Ačkoli byl Vilnius k Exethanterově štědrosti podezíravý, přesto přijal, neboť příliš toužil uniknout z městských ulic.
 >
-> At the Amber Temple, Vilnius grew quickly under Exethanter’s tutelage, devouring his lessons with a hunger that occasionally unnerved his other teachers. Yet Exethanter grew fond of Vilnius and his intellect, continuing their studies together even after Exethanter ascended to take the place of Temple archmage when the position was vacated.
+> V Jantarovém chrámu Vilnius pod Exethanterovým vedením rychle vyspíval a hltal jeho lekce s hladem, který jeho ostatní učitele občas znepokojoval. Exethanter si však Vilniuse a jeho bystrý intelekt oblíbil a pokračoval v jejich společném studiu i poté, co se uprázdnil úřad arcimága chrámu a on se ho ujal.
 >
-> Vilnius, however, never entirely escaped the suspicion and self-sufficiency he first learned on the streets. When the temple’s vestiges began to stir in their sleep, and the first rumblings of unrest began to spread through the society, Vilnius was among the first to cloister himself away from the others, leery that any (or all) of them might envy his position as Exethanter's apprentice and plot to usurp or kill him. It was Vilnius who first secretly convinced his peer, a young mage named Helwa, to invade an amber vault and claim the dark gift of a vestige that lay within, hopeful that this crime would eliminate the woman as a rival for Exethanter's favor.
+> Vilnius se však nikdy zcela nezbavil podezíravosti a soběstačnosti, jimž se poprvé naučil na ulici. Když se pozůstatky v chrámu začaly ve spánku hýbat a společenstvím se začaly šířit první záchvěvy neklidu, byl Vilnius mezi prvními, kdo se od ostatních uzavřel – v obavě, že mu kdokoli z nich (nebo všichni) může závidět postavení Exethanterova učně a kout pikle, jak ho sesadit či zabít. Byl to právě Vilnius, kdo jako první tajně přemluvil svou vrstevnici, mladou mágyni jménem Helwa, aby vnikla do jedné z jantarových kleneb a přijala temný dar pozůstatku, který v ní spočíval – v naději, že tento zločin ženu odstraní jako sokyni v boji o Exethanterovu přízeň.
 > 
-> When Helwa murdered a fellow mage, Vilnius took it as confirmation that the other wizards could not be trusted. The vestiges’ whispers only drove him deeper into madness and paranoia, accentuating his suspicions. When, following a sharp and heated argument, Exethanter coldly remarked that he had “perhaps made a mistake in plucking Vilnius from the streets," Vilnius concluded that Exethanter meant to dispose of and replace him.
+> Když Helwa zavraždila jiného mága, vzal to Vilnius jako potvrzení, že ostatním čarodějům nelze věřit. Šepot pozůstatků ho jen hlouběji uvrhl do šílenství a paranoie a jeho podezření ještě umocnil. Když Exethanter po ostré a vášnivé hádce chladně poznamenal, že „možná udělal chybu, když Vilniuse vytáhl z ulice“, usoudil Vilnius, že se ho Exethanter chystá zbavit a nahradit.
 >
-> That night, as Vilnius and several other mages dined with Exethanter, as was customary, Vilnius—a prodigy of illusion magic—subtly disguised Exethanter’s enchanted ewer as an ordinary pitcher, and instead filled the others’ cups with a disguised pitcher filled with poisoned wine. The other mages died gruesomely at the table; only Exethanter, sensing the danger, stumbled forth through the [[#Shrine of Temptation]] toward his quarters, seeking an antidote—only to fall and leave his staff atop the statue there as he died. 
+> Té noci, když Vilnius a několik dalších mágů jako obvykle večeřeli s Exethanterem, Vilnius – zázračné dítě magie iluzí – nenápadně zamaskoval Exethanterův očarovaný džbán jako obyčejnou konvici a ostatním naopak naplnil poháry ze zamaskované konvice plné otráveného vína. Ostatní mágové zemřeli u stolu strašlivou smrtí; jedině Exethanter, který nebezpečí vycítil, se vypotácel přes [[#Svatyně pokušení|Svatyně pokušení]] ke svým komnatám a hledal protijed – jenže cestou upadl, a když umíral, zanechal tam svou hůl na vrcholu sochy. 
 >
-> As he watched his master die, Vilnius was overcome with terror of the prospect of Exethanter’s vengeful spirit returning. To protect himself, he stole the **shield guardian**’s amulet, then hid himself away in <span class="citation">X9. Lecture Hall (p. 185)</span>.
+> Když Vilnius sledoval, jak jeho mistr umírá, zmocnila se ho hrůza z představy, že by se Exethanterův mstivý duch mohl vrátit. Aby se ochránil, ukradl amulet štítového strážce (**shield guardian**) a pak se ukryl v <span class="citation">X9. Lecture Hall (p. 185)</span>.
 > 
-> The Dark Powers were born from Vilnius’s treachery that night, rising from the dark miasma that filled the temple’s halls. Craving the nourishment of Vilnius’s maddened paranoia and fear, the Dark Powers used their new power to entrap him within <span class="citation">X9. Lecture Hall (p. 185)</span>; there, his body slowly wasted away over the centuries, until little but a shade remained. Vilnius became the Dark Powers’ first prisoner, and the Amber Temple their first prison.
+> Té noci se z Vilniusovy zrady zrodily Temné mocnosti, které povstaly z temného miasmatu naplňujícího chrámové síně. Temné mocnosti prahly po výživě, kterou jim skýtala Vilniusova šílená paranoia a strach, a svou novou mocí ho uvěznily v <span class="citation">X9. Lecture Hall (p. 185)</span>; tam jeho tělo v průběhu staletí pomalu chřadlo, až z něj nezbylo o mnoho víc než stín. Vilnius se stal prvním vězněm Temných mocností a Jantarový chrám jejich prvním vězením.
 > 
-> Since then, Vilnius has become something less than human — and something more. He believes himself to be alive, and fears the dead that dwell elsewhere in the temple. He dares not venture forth from the lecture hall, but believes—correctly—that if only he could return to the [[#Shrine of Temptation]] to claim his master's staff, he could walk freely from the temple without fear.
+> Od té doby se Vilnius stal něčím méně než člověkem – a zároveň něčím víc. Věří, že je naživu, a bojí se mrtvých, kteří přebývají jinde v chrámu. Neodváží se vyjít z posluchárny, ale věří – a právem –, že kdyby se jen mohl vrátit do [[#Svatyně pokušení|Svatyně pokušení]] a zmocnit se mistrovy hole, mohl by z chrámu beze strachu svobodně odejít.
 
-When the players first approach or confront Vilnius, if they bear bright lights, Vilnius hisses and shies away from them, hissing that the light is “too bright" and warning them that “something might see."
+Když hráči k Vilniusovi poprvé přistoupí nebo se mu postaví, a nesou-li jasná světla, Vilnius zasyčí a ucukne před nimi; sykavě jim vyčítá, že světlo je „příliš jasné“, a varuje je, že „by je něco mohlo uvidět“.
 
 ![[Vilnius.png]]
-<span class="credit">"Vilnius" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+<span class="credit">„Vilnius“ – autor: Caleb Cleveland. Podpořte ho na <a href="https://patreon.com/calebisdrawing/">Patreonu!</a></span>
 
-> [!info]+ **Vilnius’s Shadow**
-> A player with a passive Wisdom (Perception) score of 18 or greater, or 15 if Vilnius is standing in bright light, notices that Vilnius doesn’t cast a shadow. If the players confront Vilnius regarding his lack of a shadow, read:
+> [!info]+ **Vilniusův stín**
+> Hráč s pasivní hodnotou Wisdom (Perception) 18 nebo vyšší, nebo 15 nebo vyšší, pokud Vilnius stojí v jasném světle, si všimne, že Vilnius nevrhá stín. Pokud se hráči Vilniuse na chybějící stín zeptají, přečtěte:
 >
 > ---
 >
-> *Vilnius’s eyes narrow, and his pallid flesh seems to cling even tighter to his sallow, angled cheekbones. He pauses for a moment, tilting his head as though listening to an unseen voice, then nods. “It is decided, then," he says.*
+> *Vilnius přimhouří oči a jeho zsinalá kůže jako by se ještě těsněji přimkla k vyzáblým, hranatým lícním kostem. Na okamžik se odmlčí, nakloní hlavu, jako by naslouchal neviditelnému hlasu, a pak přikývne. „Je tedy rozhodnuto,“ praví.*
 >
-> *His eyes darken, then blacken to voids, as the mists churn and swirl around him. His hand rises to an object beneath his cloak, which shines with a sickly amber light—as, from the floor beside him, an enormous metallic head begins to rise from the mists, followed by steel-forged shoulders, a metal torso, and limbs carved of thick, studded wood.*
+> *Oči mu potemní a pak zčernají v prázdnotu, zatímco se kolem něj mlhy vlní a víří. Ruka mu stoupne k předmětu pod pláštěm, který září chorobným jantarovým světlem – a z podlahy vedle něj se z mlh začne zvedat obrovská kovová hlava, za ní ramena ukutá z oceli, kovový trup a končetiny vyřezané z hrubého dřeva pobitého hřeby.*
 >
-> *"Remove them," Vilnius rasps.*
+> *„Odstraň je,“ zachroptí Vilnius.*
 >
 > ---
 >
-> Vilnius and the **shield guardian** then attack.
+> Vilnius a štítový strážce (**shield guardian**) pak zaútočí.
 
-> [!abstract]+ **Attacking Vilnius**
-> If the players attack Vilnius or display hostile intent, read:
+> [!abstract]+ **Útok na Vilniuse**
+> Pokud hráči na Vilniuse zaútočí nebo projeví nepřátelský úmysl, přečtěte:
 >
 > ---
 >
-> *Vilnius throws back his head and wails. “You are all dead!" he cries. “All dead!*" ^[Inspired by Robert Jordan, *The Eye of the World*.]
+> *Vilnius zvrátí hlavu a zakvílí. „Všichni jste mrtví!“ křičí. „Všichni mrtví!*“ ^[Inspirováno dílem Roberta Jordana *The Eye of the World*.]
 >
-> *His eyes darken, then blacken to voids, as the mists churn and swirl around him. His hand rises to an object beneath his cloak, which shines with a thickly amber light—as, from the floor beside him, an enormous metallic head begins to rise from the mists, followed by steel-forged shoulders, a metal torso, and limbs carved of thick, studded wood.*
+> *Oči mu potemní a pak zčernají v prázdnotu, zatímco se kolem něj mlhy vlní a víří. Ruka mu stoupne k předmětu pod pláštěm, který září hustým jantarovým světlem – a z podlahy vedle něj se z mlh začne zvedat obrovská kovová hlava, za ní ramena ukutá z oceli, kovový trup a končetiny vyřezané z hrubého dřeva pobitého hřeby.*
 >
-> *"Defend me," Vilnius rasps.*
+> *„Braň mě,“ zachroptí Vilnius.*
 > 
 > ---
 >
-> Vilnius and the **shield guardian** then attack.
+> Vilnius a štítový strážce (**shield guardian**) pak zaútočí.
 
-> [!info]+ **Jakarion the Quasit**
-> Vilnius’s **quasit** familiar, Jakarion, dwells invisibly upon his shoulder in the form of a **toad**. If combat appears likely, Jakarion uses its ***shapechanger*** feature to assume the form of a bat, then flies away from Vilnius, hoping to avoid taking damage. A player with a passive Wisdom (Perception) score of 20 or greater notices the toad’s depression upon Vilnius’s shoulder, while a player with a passive Wisdom (Perception) score of 15 or greater hears the sound of flapping wings as Jakarion flees Vilnius’s side.
+> [!info]+ **Quasit Jakarion**
+> Vilniusův familiár Jakarion, **quasit**, neviditelně dlí na jeho rameni v podobě ropuchy (**toad**). Hrozí-li boj, použije Jakarion svou schopnost ***shapechanger***, aby na sebe vzal podobu netopýra, a odletí od Vilniuse v naději, že se vyhne zranění. Hráč s pasivní hodnotou Wisdom (Perception) 20 nebo vyšší si všimne důlku, který na Vilniusově rameni vytlačuje ropucha, zatímco hráč s pasivní hodnotou Wisdom (Perception) 15 nebo vyšší uslyší třepot křídel, když Jakarion od Vilniuse prchá.
 
-Vilnius is suspicious of the players and their intentions, and asks warily whether they are “dead, like the others." A successful DC 10 Charisma (Persuasion) check can convince him to share the following information:
+Vilnius je k hráčům a jejich úmyslům podezíravý a ostražitě se ptá, zda jsou „mrtví, jako ti ostatní“. Úspěšné ověření Charisma (Persuasion) se DC 10 ho může přesvědčit, aby prozradil následující:
 
-* He is Vilnius, a resident of the Amber Temple, and the sole survivor of a terrible calamity that struck it. (Vilnius won’t share the calamity’s nature, and only shudders, shaking his head, if asked to recount it.)
-* He’s been here by himself “for a long time," surviving mostly by eating vermin. “There haven’t been many rats for a while now," Vilnius murmurs, his hands trembling. “I’ve been hungry—so hungry." (Vilnus refuses any food the players seek to share with him, secretly fearful that it might contain poison.)
-* He believes that the creatures elsewhere in the temple intend to kill him. “They are dead things," he whispers—"demons that wear the faces of men. If you listen, you can hear their true forms shifting beneath their skin."
-* He doesn’t dare exit this hall without his master’s staff, which lies in the temple’s northwestern shrine. “Without it," Vilnius rasps, “I shall surely die as soon as I depart this room." (Vilnius can’t be convinced otherwise.)
-* Vilnius’s master was named Exethanter. “He knew I couldn’t follow him to the staff," Vilnius snarls, his hand curling into a fist. “Even in death, he chose to hurt me—to keep me here." (Vilnius stubbornly claims not to know how Exethanter died, though a DC 11 Wisdom (Insight) check reveals this to be a lie.)
+* Je to Vilnius, obyvatel Jantarového chrámu a jediný, kdo přežil strašlivou pohromu, jež chrám postihla. (Povahu pohromy Vilnius neprozradí, a pokud ho hráči požádají, aby o ní vyprávěl, jen se otřese a zavrtí hlavou.)
+* Je tu sám „už dlouho“ a přežívá převážně tak, že jí havěť. „Krys tu už nějakou dobu moc nebylo,“ zamumlá Vilnius a ruce se mu třesou. „Mám hlad – takový hlad.“ (Vilnius odmítne jakékoli jídlo, o něž se s ním hráči chtějí podělit, neboť se v skrytu bojí, že by mohlo být otrávené.)
+* Věří, že ho tvorové jinde v chrámu chtějí zabít. „Jsou to mrtvé věci,“ šeptá – „démoni, kteří nosí tváře lidí. Když se zaposloucháte, uslyšíte, jak se jejich pravé podoby přelévají pod kůží.“
+* Neodváží se posluchárnu opustit bez hole svého mistra, která leží v severozápadní svatyni chrámu. „Bez ní,“ zachroptí Vilnius, „jistě zemřu, jakmile tuto místnost opustím.“ (Přesvědčit Vilniuse o opaku nelze.)
+* Vilniusův mistr se jmenoval Exethanter. „Věděl, že ho k té holi nemůžu následovat,“ zavrčí Vilnius a ruka se mu sevře v pěst. „I ve smrti se rozhodl mi ublížit – držet mě tady.“ (Vilnius tvrdohlavě tvrdí, že neví, jak Exethanter zemřel, ale ověření Wisdom (Insight) se DC 11 odhalí, že lže.)
 
-If the players ask Vilnius for information about Patrina or the *Sunsword*, he agrees to share what he knows in exchange for his master’s staff, which the players can retrieve from the [[#Shrine of Temptation]].
+Pokud se hráči Vilniuse zeptají na Patrinu nebo na *Sluneční meč*, souhlasí, že jim poví, co ví, výměnou za hůl svého mistra, kterou mohou hráči získat ze [[#Svatyně pokušení|Svatyně pokušení]].
 
-> [!abstract]+ **Denying Vilnius**
-> If the players return to Vilnius with Exethanter’s *staff of frost*, he anxiously demands they give it to him immediately. If the players refuse to do so, read:
+> [!abstract]+ **Odmítnutí Vilniuse**
+> Pokud se hráči vrátí k Vilniusovi s Exethanterovou *staff of frost*, úzkostlivě požaduje, aby mu ji okamžitě vydali. Pokud to hráči odmítnou, přečtěte:
 >
 > ---
 >
-> *Vilnius throws his head back and howls with rage. “So be it," he snarls.*
+> *Vilnius zvrátí hlavu a zavyje vztekem. „Budiž,“ zavrčí.*
 >
-> *His eyes darken, then blacken to voids, as the mists churn and swirl around him. His hand rises to an object beneath his cloak, which shines with a thickly amber light—as, from the floor beside him, an enormous metallic head begins to rise from the mists, followed by steel-forged shoulders, a metal torso, and limbs carved of thick, studded wood.*
+> *Oči mu potemní a pak zčernají v prázdnotu, zatímco se kolem něj mlhy vlní a víří. Ruka mu stoupne k předmětu pod pláštěm, který září hustým jantarovým světlem – a z podlahy vedle něj se z mlh začne zvedat obrovská kovová hlava, za ní ramena ukutá z oceli, kovový trup a končetiny vyřezané z hrubého dřeva pobitého hřeby.*
 >
-> *"Remove them," Vilnius rasps.*
->
-> ---
->
-> Vilnius and the **shield guardian** then attack.
-
-> [!abstract]+ **Vilnius’s Staff**
-> If the players give Vilnius Exethanter’s *staff of frost*, read:
+> *„Odstraň je,“ zachroptí Vilnius.*
 >
 > ---
 >
-> *An unholy light kindles in Vilnius’s eyes as his hands wrap around the staff. “Finally," he whispers, caressing it softly.*
->
-> *His gaze darts up to yours, and his thin lips twitch into a smile. “You have done well," he says softly. “Now, I think your souls shall serve me a final time—for before I depart these halls, I shall sate this cursed hunger."*
->
-> *His eyes darken, then blacken to voids, as the mists churn and swirl around him. His hand rises to an object beneath his cloak, which shines with a thickly amber light—as, from the floor beside him, an enormous metallic head begins to rise from the mists, followed by steel-forged shoulders, a metal torso, and limbs carved of thick, studded wood.*
->
-> *"Break them," Vilnius rasps.*
+> Vilnius a štítový strážce (**shield guardian**) pak zaútočí.
 
-> [!combat]- **Combat - The Lecture Hall**  
-> **Combat Level**: Bruising 
-> **Expected Character Level**: 8
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
-> **Expected HP Consumption:** 23%
+> [!abstract]+ **Vilniusova hůl**
+> Pokud hráči dají Vilniusovi Exethanterovu *staff of frost*, přečtěte:
+>
+> ---
+>
+> *Když Vilnius sevře hůl v rukou, v očích mu vzplane bezbožné světlo. „Konečně,“ zašeptá a něžně ji hladí.*
+>
+> *Jeho pohled vystřelí k vašemu a tenké rty mu cuknou v úsměvu. „Vedli jste si dobře,“ řekne tiše. „Teď mi však vaše duše poslouží naposledy – neboť než tyto síně opustím, ukojím tento prokletý hlad.“*
+>
+> *Oči mu potemní a pak zčernají v prázdnotu, zatímco se kolem něj mlhy vlní a víří. Ruka mu stoupne k předmětu pod pláštěm, který září hustým jantarovým světlem – a z podlahy vedle něj se z mlh začne zvedat obrovská kovová hlava, za ní ramena ukutá z oceli, kovový trup a končetiny vyřezané z hrubého dřeva pobitého hřeby.*
+>
+> *„Zlom je,“ zachroptí Vilnius.*
+
+> [!combat]- **Boj – Posluchárna**  
+> **Úroveň boje**: Bolestivý 
+> **Očekávaná úroveň postav**: 8
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
+> **Očekávaná ztráta HP:** 23 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Shield Guardian | 1 | 1 | 1 | 1 |
 > | Vilnius | 1 | 1 | 1 | 1 |
 > 
-> ### **Balancing:**
-> If you have fewer or more than 5 players, modify the encounter in the following ways:
+> ### **Vyvážení:**
+> Pokud máte méně nebo více než 5 hráčů, upravte střetnutí následovně:
 >
-> | Number of Players | Modification |
+> | Počet hráčů | Úprava |
 > |-|-|
-> | 3 | Reduce the **shield guardian's** AC to 15. Reduce its hit points to 93, its Strength to 16, its Dexterity to 4, and its Constitution to 16. Reduce its proficiency bonus to +2. Reduce its ***fist*** attack to +5 to hit and 1d6 + 3 bludgeoning damage. |
-> | 4 | Reduce the **shield guardian's** hit points to 123. |
-> | 6 | Increase the **shield guardian's** AC to 18. Increase its hit points to 161 and its Dexterity to 10. Increase its proficiency bonus to +4. Increase its ***fist*** attack to +8 to hit. |
+> | 3 | Snižte AC **shield guardian** na 15. Snižte jeho HP na 93, jeho Strength na 16, jeho Dexterity na 4 a jeho Constitution na 16. Snižte jeho zdatnostní bonus na +2. Snižte jeho útok ***fist*** na +5 k zásahu a zranění na 1d6 + 3 bludgeoning. |
+> | 4 | Snižte HP **shield guardian** na 123. |
+> | 6 | Zvyšte AC **shield guardian** na 18. Zvyšte jeho HP na 161 a jeho Dexterity na 10. Zvyšte jeho zdatnostní bonus na +4. Zvyšte jeho útok ***fist*** na +8 k zásahu. |
 
 <div class="statblock">
 <h2>Vilnius, First Prisoner</h2>
@@ -1197,671 +1197,670 @@ If the players ask Vilnius for information about Patrina or the *Sunsword*, he a
 <p><strong><em>Horrifying Visage (1/Day).</em></strong> <em>Trigger:</em> Vilnius takes damage from a creature he can see. <em>Effect:</em> Each non-undead creature of Vilnius’s choice within <span class="highlight">30 feet</span> must make a <span class="highlight">DC 16 Wisdom saving throw</span> or be <span class="highlight">frightened</span> for 1 minute. A frightened creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</p>
 </div>
 
-> [!info]+ **The Shield Guardian**
-> Over the millenia, the **shield guardian** has become tied to Vilnius's life force. As such, its control amulet doesn't function for any creature but Vilnius.
-### Training Hall
+> [!info]+ **Štítový strážce**
+> V průběhu tisíciletí se štítový strážce (**shield guardian**) spojil s Vilniusovou životní silou. Jeho ovládací amulet proto nefunguje pro nikoho jiného než pro Vilniuse.
+### Cvičná síň
 <span class="citation">This scene takes place in Chapter 13, Area X10.</span>
 
-This area is largely as described in <span class="citation">X10. Northeast Annex (p. 186)</span>. However, modify the **amber golem**’s statistics as follows:
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X10. Northeast Annex (p. 186)</span>. Statistiky jantarového golema (**amber golem**) však upravte následovně:
 
-* It has the AC and hit points of an **iron golem**, and has lost none of its hit points.
-* It has the Strength and ***slam*** attack of an **iron golem**.
-* When it uses its ***multiattack***, it can replace one use of its ***slam*** with a use of its ***slow*** ability.
-* Its ***slow*** ability affects all creatures it can see within 20 feet of it.
+* Má AC a HP železného golema (**iron golem**) a nepřišel o žádné ze svých HP.
+* Má Strength a útok ***slam*** železného golema (**iron golem**).
+* Když použije svou akci ***multiattack***, může jedno použití útoku ***slam*** nahradit použitím své schopnosti ***slow***.
+* Jeho schopnost ***slow*** působí na všechny tvory do 20 stop od něj, které vidí.
 
-> [!combat]- **Combat - The Training Hall**  
-> **Combat Level**: Mild
-> **Expected Character Level**: 8
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
-> **Expected HP Consumption:** 20%
+> [!combat]- **Boj – Cvičná síň**  
+> **Úroveň boje**: Mírný
+> **Očekávaná úroveň postav**: 8
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
+> **Očekávaná ztráta HP:** 20 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Amber Golem | 1 | 1 | 1 | 1 |
 > 
-> ### **Balancing:**
-> If you have fewer or more than 5 players, modify the encounter in the following ways:
+> ### **Vyvážení:**
+> Pokud máte méně nebo více než 5 hráčů, upravte střetnutí následovně:
 >
-> | Number of Players | Modification |
+> | Počet hráčů | Úprava |
 > |-|-|
-> | 3 | Reduce the **amber golem's** hit points to 153. Reduce the damage of its ***slam*** attack to 14 (3d4 + 7) bludgeoning damage. |
-> | 4 | Reduce the **amber golem's** hit points to 184. Reduce the damage of its ***slam*** attack to 18 (2d10 + 7) bludgeoning damage. |
-> | 6 | Increase the **amber golem's** hit points to 236. Increase the damage of its ***slam*** attack to 21 (3d8 + 7) bludgeoning damage. |
-
-### Shrine of Fear
+> | 3 | Snižte HP **amber golem** na 153. Snižte zranění jeho útoku ***slam*** na 14 (3d4 + 7) bludgeoning. |
+> | 4 | Snižte HP **amber golem** na 184. Snižte zranění jeho útoku ***slam*** na 18 (2d10 + 7) bludgeoning. |
+> | 6 | Zvyšte HP **amber golem** na 236. Zvyšte zranění jeho útoku ***slam*** na 21 (3d8 + 7) bludgeoning. |
+### Svatyně strachu
 <span class="citation">This scene takes place in Chapter 13, Areas X12 and X13.</span>
 
-This area is largely as described in <span class="citation">X12. East Shrine (p. 186)</span> and <span class="citation">X13. East Archer Post (p. 186)</span>. However, a creature that approaches the shattered statue feels a sense of unease.
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X12. East Shrine (p. 186)</span> a <span class="citation">X13. East Archer Post (p. 186)</span>. Každý tvor, který se přiblíží k roztříštěné soše, však pocítí tíživý neklid.
 
-In addition, a player with a passive Wisdom (Perception or Survival) score of 15 or greater notices footprints in the frost that lead to the secret door. A player who succeeds on a DC 15 Wisdom (Survival) check discerns that the footprints are less than a day old. (The footprints were left by the Mountain Folk Meda.)
-### East Temple Stair
+Hráč s pasivní hodnotou Wisdom (Perception nebo Survival) 15 nebo vyšší si navíc všimne stop v jinovatce, které vedou k tajným dveřím. Hráč, který uspěje v ověření Wisdom (Survival) se DC 15, rozpozná, že stopy jsou staré méně než den. (Stopy zanechala Meda z Horského lidu.)
+### Východní chrámové schodiště
 <span class="citation">This scene takes place in Chapter 13, Area X14.</span>
 
-This area is largely as described in <span class="citation">X14. North Staircase (p. 186)</span>. However, add the following to the end of this area’s description:
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X14. North Staircase (p. 186)</span>. Na konec popisu této oblasti však doplňte následující:
 
 <div class="description">
-<p>A trail of footprints breaks the frost and dust, descending into the darkness.</p>
+<p>Jinovatku a prach narušuje řada stop, která sestupuje do tmy.</p>
 </div>
 
-A player who succeeds on a DC 15 Wisdom (Survival) check discerns that the footprints are less than a day old. (The footprints were left by the Mountain Folk Meda.)
-## S5b. Eastern Temple, Lower Floor
-### East Hall
+Hráč, který uspěje v ověření Wisdom (Survival) se DC 15, rozpozná, že stopy jsou staré méně než den. (Stopy zanechala Meda z Horského lidu.)
+## S5b. Východní chrám, dolní podlaží
+### Východní síň
 <span class="citation">This scene takes place in Chapter 13, Areas X5d and X32.</span>
 
-This area is largely as described in <span class="citation">X5d. Amber Reflections (p. 184)</span> and <span class="citation">X32. Lower East Hall (p. 191)</span>. However, remove the **Barovian witches** from this area.
-### East Quarters
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X5d. Amber Reflections (p. 184)</span> a <span class="citation">X32. Lower East Hall (p. 191)</span>. Odstraňte však z této oblasti barovské čarodějnice (**Barovian witches**).
+### Východní komnaty
 <span class="citation">This scene takes place in Chapter 13, Areas X34 and X35.</span>
 
-This area is as described in <span class="citation">X34. Wizard’s Bedchamber (p. 194)</span> and <span class="citation">X35. Sleeping Guardian (p. 194)</span>.
-### Southeast Vaults
-#### Vault of Shalx
+Tato oblast odpovídá popisu v <span class="citation">X34. Wizard’s Bedchamber (p. 194)</span> a <span class="citation">X35. Sleeping Guardian (p. 194)</span>.
+### Jihovýchodní klenby
+#### Klenba Shalxe
 <span class="citation">This scene takes place in Chapter 13, Area X33a</span>
 
-This area is largely as described in <span class="citation">X33a. Vault of Shalx (p. 193)</span> and <span class="citation">Amber Sarcophagi (p. 191)</span>. However, remove the **flameskulls** from this area. In addition, the corpse of Duras can be found here (having been pushed by Meda), and modify the sarcophagi in this room (and their dark gifts) as described below.
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X33a. Vault of Shalx (p. 193)</span> a <span class="citation">Amber Sarcophagi (p. 191)</span>. Odstraňte však z této oblasti plamenné lebky (**flameskulls**). Navíc se zde nachází mrtvola Durase (kterého sem shodila Meda) a sarkofágy v této místnosti (i jejich temné dary) upravte, jak je popsáno níže.
 
-> [!info]+ **West Sarcophagus (Tomb of Sykane)**  
-> If a player touches this sarcophagus, read:  
+> [!info]+ **Západní sarkofág (Hrobka Sykane)**  
+> Pokud se hráč tohoto sarkofágu dotkne, přečtěte:  
 >  
 > ---  
 >  
-> *As you touch the sarcophagus, the room melts away around you, to be replaced by a vast, dark graveyard. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*  
+> *Když se dotknete sarkofágu, místnost se kolem vás rozplyne a nahradí ji rozlehlý, temný hřbitov. Za vámi se proti krajině ostře rýsuje oblouk ukutý z krystalického jantaru a jeho průchod vyplňuje mihotavý jantarový odraz místnosti, z níž jste přišli.*  
 >  
-> *Around you, twisted, decaying vegetation covers sunken, crumbling headstones, which lie forgotten beneath a flat, gray sky. Tall, cast-iron fences stand scattered across the graveyard, their once-proud bars rusted and bent with age.*  
+> *Kolem vás pokrývá propadlé, rozpadající se náhrobky pokroucená, tlející vegetace; leží tu zapomenuty pod plochou, šedou oblohou. Po hřbitově jsou roztroušeny vysoké litinové ploty, jejichž kdysi hrdé mříže věkem zrezivěly a zkroutily se.*  
 >  
-> *At the cemetery’s center, the soil pulls away to reveal a deep, wide pit, its depths filled with an uncountable mass of humanoid corpses. Atop the pile rests an enormous, gray-pink worm with glistening flesh, its “head" splitting to reveal a round, jawless opening lined with concentric rings of sharp, hooked teeth. As you watch, you see that its flesh is not skin at all, but a writhing mass of millions of tiny, wriggling earthworms woven together like thread.*  
+> *Uprostřed hřbitova se půda rozestupuje a odhaluje hlubokou, širokou jámu, jejíž hlubiny plní nespočetná masa humanoidních mrtvol. Na vrcholu hromady spočívá obrovský šedorůžový červ s lesklým masem, jehož „hlava“ se rozevírá a odhaluje kulatý otvor bez čelistí lemovaný soustřednými kruhy ostrých, zahnutých zubů. Když se díváte pozorněji, spatříte, že jeho maso vůbec není kůže, nýbrž svíjející se masa milionů drobounkých, kroutících se žížal spletených dohromady jako nitě.*  
 >  
-> *“We are Sykane, the Soul Hungerer," the worm rumbles, a million, tiny voices intermingling to form a booming whole. “Do you seek our gift?"*  
+> *„Jsme Sykane, Hladovitel duší,“ zaduní červ a milion drobných hlasů se slévá v jediný hřmící celek. „Hledáš náš dar?“*  
 >  
 > ---  
 >  
-> If the player expresses interest in Sykane’s gift, Sykane offers the player the power to “resurrect those who have passed beyond the veil." To accept, the player must devour one of the earthworms that form Sykane’s flesh.  
+> Pokud hráč o dar Sykane projeví zájem, Sykane mu nabídne moc „vzkřísit ty, kdo odešli za závoj“. Aby dar přijal, musí hráč pozřít jednu z žížal, které tvoří tělo Sykane.  
 >  
-> If the player passes through the amber archway or accepts Sykane’s gift, the telepathic connection ends, and the player returns to their previous senses.  
+> Pokud hráč projde jantarovým obloukem nebo dar Sykane přijme, telepatické spojení skončí a hráč opět vnímá své skutečné okolí.  
 >  
-> ***Sykane’s Gift.*** Sykane’s dark gift allows a player to cast the _raise dead_ spell once per day as an action, without components. A player who accepts Sykane’s dark gift instantly receives its disfiguring condition, as described in Stage Three of Sykane’s [[Amber Shards#Jantarová zkaženost|Amber Corruption]].  
+> ***Dar Sykane.*** Temný dar Sykane umožňuje hráči jednou denně jako akci seslat kouzlo _raise dead_, a to bez komponent. Hráč, který temný dar Sykane přijme, okamžitě získá jeho znetvořující stav, jak je popsán ve třetí fázi [[Amber Shards#Jantarová zkaženost|jantarové zkaženosti]] Sykane.  
 >  
-> Each time the player uses Sykane’s dark gift, they must succeed on a DC 20 Charisma saving throw or gain an additional stage of Sykane’s amber corruption, as described below. The DC increases by 5 each additional time the player uses Sykane’s dark gift, and resets to 20 each time the player gains an additional stage of Sykane’s amber corruption.  
+> Pokaždé, když hráč temný dar Sykane použije, musí uspět v záchranném hodu na Charisma se DC 20, jinak postoupí do další fáze jantarové zkaženosti Sykane, jak je popsáno níže. S každým dalším použitím temného daru Sykane se DC zvýší o 5 a pokaždé, když hráč postoupí do další fáze jantarové zkaženosti Sykane, se DC vrátí na 20.  
 >  
-> * **Stage Four.** The player gains a +3 bonus to their Constitution score and the flaw: “Expressions of life and joy disgust me." Its eyes become black voids, and its jaw unhinges, drooping uselessly past its neck.  
-> * **Stage Five.** The player gains a **bodak’s** ***aura of annihilation***, ***unusual nature***, and ***fist*** features, as well as the flaw: “I seek out undead, and avoid the living."  
-> * **Stage Six.** The player transforms into a **bodak** under the DM’s control.  
+> * **Čtvrtá fáze.** Hráč získá bonus +3 ke své hodnotě Constitution a vadu: „Projevy života a radosti se mi hnusí.“ Oči se mu změní v černé prázdnoty a čelist se mu vyvrátí z kloubů a bezvládně mu visí až pod krk.  
+> * **Pátá fáze.** Hráč získá schopnosti ***aura of annihilation***, ***unusual nature*** a ***fist*** bodaka (**bodak**) a také vadu: „Vyhledávám nemrtvé a vyhýbám se živým.“  
+> * **Šestá fáze.** Hráč se promění v bodaka (**bodak**) pod kontrolou PJ.  
 
-> [!info]+ **South Sarcophagus (Tomb of Zrin-Hala)**  
-> If a player touches this sarcophagus, read:  
+> [!info]+ **Jižní sarkofág (Hrobka Zrin-Haly)**  
+> Pokud se hráč tohoto sarkofágu dotkne, přečtěte:  
 >  
 > ---  
 >  
-> *As you touch the sarcophagus, the room melts away around you, to be replaced by an endless, flat plain. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*  
+> *Když se dotknete sarkofágu, místnost se kolem vás rozplyne a nahradí ji nekonečná, plochá pláň. Za vámi se proti krajině ostře rýsuje oblouk ukutý z krystalického jantaru a jeho průchod vyplňuje mihotavý jantarový odraz místnosti, z níž jste přišli.*  
 >  
-> *Around you, dead brush and browned grasses sway above leagues of dry, cracked soil. Overhead, lances of lightning flash across the sky from churning black storm clouds, followed by pounding eruptions of thunder—but not a drop of rain falls to the parched earth below.*  
+> *Kolem vás se nad mílemi suché, rozpukané půdy pohupuje mrtvé křoví a zhnědlá tráva. Nad hlavou šlehají oblohou kopí blesků z vířících černých bouřkových mračen a po nich přicházejí dunivé výbuchy hromu – na vyprahlou zemi však nedopadne ani kapka deště.*  
 >  
-> *Amidst the clouds, at the eye of the storm, the clouds form a humanoid silhouette that crackles and hums with lightning. Its lower body is a black tornado that descends to the ground below, chewing deep gouges through the landscape, and its mouth is a dark, gaping maw.*  
+> *Uprostřed mračen, v oku bouře, tvoří mraky humanoidní siluetu, která praská a bzučí blesky. Spodní část jejího těla tvoří černé tornádo, jež sestupuje až k zemi a vyhlodává do krajiny hluboké rýhy, a její ústa jsou temným, zejícím chřtánem.*  
 >  
-> **“I am Zrin-Hala, the Howling Storm,"** the storm roars. **“Will you accept my gift?"**  
+> **„Jsem Zrin-Hala, Vyjící bouře,“** zařve bouře. **„Přijmeš můj dar?“**  
 >  
 > ---  
 >  
-> If the player expresses interest in Zrin-Hala’s gift, Zrin-Hala offers the player the power to “command the rage of the storm." To accept, the player must allow Zrin-Hala to spear them in the chest with a bolt of lightning.  
+> Pokud hráč o dar Zrin-Haly projeví zájem, Zrin-Hala mu nabídne moc „vládnout zuřivosti bouře“. Aby dar přijal, musí hráč dovolit Zrin-Hale, aby mu probodla hruď bleskem.  
 >  
-> If the player passes through the amber archway or accepts Zrin-Hala’s gift, the telepathic connection ends, and the player returns to their previous senses.  
+> Pokud hráč projde jantarovým obloukem nebo dar Zrin-Haly přijme, telepatické spojení skončí a hráč opět vnímá své skutečné okolí.  
 >  
-> ***Zrin-Hala’s Gift.*** Zrin-Hala’s dark gift allows a player to cast _call lightning_ and _lightning bolt_ without components twice per day each. A player who accepts Zrin-Hala’s dark gift instantly receives its disfiguring condition, as described in Stage Three of Zrin-Hala’s [[Amber Shards#Jantarová zkaženost|Amber Corruption]].  
+> ***Dar Zrin-Haly.*** Temný dar Zrin-Haly umožňuje hráči seslat _call lightning_ a _lightning bolt_ bez komponent, každé z nich dvakrát denně. Hráč, který temný dar Zrin-Haly přijme, okamžitě získá jeho znetvořující stav, jak je popsán ve třetí fázi [[Amber Shards#Jantarová zkaženost|jantarové zkaženosti]] Zrin-Haly.  
 >  
-> Each time the player uses Zrin-Hala’s dark gift, they must succeed on a DC 5 Charisma saving throw or gain an additional stage of Zrin-Hala’s amber corruption, as described below. The DC increases by 3 each additional time the player uses Zrin-Hala’s dark gift, and resets to 5 each time the player gains an additional stage of Zrin-Hala’s amber corruption.  
+> Pokaždé, když hráč temný dar Zrin-Haly použije, musí uspět v záchranném hodu na Charisma se DC 5, jinak postoupí do další fáze jantarové zkaženosti Zrin-Haly, jak je popsáno níže. S každým dalším použitím temného daru Zrin-Haly se DC zvýší o 3 a pokaždé, když hráč postoupí do další fáze jantarové zkaženosti Zrin-Haly, se DC vrátí na 5.  
 >  
-> * **Stage Four.** The player gains a +3 bonus to their Strength score and the flaw: “I long to sear the flesh of my foes." Their feet fuse into cloven hooves, two bony horns burst from their head, and their fingernails sharpen into long, jagged claws.  
-> * **Stage Five.** The player gains an **armanite’s** ***claw*** and ***magic resistance*** features, its resistance to lightning damage, and the flaw: “Every creature—friend or foe—is an opportunity to prove my strength."  
-> * **Stage Six.** The player transforms into an **armanite** under the DM’s control.  
+> * **Čtvrtá fáze.** Hráč získá bonus +3 ke své hodnotě Strength a vadu: „Toužím spalovat maso svých nepřátel.“ Chodidla mu srostou v rozštěpená kopyta, z hlavy mu vyrazí dva kostěné rohy a nehty se mu zostří v dlouhé, zubaté drápy.  
+> * **Pátá fáze.** Hráč získá schopnosti ***claw*** a ***magic resistance*** armanita (**armanite**), jeho odolnost vůči zranění lightning a vadu: „Každý tvor – přítel či nepřítel – je příležitostí dokázat svou sílu.“  
+> * **Šestá fáze.** Hráč se promění v armanita (**armanite**) pod kontrolou PJ.  
 
-> [!info]+ **East Sarcophagus (Tomb of Fekre)**  
-> If a player touches this sarcophagus, read:  
+> [!info]+ **Východní sarkofág (Hrobka Fekre)**  
+> Pokud se hráč tohoto sarkofágu dotkne, přečtěte:  
 >  
 > ---  
 >  
-> *As you touch the sarcophagus, the room melts away around you, to be replaced by a tall, dark stone chamber. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*  
+> *Když se dotknete sarkofágu, místnost se kolem vás rozplyne a nahradí ji vysoká, temná kamenná komnata. Za vámi se proti krajině ostře rýsuje oblouk ukutý z krystalického jantaru a jeho průchod vyplňuje mihotavý jantarový odraz místnosti, z níž jste přišli.*  
 >  
-> *Twisted pillars line the chamber’s hall, interspersed with sculptures of snarling serpents. At the far end of the chamber, a dark stone altar rests upon a dais, bearing a painted porcelain bowl. Virulent purple mist bubbles from the basin, filling the air with a fetid, rotted odor.*  
+> *Síň komnaty lemují pokroucené sloupy, mezi nimiž stojí sochy vrčících hadů. Na vzdáleném konci komnaty spočívá na vyvýšeném stupni oltář z temného kamene a na něm malovaná porcelánová mísa. Z nádoby bublá jedovatě fialová mlha a plní vzduch páchnoucím, hnilobným zápachem.*  
 >  
-> *Behind the altar, with one thin, elegant hand atop the bowl’s edge, stands a woman: tall, with pallid, purple-grey skin and a dress of deep violet. Rather than hair, a cluster of gray-green fungi rise from the sides and top of her head, while purple lichens cover her eyes in a shape reminiscent of a masquerade ball’s mask.*  
+> *Za oltářem, s jednou útlou, elegantní rukou na okraji mísy, stojí žena: vysoká, s bledou fialovošedou pletí, v šatech temně fialové barvy. Místo vlasů jí ze stran a temene hlavy vyrůstá shluk šedozelených hub a oči jí zakrývají purpurové lišejníky ve tvaru, který připomíná škrabošku z maškarního plesu.*  
 >  
-> *“I am Fekre, Queen of Poxes," she says. “Who is it that seeks my gift?"*  
+> *„Jsem Fekre, Královna neštovic,“ praví. „Kdo to hledá můj dar?“*  
 >  
 > ---  
 >  
-> If the player expresses interest in Fekre’s gift, she offers the player the power “to command and spread virulence and plague." To accept, the player must drink the purple potion from the ceramic bowl atop the altar.  
+> Pokud hráč o dar Fekre projeví zájem, nabídne mu moc „ovládat a šířit nákazu a mor“. Aby dar přijal, musí hráč vypít fialový lektvar z keramické mísy na oltáři.  
 >  
-> If the player passes through the amber archway or accepts Fekre’s gift, the telepathic connection ends, and the player returns to their previous senses.  
+> Pokud hráč projde jantarovým obloukem nebo dar Fekre přijme, telepatické spojení skončí a hráč opět vnímá své skutečné okolí.  
 >  
-> ***Fekre’s Gift.*** Fekre’s dark gift allows a player to cast _contagion_ twice per day, without components and with a range of 30 feet. A player who accepts Fekre’s dark gift instantly receives its disfiguring condition, as described in Stage Three of Fekre’s [[Amber Shards#Jantarová zkaženost|Amber Corruption]].  
+> ***Dar Fekre.*** Temný dar Fekre umožňuje hráči dvakrát denně seslat _contagion_, a to bez komponent a s dosahem 30 stop. Hráč, který temný dar Fekre přijme, okamžitě získá jeho znetvořující stav, jak je popsán ve třetí fázi [[Amber Shards#Jantarová zkaženost|jantarové zkaženosti]] Fekre.  
 >  
-> Each time the player uses Fekre’s dark gift, they must succeed on a DC 5 Charisma saving throw or gain an additional stage of Fekre’s amber corruption, as described below. The DC increases by 5 each additional time the player uses Fekre’s dark gift, and resets to 5 each time the player gains an additional stage of Fekre’s amber corruption.  
+> Pokaždé, když hráč temný dar Fekre použije, musí uspět v záchranném hodu na Charisma se DC 5, jinak postoupí do další fáze jantarové zkaženosti Fekre, jak je popsáno níže. S každým dalším použitím temného daru Fekre se DC zvýší o 5 a pokaždé, když hráč postoupí do další fáze jantarové zkaženosti Fekre, se DC vrátí na 5.  
 >  
-> * **Stage Four.** The player gains a +3 bonus to their Constitution score and the flaw: “I crave violence." Twin horns sprout from their skull, maggot-infested sores cover their flesh, and a reek of rotten meat follows them wherever they go.  
-> * **Stage Five.** The player gains a **bulezau’s** ***rotting presence***, ***standing leap***, and ***barbed tail*** features, as well as the flaws: “I live for the kill," and “Death holds no fear for me."  
-> * **Stage Six.** The player transforms into a **bulezau** under the DM’s control.
-#### Vault of Maverus
+> * **Čtvrtá fáze.** Hráč získá bonus +3 ke své hodnotě Constitution a vadu: „Prahnu po násilí.“ Z lebky mu vyraší dva rohy, tělo mu pokryjí vředy plné červů a kamkoli jde, provází ho puch shnilého masa.  
+> * **Pátá fáze.** Hráč získá schopnosti ***rotting presence***, ***standing leap*** a ***barbed tail*** démona bulezau (**bulezau**) a také vady: „Žiju pro zabíjení“ a „Smrti se nebojím.“  
+> * **Šestá fáze.** Hráč se promění v démona bulezau (**bulezau**) pod kontrolou PJ.
+#### Klenba Maveruse
 <span class="citation">This scene takes place in Chapter 13, Area X33b</span>
 
-This area is largely as described in <span class="citation">X33b. Vault of Maverus</span>. However, modify the sarcophagi in this room (and their dark gifts) as described below.
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X33b. Vault of Maverus</span>. Sarkofágy v této místnosti (i jejich temné dary) však upravte, jak je popsáno níže.
 
-> [!info]+ **North Sarcophagus (Tomb of Savnok).**  
-> If a player touches this sarcophagus, read:  
+> [!info]+ **Severní sarkofág (Hrobka Savnoka).**  
+> Pokud se hráč tohoto sarkofágu dotkne, přečtěte:  
 >  
 > ---  
 >  
-> *As you touch the sarcophagus, the room melts away around you, to be replaced by a grand laboratory. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*  
+> *Když se dotknete sarkofágu, místnost se kolem vás rozplyne a nahradí ji velkolepá laboratoř. Za vámi se proti krajině ostře rýsuje oblouk ukutý z krystalického jantaru a jeho průchod vyplňuje mihotavý jantarový odraz místnosti, z níž jste přišli.*  
 >  
-> *This chamber’s circular walls are lined with shelves, which groan beneath the weight of countless components, potions, and whirring devices. The floor, forged of glittering lapis-lazuli, bears the mark of an enormous pentagram marked with myriad runes and sigils. At its center, a white marble pedestal holds an orb carved from crystalline amethyst.*  
+> *Kruhové stěny této komnaty lemují police, které sténají pod tíhou nesčetných komponent, lektvarů a vrnících přístrojů. Na podlaze z třpytivého lazuritu je vyznačen obrovský pentagram posetý nesčetnými runami a pečetěmi. V jeho středu nese podstavec z bílého mramoru kouli vytesanou z krystalického ametystu.*  
 >  
-> *Beside the pedestal stands a solitary figure, its features and limbs concealed by a long, white, cowled robe. Its hooded visage shifts toward you, shadows concealing the space beneath.*  
+> *Vedle podstavce stojí osamělá postava, jejíž rysy i končetiny skrývá dlouhé bílé roucho s kápí. Zakuklená tvář se natočí k vám; prostor pod kápí zahalují stíny.*  
 >  
-> *“I am Savnok, the Inscrutable," it murmurs. “Do you seek my gift?"*  
+> *„Jsem Savnok, Nevyzpytatelný,“ zamumlá. „Hledáš můj dar?“*  
 >  
 > ---  
 >  
-> If the player expresses interest in Savnok’s gift, Savnok offers the player the power to “shield the integrity of their mind, and to conceal its inner workings from all who might seek to invade it." To accept, the player must place their hands upon the amethyst orb.  
+> Pokud hráč o Savnokův dar projeví zájem, Savnok mu nabídne moc „chránit celistvost své mysli a skrýt její vnitřní pochody před všemi, kdo by do ní chtěli vniknout“. Aby dar přijal, musí hráč položit ruce na ametystovou kouli.  
 >  
-> If the player passes through the amber archway or accepts Savnok’s gift, the telepathic connection ends, and the player returns to their previous senses.  
+> Pokud hráč projde jantarovým obloukem nebo Savnokův dar přijme, telepatické spojení skončí a hráč opět vnímá své skutečné okolí.  
 >  
-> ***Savnok’s Gift.*** Savnok’s dark gift allows a player to cast _mind blank_ (self only) once per day without components. A player who accepts Savnok’s dark gift instantly receives its disfiguring condition, as described in Stage Three of Savnok’s [[Amber Shards#Jantarová zkaženost|Amber Corruption]].  
+> ***Savnokův dar.*** Savnokův temný dar umožňuje hráči jednou denně seslat _mind blank_ (pouze na sebe), a to bez komponent. Hráč, který Savnokův temný dar přijme, okamžitě získá jeho znetvořující stav, jak je popsán ve třetí fázi Savnokovy [[Amber Shards#Jantarová zkaženost|jantarové zkaženosti]].  
 >  
-> Each time the player uses Savnok’s dark gift, they must succeed on a DC 5 Charisma saving throw or gain an additional stage of Savnok’s amber corruption, as described below. The DC increases by 5 each additional time the player uses Savnok’s dark gift, and resets to 5 each time the player gains an additional stage of Savnok’s amber corruption.  
+> Pokaždé, když hráč Savnokův temný dar použije, musí uspět v záchranném hodu na Charisma se DC 5, jinak postoupí do další fáze Savnokovy jantarové zkaženosti, jak je popsáno níže. S každým dalším použitím Savnokova temného daru se DC zvýší o 5 a pokaždé, když hráč postoupí do další fáze Savnokovy jantarové zkaženosti, se DC vrátí na 5.  
 >  
-> * **Stage Four.** The player gains a +3 bonus to their Strength score and the flaw: “I am prone to bouts of madness." They gain six inches in height, and their skin becomes transparent, rendering their veins, muscles, and organs visible beneath the surface.  
-> * **Stage Five.** The player gains a **star spawn hulk’s** ***psychic mirror***, ***multiattack***, and ***slam*** features, and the flaw: “I am apathetic to all things, but obey all orders my master gives to me." (The player chooses their “master.")  
-> * **Stage Six.** The player transforms into a **star spawn hulk** under the DM’s control.  
+> * **Čtvrtá fáze.** Hráč získá bonus +3 ke své hodnotě Strength a vadu: „Propadám záchvatům šílenství.“ Vyroste o šest palců a jeho kůže zprůhlední, takže pod jejím povrchem jsou vidět žíly, svaly a orgány.  
+> * **Pátá fáze.** Hráč získá schopnosti ***psychic mirror***, ***multiattack*** a ***slam*** hvězdného kolosa (**star spawn hulk**) a vadu: „Ke všemu jsem lhostejný, ale uposlechnu každý rozkaz, který mi dá můj pán.“ (Svého „pána“ si hráč zvolí sám.)  
+> * **Šestá fáze.** Hráč se promění v hvězdného kolosa (**star spawn hulk**) pod kontrolou PJ.  
 
-> [!info]+ **South Sarcophagus (Tomb of Tarakamedes).**  
-> If a player touches this sarcophagus, read:  
+> [!info]+ **Jižní sarkofág (Hrobka Tarakameda).**  
+> Pokud se hráč tohoto sarkofágu dotkne, přečtěte:  
 >  
 > ---  
 >  
-> *As you touch the sarcophagus, the room melts away around you, to be replaced by a vast ossuary. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*  
+> *Když se dotknete sarkofágu, místnost se kolem vás rozplyne a nahradí ji rozlehlá kostnice. Za vámi se proti krajině ostře rýsuje oblouk ukutý z krystalického jantaru a jeho průchod vyplňuje mihotavý jantarový odraz místnosti, z níž jste přišli.*  
 >  
-> *This ossuary has been built to resemble a throne room forged entirely of bones. Lightless grey flames burn in countless skull-carved sconces along the walls, which are themselves built of interlocking femurs and decorated with human ribs.*  
+> *Tato kostnice byla vystavěna tak, aby připomínala trůnní sál celý z kostí. V nesčetných svícnech vyřezaných z lebek podél stěn hoří šedé plameny, které nevydávají žádné světlo; samotné stěny jsou postaveny z do sebe zaklesnutých stehenních kostí a zdobí je lidská žebra.*  
 >  
-> *A tall throne stands at the chamber’s far end, built of skulls, ribs, clavicles, and femurs, each bone bleached a pale white. Above the throne towers a serpentine gray-scaled wyrm, the features of its eyeless head swallowed up by its own massive, tooth-filled maw. Twin skeletal wings extend from its back, each wing’s bones brushing against the ceiling and walls of the chamber around it.*  
+> *Na vzdáleném konci komnaty stojí vysoký trůn z lebek, žeber, klíčních a stehenních kostí, z nichž každá je vybělená do bledé běloby. Nad trůnem se tyčí hadovitá saň se šedými šupinami; rysy její bezoké hlavy pohlcuje vlastní obrovský chřtán plný zubů. Ze zad jí vyrůstají dvě kostlivá křídla, jejichž kosti se otírají o strop i stěny okolní komnaty.*  
 >  
-> *“I am Tarakamedes, the Grave Wyrm," the wyrm rasps. “Have you come to seek my gift?"*  
+> *„Jsem Tarakamedes, Hrobní saň,“ zachrčí saň. „Přicházíš hledat můj dar?“*  
 >  
 > ---  
 >  
-> If the player expresses interest in Tarakamedes' gift, Tarakamedes offers the player the power to “soar above the world below." To accept, the player must seat themselves upon the throne, impaling themselves upon the sharpened bones that extend into their shoulders.
+> Pokud hráč o Tarakamedův dar projeví zájem, Tarakamedes mu nabídne moc „vznášet se nad světem pod sebou“. Aby dar přijal, musí hráč usednout na trůn a nabodnout se na zaostřené kosti, které se mu zaboří do ramen.
 >  
-> If the player passes through the amber archway or accepts Tarakamedes' gift, the telepathic connection ends, and the player returns to their previous senses.  
+> Pokud hráč projde jantarovým obloukem nebo Tarakamedův dar přijme, telepatické spojení skončí a hráč opět vnímá své skutečné okolí.  
 >  
-> ***Tarakamedes' Gift.*** Tarakamedes' dark gift allows a player to cast _fly_ three times per day without components. (When cast in this way, the player manifests bony, skeletal wings for the duration of the spell.) A player who accepts Tarakamedes' dark gift instantly receives its disfiguring condition, as described in Stage Three of Tarakamedes’ [[Amber Shards#Jantarová zkaženost|Amber Corruption]].  
+> ***Tarakamedův dar.*** Tarakamedův temný dar umožňuje hráči třikrát denně seslat _fly_ bez komponent. (Je-li kouzlo sesláno tímto způsobem, vyrostou hráči po dobu jeho trvání kostěná, kostlivá křídla.) Hráč, který Tarakamedův temný dar přijme, okamžitě získá jeho znetvořující stav, jak je popsán ve třetí fázi Tarakamedovy [[Amber Shards#Jantarová zkaženost|jantarové zkaženosti]].  
 >  
-> Each time the player uses Tarakamedes' dark gift, they must succeed on a DC 5 Charisma saving throw or gain an additional stage of Tarakamedes' amber corruption, as described below. The DC increases by 3 each additional time the player uses Tarakamedes' dark gift, and resets to 5 each time the player gains an additional stage of Tarakamedes' amber corruption.  
+> Pokaždé, když hráč Tarakamedův temný dar použije, musí uspět v záchranném hodu na Charisma se DC 5, jinak postoupí do další fáze Tarakamedovy jantarové zkaženosti, jak je popsáno níže. S každým dalším použitím Tarakamedova temného daru se DC zvýší o 3 a pokaždé, když hráč postoupí do další fáze Tarakamedovy jantarové zkaženosti, se DC vrátí na 5.  
 >  
-> * **Stage Four.** The player gains a +3 bonus to their Strength score and the flaw: “I am envious of my betters and cruel to my inferiors." Their fingers become long, bony, and white with crimson tips, while small, vestigial, bone wings emerge from their back.  
-> * **Stage Five.** The player gains a **bone devil’s** ***devil’s sight***, ***multiattack***, ***claw***, and ***sting*** features, and the flaw: “I hate what I cannot have, and lust for all that is valuable or powerful."  
-> * **Stage Six.** The player transforms into a **bone devil** under the DM’s control.
+> * **Čtvrtá fáze.** Hráč získá bonus +3 ke své hodnotě Strength a vadu: „Závidím těm, kdo stojí nade mnou, a jsem krutý k těm, kdo stojí pode mnou.“ Prsty se mu prodlouží, zkostnatí a zbělají a jejich konečky zkarmínoví, zatímco ze zad mu vyrostou malá, zakrnělá kostěná křídla.  
+> * **Pátá fáze.** Hráč získá schopnosti ***devil’s sight***, ***multiattack***, ***claw*** a ***sting*** kostěného ďábla (**bone devil**) a vadu: „Nenávidím, co nemohu mít, a bažím po všem, co je cenné či mocné.“  
+> * **Šestá fáze.** Hráč se promění v kostěného ďábla (**bone devil**) pod kontrolou PJ.
 
-> [!info]+ **East Sarcophagus (Tomb of Shami-Amourae).**  
-> If a player touches this sarcophagus, read:  
+> [!info]+ **Východní sarkofág (Hrobka Shami-Amourae).**  
+> Pokud se hráč tohoto sarkofágu dotkne, přečtěte:  
 >  
 > ---  
 >  
-> *As you touch the sarcophagus, the room melts away around you, to be replaced by a lush, windowless parlor. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*  
+> *Když se dotknete sarkofágu, místnost se kolem vás rozplyne a nahradí ji přepychový salon bez oken. Za vámi se proti krajině ostře rýsuje oblouk ukutý z krystalického jantaru a jeho průchod vyplňuje mihotavý jantarový odraz místnosti, z níž jste přišli.*  
 >  
-> *Flickering candles light this chamber, which is filled with plush divans, love seats, and futons decorated in shades of pink, pastel green, and scarlet red. A woman lounges upon a futon at the center of the space, surrounded by dozens of soft pillows. Her face is painted a clean, snowy white, but her full lips glisten a deep, sinful crimson. Her hair is pulled into a simple, neat bun atop her head, with all but two fine, dark strands pinned in place by a pair of ivory needles. Two small, crimson horns rise from her head on either side of the bun, their tips filed to soft, round ends.*  
+> *Tuto komnatu osvětlují mihotavé svíce a plní ji plyšové divany, pohovky pro dva a futony zdobené odstíny růžové, pastelově zelené a šarlatově rudé. Uprostřed místnosti polehává na futonu žena obklopená desítkami měkkých polštářů. Tvář má nalíčenou čistou, sněhovou bělobou, avšak její plné rty se lesknou sytou, hříšnou karmínovou. Vlasy má stažené do prostého, úhledného drdolu na temeni; až na dva jemné tmavé prameny je drží na místě dvojice jehlic ze slonoviny. Po obou stranách drdolu jí z hlavy vyrůstají dva malé karmínové růžky, jejichž hroty jsou zapilované do měkkých, oblých konců.*  
 >  
-> *“I am Shami-Amourae," the woman murmurs with a smile, “the Lady of Delights." Her jade-green eyes glitter in the candlelight. “Have you come at last to seek my gift?"*  
+> *„Jsem Shami-Amourae,“ zašeptá žena s úsměvem, „Paní slastí.“ Její nefritově zelené oči se ve světle svíček zatřpytí. „Přicházíš konečně pro můj dar?“*  
 >  
 > ---  
 >  
-> If the player expresses interest in Shami-Amourae’s gift, she offers the player the power “to sway any soul by your words alone." To accept, the player must kiss Shami-Amourae’s lips.  
+> Pokud hráč o dar Shami-Amourae projeví zájem, nabídne mu moc „naklonit si každou duši pouhými slovy“. Aby dar přijal, musí hráč políbit Shami-Amourae na rty.  
 >  
-> If the player passes through the amber archway or accepts Shami-Amourae’s gift, the telepathic connection ends, and the player returns to their previous senses.  
+> Pokud hráč projde jantarovým obloukem nebo dar Shami-Amourae přijme, telepatické spojení skončí a hráč opět vnímá své skutečné okolí.  
 >  
-> ***Shami-Amourae’s Gift.*** Shami-Amourae’s dark gift allows a player to cast _suggestion_ three times per day without components. A player who accepts Shami-Amourae’s dark gift instantly receives its disfiguring condition, as described in Stage Three of Shami-Amourae’s [[Amber Shards#Jantarová zkaženost|Amber Corruption]].  
+> ***Dar Shami-Amourae.*** Temný dar Shami-Amourae umožňuje hráči třikrát denně seslat _suggestion_ bez komponent. Hráč, který temný dar Shami-Amourae přijme, okamžitě získá jeho znetvořující stav, jak je popsán ve třetí fázi [[Amber Shards#Jantarová zkaženost|jantarové zkaženosti]] Shami-Amourae.  
 >  
-> Each time the player uses Shami-Amourae’s dark gift, they must succeed on a DC 5 Charisma saving throw or gain an additional stage of Shami-Amourae’s amber corruption, as described below. The DC increases by 5 each additional time the player uses Shami-Amourae’s dark gift, and resets to 5 each time the player gains an additional stage of Shami-Amourae’s amber corruption.  
+> Pokaždé, když hráč temný dar Shami-Amourae použije, musí uspět v záchranném hodu na Charisma se DC 5, jinak postoupí do další fáze jantarové zkaženosti Shami-Amourae, jak je popsáno níže. S každým dalším použitím temného daru Shami-Amourae se DC zvýší o 5 a pokaždé, když hráč postoupí do další fáze jantarové zkaženosti Shami-Amourae, se DC vrátí na 5.  
 >  
-> * **Stage Four.** The player gains a +3 bonus to their Charisma score and the flaw: “I can’t get enough pleasure. I desire others to create beauty for me at all times." Their hair turns dark red and grows past their waist, their feet fuse into cloven hooves, and two small horns grow from their skull.
-> * **Stage Five.** The player gains an **incubus**’s ***draining kiss*** and ***shapechanger*** features, its telepathy, and the flaw: “I demand worship and loyalty from all that I meet."
-> * **Stage Six.** The player transforms into an **incubus** or **succubus** under the DM’s control.
-### Northeast Vault
+> * **Čtvrtá fáze.** Hráč získá bonus +3 ke své hodnotě Charisma a vadu: „Rozkoše nemám nikdy dost. Toužím, aby pro mě ostatní neustále tvořili krásu.“ Vlasy mu ztmavnou do ruda a dorostou mu až pod pás, chodidla mu srostou v rozštěpená kopyta a z lebky mu vyrostou dva malé rohy.
+> * **Pátá fáze.** Hráč získá schopnosti ***draining kiss*** a ***shapechanger*** inkuba (**incubus**), jeho telepatii a vadu: „Od všech, které potkám, vyžaduji uctívání a věrnost.“
+> * **Šestá fáze.** Hráč se promění v inkuba (**incubus**) nebo sukubu (**succubus**) pod kontrolou PJ.
+### Severovýchodní klenba
 <span class="citation">This scene takes place in Chapter 13, Area X33c.</span>
 
-This area is largely as described in <span class="citation">X33c. Ghastly Vault (p. 192)</span> and <span class="citation">Amber Sarcophagi (p. 191)</span>. However, remove the **ghasts** from this room, and modify the sarcophagi in this room (and their dark gifts) as described below. In addition, add the following to the end of this area’s description:
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X33c. Ghastly Vault (p. 192)</span> a <span class="citation">Amber Sarcophagi (p. 191)</span>. Odstraňte však z této místnosti ghasty (**ghasts**) a sarkofágy v ní (i jejich temné dary) upravte, jak je popsáno níže. Na konec popisu této oblasti navíc doplňte následující:
 
 <div class="description">
-<p>A lone, hunched creature sits in the middle of the room, a torn fur cloak draped across its shoulders.</p>
+<p>Uprostřed místnosti sedí osamělý, shrbený tvor a přes ramena má přehozený roztrhaný kožešinový plášť.</p>
 </div>
 
-The creature, which once was the Mountain Folk Meda, is a **nothic**. When the players first interact with it or otherwise make their presence known, the nothic turns to face them. Read:
+Tvor, který býval Medou z Horského lidu, je nothic (**nothic**). Když s ním hráči poprvé začnou jednat nebo jinak dají najevo svou přítomnost, nothic se k nim otočí. Přečtěte:
 
 <div class="description">
-<p>Purple spines arc from this creature’s back, its body lined with warped, ropy muscle. Brown patches cover its leathery flesh, though its hands and arms lighten to a pale, sickly purple, its crooked fingers ending in sharp, hooked talons. A single, large, baleful eye leers from the center of its skull, just above a bony, pointed jaw lined with sharklike teeth. In its right hand, something amber glints from a cord curled within its palm.</p>
-<p> The creature’s eye widens, a hysterical giggle slipping from its throat as a single line of saliva drools from its lipless mouth. “Hello," it says.</p>
+<p>Ze zad tohoto tvora se klenou fialové ostny a jeho tělo je protkané pokřivenými, provazovitými svaly. Kožnaté tělo mu pokrývají hnědé skvrny, avšak dlaně a paže mu blednou do sinalé, chorobné fialové a jeho křivé prsty končí ostrými, zahnutými drápy. Ze středu lebky, těsně nad kostnatou, špičatou čelistí lemovanou žraločími zuby, zlověstně pošilhává jediné velké oko. V pravé ruce se mu na šňůrce stočené v dlani třpytí cosi jantarového.</p>
+<p> Oko tvora se rozšíří, z hrdla mu unikne hysterické zachichotání a z bezretých úst mu skane jediný pramínek slin. „Ahoj,“ řekne.</p>
 </div>
 
-> [!lore]+ **The Nothic**
-> When the Mountain Folk Meda accepted the dark gift of Khirad, the Star of Secrets, her mind was overcome by the power of the knowledge he shared, twisting her body and mind into those of a nothic. In her current form, Meda has lost herself to madness, and no longer cares for anything but her own curiosity—as well as her mirth at her “revelations."
+> [!lore]+ **Nothic**
+> Když Meda z Horského lidu přijala temný dar Khirada, Hvězdy tajemství, její mysl přemohla síla vědění, které jí vyjevil, a zkřivila její tělo i mysl v nothika. Ve své nynější podobě Meda propadla šílenství a nezajímá ji už nic než vlastní zvědavost – a veselí nad jejími „zjeveními“.
 
-Meda, who acts largely as described in <span class="citation">X33d. Breached Vault (p. 192)</span>, is glad to speak with the players, though her words are almost always cryptic, mad, and interspersed with frequent giggles. If asked, she can share the following information:
+Meda, která se chová do značné míry tak, jak popisuje <span class="citation">X33d. Breached Vault (p. 192)</span>, s hráči ráda promluví, i když jsou její slova téměř vždy tajemná, šílená a protkaná častým chichotáním. Na požádání může prozradit následující:
 
-* She isn’t sure whether she’s Meda, but, after a moment of pondering, thinks it “sounds familiar." (“I have so many more interesting things to think about than *names,*" she adds, leering.)
-* She sought out the gift of the Star of Secrets to find “answers." (If asked why, she sweeps her claws out to the room around her and crows: “*This!* All of it—answers to it all." She shudders, adding: “And they were delicious."
-* Khirad “showed her the truth"—"the veil, the Mist that lurks and watches and devours and _waits_." If asked to explain further, or if the players appear to doubt her accuracy or sanity, Meda adds: “Haven’t you seen them? Haven’t you _felt_ them? The undying Mist—the ones who watch from afar and from all around us, who peer through the bars of the cage they’ve forged. The ones who are both powerless and all-powerful." (Meda is referring to the Dark Powers, but won’t elaborate further.)
-* The “cage" holds “the prisoner—the caged rat who capers and dances for their sustenance and amusement." With a giggle, Meda adds: “But the day is coming when the cloth upon the cage will slip, when the candle will tip, and the rat will burn through its cage. The stars are stirring and waking; soon, all will commune. All will _touch_ and be one." Her single eye glittering, she whispers: “And it shall be _beautiful._" (Meda is referring to the Grand Conjunction.)
+* Není si jistá, jestli je Meda, ale po chvíli přemítání usoudí, že to „zní povědomě“. („Mám na přemýšlení o tolik zajímavější věci než *jména*,“ dodá se šklebem.)
+* Vyhledala dar Hvězdy tajemství, aby našla „odpovědi“. (Pokud se jí hráči zeptají proč, máchne drápy po místnosti kolem sebe a zakráká: „*Tohle!* Všechno – odpovědi na všechno.“ Otřese se a dodá: „A byly lahodné.“)
+* Khirad jí „ukázal pravdu“ – „závoj, Mlhu, která číhá a pozoruje a pohlcuje a _čeká_“. Pokud ji hráči požádají o bližší vysvětlení nebo se zdá, že pochybují o její pravdomluvnosti či příčetnosti, Meda dodá: „Copak jste je neviděli? Copak jste je _necítili_? Nehynoucí Mlhu – ty, kdo pozorují zdaleka i ze všech stran kolem nás, kdo nahlížejí mezi mřížemi klece, kterou ukuli. Ty, kdo jsou zároveň bezmocní i všemocní.“ (Meda mluví o Temných mocnostech, ale víc to nerozvede.)
+* V „kleci“ je „vězeň – krysa v kleci, která skotačí a tančí pro jejich obživu a pobavení“. Se zachichotáním Meda dodá: „Ale blíží se den, kdy plátno na kleci sklouzne, kdy se svíce převrhne a krysa svou klec propálí. Hvězdy se hýbou a probouzejí; brzy se vše spojí. Vše se _dotkne_ a bude jedním.“ Její jediné oko se zatřpytí a zašeptá: „A bude to _nádherné_.“ (Meda mluví o Velké konjunkci.)
 
-As the conversation unfolds, Meda tilts her head, as though listening to an unseen voice, then smiles and claps her hands. “Let’s play a game," she says in a sing-song voice. “If you can answer my riddle, I’ll tell you a secret." (If the players appear uninterested in Meda’s secret, she giggles and says, “Then perhaps you shall search these halls forever.") Meda is happy to (tantalizingly) hint—but not confirm—that her “secret" relates to the location of the *Sunsword*.
+Jak rozhovor pokračuje, Meda nakloní hlavu, jako by naslouchala neviditelnému hlasu, pak se usměje a zatleská. „Zahrajeme si hru,“ řekne zpěvavým hlasem. „Když uhodnete mou hádanku, prozradím vám tajemství.“ (Pokud se zdá, že hráče Medino tajemství nezajímá, zachichotá se a řekne: „Pak budete možná bloudit těmito síněmi navěky.“) Meda ráda (dráždivě) naznačí – ale nepotvrdí –, že její „tajemství“ souvisí s místem, kde se nachází *Sluneční meč*.
 
-Meda’s riddle is simple: “A rat scrabbles against the walls of his cage. Who is the rat, and who is his cager?" (The “rat" is Strahd, and the “cager" is the Dark Powers. Meda will accept any answer that roughly explains the Dark Powers’ history or identifies their true nature. Meda won't accept "the vestiges of the Amber Temple" as an answer.)
+Medina hádanka je prostá: „Krysa škrábe o stěny své klece. Kdo je ta krysa a kdo je její žalářník?“ („Krysa“ je Strahd a „žalářník“ jsou Temné mocnosti. Meda přijme jakoukoli odpověď, která zhruba vysvětluje původ Temných mocností nebo vystihuje jejich pravou podstatu. Odpověď „pozůstatky Jantarového chrámu“ nepřijme.)
 
-If the players answer her riddle, Meda smiles toothily, congratulates them, and shares the following secret in a low, delighted hiss: “The thing you seek is drowned in blood." (Meda is referring to the canal of blood in [[#The Vampyr’s Sarcophagus]]. She won’t elaborate further.)
+Pokud hráči hádanku rozluští, Meda se zubatě usměje, poblahopřeje jim a tichým, potěšeným syčením jim prozradí následující tajemství: „To, co hledáte, je utopené v krvi.“ (Meda mluví o krvavém kanálu v [[#Vampyrův sarkofág|Vampyrův sarkofág]]. Víc to nerozvede.)
 
-> [!info]+ **East Sarcophagus (Tomb of Dahlver-Nar).**  
-> If a player touches this sarcophagus, read:  
+> [!info]+ **Východní sarkofág (Hrobka Dahlver-Nara).**  
+> Pokud se hráč tohoto sarkofágu dotkne, přečtěte:  
 >  
 > ---  
 >  
-> *As you touch the sarcophagus, the room melts away around you, to be replaced by a stark white chamber. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*  
+> *Když se dotknete sarkofágu, místnost se kolem vás rozplyne a nahradí ji holá bílá komnata. Za vámi se proti krajině ostře rýsuje oblouk ukutý z krystalického jantaru a jeho průchod vyplňuje mihotavý jantarový odraz místnosti, z níž jste přišli.*  
 >  
-> *The walls, floor, and ceiling of this chamber are crafted entirely from concentric rings of human teeth. Nine indentations form alcoves along the walls, each holding the floating form of an unconscious humanoid. No two are alike—one bears the pointed ears of an elf, another the stocky build of a dwarf, while a third bears a dragonborn’s reptilian scales.*
+> *Stěny, podlaha i strop této komnaty jsou celé vytvořeny ze soustředných kruhů lidských zubů. Devět prohlubní tvoří ve stěnách výklenky a v každém se vznáší bezvědomý humanoid. Žádní dva nejsou stejní – jeden má špičaté uši elfa, další zavalitou postavu trpaslíka, třetí plazí šupiny drakorozeného.*
 > 
-> *A stone basin stands at the center of the chamber, mounted upon a risen dais with nine sides. Wispy, gray-white liquid strands swirl within the basin, dozens of shifting, ever-morphing faces bubbling from its surface.*
-> *Behind the basin stands a faceless, ten-foot humanoid, its body dotted with nine gaping mouths that drool a thick, viscous saliva. When it speaks, all nine mouths speak in unison, their voices echoing through the small space.*
+> *Uprostřed komnaty stojí na vyvýšeném devítibokém stupni kamenná nádrž. V nádrži víří tenké šedobílé tekuté prameny a z její hladiny probublávají desítky proměnlivých, neustále se přetvářejících tváří.*
+> *Za nádrží stojí deset stop vysoký humanoid bez tváře, jehož tělo je poseté devíti zejícími ústy, z nichž kape hustá, vazká slina. Když promluví, mluví všech devět úst zároveň a jejich hlasy se rozléhají malým prostorem.*
 > 
-> *"I am Dahlver-Nar," the creature rasps, “He of the Many Teeth. Do you seek my gift?"*
+> *„Jsem Dahlver-Nar,“ zachrčí tvor, „Ten s mnoha zuby. Hledáš můj dar?“*
 >
 > ---
 >  
-> If the player expresses interest in Dahlver-Nar’s gift, he offers the player the power to “flee death, and instead be born anew." To accept, the player must bathe its head in the liquid within the basin.
+> Pokud hráč o Dahlver-Narův dar projeví zájem, Dahlver-Nar mu nabídne moc „uniknout smrti a místo toho se narodit znovu“. Aby dar přijal, musí hráč ponořit hlavu do tekutiny v nádrži.
 >  
-> If the player passes through the amber archway or accepts Dahlver-Nar’s gift, the telepathic connection ends, and the player returns to their previous senses.  
+> Pokud hráč projde jantarovým obloukem nebo Dahlver-Narův dar přijme, telepatické spojení skončí a hráč opět vnímá své skutečné okolí.  
 >  
-> ***Dahlver-Nar’s Gift.*** Dahlver-Nar’s dark gift allows a player to gain the benefits of a _reincarnate_ spell nine times. A player who accepts Dahlver-Nar’s dark gift instantly receives its disfiguring condition, as described in Stage Three of Dahlver-Nar’s [[Amber Shards#Jantarová zkaženost|Amber Corruption]].  
+> ***Dahlver-Narův dar.*** Dahlver-Narův temný dar umožňuje hráči devětkrát získat účinky kouzla _reincarnate_. Hráč, který Dahlver-Narův temný dar přijme, okamžitě získá jeho znetvořující stav, jak je popsán ve třetí fázi Dahlver-Narovy [[Amber Shards#Jantarová zkaženost|jantarové zkaženosti]].  
 >  
-> Each time the player uses Dahlver-Nar’s dark gift, they must succeed on a DC 20 Charisma saving throw or gain an additional stage of Dahlver-Nar’s amber corruption, as described below. The DC increases by 10 each additional time the player uses Dahlver-Nar’s dark gift, and resets to 20 each time the player gains an additional stage of Dahlver-Nar’s amber corruption.  
+> Pokaždé, když hráč Dahlver-Narův temný dar použije, musí uspět v záchranném hodu na Charisma se DC 20, jinak postoupí do další fáze Dahlver-Narovy jantarové zkaženosti, jak je popsáno níže. S každým dalším použitím Dahlver-Narova temného daru se DC zvýší o 10 a pokaždé, když hráč postoupí do další fáze Dahlver-Narovy jantarové zkaženosti, se DC vrátí na 20.  
 >  
-> * **Stage Four.** The player gains a +3 bonus to their Dexterity score and the flaw: “I have little sense of self—it’s hard to remember who I am or what I care about." Their teeth become long, sharp, and pointed, and their eyes glow a pale yellow.  
-> * **Stage Five.** The player gains a **maurhezi’s** ***assume form***, ***multiattack***, ***bite***, and ***claw*** features, and the flaw: “I hunger for humanoid flesh, but can never sate my urges."  
-> * **Stage Six.** The player transforms into a **maurezhi** under the DM’s control.  
+> * **Čtvrtá fáze.** Hráč získá bonus +3 ke své hodnotě Dexterity a vadu: „Mám jen chabé vědomí sebe sama – těžko si pamatuji, kdo jsem a na čem mi záleží.“ Zuby se mu prodlouží, zostří a zašpičatí a oči mu žhnou bledě žlutým světlem.  
+> * **Pátá fáze.** Hráč získá schopnosti ***assume form***, ***multiattack***, ***bite*** a ***claw*** démona maurezhi (**maurezhi**) a vadu: „Hladovím po humanoidním mase, ale své choutky nikdy nedokážu ukojit.“  
+> * **Šestá fáze.** Hráč se promění v démona maurezhi (**maurezhi**) pod kontrolou PJ.  
 
-> [!info]+ **South Sarcophagus (Tomb of Zantras).**  
-> If a player touches this sarcophagus, read:  
+> [!info]+ **Jižní sarkofág (Hrobka Zantrase).**  
+> Pokud se hráč tohoto sarkofágu dotkne, přečtěte:  
 >  
 > ---  
 >  
-> *As you touch the sarcophagus, the room melts away around you, to be replaced by a grand, opulent throne room. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*  
+> *Když se dotknete sarkofágu, místnost se kolem vás rozplyne a nahradí ji velkolepý, přepychový trůnní sál. Za vámi se proti krajině ostře rýsuje oblouk ukutý z krystalického jantaru a jeho průchod vyplňuje mihotavý jantarový odraz místnosti, z níž jste přišli.*  
 >  
-> *Ornate wall hangings decorate this chamber’s grand white marble walls, interspersed with tapestries of gold and purple thread. A golden throne sets atop a raised dais at the room’s end, gilded with platinum and inset with rubies. Upon the throne’s seat, laid upon a soft, violet pillow, rests a golden crown inset with gleaming gems.*
+> *Velkolepé stěny tohoto sálu z bílého mramoru zdobí zdobné závěsy, střídající se s tapiseriemi tkanými zlatou a purpurovou nití. Na vyvýšeném stupni na konci sálu stojí zlatý trůn, zdobený platinou a vykládaný rubíny. Na sedadle trůnu spočívá na měkkém fialovém polštáři zlatá koruna posázená zářícími drahokamy.*
 >
-> *A man sits upon the steps to the dais, slender and handsome. He wears fine robes of deep blues and blacks, and two small horns rise from his forehead. At the sight of you, his lips curl into a smile; he stands, bowing deeply.*
+> *Na schodech ke stupni sedí štíhlý, pohledný muž. Má na sobě jemné roucho v sytých odstínech modré a černé a z čela mu vyrůstají dva malé rohy. Když vás spatří, rty se mu zvlní v úsměvu; vstane a hluboce se ukloní.*
 > 
-> *"Zantras, the Kingmaker, at your service" he says, kneeling. “Have you come to claim your gift, my Lord?"*
+> *„Zantras, Tvůrce králů, k vašim službám,“ řekne a poklekne. „Přicházíte si pro svůj dar, můj pane?“*
 > 
 > ---  
 >  
-> If the player expresses interest in Zantras’s gift, he offers the player the power to “command presence, loyalty, and obedience." To accept, the player must sit in the throne and allow Zantras to place the crown upon their head.
+> Pokud hráč o Zantrasův dar projeví zájem, Zantras mu nabídne moc „vzbuzovat úctu a vyžadovat věrnost a poslušnost“. Aby dar přijal, musí hráč usednout na trůn a dovolit Zantrasovi, aby mu na hlavu vložil korunu.
 >  
-> If the player passes through the amber archway or accepts Zantras’s gift, the telepathic connection ends, and the player returns to their previous senses.  
+> Pokud hráč projde jantarovým obloukem nebo Zantrasův dar přijme, telepatické spojení skončí a hráč opět vnímá své skutečné okolí.  
 >  
-> ***Zantras’s Gift.*** Zantras’s dark gift allows a player to cast _geas_ (as an action) and _dominate monster_ once per day each without components. A player who accepts Zantras’s dark gift instantly receives its disfiguring condition, as described in Stage Three of Zantras’s [[Amber Shards#Jantarová zkaženost|Amber Corruption]].  
+> ***Zantrasův dar.*** Zantrasův temný dar umožňuje hráči seslat _geas_ (jako akci) a _dominate monster_, každé z nich jednou denně a bez komponent. Hráč, který Zantrasův temný dar přijme, okamžitě získá jeho znetvořující stav, jak je popsán ve třetí fázi Zantrasovy [[Amber Shards#Jantarová zkaženost|jantarové zkaženosti]].  
 >  
-> Each time the player uses Zantras’s dark gift, they must succeed on a DC 10 Charisma saving throw or gain an additional stage of Zantras’s amber corruption, as described below. The DC increases by 5 each additional time the player uses Zantras’s dark gift, and resets to 10 each time the player gains an additional stage of Zantras’s amber corruption.  
+> Pokaždé, když hráč Zantrasův temný dar použije, musí uspět v záchranném hodu na Charisma se DC 10, jinak postoupí do další fáze Zantrasovy jantarové zkaženosti, jak je popsáno níže. S každým dalším použitím Zantrasova temného daru se DC zvýší o 5 a pokaždé, když hráč postoupí do další fáze Zantrasovy jantarové zkaženosti, se DC vrátí na 10.  
 >  
-> * **Stage Four.** The player gains a +3 bonus to their Charisma score and the flaw: “I expect my orders to be obeyed, and am easily enraged by disobedience." Their skin turns red, their hands each gain a sixth finger, and they grow a pair of small horns on their brow.  
-> * **Stage Five.** The player gains a **cambion’s** ***fire ray*** feature, and the flaw: “I exult in every opportunity for wickedness and perversion."
-> * **Stage Six.** The player transforms into a **cambion** under the DM’s control.  
+> * **Čtvrtá fáze.** Hráč získá bonus +3 ke své hodnotě Charisma a vadu: „Očekávám, že mé rozkazy budou splněny, a neposlušnost mě snadno rozzuří.“ Kůže mu zrudne, na každé ruce mu naroste šestý prst a na čele mu vyrostou dva malé rohy.  
+> * **Pátá fáze.** Hráč získá schopnost ***fire ray*** kambiona (**cambion**) a vadu: „Jásám nad každou příležitostí ke zlovolnosti a zvrácenosti.“
+> * **Šestá fáze.** Hráč se promění v kambiona (**cambion**) pod kontrolou PJ.  
 
-> [!info]+ **East Sarcophagus (Tomb of Khirad).**  
-> If a player touches this sarcophagus, read:  
+> [!info]+ **Východní sarkofág (Hrobka Khirada).**  
+> Pokud se hráč tohoto sarkofágu dotkne, přečtěte:  
 >  
 > ---  
 >  
-> *As you touch the sarcophagus, the room melts away around you, to be replaced by a stone platform standing above an endless black ocean. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*  
+> *Když se dotknete sarkofágu, místnost se kolem vás rozplyne a nahradí ji kamenná plošina stojící nad nekonečným černým oceánem. Za vámi se proti krajině ostře rýsuje oblouk ukutý z krystalického jantaru a jeho průchod vyplňuje mihotavý jantarový odraz místnosti, z níž jste přišli.*  
 >  
-> *The ocean’s tides are rough, but pockets of stillness bubble up from below, forming stagnant eddies before the currents swallow them up once more. A dark moon eclipses the sun in the skies overhead, its terrible light encircled by dark, shadowed clouds.*
+> *Vlny oceánu jsou rozbouřené, ale zezdola probublávají ostrůvky klidu a tvoří nehybné víry, než je proudy znovu pohltí. Na obloze nad vámi zastírá slunce temný měsíc a jeho strašlivé světlo obklopují temná, zastíněná mračna.*
 >
-> *Floating in the air before the platform, haloed by the light of the eclipse above, is a tall, cowled figure, its features concealed by a long yellow cloak. Its whispers echo in the air all around you, each syllable reflected across the waves below.*
+> *Ve vzduchu před plošinou se vznáší vysoká postava v kápi, ozářená svatozáří zatmění nad ní; její rysy skrývá dlouhý žlutý plášť. Její šepot se rozléhá vzduchem všude kolem vás a každá slabika se odráží po vlnách pod vámi.*
 >
-> *"I am Khirad, the Star of Secrets," the figure whispers. “*Has another come to claim my gift?*"
+> *„Jsem Khirad, Hvězda tajemství,“ zašeptá postava. „*Přichází si další pro můj dar?*“
 >  
 > ---  
 >  
-> If the player expresses interest in Khirad’s gift, he offers the player the power to “know the unknowable." To accept, the player must dive into the ocean below the platform.
+> Pokud hráč o Khiradův dar projeví zájem, Khirad mu nabídne moc „poznat nepoznatelné“. Aby dar přijal, musí hráč skočit do oceánu pod plošinou.
 >  
-> If the player passes through the amber archway or accepts Khirad’s gift, the telepathic connection ends, and the player returns to their previous senses.  
+> Pokud hráč projde jantarovým obloukem nebo Khiradův dar přijme, telepatické spojení skončí a hráč opět vnímá své skutečné okolí.  
 >  
-> ***Khirad’s Gift.*** Khirad’s dark gift allows a player to cast *legend lore* and *contact other plane* once per day each. A player who accepts Khirad’s dark gift instantly receives its disfiguring condition, as described in Stage Three of Khirad’s [[Amber Shards#Jantarová zkaženost|Amber Corruption]]. 
+> ***Khiradův dar.*** Khiradův temný dar umožňuje hráči seslat *legend lore* a *contact other plane*, každé z nich jednou denně. Hráč, který Khiradův temný dar přijme, okamžitě získá jeho znetvořující stav, jak je popsán ve třetí fázi Khiradovy [[Amber Shards#Jantarová zkaženost|jantarové zkaženosti]]. 
 >
-> Each time the player uses Khirad’s dark gift, they must succeed on a DC 10 Charisma saving throw or gain an additional stage of Khirad’s amber corruption, as described below. The DC increases by 5 each additional time the player uses Khirad’s dark gift, and resets to 10 each time the player gains an additional stage of Khirad’s amber corruption. 
+> Pokaždé, když hráč Khiradův temný dar použije, musí uspět v záchranném hodu na Charisma se DC 10, jinak postoupí do další fáze Khiradovy jantarové zkaženosti, jak je popsáno níže. S každým dalším použitím Khiradova temného daru se DC zvýší o 5 a pokaždé, když hráč postoupí do další fáze Khiradovy jantarové zkaženosti, se DC vrátí na 10. 
 >  
-> * **Stage Four.** The player gains a +3 bonus to their Intelligence score and the flaw: “I find everything hilarious, and never take anything seriously." Their eyes turn green, purple spines grow from their shoulders and spine, and their teeth sharpen to filed points.
-> * **Stage Five.** The player gains a **nothic’s** ***keen sight***, ***multiattack***, ***claw***, and ***weird insight*** features, as well as the flaw: “I delight in violating the secrets trapped in others’ minds."
-> * **Stage Six.** The player transforms into a **nothic** under the DM’s control.
-# S6. Temple Vaults
-## S6a. West Treasury
+> * **Čtvrtá fáze.** Hráč získá bonus +3 ke své hodnotě Intelligence a vadu: „Všechno mi připadá k popukání a nic neberu vážně.“ Oči mu zezelenají, z ramen a páteře mu vyrostou fialové ostny a zuby se mu zostří do zapilovaných hrotů.
+> * **Pátá fáze.** Hráč získá schopnosti ***keen sight***, ***multiattack***, ***claw*** a ***weird insight*** nothika (**nothic**) a také vadu: „S rozkoší vnikám do tajemství uvězněných v myslích druhých.“
+> * **Šestá fáze.** Hráč se promění v nothika (**nothic**) pod kontrolou PJ.
+# S6. Chrámové klenby
+## S6a. Západní pokladnice
 <span class="citation">This scene takes place in Chapter 13, Area X39.</span>
 
-This area is as described in <span class="citation">X39. Plundered Treasury (p. 194</span>.) 
-## S6b. East Treasury
+Tato oblast odpovídá popisu v <span class="citation">X39. Plundered Treasury (p. 194</span>.) 
+## S6b. Východní pokladnice
 <span class="citation">This scene takes place in Chapter 13, Area X40.</span>
 
-This area is largely as described in <span class="citation">X40. Sealed Treasury (p. 194)</span>. However, revise this area’s description to read as follows:
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X40. Sealed Treasury (p. 194)</span>. Popis této oblasti však upravte takto:
 
  <div class="description">
-<p>Piles of amber are heaped against the west and east walls of this stone room. The southeast corner holds an additional pile: a mound of treasure.</p>
+<p>U západní a východní stěny této kamenné místnosti se kupí hromady jantaru. V jihovýchodním rohu leží ještě jedna hromada: kupa pokladů.</p>
 </div>
 
-> [!info]+ **How Much Amber?**
-> Each pile of amber is made up of thousands of fist-sized chunks of amber, and is approximately three feet tall and four feet in diameter. A player who succeeds on a DC 15 Intelligence (Investigation) check estimates that each pile contains approximately fifty thousand chunks of amber.
+> [!info]+ **Kolik je tu jantaru?**
+> Každou hromadu jantaru tvoří tisíce kusů jantaru velkých jako pěst a měří zhruba tři stopy na výšku a čtyři stopy v průměru. Hráč, který uspěje v ověření Intelligence (Investigation) se DC 15, odhadne, že každá hromada obsahuje zhruba padesát tisíc kusů jantaru.
 
-> [!lore]+ **The Treasury**
-> The wizards of the Amber Temple collected many tons of amber in their quest to seal away the vestiges of evil entities. They then melted the amber down and reforged it into amber sarcophagi, as well as the two **amber golems** built to guard the temple. The treasure here also served as the secret society’s treasury, funding expeditions and supplies, as well as stipends for members and remittances to their families.
+> [!lore]+ **Pokladnice**
+> Čarodějové Jantarového chrámu nashromáždili ve své snaze zapečetit pozůstatky zlých bytostí mnoho tun jantaru. Jantar pak roztavili a přetavili v jantarové sarkofágy i ve dva jantarové golemy (**amber golems**) sestrojené na ochranu chrámu. Zdejší poklad zároveň sloužil jako pokladnice tajného společenství, z níž se financovaly výpravy a zásoby, stejně jako apanáže členů a peníze posílané jejich rodinám.
 
-The southeast pile, marked **Pile 4** in <span class="citation">X40. Sealed Treasury (p. 194)</span>, contains only the following:
+Jihovýchodní hromada, v <span class="citation">X40. Sealed Treasury (p. 194)</span> označená jako **Pile 4** (hromada 4), obsahuje pouze následující:
 
-* All cp and gemstones from Pile 1
-* All sp and the silvered rapier from Pile 2
-* The trunk, chest, jewelry, ep, and ceramic statues from Pile 3
-* The iron ingots, holy symbols, copper chalices, and gilded skull from Pile 4
-* The sp, crystal balls, bronze crown, and marble vases from Pile 5
-* The cp and obsidian scepter from Pile 6
+* Všechny cp a drahokamy z hromady 1
+* Všechny sp a postříbřený rapír z hromady 2
+* Truhlici, truhlu, šperky, ep a keramické sošky z hromady 3
+* Železné ingoty, svaté symboly, měděné kalichy a pozlacenou lebku z hromady 4
+* sp, křišťálové koule, bronzovou korunu a mramorové vázy z hromady 5
+* cp a obsidiánové žezlo z hromady 6
 
-In addition, the **amber golem** attacks any creature that disturbs any of the piles or approaches the crack in the wall. Modify the golem's statistics as follows:
+Jantarový golem (**amber golem**) navíc zaútočí na každého tvora, který kteroukoli z hromad naruší nebo se přiblíží k trhlině ve zdi. Statistiky golema upravte následovně:
 
-* It has the AC and hit points of an **iron golem**.
-* It has the Strength and ***slam*** attack of an **iron golem**.
-* When it uses its ***multiattack***, it can replace one use of its ***slam*** with a use of its ***slow*** ability.
-* Its ***slow*** ability affects all creatures it can see within 20 feet of it.
+* Má AC a HP železného golema (**iron golem**).
+* Má Strength a útok ***slam*** železného golema (**iron golem**).
+* Když použije svou akci ***multiattack***, může jedno použití útoku ***slam*** nahradit použitím své schopnosti ***slow***.
+* Jeho schopnost ***slow*** působí na všechny tvory do 20 stop od něj, které vidí.
 
-> [!combat]- **Combat - The Treasury**  
-> **Combat Level**: Mild
-> **Expected Character Level**: 8
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
-> **Expected HP Consumption:** 20%
+> [!combat]- **Boj – Pokladnice**  
+> **Úroveň boje**: Mírný
+> **Očekávaná úroveň postav**: 8
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
+> **Očekávaná ztráta HP:** 20 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Amber Golem | 1 | 1 | 1 | 1 |
 > 
-> ### **Balancing:**
-> If you have fewer or more than 5 players, modify the encounter in the following ways:
+> ### **Vyvážení:**
+> Pokud máte méně nebo více než 5 hráčů, upravte střetnutí následovně:
 >
-> | Number of Players | Modification |
+> | Počet hráčů | Úprava |
 > |-|-|
-> | 3 | Reduce the **amber golem's** hit points to 153. Reduce the damage of its ***slam*** attack to 14 (3d4 + 7) bludgeoning damage. |
-> | 4 | Reduce the **amber golem's** hit points to 184. Reduce the damage of its ***slam*** attack to 18 (2d10 + 7) bludgeoning damage. |
-> | 6 | Increase the **amber golem's** hit points to 236. Increase the damage of its ***slam*** attack to 21 (3d8 + 7) bludgeoning damage. |
+> | 3 | Snižte HP **amber golem** na 153. Snižte zranění jeho útoku ***slam*** na 14 (3d4 + 7) bludgeoning. |
+> | 4 | Snižte HP **amber golem** na 184. Snižte zranění jeho útoku ***slam*** na 18 (2d10 + 7) bludgeoning. |
+> | 6 | Zvyšte HP **amber golem** na 236. Zvyšte zranění jeho útoku ***slam*** na 21 (3d8 + 7) bludgeoning. |
 
-## S6c. Amber Vault
+## S6c. Jantarová klenba
 <span class="citation">This scene takes place in Chapter 13, Areas X41 and X42.</span>
 
-This area is largely as described in <span class="citation">X41. Fissure (p. 195)</span> and <span class="citation">X42. Amber Vault (p. 195)</span>. However, there are no crates or **vampire spawn** in this chamber. In addition, modify the east and south sarcophagi as described below.
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X41. Fissure (p. 195)</span> a <span class="citation">X42. Amber Vault (p. 195)</span>. V této komnatě však nejsou žádné bedny ani upíří zplozenci (**vampire spawn**). Východní a jižní sarkofág navíc upravte, jak je popsáno níže.
 
-> [!info]+ **East Sarcophagus (Tomb of Zhudun)**
-> If a player touches this sarcophagus, read:
+> [!info]+ **Východní sarkofág (Hrobka Zhuduna)**
+> Pokud se hráč tohoto sarkofágu dotkne, přečtěte:
 >
 > ---
 >
-> *As you touch this sarcophagus, the room melts away around you, to be replaced by the crest of a tall, stark hill. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*
+> *Když se dotknete tohoto sarkofágu, místnost se kolem vás rozplyne a nahradí ji temeno vysokého, holého kopce. Za vámi se proti krajině ostře rýsuje oblouk ukutý z krystalického jantaru a jeho průchod vyplňuje mihotavý jantarový odraz místnosti, z níž jste přišli.*
 >
-> *The hill overlooks a rugged and desolate landscape. The soil is a pale lavender, split by cold, raised veins of cold, bright blue that snake between the soft, rounded mountains that flow like waves across the land. The sky overhead is an inky black, filled only with thirteen distant stars whose cerulean light flickers coldly across the void.*
+> *Kopec shlíží na drsnou a pustou krajinu. Půda má bledě levandulovou barvu a protínají ji vystouplé žíly studené, jasné modři, které se vinou mezi měkkými, oblými horami, jež se krajinou valí jako vlny. Obloha nad vámi je inkoustově černá a je na ní jen třináct vzdálených hvězd, jejichž blankytné světlo chladně bliká prázdnotou.*
 >
-> *Beneath you, the hill shudders—then splits, forming a crevasse that steadily widens, revealing an immense, white eye below. Across the horizon, dozens, then hundreds of mounds, hills, and mountains do the same, splitting to reveal purple-irised eyes, each larger than a village—and some, miles in the distance, larger than even the greatest cities.*
+> *Kopec se pod vámi otřese – a pak se rozestoupí v trhlinu, která se vytrvale rozšiřuje a odhaluje pod sebou obrovské bílé oko. Na celém obzoru totéž činí desítky, pak stovky pahorků, kopců a hor; rozestupují se a odhalují oči s fialovými duhovkami, každé větší než vesnice – a některé, vzdálené celé míle, větší než i ta největší města.*
 >
-> *The eyes drift in their tectonic sockets, then, lazily, peer toward you. The entire planet rumbles with an alien, hollow voice that is at once a whisper and a shout, once which rings in both your ears and your mind.*
+> *Oči se pohybují ve svých tektonických důlcích a pak líně pohlédnou vaším směrem. Celá planeta zaduní cizím, dutým hlasem, který je zároveň šepotem i výkřikem a který vám zní v uších i v mysli.*
 >
-> ***I AM ZHUDUN, THE CORPSE STAR,*** the voice says. ***WHO COMES TO SEEK MY GIFT?***
->
-> ---
->
-> If the player expresses interest in Zhudun’s gift, it offers the player the power to “animate the ancient dead." To accept, the player must allow themselves to fall into the great hole of Zhudun’s pupil.
->
-> If the player passes through the amber archway or accepts Zhudun’s gift, the telepathic connection ends, and the player returns to their previous senses.
->
-> ***Zhudun’s Gift.*** A creature that accepts Zhudun’s gift gains the power to perform the Rite of Stolen Life once per day, which is largely as described in <span class="citation">Rite of Stolen Life (<em>Tomb of Annihilation</em> (p. 73))</span>. However, a creature transformed by this ritual into the walking dead has Intelligence, Wisdom, and Charisma scores of 6 and none of its former personality, and obeys its creator without question.
-
-> [!info]+ **South Sarcophagus (Tomb of Tenebrous)**
-> If a player touches this sarcophagus, read:
+> ***JSEM ZHUDUN, MRTVOLNÁ HVĚZDA,*** praví hlas. ***KDO PŘICHÁZÍ HLEDAT MŮJ DAR?***
 >
 > ---
 >
-> *As you touch this sarcophagus, the room melts away around you, to be replaced by a dark, ancient tomb. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.*
+> Pokud hráč o Zhudunův dar projeví zájem, Zhudun mu nabídne moc „oživovat dávné mrtvé“. Aby dar přijal, musí se hráč nechat spadnout do obrovské díry Zhudunovy zornice.
 >
-> *The walls of this tomb are lined with engravings of skeletal lords, mages, and generals commanding armies of the undead. A pair of pedestals stands before you, each carved from enormous, powder-white bones. Upon the left pedestal rests an ancient grimoire bound in human skin; upon the right rests a small metal box inscribed with hundreds of intertwining arcane symbols.*
+> Pokud hráč projde jantarovým obloukem nebo Zhudunův dar přijme, telepatické spojení skončí a hráč opět vnímá své skutečné okolí.
 >
-> ---
->
-> The grimoire and box are magically locked, and cannot be opened without Tenebrous’ assent.
->
-> The vestige of Tenebrous does not immediately greet the player when they arrive. Instead, Tenebrous emerges only if the player calls out to it, or if the player attempts to open the grimoire or box. When it does, read:
->
-> ---
->
-> *A towering figure steps forth from the shadows, more than thrice a man’s height. Its corpulent frame is laden with rot-bloated flesh and muscle, and dark sores cover its scarlet skin. Instead of a head, it bears the desiccated skull of a ram; behind it, ragged, batlike wings extend from its shoulders, while its thick-furred legs end with the cloven hooves of a goat.*
->
-> *"Begone," the figure rumbles. “You are not worthy of my gift."*
+> ***Zhudunův dar.*** Tvor, který Zhudunův dar přijme, získá moc jednou denně vykonat Obřad ukradeného života, který do značné míry odpovídá popisu v <span class="citation">Rite of Stolen Life (<em>Tomb of Annihilation</em> (p. 73))</span>. Tvor, kterého tento rituál promění v chodícího mrtvého, však má hodnoty Intelligence, Wisdom a Charisma 6, nezachová si nic ze své dřívější osobnosti a bez otázek poslouchá svého tvůrce.
+
+> [!info]+ **Jižní sarkofág (Hrobka Tenebrouse)**
+> Pokud se hráč tohoto sarkofágu dotkne, přečtěte:
 >
 > ---
 >
-> Tenebrous is willing to share the following information with the player if asked:
+> *Když se dotknete tohoto sarkofágu, místnost se kolem vás rozplyne a nahradí ji temná, prastará hrobka. Za vámi se proti krajině ostře rýsuje oblouk ukutý z krystalického jantaru a jeho průchod vyplňuje mihotavý jantarový odraz místnosti, z níž jste přišli.*
 >
-> * It is Tenebrous, the Shadow That Was.
-> * Its dark gift is the secret of lichdom—the key to “true immortality through undeath."
-> * The players are unworthy of its gift because (a) they are “too weak to deserve it" (i.e., they can’t cast 9th-level wizard spells), (b) their “hearts cannot bear its price" (i.e., they are of non-evil alignment), or (c) both. (Tenebrous refuses to elaborate on these reasons.)
-> * It has not blessed a mage with its gift in nearly four centuries. A player who succeeds on a DC 15 Charisma (Persuasion) check and entertains or amuses Tenebrous in some way can convince it to share that this mage was “the elf-girl, whose righteous fury had burned her soul black." Tenebrous shakes its head, mourning its “disappointment that even she could not complete her apotheosis." (Tenebrous is referring to Patrina, and her death at Kasimir’s hands when her ritual remained incomplete.) “And yet," he adds, chuckling darkly, “that is not dead which can eternal lie—and perhaps one day I shall be surprised." (Tenebrous, who is referring to Patrina’s entrapment within the *Sunsword’s* hilt, refuses to elaborate on this.)
-
-> [!lore]+ **The Vestige of Tenebrous**
-> The vestige of Tenebrous is the lost divinity of Orcus, the Demon Prince of Undeath. Orcus briefly ascended to godhood by discovering the Last Word, a word of power capable of destroying deities. In this capacity, Orcus named himself Tenebrous, but died when a group of adventurers used the Last Word against him. Although Orcus was later resurrected, the lost divinity of Tenebrous wandered the planes as a vestige, and was eventually captured and imprisoned by the wizards of the Amber Temple.
-### The Vampyr’s Sarcophagus
-If a player touches the **west sarcophagus** (the tomb of the Vampyr), read:
-
-<div class="description">
-<p>As you touch the sarcophagus, the room melts away around you, to be replaced by a stone chamber sixty feet across. Behind you, an arch forged of crystalline amber stands stark against the landscape, its archway filled with a shimmering, amber reflection of the room from whence you came.</p>
-<p>A tall, black tree stands at the far side of this room, surrounded by patches of dead, yellowed grass and swarms of gnarled, writhing roots. Its trunk weeps endless droplets of crimson blood, which collect in a circular stone canal. From there, the blood flows through four channels toward the room’s edges, where it drains into a deep, fathomless canal that encircles the chamber’s perimeter. Strange shapes and silhouettes swirl in the canal’s depths, briefly bubbling to the surface before sinking into the depths once more.</p>
-<p>The tree’s branches, dead and bare, bear no leaves or fruit—save for one: a luscious red apple that grows from the lowest branch.</p>
-</div>
-
-> [!abstract]+ **The Radiant Relics**
-> If the player carries the [[Character Creation#Faith—The Sunrise Medallion|Sunrise Medallion]] or [[Character Creation#Justice—The Broken Blade|Broken Blade]], the relic responds as follows:
+> *Stěny této hrobky pokrývají rytiny kostlivých pánů, mágů a vojevůdců, kteří velí armádám nemrtvých. Před vámi stojí dva podstavce, každý vyřezaný z obrovských kostí bílých jako křída. Na levém podstavci spočívá prastarý grimoár vázaný v lidské kůži; na pravém leží malá kovová skříňka pokrytá stovkami propletených magických symbolů.*
 >
-> * The medallion flickers with golden light, growing stronger and brighter as it approaches the bloody canal and, eventually, the *Sunsword* concealed beneath it.
-> * The broken blade emits a high-pitched hum and trembles violently, spinning like a compass needle in the direction of the bloody canal and, eventually, the *Sunsword* concealed beneath it.
-#### The Tree
-If the player approaches or interacts with the tree, or otherwise calls out to it, the vestige of the Vampyr emerges to greet them. Read or paraphrase:
-
-<div class="description">
-<p>A knot across the tree’s trunk stirs—then <em>lifts</em>, revealing itself to be the head of an enormous black snake, its length as thick as a man’s torso. The snake’s deep, crimson eyes turn to face you, and a night-black tongue flickers from its fanged mouth.</p>
-<p>"Welcome, little visitor," the serpent hisses. “Have you the will and ambition to claim my gift?"</p>
-</div>
-
-The vestige of the Vampyr can share the following information:
-
-* It is the Vampyr, the gifter of eternal life through perfect undeath. “Many have sought eternal life," it hisses proudly, “but few are wise enough to seek eternal *youth*. For those few strong enough to claim it, my gift preserves them as they are—their beauty, their intellect, their power—forever."
-* Few are strong enough to claim its gift. The canal that surrounds this room is filled with the tormented souls of mortals who have died. “They have tasted Death," the Vampyr purrs, “and wish to be free of it. But they have not tasted my gift, and so remain chained to the grave for eternity. Only those who receive my gift can roam free, unshackled from the worms of the earth."
-* To accept its gift, a player must merely taste of the apple that grows upon the tree. "One bite," the Vampyr purrs, "and you shall know of the secrets of eternal life."
-
-If the player passes through the amber archway or accepts the Vampyr’s gift, the telepathic connection ends, and the player returns to their previous senses. 
-
-> [!info]+ **Accepting the Vampyr’s Gift**
-> The Vampyr’s dark gift is as described in <span class="citation">X42. Amber Vault (p. 195)</span>. However, a player that accepts the gift doesn’t gain an additional flaw.
-
-> [!info]+ **What the Vampyr Knows**
-> The vestige of the Vampyr recalls every creature it’s given its dark gift to, though it has no knowledge of the world beyond its sarcophagus or the existence of the inverted demiplane within its prison that contains the *Sunsword*.
-
-If the player rebuffs the Vampyr’s invitations, it laughs darkly and asks the player if they know “what awaits them after death." Regardless of the player's response, the Vampyr taunts the player with the fact that “their body shall rot in the ground, food for naught but worms." “Your legacy shall die," the Vampyr purrs, “and so you shall die a second time—as though you had never walked the earth at all." 
-
-If the player shared their expectation of an afterlife, the Vampyr adds: “Even should your spirit be taken to the choruses of the Upper Planes, your being shall stagnate; you shall no longer learn or grow or accomplish or *matter*, apart from the energy and change and *life* that made your existence worthwhile. And should you find yourself instead amidst the Lower Planes . . . “ The Vampyr chuckles. “Then you may wish you had never been born at all."
-#### The Canal of Blood
-If the player approaches or inspects the canal of blood encircling the room, read:
-
-<div class="description">
-<p>A churning sea of ethereal figures swirls within the bloody depths, their limbs and claw-like fingers stretching forth in desperate pleas. From time to time, their faces bubble forth to the canal’s surface, shrieking silently in despair, before sinking back into the whirling morass.</p>
-</div>
-
-If the player has a passive Wisdom (Perception) score of 15 or greater, succeeds on a DC 15 Wisdom (Perception) check, or submerges their head in the canal, add:
-
-<div class="description">
-<p>Below the wretched souls, in the depths of the canal, a weak golden light emanates from the space beneath the floor.</p>
-</div>
-
-If the player tries to swim to the bottom of the bloody canal, read:
-
-<div class="description">
-<p>You plunge into the bloody depths, pushing past dozens of writhing specters. Their desperate moans echo through your ears, their ethereal fingers grasping for purchase around your limbs. You feel a tug, and a sudden cold—and look back to see a skull-faced specter gripping your legs.</p>
-</div>
-
-The player can escape the **specter’s** grasp by succeeding on a DC 5 Strength (Athletics) check, reducing it to 11 hit points or fewer, or dealing it any amount of radiant damage. 
-
-The first time the player fails to escape, roll initiative. On each of the specter’s turns, it attacks the player with its ***life drain***. On initiative count 20 of each round except the first, two more **specters** emerge from the depths to approach the player, attempting to grapple the player on initiative count 0. A specter that successfully grapples the player attacks on subsequent turns with its ***life drain.*** A specter flees if reduced to 11 hit points or fewer, or if it takes any amount of radiant damage.
-
-If the player reaches the bottom of the canal, which lies forty feet beneath the surface, read:
-
-<div class="description">
-<p>Below you, the bloody depths abruptly stop, ending with a rippling, shifting membrane. A faint golden light fills the open air beyond.</p>
-</div>
-
-If the player continues past the bottom of the bloody canal, continue to [[#The Stolen Sword]].
-#### The Stolen Sword
-When a player first enters this area, read:
-
-<div class="description">
-<p>Your body breaks the blood’s surface, and gravity abruptly reverses, pulling you into the open air beyond—and a near-perfect reflection of the chamber above, including the silent amber archway. Rather than blood-filled canals, however, the chamber’s ancient, cracked channels are empty and dry, flanked by pale, tender grasses that stand like silent sentries. No black roots pierce the stones of this pavilion; instead, where the black tree once stood, an old lavender cloth lies upon a carved stone pedestal. Something glints a metallic silver beneath the swaddling cloth.</p>
-</div>
-
-The folded lavender cloth holds the broken hilt of the *Sunsword*. If the player reveals the hilt, read:
-
-<div class="description">
-<p>The cloth pulls away, revealing a broken platinum sword hilt, its gleaming metal untarnished by age or wear. Its crossguard curves upward like an eagle's wings, flaring sharply around a sunburst-shaped guard set with a large, deep blue sapphire.</p>
-<p>The sword’s blade seems to have been broken. A half-inch of jagged crystal thrusts forth from the platinum hilt, then ends abruptly in empty air.</p>
-</div>
-
-If the player picks up or touches the blade, read:
-
-<div class="description">
-<p>The sapphire set into the sword’s guard kindles to life, shades of deep purple shimmering within its depths. You feel a shifting presence touch your thoughts, carrying with it a feeling of surprise—followed by fierce, piercing joy.</p>
-</div>
-
-> [!info]+ **Patrina's Phylactery**
-> The *Sunsword* is Patrina’s unfinished phylactery, and contains her disembodied soul. While Patrina’s soul resides within the *Sunsword’s* hilt, it has the properties described in <span class="citation">Sunsword (p. 223)</span>, with the following changes:
+> ---
 >
-> * It can’t be attuned to, and its wielder can’t use it as a *sun blade*. 
-> * It is a neutral evil weapon with an Intelligence of 20, a Wisdom of 17, and a Charisma of 16.
-> * It has no sentience of its own, and derives its sentience from Patrina’s soul. (It otherwise has all of the *Sunsword*’s senses and abilities as a sentient magic item.)
-> * While inhabiting the *Sunsword*, Patrina pretends to have the personality described in <span class="citation">Sunsword (p. 223)</span> in order to convince the players to bring the sword out of Vampyr's sarcophagus.
+> Grimoár i skříňka jsou magicky uzamčené a bez Tenebrousova svolení je nelze otevřít.
+>
+> Pozůstatek Tenebrouse hráče po jeho příchodu hned nepozdraví. Tenebrous se vynoří teprve tehdy, když na něj hráč zavolá nebo se pokusí otevřít grimoár či skříňku. Když se tak stane, přečtěte:
+>
+> ---
+>
+> *Ze stínů vystoupí tyčící se postava, víc než třikrát vyšší než člověk. Její obtloustlé tělo obtěžkává maso a svalstvo nafouklé hnilobou a šarlatovou kůži pokrývají tmavé vředy. Místo hlavy má vyschlou lebku berana; za ní se z ramen rozpínají potrhaná netopýří křídla a její nohy porostlé hustou srstí končí rozštěpenými kozími kopyty.*
+>
+> *„Odejdi,“ zaduní postava. „Mého daru nejsi hoden.“*
+>
+> ---
+>
+> Tenebrous je ochoten na požádání hráči prozradit následující:
+>
+> * Je to Tenebrous, Stín, jenž byl.
+> * Jeho temným darem je tajemství lichství – klíč k „pravé nesmrtelnosti skrze nemrtvost“.
+> * Hráči nejsou jeho daru hodni, protože (a) jsou „příliš slabí, aby si ho zasloužili“ (tj. neumějí sesílat čarodějná kouzla 9. úrovně), (b) „jejich srdce neunesou jeho cenu“ (tj. nemají zlé přesvědčení), nebo (c) z obou důvodů. (Tenebrous odmítá tyto důvody blíže vysvětlit.)
+> * Svým darem nepožehnal žádnému mágovi téměř čtyři staletí. Hráč, který uspěje v ověření Charisma (Persuasion) se DC 15 a nějakým způsobem Tenebrouse pobaví nebo rozptýlí, ho může přimět, aby prozradil, že tím mágem byla „ta elfí dívka, jejíž spravedlivá zuřivost spálila její duši do černa“. Tenebrous zavrtí hlavou a truchlí nad svým „zklamáním, že ani ona nedokázala dovršit své zbožštění“. (Tenebrous mluví o Patrině a o její smrti rukou Kasimira, když její rituál zůstal nedokončen.) „A přece,“ dodá s temným uchechtnutím, „není mrtvé to, co věčně odpočívá – a možná mě jednoho dne něco překvapí.“ (Tenebrous, který mluví o Patrinině uvěznění v jílci *Slunečního meče*, to odmítá blíže vysvětlit.)
 
-If the player passes through the amber archway while carrying the *Sunsword*’s hilt, read:
+> [!lore]+ **Pozůstatek Tenebrouse**
+> Pozůstatek Tenebrouse je ztracené božství Orcuse, démonického prince nemrtvých. Orcus se nakrátko povznesl na boha tím, že objevil Poslední slovo, slovo moci schopné zničit božstva. Jako bůh se Orcus nazval Tenebrous, ale zemřel, když proti němu skupina dobrodruhů Poslední slovo použila. Ačkoli byl Orcus později vzkříšen, ztracené božství Tenebrouse bloudilo sférami jako pozůstatek, až je nakonec čarodějové Jantarového chrámu lapili a uvěznili.
+### Vampyrův sarkofág
+Pokud se hráč dotkne **západního sarkofágu** (hrobky Vampyra), přečtěte:
 
 <div class="description">
-<p>You feel another stab of fierce, rippling joy—followed by deep, malevolent satisfaction.</p>
+<p>Když se dotknete sarkofágu, místnost se kolem vás rozplyne a nahradí ji kamenná komnata o průměru šedesát stop. Za vámi se proti krajině ostře rýsuje oblouk ukutý z krystalického jantaru a jeho průchod vyplňuje mihotavý jantarový odraz místnosti, z níž jste přišli.</p>
+<p>Na vzdálené straně komnaty stojí vysoký černý strom, obklopený chomáči mrtvé, zežloutlé trávy a spletí pokroucených, svíjejících se kořenů. Z jeho kmene bez ustání kanou kapky karmínové krve, které se sbírají v kruhovém kamenném korytě. Odtud krev proudí čtyřmi strouhami k okrajům komnaty, kde stéká do hlubokého, bezedného kanálu, jenž obepíná celý její obvod. V hlubinách kanálu víří podivné tvary a siluety, na okamžik vybublají k hladině a pak opět klesnou do hlubin.</p>
+<p>Mrtvé, holé větve stromu nenesou žádné listí ani plody – až na jediný: šťavnaté červené jablko, které roste na nejnižší větvi.</p>
 </div>
 
-### Patrina’s Revenge
-If a player exits [[#The Vampyr’s Sarcophagus]] after obtaining the *Sunsword*, read or paraphrase the following text aloud to the other players, replacing “\_\_\_\_\_\_\_\_\_" with the exiting player’s name:
+> [!abstract]+ **Zářivé relikvie**
+> Pokud hráč nese [[Character Creation#Faith—The Sunrise Medallion|Medailon východu slunce]] nebo [[Character Creation#Justice—The Broken Blade|Zlomenou čepel]], relikvie zareaguje takto:
+>
+> * Medailon zablikne zlatým světlem, které sílí a jasní, jak se blíží ke krvavému kanálu a nakonec k *Slunečnímu meči* ukrytému pod ním.
+> * Zlomená čepel vydá vysoký, pronikavý bzukot a prudce se roztřese; otáčí se jako střelka kompasu směrem ke krvavému kanálu a nakonec k *Slunečnímu meči* ukrytému pod ním.
+#### Strom
+Pokud se hráč ke stromu přiblíží, nějak s ním naloží nebo na něj zavolá, vynoří se pozůstatek Vampyra, aby ho pozdravil. Přečtěte nebo převyprávějte:
 
 <div class="description">
-<p>You watch as &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;’s hand sinks into the sarcophagus, the amber around it rippling like water. Then, slowly, as &#95;&#95;&#95;&#95;&#95;&#95;&#95;’s eyes open once more, their hand slowly withdraws from the amber’s surface—this time, with fingers wrapped around a platinum sword hilt.</p>
+<p>Suk na kmeni stromu se pohne – a pak se <em>zvedne</em>; ukáže se, že je to hlava obrovského černého hada, silného jako lidský trup. Hadovy temné karmínové oči se obrátí k vám a z jeho tesáky ozbrojené tlamy vyšlehne jazyk černý jako noc.</p>
+<p>„Vítej, malý návštěvníku,“ zasyčí had. „Máš dost vůle a ctižádosti přijmout můj dar?“</p>
 </div>
 
-At a suitable moment after a player withdraws the *Sunsword* from the sarcophagus, but before they exit <span class="citation">X42. Amber Vault (p. 195)</span>, Patrina’s spirit manifests from the hilt. Read:
+Pozůstatek Vampyra může prozradit následující:
+
+* Je to Vampyr, dárce věčného života skrze dokonalou nemrtvost. „Mnozí hledali věčný život,“ syčí hrdě, „ale jen málokdo je dost moudrý, aby hledal věčné *mládí*. Těm několika, kdo jsou dost silní, aby si ho vzali, můj dar zachová, jací jsou – jejich krásu, jejich intelekt, jejich moc – navždy.“
+* Jen málokdo je dost silný, aby jeho dar přijal. Kanál, který obepíná tuto komnatu, je plný zmučených duší smrtelníků, kteří zemřeli. „Okusili Smrt,“ přede Vampyr, „a touží se jí zbavit. Ale neokusili můj dar, a tak zůstávají navěky připoutáni k hrobu. Jen ti, kdo přijmou můj dar, mohou volně bloudit, zbaveni okovů hlíny a červů.“
+* Aby hráč jeho dar přijal, stačí mu ochutnat jablko, které na stromě roste. „Jediné kousnutí,“ přede Vampyr, „a poznáš tajemství věčného života.“
+
+Pokud hráč projde jantarovým obloukem nebo Vampyrův dar přijme, telepatické spojení skončí a hráč opět vnímá své skutečné okolí. 
+
+> [!info]+ **Přijetí Vampyrova daru**
+> Vampyrův temný dar odpovídá popisu v <span class="citation">X42. Amber Vault (p. 195)</span>. Hráč, který dar přijme, však nezíská žádnou další vadu.
+
+> [!info]+ **Co ví Vampyr**
+> Pozůstatek Vampyra si pamatuje každého tvora, jemuž dal svůj temný dar, nic však neví o světě za hranicemi svého sarkofágu ani o existenci převráceného poloplánu uvnitř svého vězení, v němž se nachází *Sluneční meč*.
+
+Pokud hráč Vampyrova lákání odmítne, Vampyr se temně zasměje a zeptá se ho, zda ví, „co ho čeká po smrti“. Bez ohledu na odpověď se Vampyr hráči posmívá tím, že „jeho tělo shnije v zemi, potrava jen pro červy“. „Tvůj odkaz zemře,“ přede Vampyr, „a tak zemřeš podruhé – jako bys po zemi nikdy vůbec nechodil.“ 
+
+Pokud hráč prozradil, že očekává posmrtný život, Vampyr dodá: „I kdyby byl tvůj duch přijat do chórů Upper Planes, tvá bytost ustrne; už se nebudeš učit ani růst, nic nedokážeš a nebudeš nic *znamenat*, odtržen od energie, proměny a *života*, které tvou existenci činily hodnou žití. A pokud se místo toho ocitneš v Lower Planes…“ Vampyr se uchechtne. „Pak si možná budeš přát, aby ses nikdy nenarodil.“
+#### Krvavý kanál
+Pokud se hráč přiblíží ke krvavému kanálu, který obepíná místnost, nebo si ho prohlédne, přečtěte:
 
 <div class="description">
-<p>The hilt stirs—at first twitching gently, then lurching violently. The sapphire at the center of its guard shimmers, then flares a deep, malevolent violet.</p>
-<p>A thin stream of shadow floods forth from the sapphire, gathering and rising in the air until it forms a feminine silhouette: a tall, slender woman with long, raven-black hair, dusky skin, and long, pointed ears.</p>
-<p>"Now, that’s better," the woman purrs, her violet eyes flashing. She extends her arms, admiring her fingers and palms. “It’s been <em>so</em> long since I last tasted fresh air."</p>
+<p>V krvavých hlubinách víří kypící moře éterických postav, které v zoufalých prosbách natahují údy a prsty podobné drápům. Tu a tam se jejich tváře vybublají na hladinu kanálu, němě ječí v zoufalství a pak se znovu propadnou do vířícího bahna.</p>
+</div>
+
+Pokud má hráč pasivní hodnotu Wisdom (Perception) 15 nebo vyšší, uspěje v ověření Wisdom (Perception) se DC 15 nebo ponoří hlavu do kanálu, dodejte:
+
+<div class="description">
+<p>Pod ubohými dušemi, v hlubinách kanálu, vyzařuje z prostoru pod podlahou slabé zlaté světlo.</p>
+</div>
+
+Pokud se hráč pokusí doplavat na dno krvavého kanálu, přečtěte:
+
+<div class="description">
+<p>Ponoříte se do krvavých hlubin a prodíráte se kolem desítek svíjejících se strašidel. Jejich zoufalé sténání se vám rozléhá v uších a jejich éterické prsty se snaží zachytit vašich údů. Ucítíte tah a náhlý chlad – a když se ohlédnete, vidíte strašidlo s lebkou místo tváře, které vám svírá nohy.</p>
+</div>
+
+Hráč může uniknout sevření strašidla (**specter**), pokud uspěje v ověření Strength (Athletics) se DC 5, srazí jeho HP na 11 či méně nebo mu způsobí jakékoli radiant damage. 
+
+Když se hráči uniknout poprvé nepodaří, hoďte na iniciativu. V každém tahu strašidla na hráče útočí svým ***life drain***. Na iniciativě 20 každého kola kromě prvního se z hlubin vynoří další dvě strašidla (**specters**), přiblíží se k hráči a na iniciativě 0 se ho pokusí sevřít. Strašidlo, které hráče úspěšně sevře, útočí v dalších tazích svým ***life drain.*** Strašidlo uprchne, pokud jeho HP klesnou na 11 či méně nebo pokud utrpí jakékoli radiant damage.
+
+Pokud hráč dosáhne dna kanálu, které leží čtyřicet stop pod hladinou, přečtěte:
+
+<div class="description">
+<p>Pod vámi krvavé hlubiny náhle končí zvlněnou, přelévající se blánou. Prostor za ní naplňuje slabé zlaté světlo.</p>
+</div>
+
+Pokud hráč pokračuje za dno krvavého kanálu, pokračujte k [[#Ukradený meč|Ukradený meč]].
+#### Ukradený meč
+Když hráč poprvé vstoupí do této oblasti, přečtěte:
+
+<div class="description">
+<p>Vaše tělo prorazí hladinu krve a gravitace se náhle obrátí; vtáhne vás do volného vzduchu za ní – do téměř dokonalého odrazu komnaty nahoře, včetně tichého jantarového oblouku. Místo kanálů plných krve jsou však prastaré, popraskané strouhy komnaty prázdné a suché a lemují je bledé, jemné trávy, které stojí jako tiché stráže. Kameny tohoto pavilonu neprobodávají žádné černé kořeny; tam, kde kdysi stál černý strom, leží na vytesaném kamenném podstavci stará levandulová látka. Pod zavinující látkou se cosi kovově stříbřitě leskne.</p>
+</div>
+
+Složená levandulová látka ukrývá zlomený jílec *Slunečního meče*. Pokud hráč jílec odhalí, přečtěte:
+
+<div class="description">
+<p>Látka se odhrne a odhalí zlomený platinový jílec meče, jehož lesklý kov nepoznamenal věk ani opotřebení. Jeho záštita se zvedá vzhůru jako orlí křídla a ostře se rozevírá kolem štítku ve tvaru slunečního paprsku, do něhož je zasazen velký, temně modrý safír.</p>
+<p>Čepel meče se zdá zlomená. Z platinového jílce trčí půl palce zubatého krystalu a pak náhle končí v prázdném vzduchu.</p>
+</div>
+
+Pokud hráč čepel zvedne nebo se jí dotkne, přečtěte:
+
+<div class="description">
+<p>Safír zasazený do záštity meče ožije a v jeho hlubinách se zatřpytí odstíny temné purpurové. Ucítíte, jak se vašich myšlenek dotkne pohyblivá přítomnost, která s sebou nese pocit překvapení – a pak divokou, pronikavou radost.</p>
+</div>
+
+> [!info]+ **Patrinino fylakterium**
+> *Sluneční meč* je Patrininým nedokončeným fylakteriem a obsahuje její odtělesněnou duši. Dokud Patrinina duše přebývá v jílci *Slunečního meče*, má vlastnosti popsané v <span class="citation">Sunsword (p. 223)</span>, s těmito změnami:
+>
+> * Nelze se s ním sladit (attune) a jeho nositel ho nemůže používat jako *sun blade*. 
+> * Je to neutrálně zlá (neutral evil) zbraň s Intelligence 20, Wisdom 17 a Charisma 16.
+> * Nemá žádné vlastní vědomí a své vědomí odvozuje od Patrininy duše. (Jinak má všechny smysly a schopnosti *Slunečního meče* jako vnímavého magického předmětu.)
+> * Dokud Patrina obývá *Sluneční meč*, předstírá, že má osobnost popsanou v <span class="citation">Sunsword (p. 223)</span>, aby přesvědčila hráče, aby meč vynesli z Vampyrova sarkofágu.
+
+Pokud hráč projde jantarovým obloukem s jílcem *Slunečního meče*, přečtěte:
+
+<div class="description">
+<p>Ucítíte další bodnutí divoké, vlnící se radosti – následované hlubokým, zlovolným zadostiučiněním.</p>
+</div>
+
+### Patrinina pomsta
+Pokud hráč opustí [[#Vampyrův sarkofág|Vampyrův sarkofág]] poté, co získal *Sluneční meč*, přečtěte či převyprávějte ostatním hráčům nahlas následující text a „\_\_\_\_\_\_\_\_\_“ nahraďte jménem vycházejícího hráče:
+
+<div class="description">
+<p>Sledujete, jak se ruka &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95; noří do sarkofágu a jantar se kolem ní vlní jako voda. Pak, když &#95;&#95;&#95;&#95;&#95;&#95;&#95; znovu otevře oči, se ruka pomalu vynoří z povrchu jantaru – tentokrát s prsty sevřenými kolem platinového jílce meče.</p>
+</div>
+
+Ve vhodnou chvíli poté, co hráč vytáhne *Sluneční meč* ze sarkofágu, ale předtím, než opustí <span class="citation">X42. Amber Vault (p. 195)</span>, se z jílce zhmotní Patrinin duch. Přečtěte:
+
+<div class="description">
+<p>Jílec se pohne – nejprve se jemně zachvěje, pak sebou prudce škubne. Safír uprostřed jeho záštity se zatřpytí a pak vzplane temnou, zlovolnou fialovou.</p>
+<p>Ze safíru vytryskne tenký proud stínu, shromažďuje se a stoupá do vzduchu, až vytvoří ženskou siluetu: vysokou, štíhlou ženu s dlouhými havraně černými vlasy, tmavou pletí a dlouhýma, špičatýma ušima.</p>
+<p>„Tak, to je lepší,“ zapřede žena a její fialové oči zablesknou. Natáhne paže a obdivuje své prsty a dlaně. „Je to <em>tak</em> dlouho, co jsem naposledy ochutnala čerstvý vzduch.“</p>
 </div>
 
 ![[PATRINA_transparent_sunsword.png]]
-<span class="credit">"Patrina" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+<span class="credit">„Patrina“ – autor: Caleb Cleveland. Podpořte ho na <a href="https://patreon.com/calebisdrawing/">Patreonu!</a></span>
 
-Patrina greets the players with mocking warmth, thanking them for freeing her from her “lengthy imprisonment." “You’ve truly no idea how *unpleasant* it is to have your soul trapped within an inanimate object for nearly four hundred years," she bemoans, inspecting her fingernails carefully, “especially when that object is hidden inside of an isolated demiplane, with no creature to talk to but the maddened ghost of the first creature that thought bloodsucking was some *groundbreaking* new idea."
+Patrina hráče pozdraví s posměšnou vřelostí a poděkuje jim, že ji vysvobodili z jejího „dlouhého věznění“. „Vážně nemáte ponětí, jak *nepříjemné* je mít duši uvězněnou v neživém předmětu skoro čtyři sta let,“ naříká a pečlivě si prohlíží nehty, „zvlášť když je ten předmět ukrytý v odlehlém poloplánu a jediný tvor, se kterým můžete mluvit, je šílený duch prvního tvora, kterého napadlo, že sání krve je nějaký *převratný* nový nápad.“
 
-***Patrina’s Schemes.*** Patrina is glad to share the following information if prompted or asked, pausing as necessary or appropriate to allow the players to respond:
+***Patrininy plány.*** Patrina na pobídnutí či dotaz ráda prozradí následující a podle potřeby či vhodnosti se odmlčí, aby hráčům dala příležitost odpovědět:
 
-* She is Patrina Velikovna, the sister of Kasimir Velikov. 
-* More than four hundred years ago (“as my baby brother no doubt has told you," Patrina sniffs), “Old King Barov" of the von Zarovich family decided to shake down the dusk elves for "pocket change." "Dear Uncle Erevan didn't like that," she says, showing white teeth in a grim, predatory smile. "And Barov didn't like that he disliked it. And so, dear Uncle Lion Cub found his family put to the sword, lands pillaged and destroyed, babes dashed across the walls—all of those *lovely* parts of war.
-* "It was in the aftermath of Erevan's downfall that dear Kasimir and I came of age," she continues. "Imagine this: You're a dainty, naive, young girl a mere century old, and all you see around you are your own beloved people, their backs breaking in Old King Barov's labor camps. What's a girl to do?"
-* Whether the players respond or not, Patrina continues: "I won't claim the glory or honor of being the first to call for rebellion, but I'd gladly claim the glory of being among the first when Barov’s son took the throne." She chuckles darkly, a low, throaty sound. "We thought him a naive starling—scarcely fifty summers old. How wrong we were."
-* She continues: "He broke us again, of course. Left us to the mercy of his favorite little travelers—the Vistani, who you may have met. Did you know that's where the names 'Velikov' and ‘Velikovna’ come from? Dear Kasimir feared that Strahd might learn of our relationship to dear Uncle, and suggested we take the name of the man whose caravan had taken us in." She rolls her eyes. “In retrospect, carrying out the traditional Vistani blood rite to *officially* become parts of the Velikov clan might have been a step too far, but my brother has always been one for *sentiment.*
-* “Of course," Patrina adds, “when the Vistani bore us to the valley, it soon became clear that this was to be our prison—and, in time, our graves." She smiles. “Thankfully, a chance encounter with a knight, a few drinks, and a *touch* of enchantment allowed me to learn of a temple high in the mountains—one that held the secrets to excising the scourge of the von Zaroviches and returning my people to their proper place."
-* She sniffs. "Naturally, the old ghost I found here was suspicious about me—but even he crumbled in the end. I had an entire playground of new magic to explore, and I knew that another stupid, selfish old man wasn't about to stop me from getting what was mine." She shrugs. "So I studied. I learned. I waited. And by the time he found out… Well, by then, it was too late, wasn't it?"
-* "With dear Exethanter gone," she continues, "the future was mine for the taking. Most of the vestiges here were pathetic, offering only tainted scraps of power, but one..." She shudders with delight. "One offered *so much more*. Perhaps you've encountered it?"
-* If a player offers any name but "Tenebrous," Patrina is irritated and snaps, "A fool's answer. No, I speak of the vestige of Tenebrous—the gatekeeper of *true* power." If the player names Tenebrous, she nods smugly with a delighted smirk. "Oh, yes. And it wasn't power that would claim and devour me, like so many of these other weaklings offered. No; this was power that had to be *earned*. And I knew I wasn't yet worthy of it."
-* "In the meantime," Patrina continues, "dear Strahd came to the valley, as I'd long expected. By now, I'd realized that von Zarovich himself was only a man—a puppet of the age. If I were to kill him, one of his generals would rise up to take his place. My people would still be entrapped, weak, and squabbling for scraps. No; I realized that if I wanted to claim my people’s future, I needed to *use* that throne Zarovich had erected—not merely vacate it."
-* "Strahd may have been mature for a human," Patrina continues, "but he was so transparently *mortal*, as all humans are. So terrified of death and age—when I finally gained an audience with him, it was easy to prey upon that fear, to nurture it until it became a monster ready to devour his heart. He would have done anything to escape it, then—and I gave him a way out." 
-* "He joined me to visit the Temple," she adds, “at my invitation, mind you. He communed with Tenebrous as I had—though he insisted upon visiting with the other vestiges within the temple's vault. It was his own humble curiosity, he assured me; a general, wishing to know of threats within his realm. I indulged his whims, a mistake I now regret."
-* "You may understand my shock, then, when he denied Tenebrous's gift. He claimed, at least then, that matters of empire claimed his attention, preventing him from further delving into the study of magic. I thought it a trick of the light, but there was a glint of hunger in his eyes as he beheld the Vampyr's sarcophagus."
-* "And then—the Federovna girl." Patrina’s mouth twists in distaste. "Strahd’s darling little brother, the accursed prince, finds this comely little village girl and spirits her away to the castle. Strahd spends all of his spare time entertaining the happy couple—but I knew the lust in his eyes for what it was. Our lessons in magic dwindled, and soon ceased. I *bored* him now; in her, he had found a treasure that surpassed any I could offer him." Patrina takes a sharp breath. “And then—the wedding. The day the skies turned red. The day he ascended far beyond my power."
-* Pausing, Patrina shakes her head, then continues: "When I learned what he had become, I redoubled my studies of the dark arts. I knew that he had now grown beyond my power to control. And so I began to pursue Tenebrous's gift more vigorously—until, soon, I had assembled all of the pieces I needed to finalize its enactment."
-* "Tell me," she asks, "do you know the two ingredients of lichdom?" Regardless of the players’ response, Patrina laughs, continuing: "It's simple, really: a prepared phylactery—an object to house your soul—and a potion of transformation. The former, I had already prepared. Oh, it was a *delight* to think of housing my soul within the one thing that now struck fear into Strahd’s heart—his father’s broken blade of searing sunlight, its hilt enchanted and wrought from unbreakable platinum." She smiles ferally. “And to hide it away in the one place to which his heart would never return, and the one place where he would forever fear to tread?" (If the players point out the canal of bloody souls, Patrina nods delightedly. “Death," she hisses, her eyes lighting up, “has always been his source of greatest terror.")
-* “As for the potion . . . " Her eyes fall upon Kasimir (if present), and she shakes her head, tutting with disappointment. “I was betrayed and killed before I could drink it. Eight lives, sacrificed to brew it—wasted." (If the players suggest she sacrificed other dusk elves to brew the potion, she reacts with horror. “I would never harm my own people," she sniffs. “They have suffered enough; the future *belongs* to them. No; it was petty little _humans_ I claimed for my final experiment—_Barovians_, they called themselves, after the first monster of the Von Zarovich clan.")
+* Je Patrina Velikovna, sestra Kasimira Velikova. 
+* Před více než čtyřmi sty lety („jak vám můj bratříček nepochybně řekl,“ popotáhne Patrina) se „starý král Barov“ z rodu von Zarovich rozhodl oškubat soumračné elfy o „drobné“. „Drahému strýčkovi Erevanovi se to nelíbilo,“ řekne a ukáže bílé zuby v zachmuřeném, dravém úsměvu. „A Barovovi se nelíbilo, že se mu to nelíbí. A tak drahý strýček Lvíče zjistil, že jeho rodina padla pod mečem, země byla vydrancována a zničena, nemluvňata roztříštěna o zdi – všechny ty *rozkošné* stránky války.
+* „Právě v době po Erevanově pádu jsme s drahým Kasimirem dospívali,“ pokračuje. „Představte si to: jste křehké, naivní děvče, sotva stoleté, a kolem sebe vidíte jen svůj milovaný lid, jak si láme hřbety v pracovních táborech starého krále Barova. Co má takové děvče dělat?“
+* Ať hráči odpoví, nebo ne, Patrina pokračuje: „Nebudu si přisvojovat slávu či čest, že jsem první volala po vzpouře, ale ráda si přisvojím slávu, že jsem byla mezi prvními, když na trůn usedl Barovův syn.“ Temně se zasměje hlubokým, hrdelním zvukem. „Považovali jsme ho za naivní ptáče – sotva padesát let starého. Jak jsme se mýlili.“
+* Pokračuje: „Samozřejmě nás zase zlomil. Nechal nás na milost svým oblíbeným malým poutníkům – Vistani, s nimiž jste se možná setkali. Věděli jste, že odtud pocházejí jména ‚Velikov‘ a ‚Velikovna‘? Drahý Kasimir se bál, že by se Strahd mohl dozvědět o našem příbuzenství s drahým strýčkem, a navrhl, abychom přijali jméno muže, jehož karavana nás přijala.“ Protočí oči. „Zpětně vzato, vykonat tradiční vistanský krevní obřad, abychom se *oficiálně* stali součástí klanu Velikovů, bylo možná trochu moc, ale můj bratr byl vždycky *sentimentální*.“
+* „Samozřejmě,“ dodá Patrina, „když nás Vistani přivezli do údolí, brzy bylo jasné, že to má být naše vězení – a časem i naše hroby.“ Usměje se. „Naštěstí mi náhodné setkání s jedním rytířem, pár skleniček a *špetka* očarování umožnily dozvědět se o chrámu vysoko v horách – takovém, který skrýval tajemství, jak vyhubit metlu von Zarovichů a vrátit můj lid na jeho právoplatné místo.“
+* Popotáhne. „Ten starý duch, kterého jsem tu našla, byl vůči mně přirozeně podezíravý – ale nakonec se zlomil i on. Měla jsem celé hřiště nové magie k prozkoumání a věděla jsem, že další hloupý, sobecký stařec mi nezabrání získat, co mi patří.“ Pokrčí rameny. „Tak jsem studovala. Učila se. Čekala. A než na to přišel… No, to už bylo pozdě, ne?“
+* „Když byl drahý Exethanter pryč,“ pokračuje, „budoucnost byla moje. Většina zdejších pozůstatků byla ubohá a nabízela jen poskvrněné drobty moci, ale jeden…“ Zachvěje se rozkoší. „Jeden nabízel *mnohem víc*. Možná jste se s ním setkali?“
+* Pokud hráč uvede jakékoli jiné jméno než „Tenebrous“, Patrina se rozladí a odsekne: „Odpověď hlupáka. Ne, mluvím o pozůstatku Tenebrouse – strážci brány *pravé* moci.“ Pokud hráč Tenebrouse jmenuje, samolibě kývne s potěšeným úšklebkem. „Ach, ano. A nebyla to moc, která by si mě přivlastnila a pohltila, jakou nabízelo tolik těch ostatních slabochů. Ne; tohle byla moc, kterou bylo třeba si *zasloužit*. A já věděla, že jí ještě nejsem hodna.“
+* „Mezitím,“ pokračuje Patrina, „přišel do údolí drahý Strahd, jak jsem dlouho očekávala. Tou dobou jsem si už uvědomila, že sám von Zarovich je jen člověk – loutka své doby. Kdybych ho zabila, povstal by na jeho místo jeden z jeho generálů. Můj lid by byl stále uvězněný, slabý a hašteřil by se o drobty. Ne; uvědomila jsem si, že chci-li získat budoucnost svého lidu, musím ten trůn, který Zarovich vztyčil, *použít* – ne ho jen uprázdnit.“
+* „Strahd byl na člověka možná vyspělý,“ pokračuje Patrina, „ale byl tak průhledně *smrtelný*, jako všichni lidé. Tolik se děsil smrti a stáří – když jsem u něj konečně získala slyšení, bylo snadné živit se tím strachem, pěstovat ho, dokud se z něj nestala nestvůra připravená pohltit jeho srdce. Tehdy by udělal cokoli, aby mu unikl – a já mu dala únikovou cestu.“ 
+* „Navštívil se mnou chrám,“ dodá, „na mé pozvání, abyste rozuměli. Promlouval s Tenebrousem jako já – ačkoli trval na tom, že navštíví i ostatní pozůstatky v chrámové klenbě. Byla to jen jeho skromná zvědavost, ujišťoval mě; generál, který si přeje znát hrozby ve své říši. Vyhověla jsem jeho rozmarům, a to je chyba, které nyní lituji.“
+* „Možná tedy pochopíte můj šok, když Tenebrousův dar odmítl. Tvrdil, alespoň tehdy, že jeho pozornost poutají záležitosti říše a brání mu dál se nořit do studia magie. Myslela jsem, že je to jen klam světla, ale v jeho očích se zaleskl hlad, když hleděl na Vampyrův sarkofág.“
+* „A pak – ta Federovna.“ Patrina znechuceně zkřiví ústa. „Strahdův drahý mladší bratříček, prokletý princ, najde tohle hezounké vesnické děvče a odvede si ho na hrad. Strahd tráví všechen volný čas zabavováním šťastného páru – ale já tu touhu v jeho očích poznala, jaká byla. Naše lekce magie řídly a brzy ustaly. Teď jsem ho *nudila*; v ní našel poklad, který převyšoval cokoli, co jsem mu mohla nabídnout.“ Patrina se ostře nadechne. „A pak – svatba. Den, kdy nebe zrudlo. Den, kdy se povznesl daleko nad mou moc.“
+* Patrina se odmlčí, zavrtí hlavou a pak pokračuje: „Když jsem se dozvěděla, čím se stal, zdvojnásobila jsem své studium temných umění. Věděla jsem, že teď přerostl mou moc ho ovládat. A tak jsem začala usilovněji usilovat o Tenebrousův dar – dokud jsem brzy neměla pohromadě všechny kousky, které jsem potřebovala k jeho dovršení.“
+* „Řekněte mi,“ zeptá se, „znáte dvě přísady lichství?“ Bez ohledu na odpověď hráčů se Patrina zasměje a pokračuje: „Je to vlastně jednoduché: připravené fylakterium – předmět, který pojme vaši duši – a lektvar proměny. To první jsem už měla připravené. Ach, byla to taková *rozkoš* představovat si, že svou duši uložím do té jediné věci, která teď Strahdovi naháněla strach – do zlomené čepele žhnoucího slunečního světla jeho otce, s jílcem očarovaným a ukutým z nezničitelné platiny.“ Divoce se usměje. „A ukrýt ji na jediném místě, kam by se jeho srdce nikdy nevrátilo, a na jediném místě, kam by se navždy bál vkročit?“ (Pokud hráči ukážou na kanál krvavých duší, Patrina potěšeně kývne. „Smrt,“ zasyčí a oči se jí rozzáří, „byla vždycky jeho největším zdrojem hrůzy.“)
+* „Pokud jde o lektvar . . . “ Její oči padnou na Kasimira (je-li přítomen) a ona zavrtí hlavou a zklamaně zamlaská. „Byla jsem zrazena a zabita, než jsem ho stihla vypít. Osm životů obětovaných na jeho uvaření – promarněno.“ (Pokud hráči naznačí, že k uvaření lektvaru obětovala jiné soumračné elfy, zareaguje zděšeně. „Nikdy bych neublížila vlastnímu lidu,“ popotáhne. „Vytrpěli dost; budoucnost *patří* jim. Ne; pro svůj poslední experiment jsem si vzala ubohé malé _lidi_ – _Barovany_, jak si říkali, podle první nestvůry rodu von Zarovich.“)
 
-If Kasimir is present, Patrina smiles sweetly at him, her voice gaining a musical tone. “Fratricide can truly be a weight upon one’s soul—and not to mention *so* unbecoming." She spreads her hands, shadows wisping through the air to form a cloak across her shoulders. “But fear not, little brother. I’m pleased to share that I’ve thought of a way for you to suitably apologize—and you’ve even brought *friends* to help you do it."
+Pokud je Kasimir přítomen, Patrina se na něj sladce usměje a její hlas nabude zpěvného tónu. „Bratrovražda může opravdu tížit duši – nemluvě o tom, že je *tak* nevhodná.“ Rozpřáhne ruce a stíny se vzduchem rozvinou do pláště přes její ramena. „Ale neboj se, bratříčku. S radostí ti oznamuji, že jsem vymyslela způsob, jak se mi náležitě omluvit – a dokonce sis s sebou přivedl *přátele*, kteří ti s tím pomohou.“
 
-Patrina smiles. “You’ve brought me all the souls I need to finish what I started—and I’ve had nearly four centuries to make the preparations."
+Patrina se usměje. „Přivedli jste mi všechny duše, které potřebuji, abych dokončila, co jsem začala – a na přípravy jsem měla skoro čtyři staletí.“
 
-If asked, Patrina is glad to further boast of her plans:
+Na dotaz se Patrina ráda dál chlubí svými plány:
 
-* She intends to drain the players’ souls into the *Sunsword*, thereby allowing her to regain a body and complete her transformation into a **lich**.
-* Once she's done so, she'll consolidate her power within the Amber Temple, recover her spellbook, and find Strahd. "I shall find the source of his power over this land," she breathes, her eyes wide with delight, "take that power for my own, and *extinguish* him. Instead of a lord, his people shall know a *queen*— and the dusk elves shall rise again to sit atop the world, as we were destined to be."
+* Hodlá vysát duše hráčů do *Slunečního meče*, a získat tak zpět tělo a dokončit svou proměnu v licha (**lich**).
+* Jakmile to udělá, upevní svou moc v Jantarovém chrámu, získá zpět svou knihu kouzel a najde Strahda. „Najdu zdroj jeho moci nad touto zemí,“ vydechne s očima rozšířenýma rozkoší, „vezmu si tu moc pro sebe a *uhasím* ho. Místo pána bude jeho lid znát *královnu* – a soumrační elfové znovu povstanou, aby vládli světu, jak nám bylo souzeno.“
 
-***Patrina’s Temptation.*** When she has finished sharing her plans, and when the players have had an opportunity to respond, Patrina turns to Kasimir (if present), her expression softening. Read:
-
-<div class="description">
-<p>Patrina’s shadowed form flickers - then reappears alongside Kasimir, her hands resting gently on his shoulders.</p> 
-<p>“Kas," she murmurs. “Leave these outsiders to their fate, and join me to fight for a better future—for our people, for the losses we've suffered, and to avenge the wrongs done to us all."</p>
-<p>Kasimir flinches—and then hesitates, his gaze not quite meeting yours.</p>
-</div>
-
-The players can try to discourage Kasimir from accepting Patrina’s offer. If they do, Patrina makes any or all of the following arguments, which the players may attempt to rebut. Each time the players dispute one of Patrina’s arguments or make an affirmative argument of their own, have one of the arguing players make a DC 17 Charisma (Persuasion) check. The player makes the roll with advantage if their argument has a particularly strong logical or emotional appeal.
-
-Patrina might make one or more of the following arguments (in any order), moving to a new argument each time her previous argument succeeds or fails:
-
-* Patrina asks Kasimir whether his “tantrum in her laboratory" has achieved the results he had hoped for. “Did killing me bring back any of the humans who had already died?" she asks softly. “Did it help *their* people, the Barovians, let alone ours? Or did it lead only to greater calamity, with naught to show of it but blood and death?"
-* Patrina vows that only she can help Kasimir achieve vengeance against Strahd - and “the betrayer, Rahadin." “When Barov’s armies first laid waste to our forests, we vowed that, one day, his line would pay - and our people would have a home again," she hisses. “I never forgot that vow. Did you?"
-* Patrina warns Kasimir that Strahd is “surely aware" of his meddlings in the Amber Temple, and that it’s not long before he learns that Kasimir has found the hilt of King Barov’s broken *Brightblade*. “If he sees you with this hilt," she warns, “he will destroy you - and this time, not one of our people will survive. Only *I* can protect you; these outsiders will only bring you to ruin."
-* Patrina tells Kasimir that “only I can replicate the binding that once empowered King Barov’s *Brightblade* - and only I can repair and reforge it, so that we may wield the only weapon he has ever feared." 
-* Patrina asks Kasimir, softly, whether he knows where King Barov’s *Brightblade* came from. “It was Uncle Erevan’s *Moonblade*, perverted and reforged," she hisses. “Before Strahd’s pet wizard broke it, it held Erevan’s soul sealed within it. This weapon *belongs* to us; it is *ours* to wield. It is our legacy, our vengeance, our *birthright* - together."
-* Patrina promises that, upon her ascension, she’ll have the power to resurrect every female dusk elf Rahadin slaughtered. “Every mother, wife, sister, and daughter we lost that day," she whispers, “returned to the lives they were always meant to live. Would that not be worth any price?" (This is a lie. A player who succeeds on a DC 17 Wisdom (Insight) check sees Patrina’s lips twist slyly, her eyes glinting with amusement at her suggestion.)
-
-Track the number of successful Charisma (Persuasion) checks the players make, as well as the number of failures. If the players have previously befriended Kasimir, they start with up to two automatic successes. If the players have previously alienated Kasimir, they start with up to one automatic failure.
-
-If the players accumulate three successes before three failures, Kasimir rejects Patrina’s invitation. Read:
+***Patrinino pokušení.*** Když Patrina dokončí líčení svých plánů a hráči dostanou příležitost odpovědět, obrátí se Patrina ke Kasimirovi (je-li přítomen) a její výraz zjihne. Přečtěte:
 
 <div class="description">
-<p>Kasimir meets Patrina’s eyes. “You speak of a brighter future," he says, his voice tired. “But when I look into your eyes, I see only darkness and blood. It seems my sister died long before I killed you."</p>
-<p>Patrina’s eyes darken. “A pity," she rasps. “But then again, you were only ever another piece on the board."</p>
+<p>Patrinina zastíněná postava se mihne – a pak se objeví vedle Kasimira, ruce mu jemně položené na ramenou.</p> 
+<p>„Kasi,“ zamumlá. „Nech tyhle cizince jejich osudu a přidej se ke mně v boji za lepší budoucnost – za náš lid, za ztráty, které jsme utrpěli, a abychom pomstili křivdy, které se nám všem staly.“</p>
+<p>Kasimir sebou trhne – a pak zaváhá a jeho pohled se úplně nesetká s vaším.</p>
 </div>
 
-Otherwise, if the players accumulate three failures before three successes, Kasimir agrees to join Patrina in her efforts to claim power from Strahd - no matter the cost to the players’ lives. (“I’m sorry," he says guiltily, as he moves to stand beside her. “But I owe this to my people.")
+Hráči se mohou pokusit Kasimira od přijetí Patrininy nabídky odradit. Pokud tak učiní, předloží Patrina některé či všechny z následujících argumentů, které se hráči mohou pokusit vyvrátit. Pokaždé, když hráči zpochybní některý z Patrininých argumentů nebo předloží vlastní kladný argument, nechte jednoho z argumentujících hráčů provést ověření Charisma (Persuasion) se DC 17. Hráč hází s výhodou (advantage), pokud má jeho argument obzvlášť silný logický či citový apel.
 
-> [!abstract]+ **Players Shoot First**
-> If combat begins before Kasimir has made his decision, Patrina fights as described below, while Kasimir aids neither side, paralyzed by indecision. At the beginning of each of her turns, Patrina makes one of the arguments described above. If Patrina’s argument goes unrebutted, the players gain an automatic failure. Otherwise, continue tracking the players’ successes and failures until Kasimir makes a decision or Patrina dies.
+Patrina může předložit jeden či více z následujících argumentů (v libovolném pořadí) a k novému argumentu přejde pokaždé, když její předchozí argument uspěje nebo selže:
 
-***Patrina Attacks.*** When Kasimir makes his decision, when the players first move to depart the room or attack her, or at an otherwise suitable time, Patrina commences hostilities against the players. Read:
+* Patrina se Kasimira zeptá, zda jeho „záchvat vzteku v její laboratoři“ přinesl výsledky, v něž doufal. „Přivedlo moje zabití zpět některého z lidí, kteří už zemřeli?“ zeptá se tiše. „Pomohlo to *jejich* lidu, Barovanům, natož našemu? Nebo to vedlo jen k větší pohromě a nezbylo z toho nic než krev a smrt?“
+* Patrina přísahá, že jen ona může Kasimirovi pomoci dosáhnout pomsty na Strahdovi – a na „zrádci Rahadinovi“. „Když Barovova vojska poprvé zpustošila naše lesy, přísahali jsme, že jednoho dne jeho rod zaplatí – a náš lid bude mít znovu domov,“ zasyčí. „Na tu přísahu jsem nikdy nezapomněla. A ty?“
+* Patrina varuje Kasimira, že Strahd si je „jistě vědom“ jeho vměšování v Jantarovém chrámu a že nebude trvat dlouho, než se dozví, že Kasimir našel jílec zlomené *Zářivé čepele* krále Barova. „Pokud tě uvidí s tímhle jílcem,“ varuje, „zničí tě – a tentokrát nepřežije ani jeden z našeho lidu. Jen *já* tě mohu ochránit; tihle cizinci tě jen přivedou do zkázy.“
+* Patrina řekne Kasimirovi, že „jen já dokážu zopakovat spoutání, které kdysi dávalo moc *Zářivé čepeli* krále Barova – a jen já ji mohu opravit a znovu ukout, abychom mohli třímat jedinou zbraň, které se kdy bál“. 
+* Patrina se Kasimira tiše zeptá, zda ví, odkud *Zářivá čepel* krále Barova pochází. „Byla to strýčkova Erevanova *měsíční čepel*, zvrácená a znovu ukutá,“ zasyčí. „Než ji Strahdův mazlíček čaroděj zlomil, držela v sobě zapečetěnou Erevanovu duši. Tahle zbraň nám *patří*; je *naše*, abychom ji třímali. Je to náš odkaz, naše pomsta, naše *dědické právo* – společně.“
+* Patrina slíbí, že po svém povznesení bude mít moc vzkřísit každou soumračnou elfku, kterou Rahadin povraždil. „Každou matku, manželku, sestru a dceru, o kterou jsme toho dne přišli,“ zašeptá, „vrácenou do životů, které měly vždycky žít. Nestálo by to za jakoukoli cenu?“ (Je to lež. Hráč, který uspěje v ověření Wisdom (Insight) se DC 17, uvidí, jak se Patrininy rty potutelně zkřiví a její oči se při tom návrhu pobaveně zalesknou.)
+
+Sledujte počet úspěšných ověření Charisma (Persuasion), která hráči provedou, i počet neúspěchů. Pokud se hráči s Kasimirem již dříve spřátelili, začínají až se dvěma automatickými úspěchy. Pokud si hráči Kasimira již dříve odcizili, začínají až s jedním automatickým neúspěchem.
+
+Pokud hráči nasbírají tři úspěchy dřív než tři neúspěchy, Kasimir Patrinino pozvání odmítne. Přečtěte:
 
 <div class="description">
-<p>Patrina waves a hand—and the great tentacles carved along the walls stir, then grind like stone against stone as they twist to cover the exits, blotting out the light from beyond. The light remaining in the room seems to shrink, and the shadows cloaking Patrina's form seem to grow.</p>
-<p>“Now," Patrina purrs delightedly, “it is finally time to finish what I started, all those years ago—and to finally <em>take what is mine!</em>"</p>
+<p>Kasimir se podívá Patrině do očí. „Mluvíš o jasnější budoucnosti,“ řekne unaveným hlasem. „Ale když se ti podívám do očí, vidím jen temnotu a krev. Zdá se, že má sestra zemřela dávno předtím, než jsem tě zabil.“</p>
+<p>Patrininy oči potemní. „Škoda,“ zachraptí. „Ale ty jsi stejně byl vždycky jen další figurka na šachovnici.“</p>
 </div>
 
-Patrina then attacks.
+Pokud hráči naopak nasbírají tři neúspěchy dřív než tři úspěchy, Kasimir souhlasí, že se k Patrině přidá v jejím úsilí vyrvat moc Strahdovi – bez ohledu na cenu, kterou za to zaplatí životy hráčů. („Je mi to líto,“ řekne provinile, když se postaví vedle ní. „Ale tohle dlužím svému lidu.“)
 
-> [!combat]- **Combat - The Lich**  
-> **Combat Level**: Bruising (first phase), Bruising (second phase)
-> **Expected Character Level**: 8
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
-> **Expected HP Consumption:** 40% (first phase), 40% (second phase), for a total of 80%
+> [!abstract]+ **Hráči střílejí první**
+> Pokud boj začne dřív, než se Kasimir rozhodne, Patrina bojuje, jak je popsáno níže, zatímco Kasimir, ochromený nerozhodností, nepomáhá ani jedné straně. Na začátku každého svého tahu předloží Patrina jeden z výše popsaných argumentů. Pokud Patrinin argument zůstane nevyvrácen, získají hráči automatický neúspěch. Jinak pokračujte ve sledování úspěchů a neúspěchů hráčů, dokud se Kasimir nerozhodne nebo Patrina nezemře.
+
+***Patrina útočí.*** Když se Kasimir rozhodne, když se hráči poprvé pohnou k odchodu z místnosti nebo na ni zaútočí, nebo v jinou vhodnou chvíli, zahájí Patrina proti hráčům nepřátelství. Přečtěte:
+
+<div class="description">
+<p>Patrina mávne rukou – a velká chapadla vytesaná podél stěn se pohnou a pak skřípou jako kámen o kámen, jak se svíjejí, aby zakryla východy a zastínila světlo zvenčí. Světlo, které v místnosti zůstalo, jako by se zmenšilo, a stíny halící Patrininu postavu jako by rostly.</p>
+<p>„Nuže,“ zapřede Patrina potěšeně, „konečně je čas dokončit, co jsem začala před všemi těmi lety – a konečně <em>si vzít, co je moje!</em>“</p>
+</div>
+
+Patrina pak zaútočí.
+
+> [!combat]- **Boj – Lich**  
+> **Úroveň boje**: Bolestivý (první fáze), Bolestivý (druhá fáze)
+> **Očekávaná úroveň postav**: 8
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
+> **Očekávaná ztráta HP:** 40 % (první fáze), 40 % (druhá fáze), celkem 80 %
 > 
-> ### **Balancing:**
-> If you have fewer or more than 5 players, modify the encounter in the following ways:
+> ### **Vyvážení:**
+> Pokud máte méně nebo více než 5 hráčů, upravte střetnutí následovně:
 >
-> | Number of Players | Modification |
+> | Počet hráčů | Úprava |
 > |-|-|
-> | 3 | Reduce Patrina's hit points in her first phase to 215 and in her second phase to 198. Reduce Patrina's ***amber tentacle*** reaction in her first round to 1/round. Reduce the hit points of **amber constructs** to 68 and the damage of their ***slam*** attack to 13 (3d4 + 6) bludgeoning damage. In Patrina's second phase, reduce her ***fell rebuke*** reaction to 1/round. |
-> | 4 | Reduce Patrina's hit points in her first phase to 250 and in her second phase to 230. Reduce Patrina's ***amber tentacle*** reaction in her first round to 1/round. Reduce the hit points of **amber constructs** to 79 and the damage of their ***slam*** attack to 17 (2d10 + 6) bludgeoning damage. In Patrina's second phase, reduce her ***fell rebuke*** reaction to 1/round. |
-> | 6 | Increase Patrina's hit points in her first phase to 320 and in her second phase to 294. Increase the hit points of **amber constructs** to 101 and the damage of their ***slam*** attack to 24 (4d8 + 6) bludgeoning damage. In Patrina's second phase, increase her ***multiattack*** to five attacks with her ***shadowblade***. |
+> | 3 | Snižte Patrininy HP v první fázi na 215 a ve druhé fázi na 198. Snižte Patrininu reakci ***amber tentacle*** v prvním kole na 1/kolo. Snižte HP jantarových konstruktů (**amber constructs**) na 68 a zranění jejich útoku ***slam*** na 13 (3d4 + 6) bludgeoning damage. V Patrinině druhé fázi snižte její reakci ***fell rebuke*** na 1/kolo. |
+> | 4 | Snižte Patrininy HP v první fázi na 250 a ve druhé fázi na 230. Snižte Patrininu reakci ***amber tentacle*** v prvním kole na 1/kolo. Snižte HP jantarových konstruktů (**amber constructs**) na 79 a zranění jejich útoku ***slam*** na 17 (2d10 + 6) bludgeoning damage. V Patrinině druhé fázi snižte její reakci ***fell rebuke*** na 1/kolo. |
+> | 6 | Zvyšte Patrininy HP v první fázi na 320 a ve druhé fázi na 294. Zvyšte HP jantarových konstruktů (**amber constructs**) na 101 a zranění jejich útoku ***slam*** na 24 (4d8 + 6) bludgeoning damage. V Patrinině druhé fázi zvyšte její ***multiattack*** na pět útoků jejím ***shadowblade***. |
 
 <div class="statblock">
 <h2>Patrina, Vengeful Wraith</h2>
@@ -1933,18 +1932,18 @@ Patrina then attacks.
 <p><strong><em>Amber Tentacle (2/round).</em></strong> <strong>Trigger:</strong> Patrina takes damage from a creature she can see within <span class="highlight">30 feet</span>. <strong>Effect:</strong> Patrina makes an <strong><em>amber tentacle</em></strong> attack against that creature.</p>
 </div>
 
-> [!info]+ **Amber Constructs**
-> An **amber construct** has the statistics of an **amber golem**, but with the following changes:
-> * Reduce its hit points to 90.
-> * Replace its immunity to bludgeoning, piercing, and slashing damage from nonmagical weapons that aren’t adamantine with resistance to bludgeoning, piercing, and slashing damage from nonmagical weapons.
-> * Remove its **immutable form***, ***magic resistance***, or ***magic weapons*** features.
-> * Remove its ***multiattack*** and ***slow*** actions.
+> [!info]+ **Jantarové konstrukty**
+> Jantarový konstrukt (**amber construct**) má statistiky jantarového golema (**amber golem**), ale s těmito změnami:
+> * Snižte jeho HP na 90.
+> * Nahraďte jeho imunitu vůči bludgeoning, piercing a slashing damage od nemagických zbraní, které nejsou z adamantinu, odolností (resistance) vůči bludgeoning, piercing a slashing damage od nemagických zbraní.
+> * Odstraňte jeho vlastnosti **immutable form***, ***magic resistance*** či ***magic weapons***.
+> * Odstraňte jeho akce ***multiattack*** a ***slow***.
 
 ![[Amber_Constructs__Sarcophagi.png]]
- <span class="credit">"Amber Construct" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+ <span class="credit">„Jantarový konstrukt“ – autor: Caleb Cleveland. Podpořte ho na <a href="https://patreon.com/calebisdrawing/">Patreonu!</a></span>
 
-> [!info]+ **Changing Forms**
-> When Patrina transforms into her second phase, she notes, with pronounced irritation, that she had hoped “not to assume corporeal form before her preparations were complete." “It seems, however," she adds, her voice dripping with venom, “that you require my *fullest* attention."
+> [!info]+ **Změna podoby**
+> Když se Patrina promění do své druhé fáze, poznamená se zjevnou podrážděností, že doufala, že „nebude muset přijmout hmotnou podobu, dokud nebudou její přípravy hotové“. „Zdá se však,“ dodá hlasem, z něhož kape jed, „že vyžadujete mou *plnou* pozornost.“
 
 <div class="statblock">
 <h2>Patrina, Half-Lich</h2>
@@ -2013,222 +2012,221 @@ Patrina then attacks.
 <p><strong><em>Fell Rebuke.</em></strong> <em> 1st-level necromancy, self, components V S M, instantaneous. Trigger:</em> Patrina is hit by an attack. <em>Effect:</em> Patrina utters a fell word, dealing <span class="highlight">10 (3d6) necrotic damage</span> to the attacker. She then teleports up to <span class="highlight">30 feet</span> to an unoccupied space she can see, along with any equipment she is wearing or carrying.</p>
 </div>
 
-When Patrina dies, read:
+Když Patrina zemře, přečtěte:
 
 <div class="description">
-<p>The platinum hilt clatters to the ground, its sapphire dull.</p>
-<p>The amber tentacles along the walls groan, the floor rumbling as they slowly return to their original place. Overhead, a burst of lavender light briefly flashes down the golden marble staircase from a source unseen.</p>
+<p>Platinový jílec zařinčí o zem a jeho safír pohasne.</p>
+<p>Jantarová chapadla podél stěn zasténají a podlaha zaduní, jak se pomalu vracejí na své původní místo. Nahoře po zlatém mramorovém schodišti krátce probleskne záblesk levandulového světla z neviditelného zdroje.</p>
 </div>
 
-***Milestone.*** Defeating Patrina completes a story milestone. When the players obtain the cleansed *Sunsword* hilt, award each player 8,000 XP. (This should bring them to 9th level.)
-### Igniting the Sunsword
-Once Patrina’s spirit is defeated, a player who inspects the *Sunsword* by casting the *identify* spell, or by spending a short rest attempting to attune to it or learn its properties, learns the following information:
+***Milník.*** Porážka Patriny představuje příběhový milník. Když hráči získají očištěný jílec *Slunečního meče*, udělte každému hráči 8 000 XP. (Tím by měli dosáhnout 9. úrovně.)
+### Zažehnutí Slunečního meče
+Jakmile je Patrinin duch poražen, hráč, který *Sluneční meč* prozkoumá kouzlem *identify* nebo stráví krátký odpočinek pokusem se s ním sladit či poznat jeho vlastnosti, zjistí následující:
 
-* The broken hilt is capable of generating a powerful radiant magic, but currently lacks the spark to kindle it.
-* The hilt is built to contain a humanoid soul, and appears to derive its power from that soul’s spirit and will.
-* The hilt’s magic appears to be strongest when it resonates with a spirit of a similar nature—a radiant soul, especially one with great faith or an affinity for the wielder.
-* To infuse a soul into the hilt, the wielder must first attune to it, then either (1) devise and use a ritual to forcefully bind the chosen soul, or (2) allow themselves to be temporarily possessed by the chosen soul.
+* Zlomený jílec dokáže vytvářet mocnou zářivou (radiant) magii, ale v současnosti mu chybí jiskra, která by ji zažehla.
+* Jílec je vytvořen tak, aby pojal humanoidní duši, a zřejmě čerpá svou moc z ducha a vůle této duše.
+* Magie jílce je zřejmě nejsilnější, když rezonuje s duchem podobné povahy – se zářivou duší, zvláště s takovou, která má velikou víru nebo blízký vztah k nositeli.
+* Aby nositel do jílce vložil duši, musí se s ním nejprve sladit (attune) a pak buď (1) vymyslet a použít rituál, který zvolenou duši násilím spoutá, nebo (2) nechat se zvolenou duší dočasně posednout.
 
-> [!info]+ **Sentient Magic Items**
-> A player who succeeds on a DC 15 Intelligence (Arcana) check recalls the following information about sentient magic items:
+> [!info]+ **Vnímavé magické předměty**
+> Hráč, který uspěje v ověření Intelligence (Arcana) se DC 15, si vybaví tyto informace o vnímavých magických předmětech:
 >
-> * Sentient magic items are capable of sensing their environments and communicating with others, as described in <span class="citation">Sentient Magic Items (p. 214)</span>.
-> * Sentient items have wills of their own, and may attempt to exert those wills upon their wielders in the event of conflict, as described in <span class="citation">Sentient Magic Items (p. 214)</span>.
+> * Vnímavé magické předměty dokážou vnímat své okolí a komunikovat s ostatními, jak je popsáno v <span class="citation">Sentient Magic Items (p. 214)</span>.
+> * Vnímavé předměty mají vlastní vůli a v případě sporu se ji mohou pokusit vnutit svým nositelům, jak je popsáno v <span class="citation">Sentient Magic Items (p. 214)</span>.
 
-Without a ritual to bind a soul to the *Sunsword*, the players must find and convince a spirit to inhabit it. Once infused with a soul, the *Sunsword* is largely as described in <span class="citation">Sunsword (p. 223)</span>, with the following changes:
+Bez rituálu, který by duši ke *Slunečnímu meči* spoutal, musí hráči najít ducha a přesvědčit ho, aby meč obýval. Jakmile je do *Slunečního meče* vložena duše, odpovídá do značné míry popisu v <span class="citation">Sunsword (p. 223)</span>, s těmito změnami:
 
-* It has a **resonance level**, as described in **Resonance Level** below.
-* Its wielder gains a bonus to attack and damage rolls equal to its resonance level. (*This replaces its original +2 bonus.*)
-* It emits bright light in a minimum radius equal to 5 feet times its resonance level, and dim light for an additional number of feet equal to 5 feet times its resonance level. (For example, if the blade has a resonance level of 3, it emits bright light in a 15-foot radius and dim light for an additional 15 feet.) This light is still considered sunlight.
-* It can emit bright light out to a maximum of 10 feet times its resonance level, and dim light for an additional number of feet equal to 10 feet times its resonance level. (For example, if the blade has a resonance level of 3, it can emit bright light out to a maximum of 30 feet, and dim light for an additional 30 feet.)
-* Its wielder can use an action to expand or reduce its radius of bright and dim light by 5 feet each.
-* Depending on the nature of the spirit inhabiting it, it gains one of the following additional effects (your choice). (For example, St. Markovia’s spirit might allow the wielder to use the *shield of faith* effect, while an unsuitable spirit might grant no effect.) Once used, this feature can’t be used again until the wielder completes a long rest.
+* Má **úroveň rezonance**, jak je popsáno níže v **Úroveň rezonance**.
+* Jeho nositel získá bonus k hodům na útok a zranění rovný jeho úrovni rezonance. (*To nahrazuje jeho původní bonus +2.*)
+* Vyzařuje jasné světlo v poloměru nejméně 5 stop krát jeho úroveň rezonance a slabé světlo na dalších 5 stop krát jeho úroveň rezonance. (Pokud má například čepel úroveň rezonance 3, vyzařuje jasné světlo v poloměru 15 stop a slabé světlo na dalších 15 stop.) Toto světlo se stále považuje za sluneční světlo.
+* Může vyzařovat jasné světlo nejvýše do vzdálenosti 10 stop krát jeho úroveň rezonance a slabé světlo na dalších 10 stop krát jeho úroveň rezonance. (Pokud má například čepel úroveň rezonance 3, může vyzařovat jasné světlo nejvýše do 30 stop a slabé světlo na dalších 30 stop.)
+* Jeho nositel může akcí rozšířit nebo zmenšit jeho poloměr jasného i slabého světla vždy o 5 stop.
+* V závislosti na povaze ducha, který ho obývá, získá jeden z následujících dalších účinků (podle vaší volby). (Například duch svaté Markovie by mohl nositeli umožnit použít účinek *shield of faith*, zatímco nevhodný duch by nemusel dát žádný účinek.) Po použití nelze tuto vlastnost znovu použít, dokud nositel nedokončí dlouhý odpočinek.
 
-| d6 | Effect |
+| d6 | Účinek |
 | :--:| :---|
-| 1 | As an action, the wielder can gain the effects of a cleric’s ***turn undead*** feature. |
-| 2 | As a bonus action, the wielder can touch a creature and restore a number of that creature’s hit points equal to 10 times the *Sunsword*’s resonance level.
-| 3 | As a bonus action, the wielder can cast *shield of faith* without components. When cast in this way, the wielder has advantage on Constitution saving throws made to retain their concentration.
-| 4 | As a bonus action, the wielder can gain the effects of a paladin’s ***divine smite*** the next time they hit with a melee weapon attack this turn. (If no attacks hit, the feature isn’t expended.)
-| 5 | As a bonus action, the wielder can cast *protection from evil and good* without components. When cast in this way, the wielder has advantage on Constitution saving throws made to retain their concentration.
-| 6 | No effect.
+| 1 | Nositel může akcí získat účinky klerikovy vlastnosti ***turn undead***. |
+| 2 | Nositel se může bonusovou akcí dotknout tvora a obnovit mu počet hit pointů rovný 10násobku úrovně rezonance *Slunečního meče*.
+| 3 | Nositel může bonusovou akcí seslat *shield of faith* bez komponent. Takto seslané kouzlo dává nositeli výhodu (advantage) při záchranách na Constitution k udržení soustředění.
+| 4 | Nositel může bonusovou akcí získat účinky paladinova ***divine smite***, až příště v tomto tahu zasáhne útokem zbraní na blízko. (Pokud žádný útok nezasáhne, vlastnost se nespotřebuje.)
+| 5 | Nositel může bonusovou akcí seslat *protection from evil and good* bez komponent. Takto seslané kouzlo dává nositeli výhodu (advantage) při záchranách na Constitution k udržení soustředění.
+| 6 | Žádný účinek.
 
-> [!info]+ **Resonance Level**
-> The *Sunsword*’s **resonance level** measures its affinity for the soul that inhabits it. Calculate its resonance level as follows:
+> [!info]+ **Úroveň rezonance**
+> **Úroveň rezonance** *Slunečního meče* měří jeho spřízněnost s duší, která ho obývá. Úroveň rezonance vypočítejte takto:
 >
-> * If the soul is Good-aligned, increase its resonance level by 1.
-> * If the soul was a priest or paladin of the Morninglord in life, increase its resonance level by 1.
-> * If the soul has a bond of loyalty or friendship to the wielder, increase its resonance level by 1.
-> * If the soul is dedicated to the destruction of Strahd von Zarovich or the freedom of Barovia, increase its resonance level by 1 while Strahd still lives.
-> * If the soul is unwilling or reluctant to inhabit the *Sunsword*, decrease its resonance level by 2.
+> * Pokud je duše dobrého přesvědčení (Good), zvyšte úroveň rezonance o 1.
+> * Pokud byla duše za života knězem či paladinem Jitřního pána, zvyšte úroveň rezonance o 1.
+> * Pokud duši s nositelem pojí pouto věrnosti či přátelství, zvyšte úroveň rezonance o 1.
+> * Pokud je duše oddána zničení Strahda von Zaroviche nebo osvobození Barovie, zvyšte úroveň rezonance o 1, dokud je Strahd naživu.
+> * Pokud duše nechce *Sluneční meč* obývat nebo se zdráhá, snižte úroveň rezonance o 2.
 >
-> The *Sunsword*’s resonance level can’t go above 3 or below 0.
+> Úroveň rezonance *Slunečního meče* nemůže stoupnout nad 3 ani klesnout pod 0.
 
-> [!abstract]+ **Choosing a Soul**
-> The players have great freedom to choose a suitable soul to inhabit the *Sunsword*. However, not all spirits are equally available or receptive. Some of those spirits’ reactions (and the players’ ability to contact them) are described below.
+> [!abstract]+ **Volba duše**
+> Hráči mají velikou volnost ve výběru vhodné duše, která bude *Sluneční meč* obývat. Ne všichni duchové jsou však stejně dostupní či vstřícní. Reakce některých z těchto duchů (a schopnost hráčů s nimi navázat kontakt) jsou popsány níže.
 >
-> * **Exethanter.** Exethanter’s spirit amusedly declines, noting that he would be “wholly unsuitable" for such a task. (*Exethanter, who is Lawful Neutral and bears no personal enmity toward Strahd, has a resonance level of 0.*)
-> * **Erasmus van Richten.** Erasmus’s spirit cannot enter the Material Plane until the players lift Rudolph van Richten’s curse in [[Arc T - The Three Fanes]]. Once they do, a player who has befriended Erasmus can convince him to possess them and inhabit the *Sunsword*. Erasmus otherwise politely declines, insisting that he is dedicated to fighting alongside and protecting his father. (*Erasmus, who is Chaotic Good and is dedicated to the freedom of Barovia, has a resonance level of 3.*)
-> * **St. Markovia.** St. Markovia cannot possess a player unless first summoned by means of a seance, as in [[Arc K - The Fallen Abbey]]. (However, if the players failed to redeem the Abbot in [[Arc Q - A Shining Beacon]], the seance fails, and Markovia does not appear.) Once summoned, Markovia is honored by the players’ request, but expresses doubt as to her ability to oppose Strahd, given her defeat at his hands nearly four centuries ago. If reassured, Markovia agrees to inhabit the *Sunsword* and fight alongside them. (*Markovia has a resonance level of 3.*)
-> * **Sir Godfrey Gwilym.** Sir Godfrey’s spirit appears if called within the walls of Argynvostholt. He is honored to fight at the players’ side, and swiftly agrees to inhabit the *Sunsword*. (*Sir Godfrey has a resonance level of 3.*)
-> * **The Recently Deceased.** The players can summon the spirit of any character who has died in Barovia since their arrival by carrying out a seance, as described in [[Arc K - The Fallen Abbey]]. The seance must be carried out near either the character’s place of death or a place that held great meaning to them in life. Certain souls may require additional persuasion, at your discretion. (The spirits of characters who died before the players’ arrival have already been reincarnated, and cannot be summoned by means of a seance.)
+> * **Exethanter.** Exethanterův duch pobaveně odmítne a poznamená, že by byl pro takový úkol „naprosto nevhodný“. (*Exethanter, který je zákonně neutrální (Lawful Neutral) a vůči Strahdovi nechová žádné osobní nepřátelství, má úroveň rezonance 0.*)
+> * **Erasmus van Richten.** Erasmův duch nemůže vstoupit na Hmotnou rovinu, dokud hráči nezruší kletbu Rudolpha van Richtena v [[Arc T - The Three Fanes|Oblouk T – Tři svatyně]]. Jakmile tak učiní, může hráč, který se s Erasmem spřátelil, ho přesvědčit, aby ho posedl a obýval *Sluneční meč*. Jinak Erasmus zdvořile odmítne a trvá na tom, že je oddán boji po boku svého otce a jeho ochraně. (*Erasmus, který je chaoticky dobrý (Chaotic Good) a je oddán osvobození Barovie, má úroveň rezonance 3.*)
+> * **Svatá Markovie.** Svatá Markovie nemůže hráče posednout, dokud není nejprve přivolána seancí, jako v [[Arc K - The Fallen Abbey|Oblouk K – Padlé opatství]]. (Pokud však hráči v [[Arc Q - A Shining Beacon|Oblouk Q – Zářící maják]] Opata nevykoupili, seance selže a Markovie se nezjeví.) Jakmile je přivolána, cítí se Markovie žádostí hráčů poctěna, ale vyjádří pochybnost o své schopnosti postavit se Strahdovi, vzhledem k tomu, že ji před téměř čtyřmi staletími porazil. Pokud ji hráči ujistí, Markovie souhlasí, že bude *Sluneční meč* obývat a bojovat po jejich boku. (*Markovie má úroveň rezonance 3.*)
+> * **Sir Godfrey Gwilym.** Duch sira Godfreyho se zjeví, pokud je přivolán ve zdech Argynvostholtu. Je poctěn, že může bojovat po boku hráčů, a rychle souhlasí, že bude *Sluneční meč* obývat. (*Sir Godfrey má úroveň rezonance 3.*)
+> * **Nedávno zesnulí.** Hráči mohou přivolat ducha kterékoli postavy, která zemřela v Barovii od jejich příchodu, provedením seance, jak je popsáno v [[Arc K - The Fallen Abbey|Oblouk K – Padlé opatství]]. Seance musí proběhnout buď poblíž místa smrti postavy, nebo na místě, které pro ni mělo za života velký význam. Některé duše mohou podle vašeho uvážení vyžadovat další přesvědčování. (Duchové postav, které zemřely před příchodem hráčů, se již převtělili a nelze je seancí přivolat.)
 
-> [!info]+ **The Shining Sunlight**
-> The first time the players bind or infuse a soul into the *Sunsword*, read:
+> [!info]+ **Zářící sluneční světlo**
+> Když hráči poprvé spoutají či vloží duši do *Slunečního meče*, přečtěte:
 > 
 > ---
 > 
-> The hilt warms in your hands, then turns hot, until it almost burns to hold—but no blisters or burns appear on your flesh. The shattered stump of its hilt flickers, then glimmers, then sears with light, until—slowly—a blade of pure, untainted *radiance* grows forth from the hilt.
+> Jílec se vám v rukou zahřeje a pak zžhavne, až je skoro nesnesitelné ho držet – ale na vašem mase se neobjeví žádné puchýře ani popáleniny. Roztříštěný pahýl čepele zabliká, pak se zatřpytí, pak sálá světlem, dokud – pomalu – z jílce nevyroste čepel čiré, neposkvrněné *záře*.
 > 
-> The light is gold: a hot, bright gold that doesn't bear looking at, and scaling past it toward white, almost the color of the Sun in the daylit sky. No metal forms that blade; the light itself feels alive, awake, and aware, *looking* at you.^[Inspired by Diane Duane, *A Wizard Abroad*.]
+> Světlo je zlaté: horké, jasné zlato, na které se nedá dívat, a přechází za ně až do bělosti, téměř barvy Slunce na denní obloze. Tu čepel netvoří žádný kov; samo světlo působí živě, bděle a vědomě a *hledí* na vás.^[Inspirováno Diane Duane, *A Wizard Abroad*.]
 > 
-> The hilt trembles in your hands, emitting a low, steady hum that heightens in pitch to a sonorous, gleeful *song*. Then—the light withdraws. The burning heat cools. And silence falls—for a moment.
+> Jílec se vám v rukou zachvěje a vydá tiché, stálé bzučení, které se zvyšuje do zvučné, radostné *písně*. Pak – světlo ustoupí. Spalující žár vychladne. A rozhostí se ticho – na okamžik.
 > 
-> There is a sudden, resonant *burst* of light and song, as a *tower* of golden light bursts from the blade, filling the space all around you. It seeps through every hole and every crack, forming a pillar of radiance that splits the skies overhead. The dark clouds roil, the very heavens trembling beneath its touch. Your shadows stretch out away from it, as if attempting to flee its burning brilliance in vain.
+> Náhle se ozve zvučný *výbuch* světla a písně, jak z čepele vytryskne *věž* zlatého světla a naplní celý prostor kolem vás. Prosakuje každou dírou a každou škvírou a utvoří sloup záře, který rozetne nebesa nahoře. Temná mračna se zmítají a sama nebesa se pod jeho dotykem chvějí. Vaše stíny se od něj natahují pryč, jako by se marně snažily uprchnout před jeho spalujícím jasem.
 > 
-> And then—the pillar of radiance recedes. The burning fades to a faint, comforting warmth. The song falls to a faint hum, and then to silence—until all that remains is a blade of pure sunlight atop the sword's platinum hilt.
+> A pak – sloup záře ustoupí. Spalování odezní do slabého, konejšivého tepla. Píseň ztichne do slabého bzučení a pak do ticha – dokud nezbude jen čepel čistého slunečního světla na platinovém jílci meče.
 > 
 > ---
 > 
-> The pillar of radiance is visible to all creatures in Barovia. Once the *Sunsword* is ignited, Strahd won't leave Castle Ravenloft unless the players are dead.
+> Sloup záře vidí všichni tvorové v Barovii. Jakmile je *Sluneční meč* zažehnut, Strahd neopustí hrad Ravenloft, dokud nejsou hráči mrtví.
 
-> [!info]+ **The Monster**
-> When Strahd first learns that the *Sunsword* is ignited, his persona changes from the Tyrant to the Monster. See [[Strahd von Zarovich]] for more information about roleplaying the Monster.
+> [!info]+ **Netvor**
+> Když se Strahd poprvé dozví, že je *Sluneční meč* zažehnut, změní se jeho persona z Tyrana na Netvora. Více informací o hraní role Netvora viz [[Strahd von Zarovich|Strahd von Zarovich]].
 
-# S7. Archmage’s Quarters
-## S7a. Stair of Wisdom
+# S7. Arcimágovy komnaty
+## S7a. Schodiště moudrosti
 <span class="citation">This scene takes place in Chapter 13, Area X5b.</span>
 
-This area is as described in <span class="citation">X5b. Secret Door (p. 184)</span>.
-## S7b. Archmage’s Library
+Tato oblast odpovídá popisu v <span class="citation">X5b. Secret Door (p. 184)</span>.
+## S7b. Arcimágova knihovna
 <span class="citation">This scene takes place in Chapter 13, Area X30.</span>.
 
-This area is largely as described in <span class="citation">X30. Preserved Library (p. 189)</span>. However, if the players enter this area after defeating the spirit of Patrina Velikovna, they encounter the spirit of the **archmage** Exethanter (see [[#Exethanter’s Hospitality]] below).
-### Exethanter’s Hospitality
-When the players enter this area after defeating Patrina’s spirit, read the following text, or add it to the end of this area’s description:
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X30. Preserved Library (p. 189)</span>. Pokud však hráči vstoupí do této oblasti poté, co porazili ducha Patriny Velikovny, setkají se s duchem arcimága (**archmage**) Exethantera (viz [[#Exethanterova pohostinnost|Exethanterova pohostinnost]] níže).
+### Exethanterova pohostinnost
+Když hráči vstoupí do této oblasti poté, co porazili Patrinina ducha, přečtěte následující text nebo ho přidejte na konec popisu této oblasti:
 
 <div class="description">
-<p>The ethereal spirit of an elderly man with a long, white beard and a pointed-jet blue, wide-brimmed hat sits in a squashed, comfortable-looking armchair, looking faintly befuddled.</p>
+<p>Ve zmačkaném, pohodlně vyhlížejícím křesle sedí éterický duch postaršího muže s dlouhým bílým vousem a uhlově modrým špičatým kloboukem se širokou krempou a tváří se lehce zmateně.</p>
 </div>
 
-This is the spirit of Exethanter, the former archmage of the Amber Temple. Exethanter has the statistics of a **ghost**, with the following changes:
+Toto je duch Exethantera, bývalého arcimága Jantarového chrámu. Exethanter má statistiky ducha (**ghost**) s těmito změnami:
 
-* He has the hit points and skills of an **archmage**.
-* He has an **archmage’s** ***magic resistance*** and ***spellcasting*** features, but (due to his undeath and post-binding weakness) can’t cast any spells above 3rd level. In addition, he has prepared *sending* instead of *fly*.
-* He knows the following languages: Common, Elvish, Draconic, Celestial, Abyssal, and Infernal.
+* Má hit pointy a dovednosti arcimága (**archmage**).
+* Má vlastnosti ***magic resistance*** a ***spellcasting*** arcimága (**archmage**), ale (kvůli své nesmrti a slabosti po spoutání) nemůže sesílat kouzla vyšší než 3. úrovně. Navíc má místo *fly* připravené *sending*.
+* Ovládá tyto jazyky: Common, Elvish, Draconic, Celestial, Abyssal a Infernal.
 
-If the players approach Exethanter’s spirit or otherwise reveal themselves, he greets them with some surprise. He can share the following information if asked:
+Pokud se hráči k Exethanterovu duchu přiblíží nebo se mu jinak ukážou, pozdraví je s jistým překvapením. Na dotaz může prozradit následující:
 
-* His name is Exethanter. In life, he was an archmage and leader of the Society of Amber, the secret society of mages that founded and guarded the Amber Temple. (Exethanter can further share all of the information described in **Operations of the Amber Temple** and **Downfall of the Temple** above.)
-* In its final years, the Amber Temple descended into chaos and paranoia. Exethanter attempted to continue his weekly dinners with apprentices and other mages, but even he couldn’t resist using one of the “odd relics he’d picked up over the years"—the enchanted ewer in <span class="citation">X22. Northwest Annex (p. 187)</span>—to cleanse his drinks of poison. (“In retrospect," he sniffs abashedly, “it astounds me how deeply the vestiges’ darkness had penetrated my mind." He massages his ghostly temples, chuckling tiredly. “It’s astounding how much clarity one’s mind can find after one has passed away."
-* He has no knowledge of “Heinrich Stolt," and has never heard of any such individual. 
+* Jmenuje se Exethanter. Za života byl arcimágem a vůdcem Jantarové společnosti, tajné společnosti mágů, která Jantarový chrám založila a střežila. (Exethanter může dále prozradit všechny informace popsané výše v **Chod Jantarového chrámu** a **Pád chrámu**.)
+* V posledních letech upadl Jantarový chrám do chaosu a paranoie. Exethanter se snažil pokračovat ve svých týdenních večeřích s učni a dalšími mágy, ale ani on neodolal a použil jednu z „podivných relikvií, které za ta léta posbíral“ – očarovaný džbán v <span class="citation">X22. Northwest Annex (p. 187)</span> –, aby své nápoje očistil od jedu. („Zpětně vzato,“ popotáhne zahanbeně, „mě udivuje, jak hluboko temnota pozůstatků pronikla do mé mysli.“ Masíruje si přízračné spánky a unaveně se uchechtne. „Je udivující, jak jasně může mysl uvažovat, když člověk zemře.“
+* O „Heinrichu Stoltovi“ nic neví a o nikom takovém nikdy neslyšel. 
 
-> [!abstract]+ **Exethanter’s Theory**
-> If the players ask how the temple became corrupted, Exethanter is glad to share his theory. “Ah, yes," he begins—“tell me, do you know why my predecessors constructed this temple from amber, from its sarcophagi to its golems, and even its very walls?" (A player who succeeds on a DC 15 Intelligence (Arcana) check recalls that amber has a unique magical property: it is a magical “insulator," and cannot be damaged or crossed by any kind of energy, be it magical or divine. On a result of 20 or more, the player further recalls that magical energies can pass through amber only very slowly, on a timescale of years to decades.)
+> [!abstract]+ **Exethanterova teorie**
+> Pokud se hráči zeptají, jak byl chrám zkažen, Exethanter rád poví svou teorii. „Ach, ano,“ začne – „řekněte mi, víte, proč moji předchůdci postavili tento chrám z jantaru, od jeho sarkofágů po golemy, a dokonce i jeho samotné zdi?“ (Hráč, který uspěje v ověření Intelligence (Arcana) se DC 15, si vybaví, že jantar má jedinečnou magickou vlastnost: je magickým „izolantem“ a nemůže ho poškodit ani jím proniknout žádný druh energie, ať magické, či božské. Při výsledku 20 nebo vyšším si hráč dále vybaví, že magické energie mohou jantarem procházet jen velmi pomalu, v řádu let až desetiletí.)
 >
-> Regardless of the player’s response, Exethanter continues: “As the logic went, the amber sarcophagi would keep the vestiges’ magic entrapped within; any shreds of power that escaped during their transportation or sealing, as well as any that might leak out over time, would be concealed from tracking and divination by natural amber shielding. Our golems, too, would be protected from outside interference or corruption, their command matrices buried within their amber shells."
+> Bez ohledu na odpověď hráče Exethanter pokračuje: „Úvaha byla taková, že jantarové sarkofágy udrží magii pozůstatků uvězněnou uvnitř; jakékoli útržky moci, které by unikly během jejich převozu či pečetění, stejně jako ty, které by mohly časem prosakovat, by přirozené jantarové stínění skrylo před stopováním a věštěním. I naše golemy by byly chráněny před vnějším zasahováním či zkažením, jejich řídicí matice pohřbené v jejich jantarových schránkách.“
 >
-> Exethanter sighs, then asks: “Do you begin to see our mistake?" Regardless of the players’ response, Exethanter continues, wryly: “They—and, I should add, we—failed to account for the leakage from the sarcophagi. With the amber shielding around the walls, the dregs of darkness leaking from the sarcophagi had nowhere to go. Over the decades, so slowly that none of our instruments could observe it, that darkness accumulated invisibly within the temple’s walls until it formed a thick, corrupting miasma." He massages his temples, exhaling. “We were like a frog boiled in a pot, or a fish unable to name the very water it swims in and breathes. We became inured to it—and it choked us, worming its way deeper into our minds. By the time we might have noticed it, it was already far too late."
+> Exethanter si povzdechne a pak se zeptá: „Začínáte chápat naši chybu?“ Bez ohledu na odpověď hráčů Exethanter ironicky pokračuje: „Oni – a, měl bych dodat, i my – nepočítali s prosakováním ze sarkofágů. Se zdmi obklopenými jantarovým stíněním neměly zbytky temnoty prosakující ze sarkofágů kam jít. Za ta desetiletí, tak pomalu, že to žádný z našich přístrojů nedokázal zaznamenat, se ta temnota neviditelně hromadila ve zdech chrámu, až vytvořila husté, zkázonosné miasma.“ Masíruje si spánky a vydechne. „Byli jsme jako žába vařená v hrnci nebo ryba, která nedokáže pojmenovat samu vodu, v níž plave a kterou dýchá. Zvykli jsme si na ni – a ona nás dusila a prokousávala se hlouběji do naší mysli. Než jsme si jí mohli všimnout, bylo už dávno pozdě.“
 
-Exethanter thanks the players for freeing him from Patrina Velikovna’s bindings. (“I presume I have you to thank for my sudden freedom?" he says merrily.) He is willing to share the following information about Patrina if asked, his face darkening at the mention of her name:
+Exethanter hráčům poděkuje, že ho vysvobodili z pout Patriny Velikovny. („Předpokládám, že za své náhlé osvobození vděčím vám?“ řekne vesele.) Na dotaz je ochoten prozradit o Patrině následující a při zmínce o jejím jménu mu potemní tvář:
 
-* Following his death, his spirit lingered in the Amber Temple for over two millenia. “The miasma that filled these amber halls had given birth to dark powers, by whose will our spirits were imprisoned here," he notes solemnly. “Nameless and formless, they dwelled within the temple’s corridors for centuries, their power made manifest through the mists that bound and encircled us." (Although Exethanter sensed these “dark powers" “lurking within the shadows, and beyond the borders of reality," he never caught more than a glimpse of the power that shrouded them, and knows no more about them—or what they want—than this.)
-* One day, nearly four centuries past, a dusk elf named Patrina Velikovna came to the Amber Temple and found his spirit dwelling there. Lonely and entrapped within the demesne the Dark Powers had created, Exethanter fell “perhaps too easily" for her fascination with his knowledge and her tales of the “tragic fate of her people." “Perhaps I should have seen the darkness in her," he murmurs, pushing his half-moon spectacles up his nose, "but so many years spent amidst the temple’s darkened halls had numbed my senses to it."
-* Exethenter took Patrina under his tutelage “under two conditions—that she keep away from the vestiges that dwelled in the sarcophagi, and that she not touch any book I had not permitted her to." He coughs, adjusting his spectacles. "Needless to say, I eventually found she had broken both of these commandments—but by then, she had learned enough and grown enough in power that it was too late. When I confronted her and demanded she depart the Temple, she laughed and bound me within a sealing circle—which, to add insult to injury, was a design of my own making."
-* After binding him, Patrina summoned Exethanter occasionally to compel him to share his knowledge, though he warned her not to proceed down the path to lichdom she sought. “She was not the first student I had failed, nor the first whose capacity for evil I had failed to sense" he says, sadly. “She may have come to me with duplicitous intent—but I felt responsible for her downfall all the same." 
-* One day, Patrina ceased to call upon Exethanter entirely. It was only later, when the vampire Strahd von Zarovich—who Patrina had spoken of and previously called her “student"—found Patrina’s bindings and called upon Exethanter’s spirit once more that Exethanter learned that Patrina had died. “Of course," he says, “the sealing ritual she had stolen from me had a flaw—it was never meant to be made permanent, and was tied to the caster’s life-force. Although I never told Von Zarovich of this, I suspected that, since she did not seem to have passed my leash to him, she must still be alive—somewhere."
-* Strahd used Patrina’s bindings to compel Exethanter to answer his questions on matters of arcana—“binding magic, rituals, leylines, and more." Exethanter sniffs, shaking his head. “Dangerous material. I never quite learned what he needed that knowledge for, but I often observed him recording his notes in a small journal. I would have been most curious to read it."
+* Po své smrti setrvával jeho duch v Jantarovém chrámu přes dvě tisíciletí. „Miasma, které naplnilo tyto jantarové síně, zrodilo temné mocnosti, jejichž vůlí byli naši duchové uvězněni zde,“ poznamená vážně. „Bezejmenné a beztvaré, přebývaly v chodbách chrámu po staletí a jejich moc se projevovala skrze mlhy, které nás poutaly a obklopovaly.“ (Přestože Exethanter tyto „temné mocnosti“ cítil, jak „číhají ve stínech a za hranicemi skutečnosti“, nikdy nezahlédl víc než záblesk moci, která je halila, a neví o nich – ani o tom, co chtějí – víc než toto.)
+* Jednoho dne, téměř před čtyřmi staletími, přišla do Jantarového chrámu soumračná elfka jménem Patrina Velikovna a našla tu přebývat jeho ducha. Osamělý a uvězněný v panství, které vytvořily Temné mocnosti, podlehl Exethanter „snad až příliš snadno“ jejímu okouzlení jeho věděním a jejím příběhům o „tragickém osudu jejího lidu“. „Možná jsem měl temnotu v ní vidět,“ zamumlá a posune si půlměsícové brýle na nose, „ale tolik let strávených v temných síních chrámu otupilo mé smysly.“
+* Exethanter přijal Patrinu za svou žačku „za dvou podmínek – že se bude držet dál od pozůstatků, které přebývaly v sarkofázích, a že se nedotkne žádné knihy, kterou jsem jí nepovolil“. Zakašle a upraví si brýle. „Netřeba dodávat, že jsem nakonec zjistil, že obě tato přikázání porušila – ale tou dobou se už naučila dost a nabyla dost moci, takže bylo pozdě. Když jsem ji konfrontoval a žádal, aby chrám opustila, zasmála se a spoutala mě v pečeticím kruhu – který, abych přidal urážku ke zranění, byl mého vlastního návrhu.“
+* Poté, co ho spoutala, Patrina Exethantera občas povolávala, aby ho přinutila sdílet své vědění, ačkoli ji varoval, aby nepokračovala po cestě k lichství, o kterou usilovala. „Nebyla první žačkou, u níž jsem selhal, ani první, jejíž schopnost konat zlo jsem nevycítil,“ řekne smutně. „Možná ke mně přišla s úskočným úmyslem – ale přesto jsem se cítil zodpovědný za její pád.“ 
+* Jednoho dne přestala Patrina Exethantera povolávat úplně. Teprve později, když upír Strahd von Zarovich – o němž Patrina mluvila a kterého dříve nazývala svým „žákem“ – našel Patrinina pouta a znovu povolal Exethanterova ducha, se Exethanter dozvěděl, že Patrina zemřela. „Samozřejmě,“ řekne, „pečeticí rituál, který mi ukradla, měl vadu – nikdy nebyl určen k tomu, aby byl trvalý, a byl svázán s životní silou sesilatele. Přestože jsem to von Zarovichovi nikdy neřekl, měl jsem podezření, že protože se zdálo, že můj obojek na něj nepřenesla, musí být stále naživu – někde.“
+* Strahd použil Patrinina pouta, aby Exethantera přinutil odpovídat na své otázky ohledně arkánních záležitostí – „poutací magie, rituálů, siločar a dalšího“. Exethanter popotáhne a zavrtí hlavou. „Nebezpečná látka. Nikdy jsem se úplně nedozvěděl, k čemu to vědění potřeboval, ale často jsem ho viděl zapisovat si poznámky do malého deníku. Moc rád bych si ho přečetl.“
 
-If the players ask Exethanter about the *Tome of Strahd* or a ritual capable of manifesting the Ladies of the Fanes, Exethanter perks up, inquiring into the players’ knowledge and purposes. Once his curiosity is satisfied, Exethanter invites the players to discuss the matters further in his quarters. (If necessary, Exethanter notes that the ritual the players seek lies therein.)
+Pokud se hráči Exethantera zeptají na *Strahdův foliant* nebo na rituál schopný zhmotnit Paní svatyní, Exethanter zpozorní a vyptává se na vědění a záměry hráčů. Jakmile je jeho zvědavost uspokojena, pozve Exethanter hráče, aby věc dál probrali v jeho komnatách. (Je-li to nutné, Exethanter poznamená, že rituál, který hráči hledají, se nachází právě tam.)
 
-If the players agree to follow Exethanter to his quarters, he walks through the wall leading to <span class="citation">X29. Secret Room (p. 189)</span>, then, if the players don’t swiftly follow him through the secret door, returns to apologize to the players. (“When one is intangible for so long," Exethanter says, clearing his throat as his cheeks flush, “one tends to forget what necessities others of a, ah, more *tangible* persuasion may require.") 
+Pokud hráči souhlasí, že Exethantera následují do jeho komnat, projde zdí vedoucí do <span class="citation">X29. Secret Room (p. 189)</span>, a pokud ho hráči rychle nenásledují tajnými dveřmi, vrátí se, aby se hráčům omluvil. („Když je člověk tak dlouho nehmotný,“ řekne Exethanter, odkašle si a tváře mu zrudnou, „má sklon zapomínat, co mohou potřebovat ti, kdo jsou, ehm, *hmotnějšího* založení.“) 
 
-Exethanter then guides the players to the secret door that leads to <span class="citation">X29. Secret Room (p. 189)</span>, and the secret door therein that leads to <span class="citation">X27. Lich’s Lair (p. 188)</span>, apologizing for the “proliferation" of secret doors throughout the temple. (“It *was* built as a citadel, after all," he recalls thoughtfully, “designed to withstand any siege—while providing hidden, speedy transportation to its defenders.") 
+Exethanter pak hráče dovede k tajným dveřím, které vedou do <span class="citation">X29. Secret Room (p. 189)</span>, a k tamním tajným dveřím, které vedou do <span class="citation">X27. Lich’s Lair (p. 188)</span>, a omlouvá se za „rozbujelost“ tajných dveří v celém chrámu. („Byl přece postaven jako citadela,“ zavzpomíná zamyšleně, „navržená tak, aby odolala jakémukoli obléhání – a zároveň poskytovala obráncům skrytý, rychlý přesun.“) 
 
-As he and the players pass through <span class="citation">X29. Secret Room (p. 189)</span>, Exethanter points out the secret door that leads to <span class="citation">X28. Hidden Phylactery (p. 189)</span>, noting that the Society of Amber once used it to carry out the rituals that bound the vestiges to their amber sarcophagi. (If asked, Exethanter is glad to allow the players to explore it, though he insists that it is “merely an empty room.")
-## S7c. Archmage’s Quarters
+Když s hráči prochází <span class="citation">X29. Secret Room (p. 189)</span>, ukáže Exethanter na tajné dveře, které vedou do <span class="citation">X28. Hidden Phylactery (p. 189)</span>, a poznamená, že je Jantarová společnost kdysi používala k provádění rituálů, které poutaly pozůstatky k jejich jantarovým sarkofágům. (Na dotaz Exethanter hráčům rád dovolí ji prozkoumat, ačkoli trvá na tom, že je to „jen prázdná místnost“.)
+## S7c. Arcimágovy komnaty
 <span class="citation">This scene takes place in Chapter 13, Areas X26 and X27.</span>
 
-This area is largely as described in <span class="citation">X26. Secret Alcove (p. 188)</span> and <span class="citation">X27. Lich’s Lair (p. 188)</span>. However, no **lich** dwells here. In addition, a crystal chime lies in the desk’s uppermost drawer. 
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X26. Secret Alcove (p. 188)</span> a <span class="citation">X27. Lich’s Lair (p. 188)</span>. Nepřebývá tu však žádný lich (**lich**). V horní zásuvce stolu navíc leží křišťálová zvonkohra. 
 
-Players who read Exethanter’s spellbook find that, in addition to the spells described in <span class="citation">X27. Lich’s Lair (p. 188)</span>, it also contains instructions for enacting the *Rite of Conjured Divinity* (see below).
+Hráči, kteří čtou Exethanterovu knihu kouzel, zjistí, že kromě kouzel popsaných v <span class="citation">X27. Lich’s Lair (p. 188)</span> obsahuje i pokyny k provedení *rituálu vyvolaného božství* (*Rite of Conjured Divinity*) (viz níže).
 
-If the players arrive here in Exethanter’s company to discuss the *Tome of Strahd* or the Ladies of the Fanes, he responds as follows:
+Pokud sem hráči dorazí v Exethanterově společnosti, aby probrali *Strahdův foliant* nebo Paní svatyní, reaguje takto:
 
-* **Tome of Strahd.** If the players give Exethanter the *Tome of Strahd*, he inspects it for a few moments, using his ghostly *mage hand* to flip through the pages while stroking his beard thoughtfully. “A fascinating cipher," he murmurs. “It’s one I’m not intimately familiar with, but I enjoyed a hobby of cryptography in my youth, and the structure here is similar to some I have read in the past." If the players appear interested, Exethanter suggests that they leave it with him for analysis, noting (without boasting) that he should require “no more than—oh, an hour or two to crack it." (Exethanter welcomes the players to rest a while in his quarters whilst he focuses on deciphering the code.)
-* **Ladies of the Fanes.** If the player ask for a means to commune with or conjure the diminished essence of a vestige (e.g., the remnants of a deity), he directs the players to his spellbook, which documents the incantation, components, and instructions for carrying out the *Rite of Conjured Divinity* (see below). (The players, he promises, are free to copy the spells therein for their own use if they wish to.)
+* **Strahdův foliant.** Pokud hráči dají Exethanterovi *Strahdův foliant*, několik okamžiků si ho prohlíží, svou přízračnou *mage hand* obrací stránky a zamyšleně si hladí vous. „Fascinující šifra,“ zamumlá. „Neznám ji důvěrně, ale v mládí jsem měl zálibu v kryptografii a struktura je tu podobná některým, které jsem v minulosti četl.“ Pokud se hráči zdají mít zájem, Exethanter navrhne, aby mu ho nechali k rozboru, a poznamená (bez chlubení), že by měl potřebovat „ne víc než – ach, hodinu či dvě, abych ji prolomil“. (Exethanter hráče rád pozve, aby si chvíli odpočinuli v jeho komnatách, zatímco se soustředí na rozluštění kódu.)
+* **Paní svatyní.** Pokud hráč požádá o prostředek, jak promlouvat se zmenšenou podstatou pozůstatku (např. zbytky božstva) nebo ji vyvolat, odkáže hráče Exethanter na svou knihu kouzel, která zaznamenává zaklínadlo, komponenty a pokyny k provedení *rituálu vyvolaného božství* (viz níže). (Hráči, jak slíbí, si mohou kouzla v ní opsat pro vlastní potřebu, pokud chtějí.)
 
-> [!info]+ **The Rite of Conjured Divinity**
-> The *Rite of Conjured Divinity* is a ritual that the wizards of the Amber Temple once used to conjure the essences of vestiges they intended to seal away. The Rite, which can be performed only by a character with the ***Spellcasting*** feature or the ability to cast rituals, requires three ingredients: powdered amber, a crystal chime, and a relic or symbol of the entity the caster wishes to invoke. 
+> [!info]+ **Rituál vyvolaného božství**
+> *Rituál vyvolaného božství* je rituál, který čarodějové Jantarového chrámu kdysi používali k vyvolání podstat pozůstatků, které hodlali zapečetit. Rituál, který může provést jen postava s vlastností ***Spellcasting*** nebo se schopností sesílat rituály, vyžaduje tři přísady: práškový jantar, křišťálovou zvonkohru a relikvii či symbol bytosti, kterou chce sesilatel vzývat. 
 >
-> To perform the Rite, the caster and four other individuals must first use chalk or similar means to draw a circled pentagram, at least fifteen feet across, at or within a location where the entity’s presence is strongest. Each ritualist must then stand beside a different point of the star, while the caster places the powdered amber at the circle’s center.
+> K provedení rituálu musí sesilatel a čtyři další osoby nejprve křídou či podobným prostředkem nakreslit pentagram v kruhu, nejméně patnáct stop široký, na místě, kde je přítomnost bytosti nejsilnější, nebo v jeho rámci. Každý účastník rituálu pak musí stát u jiného cípu hvězdy, zatímco sesilatel nasype práškový jantar doprostřed kruhu.
 >
-> The Rite has a lengthy incantation, which takes approximately one minute to complete and requires the caster and other ritualists to repeat the entity’s name three times, sounding the chime each time. The third time the chime is struck, the entity manifests within the pentagram, where it remains for the next 10 minutes.
+> Rituál má dlouhé zaklínadlo, jehož dokončení trvá přibližně jednu minutu a vyžaduje, aby sesilatel a ostatní účastníci rituálu třikrát zopakovali jméno bytosti a pokaždé rozezněli zvonkohru. Když zvonkohra zazní potřetí, bytost se zhmotní v pentagramu, kde zůstane následujících 10 minut.
 
 
-## S7d. Exethanter's Warning
+## S7d. Exethanterovo varování
 
-Two hours after the players leave the *Tome of Strahd* with Exethanter’s spirit in [[Arc S - A Sword of Sunlight]], an increasingly agitated Exethanter gathers the players around the *Tome* to convey the following information:
+Dvě hodiny poté, co hráči nechají *Strahdův foliant* u Exethanterova ducha v [[Arc S - A Sword of Sunlight|Oblouk S – Meč slunečního světla]], shromáždí čím dál rozrušenější Exethanter hráče kolem *Foliantu*, aby jim sdělil následující:
 
-* The *Tome* describes Strahd’s plan to use a giant crystalline heart to conduct the energy from three leyline crossings in Barovia (i.e., points where two leylines intersect).
-* Strahd intends to control this raw, unfettered power using a “token of divinity" that is “like, but not of," the magic that dwells in the three leylines.
-* Using the leylines’ power, and the power stored in the heart’s vast reserves, Strahd will surround the crystalline heart with a shell of thousands of living human souls, each infused with apathy, fear, and despair. This process will tear the souls from their owners’ bodies, leaving the original hosts undead husks obedient to Strahd’s commands.
-* Strahd has determined that the Mists surrounding Barovia are impenetrable—except for one thirteen-day period every thirteen centuries, when the planes and stars align to form a Grand Conjunction. When the Grand Conjunction reaches its zenith, and the boundaries between worlds grow thinnest, Strahd intends to use the fortified heart as a battering ram to break through the Mists and free Barovia from its prison—consuming every soul in the process.
-* The Grand Conjunction begins in one day’s time, and will reach its zenith in three—and if even a single leyline remains under Strahd’s control on that date, every living soul in the valley may be lost.
+* *Foliant* popisuje Strahdův plán použít obří krystalické srdce k vedení energie ze tří křížení siločar v Barovii (tj. míst, kde se protínají dvě siločáry).
+* Strahd hodlá tuto syrovou, nespoutanou moc ovládnout pomocí „znamení božství“, které je „podobné magii, jež přebývá ve třech siločarách, ale není z ní“.
+* S pomocí moci siločar a moci uložené v obrovských zásobách srdce obklopí Strahd krystalické srdce skořápkou z tisíců živých lidských duší, z nichž každá bude prodchnuta lhostejností, strachem a zoufalstvím. Tento proces vyrve duše z těl jejich vlastníků a původní hostitelé zůstanou nemrtvými schránkami poslušnými Strahdových příkazů.
+* Strahd zjistil, že Mlhy obklopující Barovii jsou neprostupné – s výjimkou jednoho třináctidenního období každých třináct století, kdy se roviny a hvězdy seřadí do Velké konjunkce. Až Velká konjunkce dosáhne vrcholu a hranice mezi světy budou nejtenčí, hodlá Strahd použít opevněné srdce jako beranidlo, aby prorazil Mlhy a osvobodil Barovii z jejího vězení – a přitom pohltil každou duši.
+* Velká konjunkce začne za jeden den a vrcholu dosáhne za tři – a pokud bude v ten den pod Strahdovou kontrolou byť jen jediná siločára, může být ztracena každá živá duše v údolí.
 
-Exethanter, who is clearly horrified, agitated, and somewhat impressed by the audacity of Strahd’s plans, urges the players to do whatever they can to thwart Strahd’s plans before the Grand Conjunction begins.
+Exethanter, zjevně zděšený, rozrušený a poněkud ohromený troufalostí Strahdových plánů, naléhá na hráče, aby udělali cokoli, co mohou, aby Strahdovy plány zmařili, než Velká konjunkce začne.
 
 
-> [!info]+ **The Grand Conjunction**
-> At dusk on the first night of the Grand Conjunction, and on each night thereafter, the skies split to reveal glimpses of other worlds. Read:
->
-> ---
->
-> *As the grey daylight fades, and the Moon begins to rise above the trees, the stars follow it into the sky—but they are no longer alone.*
->
-> *Strange, alien constellations join them from behind, forming a bright, shimmering tapestry that hangs across the sky. Other moons, too, float amidst the darkness, their orbiting shadows falling across the surfaces of great, distant planets. In the void beyond, sparkling nebulae drift across unfathomable vacuums, their light crossing windows into other realms—a sea of endless fire, a bloodstained expanse, a mount that rings with celestial hymns.*
->
-> *These sights amidst the heavens are obscured only by a thin sphere of mist, from which Barovia’s false stars twinkle like patches on a blanket. Beyond them, in the center of it all, stand thirteen bright stars in near-perfect alignment.*
+> [!info]+ **Velká konjunkce**
+> Za soumraku první noci Velké konjunkce a každé další noci se nebe rozestoupí a odhalí záblesky jiných světů. Přečtěte:
 >
 > ---
 >
-> The thirteen stars grow increasingly aligned each night, reaching perfect alignment on the third night following Exethanter’s message.
+> *Jak šedé denní světlo slábne a nad stromy začíná vycházet Měsíc, následují ho na oblohu hvězdy – ale už nejsou samy.*
+>
+> *Zezadu se k nim přidávají podivná, cizí souhvězdí a tvoří jasnou, třpytivou tapiserii, která visí přes oblohu. Uprostřed temnoty plují i jiné měsíce a jejich obíhající stíny padají na povrchy velikých, vzdálených planet. V prázdnotě za nimi plují nepochopitelným vakuem jiskřivé mlhoviny a jejich světlo prochází okny do jiných říší – moře nekonečného ohně, krví potřísněné pláně, hory, na níž zní nebeské chorály.*
+>
+> *Tyto výjevy na nebesích zakrývá jen tenká koule mlhy, z níž falešné hvězdy Barovie třpytivě prosvítají jako záplaty na přikrývce. Za nimi, uprostřed toho všeho, stojí třináct jasných hvězd v téměř dokonalé řadě.*
+>
+> ---
+>
+> Třináct hvězd se každou noc řadí čím dál přesněji a dokonalé řady dosáhne třetí noc po Exethanterově vzkazu.
 
-## S7e. Ritual Chamber
+## S7e. Rituální komnata
 <span class="citation">This scene takes place in Chapter 13, Areas X28 and X29.</span>
 
-This area is largely as described in <span class="citation">X28. Hidden Phylactery (p. 189)</span> and <span class="citation">X29. Secret Room (p. 189)</span>. However, the phylactery belongs not to Exethanter, but the **arcanaloth** Neferon, as discussed in **Neferon's Phylactery** above. This phylactery, which has an AC of 20 and 20 hit points, can’t be damaged or destroyed except by radiant damage dealt by the *Sunsword* or a spell of 5th level or higher.
+Tato oblast do značné míry odpovídá popisu v <span class="citation">X28. Hidden Phylactery (p. 189)</span> a <span class="citation">X29. Secret Room (p. 189)</span>. Fylakterium však nepatří Exethanterovi, ale arkanalotovi (**arcanaloth**) Neferonovi, jak je popsáno výše v **Neferonovo fylakterium**. Toto fylakterium, které má AC 20 a 20 hit pointů, nelze poškodit ani zničit jinak než radiant damage způsobeným *Slunečním mečem* nebo kouzlem 5. či vyšší úrovně.
 
-> [!abstract]+ **Exethanter’s Inspection**
-> If shown Neferon’s phylactery, Exethanter is surprised to see it, and asks to inspect it. “It appears to be reminiscent of a lich’s phylactery," he observes, “though I do not detect Patrina’s handiwork upon it, nor sense her magic. Its essence is both old, and yet new, as though it was created only recently, but from an old, even ancient soul—one far older than I." (Exethanter apologizes for his inability to share anything further without at least several days of further study.)
-# S8. Departing the Temple
-Each time he observes the players move to depart the Amber Temple, Neferon—flanked by the three **flameskulls** from [[#S2e. West Gallery]]—confronts them as they pass through <span class="citation">X17. Upper West Hall (p. 187)</span>, <span class="citation">X8. Upper East Hall (p. 185)</span>, or <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>. (In the latter case, he confronts them while standing atop one of the black marble staircases leading to <span class="citation">X4. Overlook (p. 183)</span>.
+> [!abstract]+ **Exethanterova prohlídka**
+> Pokud mu hráči ukážou Neferonovo fylakterium, Exethanter je překvapen a požádá, aby si ho mohl prohlédnout. „Zdá se, že připomíná fylakterium licha,“ poznamená, „ačkoli na něm neodhaluji Patrininu práci ani necítím její magii. Jeho podstata je stará, a přece nová, jako by bylo vytvořeno teprve nedávno, ale ze staré, ba prastaré duše – mnohem starší, než jsem já.“ (Exethanter se omluví, že bez alespoň několikadenního dalšího studia nemůže říct nic víc.)
+# S8. Odchod z chrámu
+Pokaždé, když Neferon zpozoruje, že se hráči chystají opustit Jantarový chrám, postaví se jim – v doprovodu tří plamenných lebek (**flameskulls**) z [[#S2e. Západní galerie|S2e. Západní galerie]] – do cesty, když procházejí <span class="citation">X17. Upper West Hall (p. 187)</span>, <span class="citation">X8. Upper East Hall (p. 185)</span> nebo <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>. (V posledním případě se jim postaví, zatímco stojí na jednom z černých mramorových schodišť vedoucích k <span class="citation">X4. Overlook (p. 183)</span>.
 
-Neferon—as “Heinrich"—asks the players to identify any physical items they have removed from the temple. "After all," he says, "as this temple's caretaker, I am obliged to ensure that no artifacts are improperly removed from its ancient halls."
+Neferon – jako „Heinrich“ – požádá hráče, aby uvedli všechny hmotné předměty, které z chrámu odnesli. „Koneckonců,“ řekne, „jako správce tohoto chrámu jsem povinen zajistit, aby z jeho prastarých síní nebyly nepatřičně odnášeny žádné artefakty.“
 
-***Telling the Truth.*** If the players reveal that they have taken any items from the temple, “Heinrich" notes pleasantly that he would be “more than willing to negotiate the terms of acquisition," so long as the players fully disclose the item's nature and value. (“Heinrich"  further insists upon inspecting unfamiliar magic items using his *identify* spell.)
+***Mluvit pravdu.*** Pokud hráči prozradí, že z chrámu odnesli nějaké předměty, „Heinrich“ příjemně poznamená, že by byl „víc než ochoten vyjednat podmínky nabytí“, pokud hráči plně odhalí povahu a hodnotu předmětu. („Heinrich“ dále trvá na tom, že si neznámé magické předměty prohlédne svým kouzlem *identify*.)
 
-“Heinrich" is willing to allow the players to depart the Amber Temple with a magical item in exchange for a magical item “of equal or greater value," or "a secret of great power." (For example, the players might reveal the existence and true nature of the Keepers of the Feather, or the existence of the *Tome of Strahd*. Due to Elder Burebis' *modify memory* spell, players will not be able to offer the location of Soldav as their secret.)
+„Heinrich“ je ochoten hráčům dovolit opustit Jantarový chrám s magickým předmětem výměnou za magický předmět „stejné či vyšší hodnoty“ nebo za „tajemství veliké moci“. (Hráči by například mohli prozradit existenci a pravou podstatu Strážců pera nebo existenci *Strahdova foliantu*. Kvůli kouzlu *modify memory* stařešiny Burebise nebudou hráči moci jako své tajemství nabídnout polohu Soldavu.)
 
-However, “Heinrich" won’t allow the players to depart with the *Sunsword* if he’s aware of its radiant properties. "You may depart in peace," he notes solemnly, "but I fear this item is too great a treasure for me to part with."
+„Heinrich“ však hráčům nedovolí odejít se *Slunečním mečem*, pokud ví o jeho zářivých vlastnostech. „Můžete odejít v míru,“ poznamená vážně, „ale obávám se, že tento předmět je příliš velikým pokladem, než abych se s ním rozloučil.“
 
-If the players refuse to disclose an item’s value, or if negotiations break down, “Heinrich" shakes his head sadly, noting his sorrow that "one simply cannot trust people these days." He then uses his ***teleport*** action to teleport out of the players’ sight, preferring to reappear within or near the head of <span class="citation">X5a. God of Secrets (p. 184)</span>. He and the **flameskulls** then attack as described in <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>, as well as [[#^heinrichsdiscipline|Heinrich's Discipline]] and [[#^neferonstactics|Neferon's Tactics]] above.
+Pokud hráči odmítnou hodnotu předmětu prozradit nebo pokud vyjednávání ztroskotá, „Heinrich“ smutně zavrtí hlavou a poznamená, jak ho rmoutí, že „v dnešní době se lidem prostě nedá věřit“. Pak použije svou akci ***teleport***, aby se teleportoval z dohledu hráčů; nejraději se znovu objeví v hlavě <span class="citation">X5a. God of Secrets (p. 184)</span> nebo poblíž ní. On a plamenné lebky (**flameskulls**) pak zaútočí, jak je popsáno v <span class="citation">X5. Temple of Lost Secrets (p. 183)</span> a výše v [[#^heinrichsdiscipline|Heinrichova kázeň]] a [[#^neferonstactics|Neferonova taktika]].
 
-***Lying to Neferon.*** Players who lie to “Heinrich" can deceive him by succeeding on a DC 22 Charisma (Deception) check, failing automatically if “Heinrich" is already aware (e.g., through the use of his *arcane eye* spell) that the players possess one or more items that they have failed to disclose.
+***Lhaní Neferonovi.*** Hráči, kteří „Heinrichovi“ lžou, ho mohou oklamat, pokud uspějí v ověření Charisma (Deception) se DC 22; neuspějí automaticky, pokud „Heinrich“ již ví (např. díky kouzlu *arcane eye*), že hráči mají jeden či více předmětů, které neuvedli.
 
-If “Heinrich" determines the players are lying to him, he kindly asks whether they are “certain" they do not recall acquiring any items from the temple’s vaults or corridors, noting cordially that the Amber Temple “does not take kindly to thieves, be they willful or merely forgetful." If the players again lie to him, “Heinrich" innocently inquires about any items he is aware of by description, such as "a broken platinum sword hilt." 
+Pokud „Heinrich“ usoudí, že mu hráči lžou, laskavě se zeptá, zda si jsou „jistí“, že si nepamatují, že by z chrámových kleneb či chodeb získali nějaké předměty, a zdvořile poznamená, že Jantarový chrám „nemá zloděje v lásce, ať už jsou úmyslní, či jen zapomnětliví“. Pokud mu hráči znovu zalžou, „Heinrich“ se nevinně zeptá na předměty, o nichž ví, podle jejich popisu, například „zlomený platinový jílec meče“. 
 
-If the players lie to him a third time, “Heinrich" shakes his head sadly, noting his sorrow that "one simply cannot trust people these days." He then uses his ***teleport*** action to teleport out of the players’ sight, preferring to reappear within or near the head of <span class="citation">X5a. God of Secrets (p. 184)</span>. He and the **flameskulls** then attack as described in <span class="citation">X5. Temple of Lost Secrets (p. 183)</span>, as well as [[#^heinrichsdiscipline|Heinrich's Discipline]] and [[#^neferonstactics|Neferon's Tactics]] above.
+Pokud mu hráči zalžou potřetí, „Heinrich“ smutně zavrtí hlavou a poznamená, jak ho rmoutí, že „v dnešní době se lidem prostě nedá věřit“. Pak použije svou akci ***teleport***, aby se teleportoval z dohledu hráčů; nejraději se znovu objeví v hlavě <span class="citation">X5a. God of Secrets (p. 184)</span> nebo poblíž ní. On a plamenné lebky (**flameskulls**) pak zaútočí, jak je popsáno v <span class="citation">X5. Temple of Lost Secrets (p. 183)</span> a výše v [[#^heinrichsdiscipline|Heinrichova kázeň]] a [[#^neferonstactics|Neferonova taktika]].
 
-> [!abstract]+ **Neferon’s Resistance**
-> Neferon offers no resistance to players who credibly threaten to destroy his phylactery. In exchange for allowing them to depart in peace, however, he asks that the players leave the phylactery somewhere safe where he can subsequently retrieve it. 
+> [!abstract]+ **Neferonův odpor**
+> Neferon neklade žádný odpor hráčům, kteří věrohodně hrozí zničením jeho fylakteria. Výměnou za to, že je nechá odejít v míru, však požádá, aby hráči nechali fylakterium na nějakém bezpečném místě, odkud si ho později může vyzvednout. 
 >
-> If the players refuse to do so, Neferon sighs, noting his apparent inability to stop them, and allows them to depart in peace. Unless prevented, however, Neferon subsequently uses his at-will *invisibility* and fly speed to follow the players as they depart the Amber Temple, following them until he finds a suitable opportunity to steal back his phylactery. When doing so, Neferon avoids fighting or confronting the players openly at all costs, preferring instead to use his nonviolent spells to recover his phylactery and (if he’s aware of it) the *Sunsword* before fleeing.
+> Pokud to hráči odmítnou, Neferon si povzdechne, poznamená, že je zjevně nemůže zastavit, a nechá je odejít v míru. Pokud mu v tom však nikdo nezabrání, Neferon pak pomocí své libovolné *invisibility* a rychlosti létání sleduje hráče, když opouštějí Jantarový chrám, a sleduje je, dokud nenajde vhodnou příležitost, jak si své fylakterium ukrást zpět. Přitom se Neferon za každou cenu vyhýbá boji či otevřené konfrontaci s hráči a raději používá svá nenásilná kouzla, aby získal zpět své fylakterium a (pokud o něm ví) *Sluneční meč*, než uprchne.
 
-> [!abstract]+ **Patrina’s Heir**
-> If the players inform the flameskulls that Kasimir is Patrina’s brother, Dominik responds with surprise, noting such a thing would be “impossible." If asked why, Dominik gravely informs the players that they or Kasimir must be lying. (“Mistress Velikovna’s will clearly stated she had no living blood relatives," he rasps.)
+> [!abstract]+ **Patrinin dědic**
+> Pokud hráči plamenným lebkám oznámí, že Kasimir je Patrinin bratr, Dominik překvapeně odpoví, že něco takového je „nemožné“. Na dotaz proč Dominik vážně hráčům oznámí, že buď oni, nebo Kasimir musí lhát. („Závěť paní Velikovny jasně uváděla, že nemá žádné žijící pokrevní příbuzné,“ zachraptí.)
 >
-> The players can convince the flameskulls that Kasimir is Patrina’s brother by succeeding on a DC 23 Charisma (Persuasion) check. The players make the check with advantage if they provide some form of proof of their claims, and succeed automatically if their proof is indisputable. 
+> Hráči mohou plamenné lebky přesvědčit, že Kasimir je Patrinin bratr, pokud uspějí v ověření Charisma (Persuasion) se DC 23. Ověření se provádí s výhodou (advantage), pokud hráči předloží nějaký důkaz svých tvrzení, a uspějí automaticky, pokud je jejich důkaz nezpochybnitelný. 
 >
-> If the players convince the flameskulls that Kasimir is Patrina’s heir, they cheerfully betray “Heinrich" and obey Kasimir as their new master. (Due to the enchantment animating them, the flameskulls can’t leave the temple.) However, if the flameskulls subsequently encounter Patrina’s spirit in [[#S6c. Amber Vault]], they turn on the players and serve Patrina’s commands faithfully.
-
+> Pokud hráči plamenné lebky přesvědčí, že Kasimir je Patrinin dědic, plamenné lebky vesele zradí „Heinricha“ a poslouchají Kasimira jako svého nového pána. (Kvůli kouzlu, které je oživuje, nemohou plamenné lebky chrám opustit.) Pokud se však plamenné lebky později setkají s Patrininým duchem v [[#S6c. Jantarová klenba|S6c. Jantarová klenba]], obrátí se proti hráčům a věrně plní Patrininy příkazy.

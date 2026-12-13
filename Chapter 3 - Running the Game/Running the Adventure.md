@@ -70,7 +70,7 @@ The *Holy Symbol of Ravenkind* has been revised as follows:
 </div>
 
 ## The Sunsword
-The *Sunsword* can be attuned when the players first obtain it. However, in the state they find it, it lacks the spark needed to ignite. To restore it, they must bind a radiant soul to the sword. (The hilt retains its sentience and ability to communicate telepathically before its blade is restored.) For more information, see [[Arc S - A Sword of Sunlight#Igniting the Sunsword|Arc S - A Sword of Sunlight]].
+The *Sunsword* can be attuned when the players first obtain it. However, in the state they find it, it lacks the spark needed to ignite. To restore it, they must bind a radiant soul to the sword. (The hilt retains its sentience and ability to communicate telepathically before its blade is restored.) For more information, see [[Arc S - A Sword of Sunlight#Zažehnutí Slunečního meče|Arc S - A Sword of Sunlight]].
 
 Note that the *Sunsword* is a sentient magic item; as described in **Conflict** (*Dungeon Master's Guide*, p. 216), it may make demands of its wielder or attempt to seize control of them if they act contrary to its will. (This is especially likely to occur if, for example, its wielder is charmed by Strahd von Zarovich.)
 ## Strahd’s Enemy
