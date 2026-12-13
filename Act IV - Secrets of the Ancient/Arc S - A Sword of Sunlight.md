@@ -64,11 +64,11 @@ As the players uncover the temple's ancient secrets, one question dominates thei
 > If a player possessing a vestige’s amber shard approaches that vestige’s vault, the vestige whispers the password to its vault, as described in <span class="citation">X33. Amber Vaults (p. 191)</span>, into the player’s ear.
 
 > [!info]+ **The Tyrant’s Third Trial**
-> Each night the players spent in or near the Amber Temple, Strahd scries or tracks them as described in [[Arc R - Trials of the Mountain#R3b. The Tyrant’s First Trial|Arc R - Trials of the Mountain]]. If his _scrying_ fails, he also personally visits the Amber Temple to determine whether the players are there.
+> Each night the players spent in or near the Amber Temple, Strahd scries or tracks them as described in [[Arc R - Trials of the Mountain#R3b. Tyranova první zkouška|Arc R - Trials of the Mountain]]. If his _scrying_ fails, he also personally visits the Amber Temple to determine whether the players are there.
 >
 > When he first finds the players, Strahd dismounts Beucephalus, greets them, and asks “where they disappeared to" during the time they spent in Soldav. (Strahd isn’t aware of Soldav’s existence or protections). If the players refuse to disclose their knowledge of Soldav, Strahd smiles coldly, then assures them that he’ll find out—sooner or later.
 >
-> Regardless of the players’ answer, Strahd demands that his first victim—the one he first drained or chose during [[Arc R - Trials of the Mountain#R3b. The Tyrant’s First Trial|R3b. The Tyrant’s First Trial]]—submit themselves to be bitten again. If the player allows themselves to be bitten, Strahd bites them as described in [[Arc R - Trials of the Mountain#R3b. The Tyrant’s First Trial|Strahd’s Game]].
+> Regardless of the players’ answer, Strahd demands that his first victim—the one he first drained or chose during [[Arc R - Trials of the Mountain#R3b. Tyranova první zkouška|R3b. The Tyrant’s First Trial]]—submit themselves to be bitten again. If the player allows themselves to be bitten, Strahd bites them as described in [[Arc R - Trials of the Mountain#R3b. Tyranova první zkouška|Strahd’s Game]].
 >
 > ***Summoning the Roc.*** If the players summon the **roc** of Mt. Ghakis using the *whistle of the Keepers*, the roc arrives from its nest atop the mountain’s peak within three rounds. When it does, read:
 >

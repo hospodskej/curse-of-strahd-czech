@@ -9,7 +9,7 @@ Přestože jantarové střepy nenesou celou podstatu pozůstatků, každý z nic
 > * po vyloupení pokladnice hradu Ravenloft v [[Arc P - Ravenloft Heist|Oblouk P – Loupež v Ravenloftu]] (viz [[#Velký Taar Haak, Pětihlavý ničitel|Velký Taar Haak, Pětihlavý ničitel]])
 > * když budou sledovat Scorila, pokud prohraje chlubivé klání v [[Arc R - Trials of the Mountain|Oblouk R – Zkoušky hory]] (viz [[#Zrin-Hala, Vyjící bouře|Zrin-Hala, Vyjící bouře]])
 > * po porážce bodaků v [[Arc R - Trials of the Mountain|Oblouk R – Zkoušky hory]] (viz [[#Sykane, Hladovitel duší|Sykane, Hladovitel duší]])
-> * v [[Arc R - Trials of the Mountain#The Cave of Daggers|Jeskyni dýk]] (viz [[#Yog Nepřemožitelný|Yog Nepřemožitelný]])
+> * v [[Arc R - Trials of the Mountain#Jeskyně dýk|Jeskyni dýk]] (viz [[#Yog Nepřemožitelný|Yog Nepřemožitelný]])
 > * od nothica (**nothic**) Medy v [[Arc S - A Sword of Sunlight|Oblouk S – Meč slunečního světla]] (viz [[#Khirad, Hvězda tajemství|Khirad, Hvězda tajemství]])
 > 
 > Další střepy, které by hráči mohli získat, však nepřidávejte.

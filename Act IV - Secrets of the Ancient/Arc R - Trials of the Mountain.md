@@ -1,399 +1,399 @@
-_An adventure for five 8th-level characters._
+_Dobrodružství pro pět postav 8. úrovně._
 
-In this arc, after learning that the dusk elf Kasimir Velikov knows the location of the Amber Temple after lighting Argynvost's beacon in [[Arc Q - A Shining Beacon]], the players must recruit Kasimir to their cause and traverse the treacherous Tsolenka Pass as they ascend toward the snowy peak of Mt. Ghakis. As their journey unfolds, however, a wrathful Strahd—now determined to turn the players into vampire spawn—calls down blizzards, avalanches, and monsters to test their resolve and exhaust their strength.
+V tomto oblouku musí hráči – poté, co se po zažehnutí Argynvostova majáku v [[Arc Q - A Shining Beacon|Oblouk Q – Zářící maják]] dozvěděli, že soumrační elf Kasimir Velikov zná polohu Jantarového chrámu – získat Kasimira pro svou věc a projít zrádným průsmykem Tsolenka vzhůru k zasněženému vrcholu hory Ghakis. Jak však jejich cesta pokračuje, rozhněvaný Strahd – nyní odhodlaný proměnit hráče v upíří zplozence – na ně sesílá vánice, laviny a nestvůry, aby zkoušel jejich odhodlání a vyčerpal jejich síly.
 
-The players’ sole respite arrives in the form of Soldav, the hidden refuge of the Mountain Folk. There, the players learn that Strahd has desecrated the three Fanes of the valley—the Forest Fane of Yester Hill, the Swamp Fane in Berez, and the Mountain Fane near Old Bonegrinder—and, in doing so, claimed their power as his own.
+Jediný oddech hráčům poskytne Soldav, skryté útočiště Horského lidu. Tam se dozvědí, že Strahd znesvětil tři svatyně údolí – Lesní svatyni na Yesterském vrchu, Bažinnou svatyni v Berezu a Horskou svatyni u Starého Kostimlýna – a přivlastnil si tak jejich moc.
 
-Should the players survive the final leg of their journey, they emerge before the great facade of the Amber Temple. Each night as they rest, however, Strahd pays them a personal visit, hoping to drain a victim’s blood and bring them closer to the abyss of vampirism. Can the players stop Strahd’s dark plans—or will one of them find themselves eternally chained to the grave?
+Pokud hráči přežijí poslední úsek své cesty, stanou před velkolepým průčelím Jantarového chrámu. Každou noc, kdy odpočívají, je však Strahd osobně navštíví v naději, že vysaje krev své oběti a přiblíží ji propasti upírství. Dokážou hráči zmařit Strahdovy temné plány – nebo se jeden z nich ocitne navěky připoután k hrobu?
 
-> [!warning]+ **Beacon of Protection**
-> Don’t forget: whilst Argynvost’s beacon is lit, any NPCs who oppose Strahd also gain a +1 bonus to AC and saving throws. 
-# R1. Recruiting Kasimir
-Upon learning from the spirit of Sir Godfrey in [[Arc Q - A Shining Beacon#Q6c. Argynvostův návrat|Arc Q - A Shining Beacon]] that the dusk elf Kasimir knows the location of the Amber Temple, the players can find Kasimir in his hovel at the Vallakian Vistani encampment, which is as described in [[Arc E - The Missing Vistana#E2. Vistani Camp|Arc E - The Missing Vistana]].
+> [!warning]+ **Maják ochrany**
+> Nezapomeňte: dokud Argynvostův maják hoří, získávají všechny NPC, které se Strahdovi staví na odpor, také bonus +1 k AC a k záchranným hodům.
+# R1. Získání Kasimira
+Poté, co se hráči od ducha sira Godfreyho v [[Arc Q - A Shining Beacon#Q6c. Argynvostův návrat|Oblouk Q – Zářící maják]] dozvědí, že soumrační elf Kasimir zná polohu Jantarového chrámu, mohou Kasimira najít v jeho chatrči v táboře Vistani u Vallaki, který odpovídá popisu v [[Arc E - The Missing Vistana#E2. Vistani Camp|Oblouk E – Pohřešovaná Vistanka]].
 
-> [!info]+ **Kasimir’s Spellbook**
-> Kasimir’s spellbook largely contains the spells described in <span class="citation">N9a. Kasimir’s Hovel (p. 121)</span>. However, remove *polymorph*, *counterspell*, *suggestion*, *nondetection*, and *fly* from the spells in his spellbook.
+> [!info]+ **Kasimirova kniha kouzel**
+> Kasimirova kniha kouzel obsahuje převážně kouzla popsaná v <span class="citation">N9a. Kasimir’s Hovel (p. 121)</span>. Odeberte z ní však kouzla *polymorph*, *counterspell*, *suggestion*, *nondetection* a *fly*.
 
-When the players first arrive, Kasimir is drinking tea and reading a book titled *The Crags of Mount Ghakis* by Finderway Ulbrek. If the players knock on the door, Kasimir marks his page, places it on his meditation mat by the fireplace, and goes to greet them.
+Když hráči poprvé dorazí, Kasimir pije čaj a čte knihu s názvem *Útesy hory Ghakis* od Finderwaye Ulbreka. Pokud hráči zaklepou na dveře, Kasimir si založí stránku, odloží knihu na svou meditační rohož u krbu a jde je přivítat.
 
-When he answers the door, the players can observe that Kasimir’s [[Arc E - The Missing Vistana#E2c. Kasimir’s Hovel|black eye and cuts]] appear to have healed, though a player with a passive Wisdom (Insight) score of 15 or greater notices that Kasimir seems to be in a gloomy, melancholic mood. His prior mood notwithstanding, however, Kasimir brightens at the players’ appearance and warmly invites them inside, promising to brew a fresh batch of tea as they talk.
+Když otevře dveře, hráči si mohou všimnout, že se Kasimirův [[Arc E - The Missing Vistana#E2c. Kasimir’s Hovel|monokl a řezné rány]] zřejmě zahojily, ačkoli hráč s pasivní hodnotou Wisdom (Insight) 15 nebo vyšší postřehne, že Kasimir působí zasmušile a melancholicky. Navzdory své předchozí náladě se však Kasimir při pohledu na hráče rozjasní a vřele je pozve dál se slibem, že zatímco budou mluvit, uvaří čerstvý čaj.
 
-> [!abstract]+ **Kasimir’s Mood**
-> If asked about his mood, Kasimir claims that he has merely suffered poor visions during his meditations as of late. "Old memories," he adds, wincing slightly. This is a lie; a player who succeeds on a DC 10 Wisdom (Insight) check observes that Kasimir appeared to hesitate for a moment before answering. In truth, Kasimir is depressed because he fears that he will never conquer Mt. Ghakis’s slopes and reach the Amber Temple.
+> [!abstract]+ **Kasimirova nálada**
+> Pokud se ho hráči na jeho náladu zeptají, Kasimir tvrdí, že ho při meditacích v poslední době jen trápí zlé vidiny. „Staré vzpomínky,“ dodá a lehce se zašklebí. Je to lež; hráč, který uspěje v ověření Wisdom (Insight) se DC 10, postřehne, že Kasimir před odpovědí na okamžik zaváhal. Ve skutečnosti je Kasimir sklíčený, protože se obává, že nikdy nezdolá svahy hory Ghakis a nedosáhne Jantarového chrámu.
 
-> [!lore]+ **Kasimir, Patrina, and the Amber Temple**
-> More than four hundred years ago, before King Barov von Zarovich II—Strahd’s father—and Rahadin invaded and crushed the dusk elf principality of Othrondil, Kasimir was a scribe in the court of the dusk elf prince Erevan Löwenhart, his uncle. Kasimir’s elder sister, Patrina, was Erevan’s court **mage** and Kasimir’s arcane tutor.
+> [!lore]+ **Kasimir, Patrina a Jantarový chrám**
+> Před více než čtyřmi sty lety, dříve než král Barov von Zarovich II. – Strahdův otec – a Rahadin vpadli do knížectví soumračných elfů Othrondil a rozdrtili ho, byl Kasimir písařem na dvoře knížete soumračných elfů Erevana Löwenharta, svého strýce. Kasimirova starší sestra Patrina byla Erevanovou dvorní mágyní (**mage**) a Kasimirovou učitelkou magie.
 >
-> When King Barov’s armies swept into the Forest of Twilight and subjugated the dusk elf people, Kasimir and Patrina lost their homes, positions, and many members of their family, including their uncle. Though Kasimir urged his sister to make peace with their fate, Patrina’s rage simmered. When Barov died and was succeeded by his son, Strahd, Patrina joined the rebellion against him, determined to drive the invaders out of her homeland.
+> Když se vojska krále Barova přihnala do Soumračného lesa a podrobila si lid soumračných elfů, přišli Kasimir s Patrinou o domov, postavení i mnoho členů rodiny včetně svého strýce. Přestože Kasimir sestru nabádal, aby se se svým osudem smířila, v Patrině doutnal hněv. Když Barov zemřel a vystřídal ho jeho syn Strahd, přidala se Patrina ke vzpouře proti němu, odhodlaná vyhnat vetřelce ze své vlasti.
 >
-> Strahd, however, crushed the dusk elf rebellion brutally and swiftly, leaving the survivors to the Vistani as described in <span class="citation">Kasimir Velikov (p. 232)</span>. Kasimir again attempted to comfort a despondent Patrina, but to no avail.
+> Strahd však vzpouru soumračných elfů brutálně a rychle rozdrtil a přeživší přenechal Vistani, jak je popsáno v <span class="citation">Kasimir Velikov (p. 232)</span>. Kasimir se znovu pokusil zdrcenou Patrinu utěšit, avšak marně.
 >
-> After the siblings arrived in the valley, it wasn’t long before Patrina caught whisperings of the Amber Temple—a place of ancient magic and great, but terrible power. Unable to reach the Temple due to the protection of the Order of the Silver Dragon, however, she bided her time and kept the Temple’s existence a secret from Kasimir, her rage smoldering but never going out.
+> Netrvalo dlouho poté, co sourozenci dorazili do údolí, a Patrina zaslechla šeptané zvěsti o Jantarovém chrámu – místě prastaré magie a veliké, leč strašlivé moci. Protože se však k chrámu nemohla dostat kvůli ochraně Řádu stříbrného draka, vyčkávala na svou příležitost a existenci chrámu před Kasimirem tajila; její hněv doutnal, ale nikdy nevyhasl.
 >
-> It was, ironically, Strahd’s conquest of Barovia and slaughter of the Order of the Silver Dragon that freed Patrina to investigate the Amber Temple at last, several months after the dusk elves had first arrived in the valley. After slipping away from the dusk elf encampment in secret, she braved the slopes of Mt. Ghakis and fought her way to the Temple’s great facade. There, she became the apprentice of Exethanter, the spirit of an **archmage** that once led the secret order of wizards that first raised the Temple.
+> Ironií osudu to bylo právě Strahdovo dobytí Barovie a vyvraždění Řádu stříbrného draka, co Patrině konečně umožnilo Jantarový chrám prozkoumat – několik měsíců poté, co soumrační elfové poprvé dorazili do údolí. Tajně se vytratila z tábora soumračných elfů, vzdorovala svahům hory Ghakis a probojovala se až k velkolepému průčelí chrámu. Tam se stala učednicí Exethantera, ducha arcimága (**archmage**), který kdysi vedl tajný řád čarodějů, jenž chrám vybudoval.
 >
-> Patrina spent two years in Exethanter’s tutelage, devouring every ounce of knowledge and power he could bequeath to her. The speed of her education, however, proved insufficient; determined to obtain enough power to lay waste to Strahd’s kingdom, Patrina turned to the dark arts, studying forbidden tomes sealed away in Exethanter’s library against his express commands. It wasn’t long before she began to commune with the vestige of Tenebrous that dwelled in the Temple’s amber vault, seeking the secrets of lichdom.
+> Patrina strávila dva roky pod Exethanterovým vedením a hltala každou špetku vědění a moci, kterou jí dokázal předat. Tempo jejího vzdělávání se však ukázalo jako nedostatečné; odhodlaná získat dost moci, aby mohla Strahdovo království srovnat se zemí, uchýlila se Patrina k černým uměním a proti Exethanterovu výslovnému zákazu studovala zapovězené svazky zapečetěné v jeho knihovně. Netrvalo dlouho a začala rozmlouvat s Tenebrousovým pozůstatkem, který přebýval v jantarové klenbě chrámu, a hledala tajemství lichství.
 >
-> When Exethanter discovered Patrina’s treachery, he attempted to banish her from the Temple—but she had grown far more powerful than he. Patrina bound his spirit in amber, sealing it away for as long as she lived. With her mentor now imprisoned, Patrina set about remaking the Amber Temple in her own image, raising the skulls of long-dead wizards as **flameskulls** bound to her service and binding the **amber golems** that dwelled in its halls to her will.
+> Když Exethanter Patrininu zradu odhalil, pokusil se ji z chrámu vyhnat – ona však mezitím zesílila daleko víc než on. Patrina spoutala jeho ducha v jantaru a zapečetila ho tam na tak dlouho, dokud bude žít. Teď, když byl její mentor uvězněn, pustila se Patrina do přetváření Jantarového chrámu k obrazu svému: lebky dávno mrtvých čarodějů pozvedla jako plamenné lebky (**flameskulls**) zavázané k jejím službám a jantarové golemy (**amber golems**), kteří přebývali v jeho síních, podrobila své vůli.
 >
-> As the construction of Castle Ravenloft concluded to the east, Patrina found herself drawn to a new vision: one in which she, not Strahd, ruled the empire he had claimed, with the dusk elves exalted above all others in repayment of the suffering they had endured. She devised a cunning scheme: She would lure Strahd himself to the Temple, filling his aging human mind with promises of immortality, and offer him an opportunity to pursue the dark gift of lichdom alongside her. In exchange, Strahd would make her his queen, sharing with her the power he had claimed in his father’s name.
+> Když byla na východě dokončena stavba hradu Ravenloft, Patrinu začala přitahovat nová vize: vize, v níž říši, kterou si Strahd podmanil, vládne ona, nikoli on, a soumrační elfové jsou povýšeni nade všechny ostatní jako odplata za utrpení, které zakusili. Vymyslela lstivý plán: vláká samotného Strahda do chrámu, naplní jeho stárnoucí lidskou mysl sliby nesmrtelnosti a nabídne mu příležitost usilovat po jejím boku o temný dar lichství. Strahd z ní na oplátku učiní svou královnu a podělí se s ní o moc, kterou získal ve jménu svého otce.
 >
-> Though Patrina would promise to train him in the ways of magic, honing his skills until the necessary rituals lay within his reach, she—as Exethanter had once done to her—would never truly conclude his education. Instead, in a scant thirty years—or even fewer, with a little "help"—Strahd von Zarovich would die in his bed, a withered and old human man. Patrina, an ageless dusk elf still in the prime of her life, would claim his throne as her own—and so a new dynasty would begin.
+> Přestože mu Patrina slíbí, že ho vycvičí v magických uměních a bude tříbit jeho dovednosti, dokud nezbytné rituály nebudou na dosah, ona – stejně jako kdysi Exethanter jí – jeho výuku nikdy doopravdy nedokončí. Místo toho Strahd von Zarovich za pouhých třicet let – nebo i dříve, s trochou „pomoci“ – zemře ve své posteli jako zchřadlý, starý lidský muž. Patrina, nestárnoucí soumračná elfka dosud v rozkvětu sil, si pak jeho trůn vezme pro sebe – a tak započne nová dynastie.
 >
-> To Patrina’s delight, Strahd appeared intrigued by her offer and, following a series of lessons in the magical arts, at last accompanied her to the Amber Temple. As he marveled at the power it contained, she grew confident that her plan was within reach. Under her watchful eye, Strahd communed with the vestige of Tenebrous, there beholding the dark gift of lichdom for the first time. As Patrina and Strahd departed the Temple, Patrina assured him that, beneath her tutelage, he would one day grow powerful enough to claim Tenebrous’s dark gift as his own.
+> K Patrinině potěše se Strahd o její nabídku zjevně zajímal a po řadě lekcí magických umění ji konečně doprovodil do Jantarového chrámu. Zatímco žasl nad mocí, kterou chrám skrýval, nabývala Patrina jistoty, že její plán je na dosah. Pod jejím bdělým dohledem Strahd rozmlouval s Tenebrousovým pozůstatkem a poprvé tam spatřil temný dar lichství. Když Patrina se Strahdem chrám opouštěli, ujistila ho, že pod jejím vedením jednoho dne získá dost moci, aby si Tenebrousův temný dar mohl vzít za svůj.
 >
-> Their lessons continued until the day of Sergei’s wedding, when Strahd bathed Castle Ravenloft in blood and ascended from death as a vampire. Struggling to plot a path forward, Patrina returned at last to the dusk elf encampment by Vallaki. There, she reunited with Kasimir, though she stubbornly refused to discuss her whereabouts across the past several years.
+> Jejich lekce pokračovaly až do dne Sergeiovy svatby, kdy Strahd zalil hrad Ravenloft krví a povstal ze smrti jako upír. Patrina, která jen těžko hledala další cestu, se konečně vrátila do tábora soumračných elfů u Vallaki. Tam se znovu shledala s Kasimirem, ačkoli umíněně odmítala mluvit o tom, kde posledních několik let pobývala.
 >
-> Realizing that her plot to entrap Strahd with promises of immortality was no longer within reach, Patrina devised a final, desperate plan: she would return to Strahd’s court and seek to woo him outright. As she did, she would pursue the path of lichdom in secret, relying upon her magical might to defend herself from Strahd’s predations until she could craft a phylactery and potion of transformation. Once she had gained his trust and won the keys to his defenses, she would reveal her true, undead form—and destroy him. 
+> Když si Patrina uvědomila, že její plán lapit Strahda do pasti sliby nesmrtelnosti už není uskutečnitelný, vymyslela poslední, zoufalý plán: vrátí se na Strahdův dvůr a pokusí se ho rovnou svést. Mezitím bude tajně kráčet po cestě k lichství a spoléhat se na svou magickou moc, která ji ochrání před Strahdovými choutkami, dokud nevytvoří fylakterium a lektvar proměny. Jakmile získá jeho důvěru a klíče k jeho obraně, odhalí svou pravou, nemrtvou podobu – a zničí ho.
 >
-> Gritting her teeth at the need for obeisance in the face of Strahd’s dark ascension, Patrina returned to Castle Ravenloft, gradually winning her way back into his good graces. Meanwhile, she continued her research in secret in a subterranean laboratory beneath her cottage in the dusk elf encampment. When Strahd sent Sergei’s *Brightblade* to the archmage Khazan to be destroyed, Patrina charmed Khazan’s apprentice and bade him to steal the weapon for her own purposes. Though the apprentice succeeded in stealing only the hilt, Patrina turned it into a lich’s phylactery, then sealed it away in a demiplane conjured within the amber sarcophagus of the vestige of the Vampyr. (The apprentice, Patrina disposed of swiftly, leaving his corpse for the wolves to ensure that word of her treachery never reached Strahd’s ears.)
+> Patrina skřípala zuby nad nutností pokořit se před Strahdem, jenž se povznesl do temnoty, ale vrátila se na hrad Ravenloft a postupně si znovu získala jeho přízeň. Mezitím tajně pokračovala ve svém výzkumu v podzemní laboratoři pod svou chaloupkou v táboře soumračných elfů. Když Strahd poslal Sergeiovu *Zářivou čepel* (*Brightblade*) arcimágovi Khazanovi, aby ji zničil, Patrina okouzlila Khazanova učedníka a přiměla ho, aby jí zbraň pro její vlastní účely ukradl. Přestože se učedníkovi podařilo ukrást jen jílec, Patrina z něj udělala fylakterium licha a pak ho zapečetila v demiplánu vyvolaném uvnitř jantarového sarkofágu Vampyrova pozůstatku. (Učedníka se Patrina rychle zbavila a jeho mrtvolu nechala vlkům, aby se zpráva o její zradě nikdy nedonesla k Strahdovým uším.)
 >
-> Yet Patrina’s final scheme never came to fruition. When Kasimir learned from a Vistani acquaintance that Patrina had not only become a consort of Strahd’s, but had in fact served as his arcane tutor for nearly a year before, he grew enraged at her evident betrayal. He stormed into her cottage, determined to confront her—and found, by Patrina’s arrogant negligence, the hidden entrance to her arcane laboratory below. Though Patrina had never dreamed that her fellow dusk elves might investigate her household, Kasimir now wandered amidst her trappings of black magic with a dawning horror.
+> Patrinin poslední plán však nikdy nedošel naplnění. Když se Kasimir od jednoho známého z řad Vistani dozvěděl, že se Patrina nejen stala Strahdovou družkou, ale že mu už téměř rok předtím dělala učitelku magie, rozzuřil se nad její zjevnou zradou. Vtrhl do její chaloupky, odhodlaný se s ní střetnout – a díky Patrinině arogantní nedbalosti objevil skrytý vchod do její magické laboratoře v podzemí. Ačkoli si Patrina nikdy nepředstavovala, že by její soukmenovci mohli její domácnost prohledat, Kasimir se nyní s rostoucí hrůzou procházel mezi jejími nástroji černé magie.
 >
-> It was on the deepest floor of Patrina’s lair that Kasimir found the remnants of her most vile act: the corpses of seven kidnapped and tortured Vallakians, their disemboweled entrails used to craft the potion of transformation. It was there that Kasimir found Patrina’s notes, written in a royal cipher that only the two of them still remembered, that spoke of the potion’s true nature. And it was there that Kasimir found Patrina herself, mere minutes away from imbibing the potion and ascending to lichdom.
+> V nejhlubším podlaží Patrinina doupěte našel Kasimir pozůstatky jejího nejohavnějšího činu: mrtvoly sedmi unesených a umučených obyvatel Vallaki, jejichž vyrvané vnitřnosti posloužily k přípravě lektvaru proměny. Právě tam našel Kasimir Patrininy poznámky, sepsané královskou šifrou, kterou si pamatovali už jen oni dva, a ty hovořily o pravé podstatě lektvaru. A právě tam našel Kasimir i samotnou Patrinu, jen pár minut předtím, než lektvar vypije a povznese se k lichství.
 >
-> Horrified by what he had found, Kasimir demanded Patrina surrender herself and face justice. Patrina feigned contrition—but when she attacked Kasimir with dark magic, Kasimir struck back, weaving the same spells she had taught him long ago.
+> Kasimir, zděšený tím, co našel, žádal, aby se Patrina vzdala a postavila se spravedlnosti. Patrina předstírala lítost – když však na Kasimira zaútočila temnou magií, Kasimir jí to oplatil a spřádal tatáž kouzla, která ho kdysi dávno naučila.
 >
-> Patrina was by far the more powerful mage—but with much of her magic bound up in the potion of transformation, it was Kasimir who had the advantage. When the battle was done, Patrina’s laboratory lay in ruins—and Patrina herself lay dead on the floor.
+> Patrina byla zdaleka mocnější mágyně – ale protože velká část její magie byla vázána v lektvaru proměny, měl navrch Kasimir. Když boj skončil, Patrinina laboratoř ležela v troskách – a sama Patrina ležela mrtvá na podlaze.
 >
-> Patrina’s soul, however, lived on. Instead of falling to the Barovian cycle of reincarnation, her spirit was drawn to the phylactery she had crafted mere weeks ago, sealed within the broken hilt of Sergei’s *brightblade*. Without the potion of transformation, however, she was unable to manifest a body, remaining trapped within the demiplane she had forged. 
+> Patrinina duše však žila dál. Místo aby propadla barovskému koloběhu převtělování, byl její duch přitažen k fylakteriu, které vytvořila pouhé týdny předtím a které bylo zapečetěno v ulomeném jílci Sergeiovy *Zářivé čepele*. Bez lektvaru proměny však nedokázala zhmotnit tělo a zůstala uvězněna v demiplánu, který sama vytvořila.
 >
-> Kasimir collapsed Patrina’s laboratory and buried the Vallakians she had murdered. Determined to protect his sister’s once-sterling legacy, Kasimir told his people a half-truth: that she had become a consort of Strahd’s, and he had slain her to prevent her from becoming a vampire. When Kasimir’s tale reached Strahd’s ears, however, Strahd had no choice but to punish this dusk elf who claimed to have defied him—and sent Rahadin to execute the slaughter of every dusk elf woman and child amidst the encampment that had defied him.
+> Kasimir nechal Patrininu laboratoř zavalit a pohřbil obyvatele Vallaki, které zavraždila. Odhodlán ochránit kdysi neposkvrněný odkaz své sestry, řekl Kasimir svému lidu polopravdu: že se stala Strahdovou družkou a on ji zabil, aby zabránil tomu, aby se stala upírkou. Když se však Kasimirův příběh donesl k Strahdovým uším, Strahdovi nezbylo než tohoto soumračného elfa, jenž tvrdil, že se mu vzepřel, potrestat – a poslal Rahadina, aby povraždil všechny ženy a děti soumračných elfů v táboře, který se mu vzepřel.
 >
-> Centuries passed. Strahd, craving release from the Mists, returned time after time to the Amber Temple—and soon discovered Exethanter’s lingering presence within its ancient library. Though he did not free Exethanter from Patrina’s bindings, Strahd summoned his spirit many times to discuss the nature of Barovia’s imprisonment and the means by which the land might be freed. Though he initially proved reluctant to assist a bearer of the Vampyr’s dark gift, Exethanter soon agreed to assist Strahd’s "theoretical" research—both because he found the work fascinating, and because he was desperate to escape the stasis that Patrina had left him in, if only for a few days at a time.
+> Uplynula staletí. Strahd, toužící po vysvobození z mlh, se znovu a znovu vracel do Jantarového chrámu – a brzy v jeho prastaré knihovně objevil Exethanterovu přetrvávající přítomnost. Přestože Exethantera z Patrininých pout nevysvobodil, Strahd jeho ducha mnohokrát vyvolal, aby s ním rozmlouval o podstatě barovského uvěznění a o tom, jakým způsobem by mohla být země osvobozena. Ačkoli se Exethanter zprvu zdráhal pomáhat nositeli Vampyrova temného daru, brzy svolil, že bude Strahdovi pomáhat s jeho „teoretickým“ výzkumem – jednak proto, že ho ta práce fascinovala, a jednak proto, že zoufale toužil uniknout ze strnulosti, v níž ho Patrina zanechala, byť jen na pár dní.
 > 
-> More than four hundred years after her death, Patrina felt the Grand Conjunction approaching from her place in the Amber Temple. Having eavesdropped on Strahd’s conversations with Exethanter, she strongly suspected that her best chance to escape her prison was approaching—as well as a golden opportunity to claim Strahd’s power over the Fanes while his attention lay elsewhere.
+> Více než čtyři sta let po své smrti ucítila Patrina ze svého místa v Jantarovém chrámu blížící se Velkou konjunkci. Jelikož odposlouchávala Strahdovy rozhovory s Exethanterem, silně tušila, že se blíží její nejlepší šance uniknout ze svého vězení – a také zlatá příležitost zmocnit se Strahdovy moci nad svatyněmi, zatímco jeho pozornost bude upřena jinam.
 >
-> Patrina sent Kasimir a dream: a vision of the Amber Temple, a promise of vengeance against Strahd, and a path to the amber sarcophagus where salvation purportedly lay. She sent him whispers of contrition and shame, as described in <span class="citation">Kasimir Velikov (p. 232)</span>, and vowed that she merely wished to avenge the deaths of her sisters that had perished at Rahadin’s treacherous hands. As proof of her goodwill, Patrina told him of a map case, hidden away in the ruins of Argynvostholt, whose contents would lead him to the Temple’s long-lost location.
+> Patrina seslala Kasimirovi sen: vidění Jantarového chrámu, příslib pomsty na Strahdovi a cestu k jantarovému sarkofágu, v němž údajně spočívala spása. Posílala mu šepoty plné lítosti a studu, jak je popsáno v <span class="citation">Kasimir Velikov (p. 232)</span>, a přísahala, že chce jen pomstít smrt svých sester, které zahynuly Rahadinovou proradnou rukou. Na důkaz svých dobrých úmyslů mu Patrina prozradila, že v troskách Argynvostholtu je ukryté pouzdro na mapy, jehož obsah ho dovede k dávno zapomenutému místu, kde chrám leží.
 >
-> Though Kasimir remained suspicious of Patrina’s motives, Strahd’s vengeance against the village of Barovia disturbed and alarmed him. With his sister’s dream weighing heavily on his mind, Kasimir journeyed to Argynvostholt, where he found Sir Godfrey Gwilym chained amidst the manor’s ruined chapel. 
+> Přestože Kasimir nepřestával Patrininy pohnutky podezírat, Strahdova pomsta na vesnici Barovii ho znepokojila a vylekala. Se sestřiným snem, který mu těžce ležel na mysli, se Kasimir vydal do Argynvostholtu, kde našel sira Godfreyho Gwilyma spoutaného uprostřed zničené kaple sídla.
 > 
-> Sir Godfrey warned Kasimir against meddling with the Temple’s evil—but his words fell on deaf ears. Leaving Sir Godfrey behind, Kasimir soon located the map Patrina had told him of. With Strahd’s darkness rapidly spreading once more across the valley, Kasimir set off for the slopes of Mt. Ghakis to reach Patrina’s promised vengeance.
+> Sir Godfrey Kasimira varoval, aby se nezaplétal se zlem chrámu – jeho slova však padla na hluché uši. Kasimir sira Godfreyho opustil a brzy našel mapu, o níž mu Patrina vyprávěla. Zatímco se Strahdova temnota opět rychle šířila údolím, vydal se Kasimir na svahy hory Ghakis, aby dosáhl Patrinou slíbené pomsty.
 >
-> The journey, however, proved to be more than Kasimir could take. The first time, a wayward blizzard turned him back; the second, the **vrocks** of the Tsolenka Pass gatehouse drove him to fall amidst a snow bluff in an icy chasm. As described in [[Arc E - The Missing Vistana#E2c. Kasimir’s Hovel|Arc E - The Missing Vistana]], Kasimir returned to his home in pain and shame, desperate to find a way to reach a goal that lay tantalizingly out of reach.
+> Cesta však byla nad Kasimirovy síly. Poprvé ho přinutila k návratu nečekaná vánice; podruhé ho vrokové (**vrocks**) ze strážnice průsmyku Tsolenka zahnali tak, že se zřítil na sněhový převis v ledové rokli. Jak je popsáno v [[Arc E - The Missing Vistana#E2c. Kasimir’s Hovel|Oblouk E – Pohřešovaná Vistanka]], Kasimir se vrátil domů v bolestech a se studem a zoufale hledal způsob, jak dosáhnout cíle, který mu tak trýznivě unikal.
 
-Kasimir is glad to make small talk with the players while he prepares their tea. In particular, Kasimir was astounded by the lighting of the beacon of Argynvostholt in [[Arc Q - A Shining Beacon]], and is fascinated to learn that the players were responsible for its appearance. (A lump rising in his throat, Kasimir glances in the beacon’s direction and says softly: "Looking at it, I felt something that I hadn’t in a long, long time, though I couldn’t say quite what." If a player suggests "hope" or any similar emotion as what Kasimir felt, he pauses for a moment, then chuckles, replying, "I suppose it was. Strange, perhaps, that it should be such an unfamiliar feeling.")
+Zatímco Kasimir připravuje čaj, rád si s hráči nezávazně popovídá. Zejména ho ohromilo zažehnutí majáku Argynvostholtu v [[Arc Q - A Shining Beacon|Oblouk Q – Zářící maják]] a s nadšením se dozvídá, že za jeho rozzářením stojí hráči. (Kasimirovi se sevře hrdlo, pohlédne směrem k majáku a tiše řekne: „Když jsem se na něj díval, cítil jsem něco, co jsem už dlouhý, předlouhý čas necítil, i když bych nedokázal říct, co přesně.“ Pokud některý hráč navrhne, že to, co Kasimir cítil, byla „naděje“ či podobný cit, Kasimir se na okamžik odmlčí, pak se uchechtne a odpoví: „Asi ano. Možná je zvláštní, že je to pro mě tak neznámý pocit.“)
 
-> [!abstract]+ **Kasimir’s Gratitude**
-> If he hasn’t encountered the players since meeting them [[Arc E - The Missing Vistana]] and is aware that Arabelle has been reunited with Luvash, Kasimir thanks them for their efforts in doing so. "I regret that I was unable to investigate the ring’s history myself," he adds. "Did it ultimately prove useful in finding her?" If Kasimir isn’t aware of Arabelle’s fate, he asks the players what became of their efforts to find her. (Kasimir asks these questions not out of a desire to pry, but out of a sense of kinship to the Vistani and a genuine interest in Arabelle’s safety.)
+> [!abstract]+ **Kasimirova vděčnost**
+> Pokud se s hráči od jejich setkání v [[Arc E - The Missing Vistana|Oblouk E – Pohřešovaná Vistanka]] neviděl a ví, že se Arabelle znovu shledala s Luvashem, Kasimir jim za jejich úsilí poděkuje. „Lituji, že jsem nemohl historii toho prstenu prozkoumat sám,“ dodá. „Pomohl vám nakonec ji najít?“ Pokud Kasimir o Arabellině osudu neví, zeptá se hráčů, jak dopadlo jejich pátrání. (Kasimir se na to neptá ze zvědavosti, ale z pocitu sounáležitosti s Vistani a z upřímného zájmu o Arabellino bezpečí.)
 >
-> If Lady Fiona Wachter has become the burgomaster of Vallaki following [[Arc F - Lady Wachter's Wish]] or [[Arc G - The Strazni Siblings]], Kasimir notes, as the conversation unfolds, that he is grateful that the town’s new leadership has opened its gates to the Vistani and dusk elves once again. "Even so," he muses mournfully, "it has been many years since I last visited Vallaki. I imagine none of the friends I once had there still live today. Perhaps even their children and grandchildren have passed as well."
+> Pokud se lady Fiona Wachter po [[Arc F - Lady Wachter's Wish|Oblouk F – Přání lady Wachter]] nebo [[Arc G - The Strazni Siblings|Oblouk G – Sourozenci Strazniovi]] stala purkmistryní Vallaki, Kasimir v průběhu rozhovoru poznamená, že je vděčný, že nové vedení města znovu otevřelo brány Vistani a soumračným elfům. „I tak,“ uvažuje truchlivě, „je to už mnoho let, co jsem Vallaki naposledy navštívil. Představuji si, že žádný z přátel, které jsem tam kdysi měl, už nežije. Možná už odešly i jejich děti a vnoučata.“
 
-If any player asks him about the Amber Temple or his visit to Argynvostholt, however, a player with a passive Wisdom (Insight) score of 10 or greater notices Kasimir immediately stiffens. He is willing to share the following information:
+Pokud se ho však některý hráč zeptá na Jantarový chrám nebo na jeho návštěvu Argynvostholtu, hráč s pasivní hodnotou Wisdom (Insight) 10 nebo vyšší si všimne, že Kasimir okamžitě ztuhne. Je ochoten prozradit následující:
 
-* ***If asked about Argynvostholt.*** Kasimir claims he recently found himself in the vicinity of Argynvostholt while assisting in the search for Arabelle. However, he took refuge in the manor for the reasons described in <span class="citation">Q11. Wine Storage (p. 133)</span>. "I do recall speaking with one of the knights there to ask whether he had seen her," he says, his brow furrowing. "It had been some time since I had last encountered the Order of the Silver Dragon, so our conversation may have wandered down other paths. I can’t recall which other specific topics we discussed, however." (This is a lie. A player who succeeds on a DC 10 Wisdom (Insight) check discerns that Kasimir is sweating slightly, his eyes occasionally darting to the side as he speaks.)
-* ***If asked about the existence of the Amber Temple.*** Kasimir pauses in mock-thought, then shares that the Amber Temple was once rumored, according to legend, to guard "secrets hidden in amber." "No one has ever seen it, however," he adds with a wry laugh. "Some legends are just legends, I suppose." (This is a lie. A player who succeeds on a DC 10 Wisdom (Insight) check discerns that Kasimir’s voice trembles slightly as he speaks, and that he seems to be avoiding making eye contact.)
-* ***If asked about his interest in the Amber Temple.*** Kasimir chuckles, then asks whether the players have acquired an interest in "dusty old legends." "I’m afraid I have no knowledge of what you’re talking about," he insists. "I don’t think I’ve heard anyone mention that particular myth in centuries." (This is a lie. A player who succeeds on a DC 10 Wisdom (Insight) check discerns that Kasimir’s chuckle is more nervous than mirthful, and that his hands are trembling as he speaks.)
+* ***Na otázku po Argynvostholtu.*** Kasimir tvrdí, že se nedávno ocitl v blízkosti Argynvostholtu, když pomáhal pátrat po Arabelle. V sídle se však ukryl z důvodů popsaných v <span class="citation">Q11. Wine Storage (p. 133)</span>. „Vzpomínám si, že jsem mluvil s jedním z tamních rytířů a ptal se ho, jestli ji neviděl,“ řekne a svraští čelo. „Bylo to už nějakou dobu, co jsem se naposledy setkal s Řádem stříbrného draka, takže se náš rozhovor mohl stočit i jinam. Na jaká další konkrétní témata jsme hovořili, si však nevzpomínám.“ (Je to lež. Hráč, který uspěje v ověření Wisdom (Insight) se DC 10, rozpozná, že se Kasimir lehce potí a při řeči občas uhne očima stranou.)
+* ***Na otázku po existenci Jantarového chrámu.*** Kasimir se naoko zamyslí a pak prozradí, že podle legendy Jantarový chrám kdysi údajně střežil „tajemství skrytá v jantaru“. „Nikdo ho však nikdy neviděl,“ dodá s ironickým smíchem. „Některé legendy jsou zkrátka jen legendy.“ (Je to lež. Hráč, který uspěje v ověření Wisdom (Insight) se DC 10, rozpozná, že se Kasimirovi při řeči lehce chvěje hlas a že se zřejmě vyhýbá očnímu kontaktu.)
+* ***Na otázku po jeho zájmu o Jantarový chrám.*** Kasimir se uchechtne a pak se zeptá, zda hráči nepropadli zájmu o „zaprášené staré legendy“. „Obávám se, že nevím, o čem mluvíte,“ trvá na svém. „Myslím, že jsem o tomhle konkrétním mýtu nikoho neslyšel mluvit celá staletí.“ (Je to lež. Hráč, který uspěje v ověření Wisdom (Insight) se DC 10, rozpozná, že Kasimirovo uchechtnutí je spíš nervózní než veselé a že se mu při řeči třesou ruce.)
 
-> [!lore]+ **Kasimir’s Reluctance**
-> Kasimir is reluctant to share his knowledge of or interest in the Amber Temple for the following reasons:
+> [!lore]+ **Kasimirova zdrženlivost**
+> Kasimir se z následujících důvodů zdráhá prozradit, co o Jantarovém chrámu ví a proč se o něj zajímá:
 >
-> * ***Fear of Judgment.*** The Amber Temple, to those who are aware of the legend of its existence, is often associated with dark magic and evil powers. Kasimir prefers to keep his interest in the Temple secret to avoid being labeled a dark wizard—or, worse, attracting the attention of unsavory individuals who might crave its power for their own dark designs.
-> * ***Fear of Tarnishing Patrina’s Legacy.*** When Kasimir killed Patrina four centuries ago, he intentionally concealed the truth of her fall from grace in order to preserve her legacy as an intellectual leader of the dusk elves and an indomitable fighter for their freedom. Now, Kasimir dares not reveal the truth of her descent into dark magic, or her associations with the Amber Temple, for fear of tarnishing her legacy forever. 
-> * ***Fear of Shame.*** Kasimir believes that his lie led to the death of "every wife, mother, sister, and daughter" among the dusk elves’ people. Though he would take back his lie in a heartbeat if doing so would bring back those they lost, he knows that doing so is impossible—and, unconsciously, believes that exposing the lie now would render Rahadin’s genocide of his people "all for nothing." Such a revelation, he believes unconsciously, would make their deaths meaningless—and confirm him as the true cause of his people’s slaughter.
-> * ***Fear of Guilt.*** Though his first three fears are predominantly responsible for his reluctance to speak truthfully, Kasimir also believes that the task Patrina has given him is his weight alone to bear. Though he knows the slopes of Mt. Ghakis are dangerous—and the Temple itself even moreso—Kasimir is unwilling to place more deaths on his conscience by permitting or inviting the players to accompany him.
+> * ***Strach z odsouzení.*** Jantarový chrám je u těch, kdo znají legendu o jeho existenci, často spojován s černou magií a zlými mocnostmi. Kasimir dává přednost tomu, aby svůj zájem o chrám tajil, aby nebyl označen za temného čaroděje – nebo, což je horší, aby nepřitáhl pozornost pochybných jedinců, kteří by mohli prahnout po jeho moci pro své vlastní temné záměry.
+> * ***Strach z poskvrnění Patrinina odkazu.*** Když Kasimir před čtyřmi staletími Patrinu zabil, záměrně zatajil pravdu o jejím pádu, aby zachoval její odkaz intelektuální vůdkyně soumračných elfů a nezdolné bojovnice za jejich svobodu. Nyní se Kasimir neodváží odhalit pravdu o jejím propadnutí černé magii ani o jejím spojení s Jantarovým chrámem, protože se bojí, že by její odkaz navždy poskvrnil.
+> * ***Strach z hanby.*** Kasimir věří, že jeho lež zavinila smrt „každé manželky, matky, sestry a dcery“ v lidu soumračných elfů. Přestože by svou lež bez zaváhání vzal zpět, kdyby tím mohl vrátit ty, o které přišli, ví, že to není možné – a nevědomky věří, že kdyby lež nyní odhalil, byla by Rahadinova genocida jeho lidu „úplně zbytečná“. Takové odhalení by podle jeho nevědomé víry učinilo jejich smrt nesmyslnou – a potvrdilo by, že skutečnou příčinou vyvraždění jeho lidu je on sám.
+> * ***Strach z viny.*** Přestože jsou za jeho zdráhání mluvit pravdivě odpovědné hlavně první tři obavy, Kasimir také věří, že úkol, který mu Patrina svěřila, je břemenem, které musí nést sám. Ví, že svahy hory Ghakis jsou nebezpečné – a samotný chrám ještě víc – a nechce mít na svědomí další mrtvé tím, že by hráčům dovolil nebo je vyzval, aby ho doprovázeli.
 
-As the players work to convince Kasimir to reveal the truth, secretly place a six-sided die (persuasion die) on the table out of the players’ view. Set the die’s starting value as follows:
+Zatímco se hráči snaží Kasimira přesvědčit, aby odhalil pravdu, položte tajně na stůl mimo dohled hráčů šestistěnnou kostku (kostku přesvědčení). Její počáteční hodnotu nastavte takto:
 
-* If the players have already told Kasimir that Sir Godfrey told them of his interest in the Amber Temple, start the die at three.
-* Otherwise, start the die at one.
+* Pokud už hráči Kasimirovi řekli, že jim sir Godfrey prozradil jeho zájem o Jantarový chrám, začněte s kostkou na hodnotě tři.
+* Jinak začněte s kostkou na hodnotě jedna.
 
-Increment the die as follows:
+Hodnotu kostky zvyšujte takto:
 
-* Increase the die’s value by three if the players point out Kasimir’s injuries and frostbite from [[Arc E - The Missing Vistana#E2c. Kasimir’s Hovel|Arc E - The Missing Vistana]] and note that the Amber Temple is located on Mt. Ghakis. (If this doesn’t cause the persuasion die to reach six, Kasimir stammers that he was merely investigating the mountain for magical components, but was caught in a sudden blizzard and "foolishly fell from a cliff while attempting to make his way through the storm." This is an obvious lie. If the players subsequently recall that Kasimir’s story contradicts his previous story from [[Arc E - The Missing Vistana#E2c. Kasimir’s Hovel|Arc E - The Missing Vistana]] (i.e., that he had been hiking across Mount Ghakis in search of something of personal significance, but fell when the frozen bluff he’d been walking on crumbled beneath his weight), increase the persuasion die to six).
-* Increase the die’s value by two if the players share that Madam Eva foretold that the Amber Temple holds a weapon necessary to defeat Strahd. If the players mention that the weapon is a "sword of sunlight," increase the die’s value by three instead, and allow the players to make all subsequent Charisma (Persuasion) checks to convince Kasimir with advantage. (If this doesn’t cause the persuasion die to reach six, Kasimir stutters that such a weapon would be "an incredible boon" if found, but that Strahd is far too powerful for a single weapon to defeat him, and that even Madam Eva’s vision can sometimes be clouded. This is an obvious deflection. If the players subsequently mention their heist of Castle Ravenloft and their multiple defeats of Strahd’s brides and/or chamberlain, increase the persuasion die to six.)
-* Increase the die’s value by two if the players mention (for the first time) that Sir Godfrey told them of Kasimir’s interest in the Amber Temple.
-* Increase the die’s value by two if the players mention the lighting of Argynvostholt’s beacon, beseech Kasimir to follow that feeling of hope, and succeed on a DC 10 Charisma (Persuasion) check.
-* Increase the die’s value by one if the players insist that they must find the Amber Temple for an important purpose and succeed on a DC 15 Charisma (Persuasion) check, made with advantage if Kasimir is aware that the players reunited Arabelle with her family.
-* Otherwise, increase the die’s value by three if the players make any other strong argument, by two if the players make any other decent argument and succeed on a DC 10 Charisma (Persuasion, Deception, or Intimidation) check, or make a fair argument and succeed on a DC 15 Charisma (Persuasion, Deception, or Intimidation) check.
+* Zvyšte hodnotu kostky o tři, pokud hráči poukážou na Kasimirova zranění a omrzliny z [[Arc E - The Missing Vistana#E2c. Kasimir’s Hovel|Oblouk E – Pohřešovaná Vistanka]] a podotknou, že Jantarový chrám leží na hoře Ghakis. (Pokud tím kostka přesvědčení nedosáhne šestky, Kasimir zakoktá, že na hoře jen hledal magické ingredience, ale zastihla ho náhlá vánice a „pošetile spadl z útesu, když se snažil probít bouří“. Je to zjevná lež. Pokud si hráči následně vzpomenou, že Kasimirův příběh odporuje jeho dřívějšímu vyprávění z [[Arc E - The Missing Vistana#E2c. Kasimir’s Hovel|Oblouk E – Pohřešovaná Vistanka]] (tedy že putoval přes horu Ghakis a hledal něco, co pro něj mělo osobní význam, ale spadl, když se zmrzlý převis, po němž šel, pod jeho vahou zhroutil), zvyšte kostku přesvědčení na šest.)
+* Zvyšte hodnotu kostky o dva, pokud hráči prozradí, že madam Eva předpověděla, že Jantarový chrám skrývá zbraň nezbytnou k porážce Strahda. Pokud hráči zmíní, že tou zbraní je „meč slunečního světla“, zvyšte místo toho hodnotu kostky o tři a dovolte hráčům házet všechna další ověření Charisma (Persuasion), jimiž se snaží Kasimira přesvědčit, s výhodou. (Pokud tím kostka přesvědčení nedosáhne šestky, Kasimir zakoktá, že taková zbraň by byla „neuvěřitelným požehnáním“, kdyby se našla, ale že Strahd je příliš mocný na to, aby ho porazila jediná zbraň, a že i vidění madam Evy mohou být někdy zastřená. Je to zjevné vytáčení. Pokud hráči následně zmíní svou loupež na hradě Ravenloft a to, že opakovaně porazili Strahdovy nevěsty a/nebo jeho komořího, zvyšte kostku přesvědčení na šest.)
+* Zvyšte hodnotu kostky o dva, pokud hráči (poprvé) zmíní, že jim sir Godfrey prozradil Kasimirův zájem o Jantarový chrám.
+* Zvyšte hodnotu kostky o dva, pokud hráči zmíní zažehnutí majáku Argynvostholtu, zapřísahají Kasimira, aby následoval onen pocit naděje, a uspějí v ověření Charisma (Persuasion) se DC 10.
+* Zvyšte hodnotu kostky o jednu, pokud hráči trvají na tom, že musí Jantarový chrám najít kvůli důležitému účelu, a uspějí v ověření Charisma (Persuasion) se DC 15, které házejí s výhodou, pokud Kasimir ví, že hráči znovu shledali Arabelle s její rodinou.
+* Jinak zvyšte hodnotu kostky o tři, pokud hráči předloží jakýkoli jiný silný argument; o dva, pokud předloží jakýkoli jiný slušný argument a uspějí v ověření Charisma (Persuasion, Deception nebo Intimidation) se DC 10, nebo pokud předloží přijatelný argument a uspějí v ověření Charisma (Persuasion, Deception nebo Intimidation) se DC 15.
 
-Each time the persuasion die’s value increases, a player with a passive Wisdom (Insight) score of 10 or more notices that Kasimir hesitates longer each time he replies, his protests growing weaker as he appears to more seriously debate how to respond. (The players can readily surmise that their efforts are wearing Kasimir’s will down, and that he might break if pushed further.)
+Pokaždé, když se hodnota kostky přesvědčení zvýší, hráč s pasivní hodnotou Wisdom (Insight) 10 nebo vyšší si všimne, že Kasimir s každou odpovědí váhá déle a jeho námitky slábnou, jako by stále vážněji zvažoval, jak odpovědět. (Hráči snadno odhadnou, že jejich úsilí Kasimirovu vůli nahlodává a že by se mohl zlomit, pokud na něj zatlačí dál.)
 
-Kasimir is willing to share his true interest in the Amber Temple once the persuasion die reaches six. When it does, he can share the following information at the players’ request:
+Jakmile kostka přesvědčení dosáhne šestky, je Kasimir ochoten prozradit svůj skutečný zájem o Jantarový chrám. Na požádání hráčů pak může prozradit následující informace:
 
-* He has been searching for the Amber Temple for the past several weeks, in the hopes of finding therein a weapon capable of defeating Strahd. (He doesn’t know what the weapon is, but he knows that it was hidden in the Amber Temple.)
-* He recently visited Argynvostholt in the hopes of obtaining a map to the Amber Temple’s location, which he successfully recovered from an old map case long-since forgotten amidst the ruins. (He has since committed the map to memory and destroyed it, for fear of allowing any others to find the Temple.)
-* Since obtaining the map, he has attempted the trek up Mt. Ghakis twice. The first time, a wayward blizzard forced him to turn back. The second time, a pair of demonic gargoyles at the Tsolenka Pass gatehouse drove him to crash amidst a snow bluff in an icy chasm. (This crash occurred two days before the players encountered Kasimir in [[Arc E - The Missing Vistana]].)
+* Posledních několik týdnů hledá Jantarový chrám v naději, že v něm najde zbraň schopnou porazit Strahda. (Neví, o jakou zbraň jde, ale ví, že byla ukryta v Jantarovém chrámu.)
+* Nedávno navštívil Argynvostholt v naději, že získá mapu k Jantarovému chrámu, a úspěšně ji vyzvedl ze starého pouzdra na mapy dávno zapomenutého v troskách. (Mapu si mezitím vštípil do paměti a zničil ji, protože se bál, že by chrám mohl najít někdo další.)
+* Od chvíle, kdy mapu získal, se dvakrát pokusil o výstup na horu Ghakis. Poprvé ho nečekaná vánice přinutila vrátit se. Podruhé ho dvojice démonických chrličů u strážnice průsmyku Tsolenka srazila na sněhový převis v ledové rokli. (K tomuto pádu došlo dva dny předtím, než hráči narazili na Kasimira v [[Arc E - The Missing Vistana|Oblouk E – Pohřešovaná Vistanka]].)
 
-"The weapon I search for was hidden away within a sarcophagus of amber," Kasimir says, "in an amber vault concealed deep within the heart of the temple. Until now, however, I have despaired at even reaching the temple’s gates—let alone piercing whatever horrors might dwell within." (Kasimir doesn’t know what the weapon is or looks like; only that it is deadly to Strahd.)
+„Zbraň, kterou hledám, byla ukryta v jantarovém sarkofágu,“ řekne Kasimir, „v jantarové klenbě skryté hluboko v srdci chrámu. Až dosud jsem si však zoufal, že vůbec dosáhnu bran chrámu – natož abych pronikl hrůzami, které v něm možná přebývají.“ (Kasimir neví, co je to za zbraň ani jak vypadá; ví jen, že je pro Strahda smrtící.)
 
-If the players ask Kasimir how he learned of the weapon or who hid it, Kasimir can share the following information:
+Pokud se hráči Kasimira zeptají, jak se o zbrani dozvěděl nebo kdo ji ukryl, může jim prozradit následující:
 
-* The weapon was hidden four centuries ago by his sister, Patrina Velikovna, who concealed it in a place where "Strahd would fear to tread." (Kasimir doesn’t know what this means, but doesn’t believe that it refers to the Amber Temple itself—rather, he feels it refers to some location *within* or *accessible from* the Temple. "According to Patrina," Kasimir notes, "the Amber Temple itself was a place that Strahd knew well.")
-* In the wake of Strahd’s punishment of the rebellious village of Barovia, Patrina’s spirit reached out to Kasimir in his dreams and told him of the weapon, warning him that, without it, all of Barovia might perish beneath Strahd’s shadow.
+* Zbraň před čtyřmi staletími ukryla jeho sestra Patrina Velikovna, která ji schovala na místě, „kam by se Strahd bál vkročit“. (Kasimir neví, co to znamená, ale nevěří, že se to týká samotného Jantarového chrámu – spíše má za to, že jde o nějaké místo *uvnitř* chrámu nebo místo, *kam se lze z chrámu dostat*. „Podle Patriny,“ poznamená Kasimir, „znal Strahd samotný Jantarový chrám velmi dobře.“)
+* Po Strahdově potrestání vzpurné vesnice Barovie se Patrinin duch obrátil na Kasimira v jeho snech, pověděl mu o zbrani a varoval ho, že bez ní by celá Barovie mohla zahynout ve Strahdově stínu.
 
-> [!abstract]+ **What Patrina Knew**
-> If the players ask Kasimir how Patrina learned of the weapon, how she knew of the Amber Temple, or why she hid the weapon there, or ask Kasimir why he lied about his interest in the Amber Temple, Kasimir hesitates, then tells the players that he will answer their questions once they set off on their journey. It is, he adds, a "*very* long story."
+> [!abstract]+ **Co Patrina věděla**
+> Pokud se hráči Kasimira zeptají, jak se Patrina o zbrani dozvěděla, jak věděla o Jantarovém chrámu nebo proč tam zbraň ukryla, nebo pokud se Kasimira zeptají, proč o svém zájmu o Jantarový chrám lhal, Kasimir zaváhá a pak hráčům řekne, že na jejich otázky odpoví, jakmile se vydají na cestu. Je to prý „*velmi* dlouhý příběh“.
 
-With his secret revealed, Kasimir is glad to guide the players to the Amber Temple if asked. (If the players don’t ask him to do so, he asks whether they might be willing to accompany him there, given that they seem to share a mutual interest in investigating it.) 
+Když je jeho tajemství odhaleno, Kasimir hráče na požádání rád dovede k Jantarovému chrámu. (Pokud ho o to hráči nepožádají, zeptá se sám, zda by byli ochotni ho tam doprovodit, když se zdá, že mají na jeho prozkoumání společný zájem.)
 
-If Kasimir and the players agree to travel to the Amber Temple together, Kasimir advises them to obtain cold-weather clothing from Vallaki and stock up on any supplies they might need for the journey ahead. "We may well be gone for multiple days," he says, "and I cannot speak to what darkness we may find within the Temple itself. I would advise you to be prepared for anything." He instructs the players to inform him once they are ready to leave, noting that their party will set out at first light on the morning after they do.
-# R2. The Tyrant’s Descent
-As the players make their way from the Vistani encampment to Vallaki or the Old Svalich Road, they pass through a wooded crossroad. Read:
+Pokud se Kasimir s hráči dohodnou, že se k Jantarovému chrámu vydají společně, Kasimir jim poradí, aby si ve Vallaki opatřili zimní oblečení a zásobili se vším, co by mohli na nadcházející cestě potřebovat. „Můžeme být pryč i několik dní,“ řekne, „a nedokážu říct, jakou temnotu najdeme v samotném chrámu. Radil bych vám, abyste byli připraveni na cokoli.“ Požádá hráče, aby mu dali vědět, až budou připraveni vyrazit, a poznamená, že jejich družina vyrazí za prvního světla následujícího rána.
+# R2. Tyranův sestup
+Když hráči míří z tábora Vistani do Vallaki nebo ke Staré svalichské cestě, projdou lesním rozcestím. Přečtěte:
 
 <div class="description">
-<p>The grassy hill that houses the dusk-elf hamlet and Vistani encampment recedes into the distance as the gnarled canopy of the Svalich Wood swallows it up once again. The muddy, faded hunter’s trail continues north, pushing through the dense foliage.</p>
-<p>As the northern treeline comes into view, the hunter’s trail splits, the eastern branch meandering further into the woods while the northern branch curves toward the pale thread of the Old Svalich Road in the distance. The air here is cool and quiet, with nothing but the rustling of leaves to fill the silence.</p>
+<p>Travnatý pahorek, na němž leží osada soumračných elfů a tábor Vistani, se vzdaluje, až ho sukovité koruny Svalichského lesa opět pohltí. Blátivá, sotva znatelná lovecká stezka pokračuje na sever a prodírá se hustým listovím.</p>
+<p>Když se před vámi objeví severní okraj lesa, lovecká stezka se rozdělí: východní větev se klikatí dál do lesa, zatímco severní se stáčí k bledé niti Staré svalichské cesty v dálce. Vzduch je tu chladný a tichý a ticho nenaplňuje nic než šumění listí.</p>
 </div>
 
-## R2a. The Baron’s Revenge
-If Baron Vargas Vallakovich is alive, Lady Fiona Wachter is the current burgomaster of Vallaki, and the players made no efforts to conceal their travel to the Vistani encampment, a drunken Vargas and six **guards** attempt to corner the players on the road. Add:
+## R2a. Baronova pomsta
+Pokud je baron Vargas Vallakovich naživu, lady Fiona Wachter je současnou purkmistryní Vallaki a hráči se nijak nesnažili zatajit svou cestu do tábora Vistani, pokusí se opilý Vargas a šest strážných (**guards**) zahnat hráče na cestě do kouta. Doplňte:
 
 <div class="description">
-<p>The stillness is broken by the crunching of wet mulch beneath boots. Seven mud-stained figures emerge from the eastern trail, their faces dark and stony. Six bear spears and crossbows, their chests decorated with the familiar rusted mail of the Vallakian guard. The seventh, you recognize instantly: Baron Vargas Vallakovich.</p>
-<p>The Baron does not seem to have endured his retirement well. His greasy hair is unkempt, and his clothes are unwashed and haggard. His jowls have grown only looser, and deep, puffy circles mark the flesh beneath his eyes, just above the coarse, messy stubble that lines his jaws and chin. He wears an ill-fitting breastplate, with an unpolished scabbard tied to his hip. Even from a distance, he reeks of sweat and stale wine.</p>
-<p>"There they are," Vargas rasps, his bloodshot eyes twitching. "The treacherous <em>vermin</em>."</p>
+<p>Ticho prolomí křupání mokrého listí pod botami. Z východní stezky se vynoří sedm postav potřísněných blátem, s tvářemi temnými a kamennými. Šest z nich nese kopí a kuše a jejich hrudi zdobí známá rezavá kroužková zbroj městské stráže z Vallaki. Sedmého poznáte okamžitě: baron Vargas Vallakovich.</p>
+<p>Zdá se, že baron svůj odchod z úřadu nesnáší dobře. Mastné vlasy má neupravené a šaty neprané a ošuntělé. Povislé tváře mu ještě víc ochably a kůži pod očima mu poznamenaly hluboké, opuchlé kruhy, těsně nad hrubým, neupraveným strništěm, které mu pokrývá čelisti a bradu. Má na sobě špatně padnoucí kyrys a u boku mu visí neleštěná pochva. I na dálku páchne potem a zvětralým vínem.</p>
+<p>„Tady jsou,“ zachraptí Vargas a podlité oči mu cukají. „Ta zrádná <em>havěť</em>.“</p>
 </div>
 
-> [!lore]+ **Vargas’s Revenge**
-> In the wake of Lady Wachter’s rise to power, Vargas Vallakovich has simmered with quiet rage toward those responsible for his ouster. Though he has not thought to blame the players for Lady Wachter’s ascent, that recently changed when two of his still-loyal **guards** learned, from a drunk Nikolai and Karl Wachter, that the players met with Lady Wachter shortly before Izek’s death.
+> [!lore]+ **Vargasova pomsta**
+> Od nástupu lady Wachter k moci kypí ve Vargasovi Vallakovichovi tichý hněv vůči těm, kdo zavinili jeho sesazení. Přestože ho zprvu nenapadlo vinit z nástupu lady Wachter hráče, nedávno se to změnilo, když se dva jeho dosud věrní strážní (**guards**) od opilých Nikolaie a Karla Wachterových dozvěděli, že se hráči s lady Wachter setkali krátce před Izekovou smrtí.
 >
-> To satisfy his need for vengeance, Vargas directed one of his loyal guards to report back to him when the players were sighted approaching the town. Upon receiving the guard’s report, Vargas gathered a half-dozen loyal guards and set off for the Vistani encampment to "punish" the players for their treachery. (The guards, who previously received preferences and favors during Vargas’s rule, have soured at Vallaki’s new burgomaster, who has integrated her own loyalists into the town guard and done away with much of Vargas’s corruption.) 
+> Aby ukojil svou touhu po pomstě, nařídil Vargas jednomu ze svých věrných strážných, aby mu podal zprávu, jakmile budou hráči spatřeni na cestě k městu. Když Vargas strážného hlášení obdržel, shromáždil půl tuctu věrných strážných a vydal se do tábora Vistani, aby hráče za jejich zradu „potrestal“. (Strážní, kterým se za Vargasovy vlády dostávalo výhod a laskavostí, zahořkli vůči nové purkmistryni Vallaki, která do městské stráže začlenila své vlastní věrné a skoncovala s velkou částí Vargasovy korupce.)
 >
-> Unfortunately, none of Vargas’s guards knew quite how to find the Vistani encampment. As a result, his group lost its way rather quickly, circling the muddy hunting trails of the Svalich Woods several times before finally encountering the party.
+> Bohužel nikdo z Vargasových strážných pořádně nevěděl, jak tábor Vistani najít. Jeho skupina proto velmi brzy zabloudila a několikrát obkroužila blátivé lovecké stezky Svalichského lesa, než konečně narazila na družinu.
 >
-> Vargas, who is heavily drunk, believes that the players could not have killed Izek without foul play and trickery. As a result, he is convinced that they are a group of cowardly frauds, and that any tales of their heroism or deeds are overblown at best—and flat-out lies at worst.
+> Silně opilý Vargas věří, že hráči nemohli Izeka zabít bez nekalých praktik a podvodu. Je proto přesvědčen, že jsou bandou zbabělých podvodníků a že veškeré příběhy o jejich hrdinství či činech jsou v lepším případě přehnané – a v horším případě naprosté lži.
 
-Vargas is determined to punish and shame the players for their treachery, as well as their "murder" of Izek Strazni. As the conversation unfolds, he rants that the players have "allied themselves with the Devil" and "brought ruin to the good people of Vallaki." He freely accuses the players of being cowards, poisoners, and usurpers, as well as dabblers in the dark arts. ("The Wachters have always been known to consort with vampires and devils," he sneers. "I suppose it’s no surprise that they would lower themselves to filth such as you.")
+Vargas je odhodlán hráče potrestat a zostudit za jejich zradu i za „vraždu“ Izeka Strazni. V průběhu rozhovoru hřímá, že se hráči „spolčili s Ďáblem“ a „přivedli dobré lidi z Vallaki ke zkáze“. Bez okolků je obviňuje, že jsou zbabělci, traviči, uzurpátoři a fušeři do černých umění. („O Wachterových je odjakživa známo, že se paktují s upíry a ďábly,“ ušklíbne se. „Asi není divu, že by se snížili i k takové špíně, jako jste vy.“)
 
-As the conversation continues, Vargas delivers the players an ultimatum: "Lay down your weapons and witches’ tools," he spits, drunkenly slurring his words, "and face the Baron’s justice."
+Jak rozhovor pokračuje, Vargas hráčům předloží ultimátum: „Složte zbraně a ty své čarodějnické cetky,“ prská a opile přitom huhňá, „a postavte se baronově spravedlnosti.“
 
-The players can convince Vargas and his guards to stand down by making a convincing threat and succeeding on a DC 15 Charisma (Intimidation) check, or by making a good argument and succeeding on a DC 20 Charisma (Persuasion) check. Vargas (use the statistics of a poisoned **noble**) and the guards attack on a failure, or if provoked or attacked.
-## R2b. The Lord of Barovia
+Hráči mohou Vargase a jeho strážné přimět, aby ustoupili, přesvědčivou výhrůžkou a úspěšným ověřením Charisma (Intimidation) se DC 15, nebo dobrým argumentem a úspěšným ověřením Charisma (Persuasion) se DC 20. Při neúspěchu, nebo pokud jsou vyprovokováni či napadeni, Vargas (použijte statistiky šlechtice (**noble**) ve stavu poisoned) a strážní zaútočí.
+## R2b. Pán Barovie
 
-> [!info]+ **The Tyrant**
-> At the beginning of this arc, Strahd’s persona changes from the Gentleman to the Tyrant. See [[Strahd von Zarovich]] for more information about roleplaying the Tyrant.
-### Strahd’s Descent
-On initiative count 10 of the first round of combat, or shortly after the players convince Vargas and his guards to stand down, Strahd von Zarovich descends upon the crossroads. (If the players don’t encounter Vargas in [[#R2a. The Baron’s Revenge]], Strahd arrives immediately when the players reach the crossroads.) Read:
-
-<div class="description">
-<p>Thunder rumbles in the distance, and the sky above begins to churn. Gray clouds darken to an oily black, and a shrill wind howls through the trees.</p>
-</div>
-
-Give the players a moment to respond. Then continue:
+> [!info]+ **Tyran**
+> Na začátku tohoto oblouku se Strahdova tvář mění z Gentlemana na Tyrana. Více informací o hraní role Tyrana najdete v [[Strahd von Zarovich|Strahd von Zarovich]].
+### Strahdův sestup
+Na iniciativě 10 v prvním kole boje, nebo krátce poté, co hráči přimějí Vargase a jeho strážné ustoupit, se na rozcestí snese Strahd von Zarovich. (Pokud hráči na Vargase v [[#R2a. Baronova pomsta|R2a. Baronova pomsta]] nenarazí, Strahd se objeví hned, jakmile hráči dorazí na rozcestí.) Přečtěte:
 
 <div class="description">
-<p>With a swift, curving motion, one of the lowest, blackest clouds begins to descend toward the ground. As it plummets toward the earth, however, it becomes clear that it’s no cloud at all, but a swarm of thousands of chittering, shrieking bats.</p>
+<p>V dálce zaduní hrom a obloha nad vámi se začne vířit. Šedé mraky ztmavnou do olejovité černi a mezi stromy zakvílí pronikavý vítr.</p>
 </div>
 
-Give the players another moment to respond. Then, if the players were fighting Vargas and his guards, add:
+Dejte hráčům chvíli na reakci. Pak pokračujte:
 
 <div class="description">
-<p>The swarm descends upon the Baron and his remaining guards, the bats’ tiny claws and teeth biting, ripping, tearing. Terrified, agonized screams ring out through the air as the black cloud turns partially red, the dying Vallakians staining the swarm’s fangs a bloody scarlet. Within seconds, nothing but bones and a few shreds of fabric lie upon the bloodstained earth</p>
+<p>Jeden z nejnižších, nejčernějších mraků se rychlým, obloukovitým pohybem začne snášet k zemi. Když se však řítí dolů, je zřejmé, že to vůbec není mrak, nýbrž roj tisíců švitořících, pištících netopýrů.</p>
 </div>
 
-Alternatively, if the players successfully convinced Vargas and his guards to stand down, read:
+Dejte hráčům další chvíli na reakci. Pokud hráči bojovali s Vargasem a jeho strážnými, pak doplňte:
 
 <div class="description">
-<p>The Baron shrieks in fear, stumbling back and falling onto his rear as the swarms descend to the muddy earth below. With heavy, labored breaths, he and his guards turn tail and run, scrambling for the treeline as fast as their legs can take them.</p>
+<p>Roj se snese na barona a jeho zbývající strážné a drobné drápky a zuby netopýrů koušou, rvou a trhají. Vzduchem se nesou vyděšené, zmučené výkřiky a černý mrak se zčásti zbarví do ruda, jak umírající muži z Vallaki barví tesáky roje krvavou šarlatí. Během několika vteřin nezbude na krví zbrocené zemi nic než kosti a pár cárů látky.</p>
 </div>
 
-Whether Vargas is present or not, and whether he dies or flees, continue:^[Dialogue and scene inspired by *Shadows of the Vampire #4* by Jim Zub, Nelson Daniel, Glauber Matos, Joana Lafuente, and Neil Uyetake (IDW Publishing, Aug. 2016).]
+Pokud naopak hráči Vargase a jeho strážné úspěšně přiměli ustoupit, přečtěte:
 
 <div class="description">
-<p>The black cloud churns and swirls, the swarm slowly coalescing until a single silhouette takes shape in its depths. Red eyes glint from the darkness, even as the shadows gather to form two gleaming pauldrons across the silhouette’s shoulders, clad with a thick fur mantle, a rich crimson tunic, and a midnight-blue cloak that whips wildly in the frenzied wind.</p>
-<p>"Clearly, Rahadin’s prowess was less than sufficient to deal with your insolence," the silhouette growls. "Thus, I shall no longer underestimate you."</p>
-<p>He is tall and gaunt, with pale skin and a tall widow’s peak. A polished longsword rests ensheathed at his side, his long, elegant claws draped carefully across its hilt. His dark expression seems carved from stone itself, and as his crimson gaze falls across you, the temperature of the clearing seems to plummet to an icy chill.</p>
-<p>"When last we met, I informed you that I could be a gracious host—but a far less gracious enemy." His frown cuts the corners of his mouth like a knife, his dark brows furrowing his forehead into a deep, cold scowl. "It appears, however, that my words failed to take root. Allow me, then, to reintroduce myself.</p>
-<p>"I am Strahd—lord of Barovia, and master of Ravenloft." His claws tighten around the hilt of his sword, and his eyes burn like fiery coals. "You have stolen items that are <em>not</em> yours to possess. Though you shall wish otherwise, you now have my <em>full and complete attention.</em>"</p>
+<p>Baron vyjekne strachy, zavrávorá dozadu a dopadne na zadek, zatímco se roje snášejí na blátivou zem pod nimi. S těžkým, namáhavým dechem se on i jeho strážní obrátí a dají se na útěk; prchají k okraji lesa, co jim nohy stačí.</p>
 </div>
 
-### Strahd’s Challenge
-As the conversation unfolds, Strahd warns the players that they have "invaded his home, attacked his servants, and stolen his possessions," noting with a growl, that they "have spilled blood on the stones of Castle Ravenloft itself." "Tell me," he adds, his fist tightening around his longsword’s hilt, "whether I would not be justified in spilling blood today to right this wrong."
+Ať už je Vargas přítomen, nebo ne, a ať zemře, nebo uprchne, pokračujte:^[Dialog a scéna inspirovány komiksem *Shadows of the Vampire #4*, jehož autory jsou Jim Zub, Nelson Daniel, Glauber Matos, Joana Lafuente a Neil Uyetake (IDW Publishing, srpen 2016).]
 
-Ultimately, Strahd offers the players an ultimatum: "I invite you to name a single reason why I should not end your lives today." As his lip curls, he adds, "And for your sakes, I hope it’s a good one."
+<div class="description">
+<p>Černý mrak se převaluje a víří a roj pomalu splývá, až se v jeho hlubinách zformuje jediná silueta. Z temnoty se zalesknou rudé oči a stíny se zatím shlukují a utvářejí na ramenou siluety dva lesklé nárameníky, k nimž se přidá hustá kožešinová štóla, bohatá karmínová tunika a půlnočně modrý plášť, který divoce vlaje ve zběsilém větru.</p>
+<p>„Rahadinova zdatnost zjevně nestačila na to, aby si poradila s vaší drzostí,“ zavrčí silueta. „Nadále vás proto nebudu podceňovat.“</p>
+<p>Je vysoký a vyzáblý, s bledou pletí a vlasy, které mu nad čelem vybíhají do vysoké špičky. U boku mu v pochvě spočívá vyleštěný dlouhý meč a dlouhé, elegantní drápy má opatrně položené přes jeho jílec. Jeho temný výraz jako by byl vytesán ze samotného kamene, a když na vás padne jeho karmínový pohled, teplota na mýtině jako by klesla k ledovému mrazu.</p>
+<p>„Při našem posledním setkání jsem vám oznámil, že umím být laskavým hostitelem – avšak mnohem méně laskavým nepřítelem.“ Zamračení mu jako nůž prořízne koutky úst a tmavé obočí mu zbrázdí čelo hlubokou, chladnou zlobou. „Zdá se však, že má slova nezapustila kořeny. Dovolte mi tedy, abych se vám představil znovu.</p>
+<p>„Jsem Strahd – pán Barovie a vládce Ravenloftu.“ Jeho drápy se sevřou kolem jílce meče a oči mu planou jako žhavé uhlíky. „Ukradli jste věci, které vám <em>nepřísluší</em>. Ač si budete přát opak, máte nyní mou <em>plnou a nedílnou pozornost.</em>“</p>
+</div>
 
-As the players work to convince Strahd to spare their lives, secretly place a twelve-sided die (the **persuasion die**) on the table out of the players’ view. Set the die’s starting value to six.
+### Strahdova výzva
+V průběhu rozhovoru Strahd hráče varuje, že „vtrhli do jeho domova, napadli jeho služebníky a ukradli jeho majetek“, a se zavrčením poznamená, že „prolili krev na kamenech samotného hradu Ravenloft“. „Povězte mi,“ dodá a pěst se mu sevře kolem jílce dlouhého meče, „zda bych nebyl v právu, kdybych dnes prolil krev, abych tu křivdu napravil.“
 
-Increment the die as follows:
+Nakonec Strahd hráčům předloží ultimátum: „Vyzývám vás, abyste mi jmenovali jediný důvod, proč bych dnes neměl ukončit vaše životy.“ Pak ohrne ret a dodá: „A ve vašem vlastním zájmu doufám, že to bude dobrý důvod.“
 
-* Increase the die’s value by six if the players offer to perform some task or service of Strahd’s choice. (If the players do so, but the die’s value remains below twelve, Strahd notes his interest in the players’ offer, but confesses his reluctance to "let them off quite so easily," and asks whether, in addition to their vow, they have "any other reasons worth his time." If the persuasion die then subsequently reaches twelve, Strahd provides his terms as described in ***Success*** below.)
-* Increase the die’s value by five if the players appeal to Strahd’s need for amusement (e.g., by arguing that their suffering is worth more to him than their swift deaths) and succeed on a DC 15 Charisma (Persuasion) check, or by three if the check fails.
-* Increase the die’s value by five if the players point out that Strahd intentionally lured the players to the castle to rescue Gertruda and succeed on a DC 15 Charisma (Persuasion) check, or by three if the check fails.
-* Increase the die’s value by three if the players offer to return what was stolen and succeed on a DC 15 Charisma (Persuasion) check, or by one if the check fails.
-* Increase the die’s value by three if the players argue that they have "culled the weak" within his ranks by killing servants who were too weak to serve him well (e.g., the Brides) and succeed on a DC 15 Charisma (Persuasion) check, or by one if the check fails.
-* Increase the die’s value by three if the players appeal to Strahd’s need for challenge (e.g., by arguing that they may one day become worthy adversaries to him) and succeed on a DC 15 Charisma (Persuasion) check, or by one if the check fails.
-* Increase the die’s value by six if the players make any other excellent argument and succeed on a DC 15 Charisma (Persuasion) check, or by three if the check fails.
-* Increase the die’s value by three if the players make any other good argument and succeed on a DC 15 Charisma (Persuasion) check, or by one if the check fails.
-* Keep the die’s current value if the players offer to surrender Ireena to Strahd. ("You cannot trade what is already mine," Strahd notes. "I may take her as and when I choose. She shall walk free while it pleases me, and I shall take her when it pleases me—with or without your consent.")
-* Keep the die’s current value if the players make any other argument that is unlikely to convince or anger Strahd.
-* Decrease the die’s value by six if the players humble themselves before Strahd and, at his invitation, succeed on a DC 15 Charisma (Performance) check. ("If you wish to grovel like another worm in my dirt," Strahd intones coldly, "then *grovel*.") (The die’s value decreases because Strahd is disgusted by displays of weakness.) Whether the check succeeds or fails, Strahd responds, with disgust, that "the line between naivete and hopefulness is very nearly invisible."^[Inspired by Jorge Rivera-Herrans, *Ruthlessness*, EPIC: The Ocean Saga.]
-* Decrease the die’s value by four if the players argue that their invasion of Castle Ravenloft was for the good of Barovia, or otherwise attempt to appeal to Strahd’s better nature. ("You forget yourselves," Strahd says softly. "Am I not lord of Barovia, master of Castle Ravenloft, and protector of the Balinok Mountains? Yet you claim that you invaded *my* home for the betterment of *my* subjects—a presumption I neither requested nor tolerate." Strahd’s eyes narrow as he adds, "Barovia’s fate is mine to decide, not yours."
-* Decrease the die’s value by four if the players insult Strahd or otherwise threaten him. ("Careful," Strahd says softly. "When you lie in the shadow of the wolf, you do not ask him to show his teeth—unless you wish to feel his bite.")
-* Decrease the die’s value by four if the players make any other poor argument, or otherwise act in any other way that is likely to anger or disgust Strahd.
+Zatímco se hráči snaží Strahda přesvědčit, aby je ušetřil, položte tajně na stůl mimo dohled hráčů dvanáctistěnnou kostku (**kostku přesvědčení**). Její počáteční hodnotu nastavte na šest.
 
-> [!warning]+ **Use the Majority Opinion**
-> To avoid allowing individual players to succeed or fail in convincing Strahd by making arguments that the other players don’t support, only increment or decrement the persuasion die for an argument or behavior endorsed by a majority of the players (rounded up). (If a player is silent, assume they endorse the acting player’s argument or conduct.)
+Hodnotu kostky upravujte takto:
 
-Each time the persuasion die’s value increases, a player with a passive Wisdom (Insight) score of 10 or more notices that Strahd appears to be more seriously entertaining the players’ arguments. Each time the persuasion die’s value decreases, a player with a passive Wisdom (Insight) score of 10 or more notices Strahd’s expression hardening, his replies growing increasingly terse and impatient.
+* Zvyšte hodnotu kostky o šest, pokud hráči nabídnou, že vykonají nějaký úkol či službu dle Strahdova výběru. (Pokud tak hráči učiní, ale hodnota kostky zůstane pod dvanácti, Strahd projeví o nabídku hráčů zájem, ale přizná, že se zdráhá „pustit je tak snadno“, a zeptá se, zda kromě svého slibu mají „nějaké další důvody, které stojí za jeho čas“. Pokud pak kostka přesvědčení následně dosáhne dvanáctky, Strahd přednese své podmínky, jak je popsáno v části ***Úspěch*** níže.)
+* Zvyšte hodnotu kostky o pět, pokud hráči apelují na Strahdovu potřebu zábavy (například argumentem, že jejich utrpení pro něj má větší cenu než jejich rychlá smrt) a uspějí v ověření Charisma (Persuasion) se DC 15, nebo o tři, pokud ověření selže.
+* Zvyšte hodnotu kostky o pět, pokud hráči poukážou na to, že je Strahd úmyslně vlákal na hrad, aby zachránili Gertrudu, a uspějí v ověření Charisma (Persuasion) se DC 15, nebo o tři, pokud ověření selže.
+* Zvyšte hodnotu kostky o tři, pokud hráči nabídnou, že ukradené vrátí, a uspějí v ověření Charisma (Persuasion) se DC 15, nebo o jednu, pokud ověření selže.
+* Zvyšte hodnotu kostky o tři, pokud hráči argumentují tím, že „vytřídili slabé“ v jeho řadách, když zabili služebníky, kteří byli příliš slabí, než aby mu dobře sloužili (například nevěsty), a uspějí v ověření Charisma (Persuasion) se DC 15, nebo o jednu, pokud ověření selže.
+* Zvyšte hodnotu kostky o tři, pokud hráči apelují na Strahdovu potřebu výzvy (například argumentem, že se jednoho dne mohou stát jeho důstojnými protivníky) a uspějí v ověření Charisma (Persuasion) se DC 15, nebo o jednu, pokud ověření selže.
+* Zvyšte hodnotu kostky o šest, pokud hráči předloží jakýkoli jiný vynikající argument a uspějí v ověření Charisma (Persuasion) se DC 15, nebo o tři, pokud ověření selže.
+* Zvyšte hodnotu kostky o tři, pokud hráči předloží jakýkoli jiný dobrý argument a uspějí v ověření Charisma (Persuasion) se DC 15, nebo o jednu, pokud ověření selže.
+* Ponechte současnou hodnotu kostky, pokud hráči nabídnou, že Strahdovi vydají Ireenu. („Nemůžete směnit, co už je mé,“ poznamená Strahd. „Mohu si ji vzít, jak a kdy se mi zachce. Bude chodit na svobodě, dokud se mi to bude líbit, a vezmu si ji, až se mi zalíbí – s vaším svolením, či bez něj.“)
+* Ponechte současnou hodnotu kostky, pokud hráči předloží jakýkoli jiný argument, který Strahda nejspíš nepřesvědčí ani nerozhněvá.
+* Snižte hodnotu kostky o šest, pokud se hráči před Strahdem pokoří a na jeho vyzvání uspějí v ověření Charisma (Performance) se DC 15. („Chcete-li se plazit jako další červ v mé hlíně,“ pronese Strahd chladně, „tak se *plazte*.“) (Hodnota kostky klesá, protože Strahda projevy slabosti znechucují.) Ať ověření uspěje, nebo selže, Strahd znechuceně odpoví, že „hranice mezi naivitou a nadějí je téměř neviditelná“.^[Inspirováno: Jorge Rivera-Herrans, *Ruthlessness*, EPIC: The Ocean Saga.]
+* Snižte hodnotu kostky o čtyři, pokud hráči argumentují, že jejich vpád na hrad Ravenloft byl pro dobro Barovie, nebo se jinak pokusí apelovat na Strahdovu lepší stránku. („Zapomínáte se,“ řekne Strahd tiše. „Nejsem snad pánem Barovie, vládcem hradu Ravenloft a ochráncem pohoří Balinok? A přesto tvrdíte, že jste vtrhli do *mého* domova pro blaho *mých* poddaných – opovážlivost, o niž jsem nežádal a kterou netrpím.“ Strahd přimhouří oči a dodá: „O osudu Barovie rozhoduji já, nikoli vy.“
+* Snižte hodnotu kostky o čtyři, pokud hráči Strahda urazí nebo mu jinak vyhrožují. („Opatrně,“ řekne Strahd tiše. „Když ležíte ve stínu vlka, nežádáte ho, aby ukázal zuby – pokud nechcete okusit jeho kousnutí.“)
+* Snižte hodnotu kostky o čtyři, pokud hráči předloží jakýkoli jiný špatný argument nebo se jinak zachovají způsobem, který Strahda nejspíš rozhněvá či znechutí.
 
-Each time the players make a good argument, but fail to bring the persuasion die to twelve, Strahd concedes the point, but makes some comment indicating that the players’ debt to him is still unfulfilled, or that the severity of the punishment does not yet fit their crime.
+> [!warning]+ **Řiďte se názorem většiny**
+> Aby jednotliví hráči nemohli Strahda přesvědčit (ani přesvědčování zmařit) argumenty, které ostatní hráči nepodporují, zvyšujte či snižujte hodnotu kostky přesvědčení jen za argument nebo chování, které schvaluje většina hráčů (zaokrouhleno nahoru). (Pokud hráč mlčí, předpokládejte, že argument či jednání jednajícího hráče schvaluje.)
 
-***Success.*** If the persuasion die reaches twelve, the players successfully convince Strahd to spare them—for now. In addition to any other accommodations reached during the conversation, Strahd informs the players that he will need new servants to replenish those he lost in the players’ raid. "Yet I do not accept weakness among my ranks," he says. "To discern which among you are worthy to join my court, you must be tested—for only amidst blood and fire will the wheat be separated from the chaff." 
+Pokaždé, když se hodnota kostky přesvědčení zvýší, hráč s pasivní hodnotou Wisdom (Insight) 10 nebo vyšší si všimne, že Strahd zřejmě bere argumenty hráčů vážněji. Pokaždé, když se hodnota kostky přesvědčení sníží, hráč s pasivní hodnotou Wisdom (Insight) 10 nebo vyšší si všimne, že Strahdův výraz tvrdne a jeho odpovědi jsou stále úsečnější a netrpělivější.
 
-If the players offered to carry out a task of Strahd’s choice, Strahd produces an ornate black ceremonial dagger from his vest, its hilt inset with a pair of rubies, and directs each player to slice their flesh with it. "A token of our arrangement," he says softly, "so that I might . . . keep track of such interesting subjects." If the players refuse to do so, proceed to ***Failure*** below. Otherwise, once all players have bled onto the dagger, Strahd replaces it delicately within his vest and thanks them for their "consideration." (He then uses the dagger as a focus for his *scrying* spell, as described in [[#R3b. The Tyrant’s First Trial]] below.
+Pokaždé, když hráči předloží dobrý argument, ale nedostanou kostku přesvědčení na dvanáct, Strahd jim dá za pravdu, ale nějakou poznámkou naznačí, že dluh hráčů vůči němu dosud není splacen nebo že přísnost trestu dosud neodpovídá jejich zločinu.
 
-Before departing, Strahd informs the players that he "shall see them come nightfall—and each night thereafter." His form then bursts into a swarm of thousands of bats, which ascend into the sky and fly for Castle Ravenloft to the east.
+***Úspěch.*** Pokud kostka přesvědčení dosáhne dvanáctky, hráči Strahda úspěšně přesvědčí, aby je ušetřil – prozatím. Kromě jakýchkoli dalších ujednání, k nimž během rozhovoru dospěli, Strahd hráčům oznámí, že bude potřebovat nové služebníky, kteří nahradí ty, o něž přišel při jejich nájezdu. „Slabost však ve svých řadách netrpím,“ řekne. „Abych rozpoznal, kdo z vás je hoden připojit se k mému dvoru, musíte být zkoušeni – neboť jen v krvi a ohni se oddělí zrno od plev.“
 
-***Failure.*** If the persuasion die reaches one, the players fail to convince Strahd to spare them. Strahd demands that the players pay for their crimes against Castle Ravenloft by suffering the same wounds they have inflicted upon his throne. "I am the Land," he intones, "and it is my solemn duty to mete out justice. For the blood you have spilled, blood shall be spilled from you. For the gold you have taken, gold shall be taken from you. And for the fire you have brought to my home, fire shall be brought to yours." (If the players ask, Strahd explains that "blood" must be paid in the form of a life, "gold" must be paid in the form of riches or power, and "fire" must be paid in the form of destruction.)
+Pokud hráči nabídli, že vykonají úkol dle Strahdova výběru, Strahd vytáhne z vesty zdobenou černou obřadní dýku s dvojicí rubínů vsazených do jílce a vyzve každého hráče, aby se jí řízl do masa. „Na znamení naší dohody,“ řekne tiše, „abych mohl… mít přehled o tak zajímavých poddaných.“ Pokud to hráči odmítnou, pokračujte částí ***Neúspěch*** níže. Jinak, jakmile všichni hráči dýku potřísní svou krví, Strahd ji jemně uloží zpět do vesty a poděkuje jim za jejich „ohleduplnost“. (Dýku pak používá jako ohnisko pro své kouzlo *scrying*, jak je popsáno v [[#R3b. Tyranova první zkouška|R3b. Tyranova první zkouška]] níže.
 
-Strahd invites the players to name the "blood," "wealth," and "fire" that shall form their punishment. (If the players protest Strahd’s penalties of blood and fire, he responds coolly: "Someone must die today. In my mercy, I have given you the final decision. Choose—or I shall choose for you.")^[Inspired by Jorge Rivera-Herrans, *Thunder Bringer (feat. Luke Holt and Armando Julián)*, EPIC: The Thunder Saga.]
+Před odchodem Strahd hráčům oznámí, že se s nimi „shledá, jakmile padne noc – a každou noc poté“. Jeho podoba se pak rozprskne v roj tisíců netopýrů, kteří vzlétnou k nebi a odletí k hradu Ravenloft na východě.
 
-Strahd is willing to accept any of the following penalties, as well as any other of similar severity:
+***Neúspěch.*** Pokud kostka přesvědčení klesne na jedničku, hráči Strahda nepřesvědčí, aby je ušetřil. Strahd požaduje, aby hráči za své zločiny proti hradu Ravenloft zaplatili tím, že utrpí tytéž rány, jaké zasadili jeho trůnu. „Já jsem Země,“ pronese, „a je mou svatou povinností vykonávat spravedlnost. Za krev, kterou jste prolili, bude prolita krev vaše. Za zlato, které jste vzali, bude zlato vzato vám. A za oheň, který jste přinesli do mého domova, bude oheň přinesen do vašeho.“ (Pokud se hráči zeptají, Strahd vysvětlí, že „krev“ musí být splacena životem, „zlato“ bohatstvím či mocí a „oheň“ zkázou.)
 
-* **Blood.** Using his longsword, Strahd executes a member of the party (excepting Ireena), an NPC who helped the players invade Ravenloft, or an NPC who directly benefited from the players’ invasion of Ravenloft. (Strahd won’t accept the sacrifice of any other character, or use any other means to carry out a chosen victim’s execution.) If the chosen sacrifice isn’t present at the crossroads, Strahd finds and executes them after departing.
-* **Gold.** Strahd takes a non-consumable magic item of Rare or greater value from the party, such as the *Holy Symbol of Ravenkind* or Vladimir Horngaard’s *+2 greatsword*. (If no member of the party is currently using or attuned to the item, they must succeed on a DC 19 Charisma (Deception) check to convince Strahd of its worth.)
-* **Fire.** Strahd destroys the Blue Water Inn, the Barovian burgomaster’s mansion, or any other place in Barovia the players call "home." (Strahd destroys the chosen location after departing the crossroads. Players who subsequently visit the chosen location find the aftermath of Strahd’s attack, which has destroyed any structures and wounded any inhabitants.)
+Strahd vyzve hráče, aby určili „krev“, „bohatství“ a „oheň“, které budou jejich trestem. (Pokud hráči proti Strahdovým trestům krve a ohně protestují, chladně odpoví: „Dnes někdo musí zemřít. Ve své milosti jsem vám ponechal konečné rozhodnutí. Vyberte – nebo vyberu za vás.“)^[Inspirováno: Jorge Rivera-Herrans, *Thunder Bringer (feat. Luke Holt and Armando Julián)*, EPIC: The Thunder Saga.]
 
-If the players refuse to name a penalty, or if they fail to name penalties of sufficient severity, Strahd names his own penalties from the list above. 
+Strahd je ochoten přijmout kterýkoli z následujících trestů i jakýkoli jiný podobné závažnosti:
 
-If the players agree for Strahd to kill a member of the party under the assumption that they will use the Abbot’s feathers or other means to resurrect the victim, Strahd notes that the party agreed to a sacrifice "intriguingly swiftly" and invites them to justify the severity of their choice, "lest he decide this punishment insufficient." To convince Strahd to accept their choice, the players must justify its sufficiency and succeed on a DC 19 Charisma (Deception) check. On a failure, Strahd kills the chosen victim and an additional target of his choice, preferring an NPC who helped the players invade Ravenloft or who directly benefited from the raid.
+* **Krev.** Strahd svým dlouhým mečem popraví člena družiny (kromě Ireeny), NPC, která hráčům pomohla vpadnout do Ravenloftu, nebo NPC, která z vpádu hráčů do Ravenloftu přímo těžila. (Strahd nepřijme oběť žádné jiné postavy ani nepoužije k popravě zvolené oběti žádný jiný prostředek.) Pokud zvolená oběť není na rozcestí přítomna, Strahd ji po svém odchodu vyhledá a popraví.
+* **Zlato.** Strahd si od družiny vezme nespotřebovatelný magický předmět vzácnosti rare nebo vyšší, například *Svatý symbol Havraního rodu* nebo *+2 greatsword* Vladimíra Horngaarda. (Pokud žádný člen družiny předmět právě nepoužívá ani s ním není sladěn, musí hráči uspět v ověření Charisma (Deception) se DC 19, aby Strahda přesvědčili o jeho hodnotě.)
+* **Oheň.** Strahd zničí hostinec U Modré vody, sídlo barovského purkmistra nebo jakékoli jiné místo v Barovii, které hráči nazývají „domovem“. (Strahd zvolené místo zničí poté, co opustí rozcestí. Hráči, kteří zvolené místo později navštíví, najdou následky Strahdova útoku, který zničil všechny stavby a zranil všechny obyvatele.)
 
-If any of the players attack him or attempt to stop him from enacting his penalties, Strahd attacks those players, continuing until defiant players have all died or escaped. (Strahd doesn’t accept those players’ surrender.) In combat, Strahd begins in his Soldier phase, rather than his Mage phase, and assumes his Vampire phase only once both his Soldier and Mage phases have been reduced to 0 hit points.
+Pokud hráči odmítnou trest určit nebo neurčí tresty dostatečné závažnosti, Strahd určí vlastní tresty z výše uvedeného seznamu.
 
-> [!info] **Lair Actions of the Fanes**
-> While outdoors, if the players have not yet deconsecrated the Fanes, Strahd can take lair actions as long as he isn't incapacitated.
+Pokud hráči svolí, aby Strahd zabil člena družiny, s předpokladem, že oběť oživí pomocí Opatových per či jinými prostředky, Strahd poznamená, že družina k oběti svolila „pozoruhodně rychle“, a vyzve je, aby závažnost své volby obhájili, „aby snad tento trest neshledal nedostatečným“. Aby Strahda přiměli jejich volbu přijmout, musí hráči obhájit její dostatečnost a uspět v ověření Charisma (Deception) se DC 19. Při neúspěchu Strahd zabije zvolenou oběť a další cíl dle svého výběru, přičemž dává přednost NPC, která hráčům pomohla vpadnout do Ravenloftu nebo která z nájezdu přímo těžila.
+
+Pokud na něj kterýkoli z hráčů zaútočí nebo se ho pokusí zastavit ve vykonání trestů, Strahd na tyto hráče zaútočí a pokračuje, dokud všichni vzdorující hráči nezemřou nebo neuniknou. (Kapitulaci těchto hráčů Strahd nepřijme.) V boji začíná Strahd ve své fázi Vojáka, nikoli ve fázi Mága, a do fáze Upíra přejde až poté, co HP jeho fáze Vojáka i fáze Mága klesnou na 0.
+
+> [!info] **Akce doupěte svatyní**
+> Dokud hráči svatyně ještě neodsvětili, může Strahd pod širým nebem používat akce doupěte, pokud není incapacitated.
 > 
-> On initiative count 20 (losing initiative ties), Strahd can take one of the following lair action options, or forgo using any of them in that round:
+> Na iniciativě 20 (při shodě iniciativy prohrává) může Strahd použít jednu z následujících akcí doupěte, nebo se v daném kole použití všech vzdát:
 >
-> ***Plant Growth (requires Forest Fane, Soldier phase only).*** Strahd casts *plant growth* without components or concentration.
+> ***Plant Growth (vyžaduje Lesní svatyni, pouze ve fázi Vojáka).*** Strahd sešle *plant growth* bez komponent a bez soustředění.
 >
-> ***Wrath of Nature (requires Forest Fane, Soldier phase only).*** Strahd casts *wrath of nature* without components or concentration. When he casts it in this way, Strahd can’t use the spell’s ***rocks*** effect.
+> ***Wrath of Nature (vyžaduje Lesní svatyni, pouze ve fázi Vojáka).*** Strahd sešle *wrath of nature* bez komponent a bez soustředění. Když ho sešle tímto způsobem, nemůže použít účinek kouzla ***rocks***.
 >
-> ***Control Water (requires Swamp Fane, Mage phase only).*** Strahd casts or uses *control water* without components or concentration.
+> ***Control Water (vyžaduje Bažinnou svatyni, pouze ve fázi Mága).*** Strahd sešle nebo použije *control water* bez komponent a bez soustředění.
 >
-> ***Fog Cloud (requires Swamp Fane, Mage phase only).*** Strahd casts *fog cloud* at 5th level without components or concentration. While the fog remains, Strahd has blindsight out to its edges.
+> ***Fog Cloud (vyžaduje Bažinnou svatyni, pouze ve fázi Mága).*** Strahd sešle *fog cloud* na 5. úrovni bez komponent a bez soustředění. Dokud mlha trvá, má Strahd blindsight až k jejím okrajům.
 > 
-> ***Change Weather (requires Mountain Fane, Vampire phase only).*** Strahd casts *control weather* as an action without concentration or components. When he does, he can change any number of weather conditions to any of the stages given.
+> ***Change Weather (vyžaduje Horskou svatyni, pouze ve fázi Upíra).*** Strahd sešle *control weather* jako akci bez soustředění a bez komponent. Přitom může změnit libovolný počet povětrnostních podmínek na kterýkoli z uvedených stupňů.
 > 
-> ***Call Lightning (requires Mountain Fane, Vampire phase only).*** Strahd casts or uses *call lightning* without components or concentration. Whenever he rolls lightning damage with this spell while outdoors in a storm, he deals maximum damage, instead of rolling.
+> ***Call Lightning (vyžaduje Horskou svatyni, pouze ve fázi Upíra).*** Strahd sešle nebo použije *call lightning* bez komponent a bez soustředění. Kdykoli by tímto kouzlem pod širým nebem za bouře házel na lightning zranění, způsobí místo hodu maximální zranění.
 
-Before departing, whether the players name sufficient penalties or not, Strahd informs them that they have "worn his patience thin." "I once found your boldness amusing," he adds, "but the thread of your lives grows thin." He informs the players that he will need new servants to replenish those he lost in the players’ raid; to this end, he shall visit them nightly to see which among them are worthy of a place in his court and which "are worthy only of a place among my legions—or the worms that writhe in the earth." His form then bursts into a swarm of thousands of bats, which ascend into the sky and fly for Castle Ravenloft to the east.
+Před odchodem, ať už hráči určili dostatečné tresty, nebo ne, jim Strahd oznámí, že jeho trpělivost „notně ztenčili“. „Kdysi mě vaše troufalost bavila,“ dodá, „ale nit vašich životů se ztenčuje.“ Oznámí hráčům, že bude potřebovat nové služebníky, kteří nahradí ty, o něž přišel při jejich nájezdu; za tím účelem je bude každou noc navštěvovat, aby zjistil, kdo z nich je hoden místa u jeho dvora a kdo „je hoden jen místa v mých legiích – nebo mezi červy, kteří se svíjejí v zemi“. Jeho podoba se pak rozprskne v roj tisíců netopýrů, kteří vzlétnou k nebi a odletí k hradu Ravenloft na východě.
 
-> [!info]+ **The Tyrant’s Trials**
-> From this point on, until the end of [[Arc S - A Sword of Sunlight]], Strahd visits the players nightly to torment them, as described in [[#R3b. The Tyrant’s First Trial]] and beyond. While most players will struggle to resist Strahd’s machinations—and will prove unable to prevent them until they have obtained the *Sunsword* at the end of [[Arc S - A Sword of Sunlight]]—clever, resourceful, and (occasionally) ruthless players may be able to prevent Strahd from entering their place of rest—or, better yet, from tracking them at all. (See [[#R3b. The Tyrant’s First Trial]] for more information on how Strahd attempts to do so.)
-# R3. Town of Vallaki
-## R3a. Purchasing Cold-Weather Clothing
-The players can purchase cold-weather clothing from <span class="citation">N5. Arasek Stockyard (p. 115)</span> at a price of 10gp per set. If they do, Gunther Arasek asks curiously if the players are "planning a trip to Krezk," adding offhandedly that winter is "a month off yet." (Gunther is just curious, and is trying to make smalltalk. If told that the players expect to journey to Mt. Ghakis, he scoffs and warns them that "there’s nothing on those mountain slopes but barbarians, ice, and death.")
+> [!info]+ **Tyranovy zkoušky**
+> Od této chvíle až do konce [[Arc S - A Sword of Sunlight|Oblouk S – Meč slunečního světla]] navštěvuje Strahd hráče každou noc, aby je trýznil, jak je popsáno v [[#R3b. Tyranova první zkouška|R3b. Tyranova první zkouška]] a dalších částech. Zatímco většina hráčů bude mít se Strahdovými machinacemi potíže – a nedokáže jim zabránit, dokud na konci [[Arc S - A Sword of Sunlight|Oblouk S – Meč slunečního světla]] nezíská *Sluneční meč* –, chytří, vynalézaví a (občas) nemilosrdní hráči možná dokážou Strahdovi zabránit ve vstupu do místa svého odpočinku – nebo ještě lépe v tom, aby je vůbec vystopoval. (Více o tom, jak se o to Strahd pokouší, najdete v [[#R3b. Tyranova první zkouška|R3b. Tyranova první zkouška]].)
+# R3. Město Vallaki
+## R3a. Nákup zimního oblečení
+Hráči si mohou zimní oblečení koupit v <span class="citation">N5. Arasek Stockyard (p. 115)</span> za 10 gp za sadu. Pokud tak učiní, Gunther Arasek se zvědavě zeptá, zda hráči „plánují výlet do Krezku“, a mimochodem dodá, že zima „je ještě měsíc daleko“. (Gunther je jen zvědavý a snaží se udržet hovor. Dozví-li se, že se hráči chystají na horu Ghakis, odfrkne si a varuje je, že „na těch horských svazích není nic než barbaři, led a smrt“.)
 
-> [!abstract]+ **Clothing From Krezk**
-> If the players have befriended the Krezkov family, they can also obtain sets of cold-weather clothing from the people of Krezk at no cost. ("You have done a great service to us," Dmitri assures them. "Our family is forever in your debt, and I do not doubt that our neighbors will gladly share what they have to help us repay it.")
-## R3b. The Tyrant’s First Trial
+> [!abstract]+ **Oblečení z Krezku**
+> Pokud se hráči spřátelili s rodinou Krezkovových, mohou sady zimního oblečení získat od obyvatel Krezku zdarma. („Prokázali jste nám velkou službu,“ ujišťuje je Dmitri. „Naše rodina je vám navždy zavázána a nepochybuji, že se naši sousedé rádi podělí o to, co mají, aby nám ten dluh pomohli splatit.“)
+## R3b. Tyranova první zkouška
 
-> [!info]+ **Strahd’s Scrying**
-> Each night at nightfall following [[#R2. The Tyrant’s Descent]], Strahd casts _scrying_ (DC 19) in an effort to ascertain the players’ location. When he does, if he believes that Ireena is with the party, he targets her with the spell.  When Strahd is scrying her, Ireena has a cumulative -17 to the save (-5 from Strahd’s knowledge of her; -2 from Strahd’s use of Tatyana’s portrait in <span class="citation">K37. Study (p. 66)</span>; and -10 from Strahd’s use of a lock of her hair he took in [[Arc B - Welcome to Barovia]]).
+> [!info]+ **Strahdovo pátrání**
+> Každou noc za soumraku po [[#R2. Tyranův sestup|R2. Tyranův sestup]] sešle Strahd _scrying_ (DC 19), aby zjistil, kde se hráči nacházejí. Pokud věří, že je Ireena s družinou, zacílí kouzlo na ni. Když Strahd pátrá po Ireeně, má Ireena na záchranný hod kumulativní postih -17 (-5 za Strahdovu znalost její osoby; -2 za to, že Strahd použije Taťánin portrét v <span class="citation">K37. Study (p. 66)</span>; a -10 za to, že Strahd použije pramen jejích vlasů, který získal v [[Arc B - Welcome to Barovia|Oblouk B – Vítejte v Barovii]]).
 >
-> If Strahd believes that Ireena is not with the party, he instead scries the character with the greatest priority, as given below:
+> Pokud Strahd věří, že Ireena s družinou není, pátrá místo ní po postavě s nejvyšší prioritou podle následujícího:
 >
-> * ***Ability Scores.*** Increase a character’s priority by 3 if they appear to have a low Wisdom score (i.e., poor perception or insight).
-> * ***Class.*** Decrease a character’s priority by 3 if they are a paladin, wizard, druid, bard, cleric, or other class with a bonus to Wisdom saving throws.
-> * ***Race.*** Decrease a character’s priority by 4 if they are a satyr, gnome, yuan-ti, or other race with advantage on saving throws against magical effects.
-> * ***Knowledge.*** Increase a character’s priority by 5 if they have shared substantial information about their history, goals, personality, or interests with Strahd at a prior meeting (i.e., providing Strahd with extensive knowledge about them for the purposes of *scrying*).
-> * ***Likeness.*** Increase a character’s priority by 2 if they have previously met Escher. (During [[Arc O - Dinner with the Devil]], Strahd asked Escher to sketch a likeness of each character attending, thereby providing him with a picture of them for the purposes of *scrying*).
-> * ***Body Part.*** Increase a character’s priority by 10 if Strahd or one of his spies has previously obtained a body part, lock of hair, or bit of nail from that player (for the purposes of *scrying*).
+> * ***Hodnoty vlastností.*** Zvyšte prioritu postavy o 3, pokud se zdá, že má nízkou hodnotu Wisdom (tj. slabé vnímání či vhled).
+> * ***Povolání.*** Snižte prioritu postavy o 3, je-li to paladin, kouzelník, druid, bard, klerik nebo jiné povolání s bonusem k záchranným hodům na Wisdom.
+> * ***Rasa.*** Snižte prioritu postavy o 4, je-li to satyr, gnóm, yuan-ti nebo jiná rasa s výhodou na záchranné hody proti magickým účinkům.
+> * ***Znalost.*** Zvyšte prioritu postavy o 5, pokud při některém dřívějším setkání se Strahdem prozradila podstatné informace o své minulosti, cílech, povaze či zájmech (tj. poskytla Strahdovi pro účely *scrying* rozsáhlou znalost své osoby).
+> * ***Podoba.*** Zvyšte prioritu postavy o 2, pokud se už dříve setkala s Escherem. (Během [[Arc O - Dinner with the Devil|Oblouk O – Večeře s ďáblem]] požádal Strahd Eschera, aby načrtl podobu každé přítomné postavy, a získal tak pro účely *scrying* jejich obraz.)
+> * ***Část těla.*** Zvyšte prioritu postavy o 10, pokud Strahd nebo některý z jeho špehů už dříve získal od daného hráče část těla, pramen vlasů nebo kousek nehtu (pro účely *scrying*).
 >
-> (For example, a barbarian with a low Wisdom score who both met Escher and shared significant personal information about themselves in [[Arc O - Dinner with the Devil]] would have a priority of 13 and a cumulative _scrying_ penalty of 7. By contrast, a cleric with a high Wisdom score who met Escher but shared little about themselves with Strahd would have a priority of 2 and a cumulative _scrying_ penalty of 2.)
+> (Například barbar s nízkou hodnotou Wisdom, který se v [[Arc O - Dinner with the Devil|Oblouk O – Večeře s ďáblem]] setkal s Escherem a zároveň o sobě prozradil významné osobní informace, by měl prioritu 13 a kumulativní postih ke *scrying* 7. Naproti tomu klerik s vysokou hodnotou Wisdom, který se s Escherem setkal, ale Strahdovi o sobě prozradil málo, by měl prioritu 2 a kumulativní postih ke *scrying* 2.)
 > 
-> If the scrying is successful, Strahd can immediately identify the following locations:
-> * ***Vallaki.*** The Blue Water Inn, St. Andral’s church, Wachterhaus, the Baron’s manor, and the Vistani and dusk elf encampment.
-> * ***Krezk.*** The Baron’s cottage, the Shrine of the White Sun, and the Abbey of St. Markovia
-> * ***Barovia.*** The church and the Burgomaster’s manor
-> * ***Svalich Woods.*** Tser Falls, Old Bonegrinder, Lake Zarovich, Lake Baratok, Argynvostholt, the werewolf den, the Wizard of Wines, Yester Hill
+> Pokud je pátrání úspěšné, dokáže Strahd okamžitě rozpoznat tato místa:
+> * ***Vallaki.*** Hostinec U Modré vody, kostel svatého Andrala, Wachterhaus, baronovo sídlo a tábor Vistani a soumračných elfů.
+> * ***Krezk.*** Baronův dům, svatyně Bílého slunce a Opatství svaté Markovie
+> * ***Barovie.*** Kostel a purkmistrovo sídlo
+> * ***Svalichský les.*** Tserské vodopády, Starý Kostimlýn, jezero Zarovich, jezero Baratok, Argynvostholt, vlčí doupě, vinařství Čaroděj vín, Yesterský vrch
 >
-> Even if Strahd can’t immediately identify the specific location where the players are staying, he can immediately identify the region where they can be found (e.g., the town of Vallaki) by inspecting their surroundings. If the scrying spell fails (e.g., because the players are concealed by <span class="citation">Khazan’s Spell Drain (p. 167)</span> at Van Richten’s Tower, Strahd assumes they are residing at Van Richten’s Tower.
+> I když Strahd nedokáže okamžitě rozpoznat konkrétní místo, kde hráči pobývají, dokáže podle okolí okamžitě určit oblast, kde se nacházejí (např. město Vallaki). Pokud kouzlo selže (např. proto, že hráče ve Van Richtenově věži skrývá <span class="citation">Khazan’s Spell Drain (p. 167)</span>), Strahd předpokládá, že pobývají ve Van Richtenově věži.
 >
-> Whether he knows the players’ specific location or not, Strahd then uses the teleportation brazier in [[Arc P - Ravenloft Heist#P11e. Místnost s pánví|P11e. Brazier Room]] to teleport to the area nearest the players’ current location. Upon arriving, if he doesn’t know the players’ specific location, he summons twenty **wolves**, twenty **swarms of bats**, and/or twenty **swarms of rats** and instructs them to explore the area (in pairs) to discern the players’ specific location. Strahd learns the players’ location if at least one spy is able to report it back to him.
+> Ať konkrétní polohu hráčů zná, nebo ne, Strahd se pak pomocí teleportační pánve v [[Arc P - Ravenloft Heist#P11e. Místnost s pánví|P11e. Místnost s pánví]] přenese do oblasti nejbližší jejich současné poloze. Pokud po příchodu nezná konkrétní polohu hráčů, přivolá dvacet vlků (**wolves**), dvacet hejn netopýrů (**swarms of bats**) a/nebo dvacet hejn krys (**swarms of rats**) a přikáže jim prozkoumat oblast (po dvojicích) a zjistit, kde přesně hráči jsou. Strahd se polohu hráčů dozví, pokud mu ji alespoň jeden špeh dokáže donést.
 > 
-> If the players are in a permanent artificial structure (e.g., the tower at Lake Barok) or a place where someone lives (e.g., the werewolf den), continue to [[#Strahd’s Greeting]] below. Otherwise, continue directly to [[#Strahd’s Game]].
+> Pokud jsou hráči v trvalé umělé stavbě (např. ve věži u jezera Baratok) nebo na místě, kde někdo bydlí (např. ve vlčím doupěti), pokračujte na [[#Strahdův pozdrav|Strahdův pozdrav]] níže. Jinak pokračujte rovnou na [[#Strahdova hra|Strahdova hra]].
 
-> [!warning]+ **Strahd’s Backup**
-> If Strahd is unable to scry a member of the party (e.g., due to a *nondetection* or *private sanctum* spell), he dispatches his spies to search for them. He then makes his way to the skies above Berez atop his **nightmare** Beucephalus, where he waits for any of his spies to return.
+> [!warning]+ **Strahdův záložní plán**
+> Pokud Strahd nedokáže člena družiny vypátrat (např. kvůli kouzlu *nondetection* nebo *private sanctum*), vyšle své špehy, aby po něm pátrali. Sám pak na svém přízračném oři (**nightmare**) Beucephalovi vyrazí na oblohu nad Berezem, kde čeká, až se některý z jeho špehů vrátí.
 >
-> At Strahd’s command, twelve thousand **bats** disperse across Barovia, with four bats searching each quarter-mile hex shown on the <span class="citation">Map of Barovia (p. 33)</span>. The bats assigned to the players’ hex arrive between 1 and 2 hours after the players’ long rest begins, depending on the players’ proximity to Castle Ravenloft. If the bats can observe evidence of the players’ presence from a distance (e.g., artificial lighting in Van Richten’s Tower, or a player outside on guard), they immediately report their findings to Strahd in Berez.
+> Na Strahdův povel se po Barovii rozletí dvanáct tisíc netopýrů (**bats**), přičemž každý čtvrtmílový hex zobrazený na <span class="citation">Map of Barovia (p. 33)</span> prohledávají čtyři netopýři. Netopýři přidělení k hexu hráčů dorazí 1 až 2 hodiny po začátku jejich dlouhého odpočinku, podle toho, jak blízko jsou hráči hradu Ravenloft. Pokud netopýři z dálky zaznamenají známky přítomnosti hráčů (např. umělé osvětlení ve Van Richtenově věži nebo hráče na stráži venku), okamžitě to oznámí Strahdovi v Berezu.
 >
-> Otherwise, every 15 minutes after the bats arrive, one of the four bats approaches the players’ resting place to investigate it. If any players are on watch, the bat must make a Dexterity (Stealth) check contested by the watching players’ passive Wisdom (Perception) scores, made with advantage if the bat is concealed by darkness. On a failure, the watching players notice the bat once it comes within 60 feet of their position.
+> Jinak se každých 15 minut po příletu netopýrů jeden ze čtyř netopýrů přiblíží k místu odpočinku hráčů, aby ho prozkoumal. Pokud někdo z hráčů drží hlídku, musí netopýr provést ověření Dexterity (Stealth) proti pasivní hodnotě Wisdom (Perception) hlídkujících hráčů, s výhodou, je-li skryt tmou. Při neúspěchu si ho hlídkující hráči všimnou, jakmile se k nim přiblíží na 60 stop.
 >
-> If a bat detects evidence of the players’ presence or realizes that it has been noticed, it attempts to flee to Berez to report its findings to Strahd. If the players attempt to stop it, run the chase as described in <span class="citation">Chases (<em>Dungeon Master’s Guide</em>, p. 252)</span>, but without any chase complications. (Players who use loud or flashy means to stop one of the bats—such as a spell that deals fire, radiant, or thunder damage—may alert the other bats in the same hex. If they do, those bats immediately report to Berez, rather than continuing their investigation.)
+> Pokud netopýr zjistí známky přítomnosti hráčů nebo si uvědomí, že byl spatřen, pokusí se uletět do Berezu a vše oznámit Strahdovi. Pokud se ho hráči pokusí zastavit, veďte honičku, jak je popsáno v <span class="citation">Chases (<em>Dungeon Master’s Guide</em>, p. 252)</span>, ale bez komplikací honičky. (Hráči, kteří k zastavení netopýra použijí hlasité nebo okázalé prostředky – například kouzlo způsobující zranění typu fire, radiant nebo thunder –, mohou upozornit ostatní netopýry ve stejném hexu. Pokud se tak stane, tito netopýři okamžitě letí s hlášením do Berezu, místo aby pokračovali v pátrání.)
 >
-> Strahd rides Beucephalus to the players’ location immediately upon learning from his **bat** spies that evidence of their presence has been sighted there, arriving at the players’ resting place approximately 1 hour after the bat departed there.
-### Strahd’s Greeting
-Depending on the players’ resting place, Strahd uses a different strategy or series of strategies to reach them:
+> Strahd na Beucephalovi vyrazí k poloze hráčů, jakmile se od svých netopýřích (**bat**) špehů dozví, že tam byly spatřeny známky jejich přítomnosti, a dorazí k místu jejich odpočinku přibližně 1 hodinu poté, co odtamtud netopýr odletěl.
+### Strahdův pozdrav
+Podle místa, kde hráči odpočívají, volí Strahd různou strategii či sled strategií, jak se k nim dostat:
 
-| Player Location | Strahd's Strategy |
+| Místo hráčů | Strahdova strategie |
 |-----------------|-------------------|
-| <span class="citation">E4. Burgomaster's Mansion (p. 44)</span> | Strahd uses [[#The Bat]], followed by [[#The Visitor]] and [[#The Storm]]. |
-| <span class="citation">E5. Church (p. 45)</span> | Strahd uses [[#The Bat]], followed by [[#The Swarm]], [[#The Visitor]], [[#The Command]], and [[#The Storm]]. |
-| <span class="citation">N1. St. Andral's Church (p. 97)</span> | Strahd uses [[#The Storm]]. |
-| <span class="citation">N2. Blue Water Inn (p. 98)</span> | Strahd uses [[#The Bat]]. If he succeeds, Strahd then uses [[#The Visitor]]. Otherwise, Strahd then uses [[#The Swarm]], followed by [[#The Visitor]] and [[#The Storm]]. |
-| <span class="citation">N3. Burgomaster's Mansion (p. 103)</span> | Strahd uses [[#The Bat]]. If he succeeds, Strahd then uses [[#The Visitor]]. Otherwise, Strahd then uses [[#The Swarm]], followed by [[#The Visitor]] and [[#The Storm]]. |
-| <span class="citation">N4. Wachterhaus (p. 110)</span> | Strahd uses [[#The Bat]]. If he succeeds, Strahd then uses [[#The Visitor]]. Otherwise, Strahd then uses [[#The Swarm]], followed by [[#The Visitor]] and [[#The Storm]]. |
-| <span class="citation">N9. Vistani Camp (p. 119)</span> | Strahd uses [[#The Visitor]], followed by [[#The Storm]]. |
-| <span class="citation">Chapter 6: Old Bonegrinder (p. 125)</span> | Strahd uses [[#The Bat]], followed by [[#The Visitor]] and [[#The Storm]]. |
-| <span class="citation">Chapter 7: Argynvostholt (p. 129)</span> | Strahd uses [[#The Hostage]]. |
-| <span class="citation">S3. Village of Krezk (p. 145)</span> | Strahd uses [[#The Bat]]. If he succeeds, Strahd then uses [[#The Visitor]]. Otherwise, Strahd then uses [[#The Storm]]. |
-| <span class="citation">S19. Barracks (p. 154)</span> | Strahd uses [[#The Visitor]], followed by [[#The Storm]]. |
-| <span class="citation">T4-5. Guard Tower, Ground/Upper Floor (pp. 157-59)</span> | Strahd uses [[#The Hostage]]. |
-| <span class="citation">Chapter 11: Van Richten's Tower (p. 167)</span> | Strahd uses [[#The Visitor]], followed by [[#The Horde]]. |
-| <span class="citation">Chapter 12: The Wizard of Wines (p. 173)</span> | Strahd uses [[#The Swarm]], followed by [[#The Visitor]] and [[#The Storm]]. |
-| <span class="citation">Chapter 15: Werewolf Den (p. 201)</span> | Strahd uses [[#The Hostage]]. |
-#### The Hostage
-In this strategy, Strahd seeks to leverage the lives of NPCs the players have grown attached to in order to force the players to invite him inside. To do so, he uses his network of spies and his ***charm*** ability to learn which nearby NPCs the players have developed a relationship with. He then kidnaps and charms those NPCs and brings them to a location near the players’ resting place atop Beucephalus. (Strahd doesn’t ride Beucephalus himself if he kidnaps more than three NPCs in this way.)
+| <span class="citation">E4. Burgomaster's Mansion (p. 44)</span> | Strahd použije [[#Netopýr\|Netopýr]], po ní [[#Návštěvník\|Návštěvník]] a [[#Bouře\|Bouře]]. |
+| <span class="citation">E5. Church (p. 45)</span> | Strahd použije [[#Netopýr\|Netopýr]], po ní [[#Roj\|Roj]], [[#Návštěvník\|Návštěvník]], [[#Rozkaz\|Rozkaz]] a [[#Bouře\|Bouře]]. |
+| <span class="citation">N1. St. Andral's Church (p. 97)</span> | Strahd použije [[#Bouře\|Bouře]]. |
+| <span class="citation">N2. Blue Water Inn (p. 98)</span> | Strahd použije [[#Netopýr\|Netopýr]]. Pokud uspěje, použije pak [[#Návštěvník\|Návštěvník]]. Jinak použije [[#Roj\|Roj]], po ní [[#Návštěvník\|Návštěvník]] a [[#Bouře\|Bouře]]. |
+| <span class="citation">N3. Burgomaster's Mansion (p. 103)</span> | Strahd použije [[#Netopýr\|Netopýr]]. Pokud uspěje, použije pak [[#Návštěvník\|Návštěvník]]. Jinak použije [[#Roj\|Roj]], po ní [[#Návštěvník\|Návštěvník]] a [[#Bouře\|Bouře]]. |
+| <span class="citation">N4. Wachterhaus (p. 110)</span> | Strahd použije [[#Netopýr\|Netopýr]]. Pokud uspěje, použije pak [[#Návštěvník\|Návštěvník]]. Jinak použije [[#Roj\|Roj]], po ní [[#Návštěvník\|Návštěvník]] a [[#Bouře\|Bouře]]. |
+| <span class="citation">N9. Vistani Camp (p. 119)</span> | Strahd použije [[#Návštěvník\|Návštěvník]], po něm [[#Bouře\|Bouře]]. |
+| <span class="citation">Chapter 6: Old Bonegrinder (p. 125)</span> | Strahd použije [[#Netopýr\|Netopýr]], po ní [[#Návštěvník\|Návštěvník]] a [[#Bouře\|Bouře]]. |
+| <span class="citation">Chapter 7: Argynvostholt (p. 129)</span> | Strahd použije [[#Rukojmí\|Rukojmí]]. |
+| <span class="citation">S3. Village of Krezk (p. 145)</span> | Strahd použije [[#Netopýr\|Netopýr]]. Pokud uspěje, použije pak [[#Návštěvník\|Návštěvník]]. Jinak použije [[#Bouře\|Bouře]]. |
+| <span class="citation">S19. Barracks (p. 154)</span> | Strahd použije [[#Návštěvník\|Návštěvník]], po něm [[#Bouře\|Bouře]]. |
+| <span class="citation">T4-5. Guard Tower, Ground/Upper Floor (pp. 157-59)</span> | Strahd použije [[#Rukojmí\|Rukojmí]]. |
+| <span class="citation">Chapter 11: Van Richten's Tower (p. 167)</span> | Strahd použije [[#Návštěvník\|Návštěvník]], po něm [[#Horda\|Horda]]. |
+| <span class="citation">Chapter 12: The Wizard of Wines (p. 173)</span> | Strahd použije [[#Roj\|Roj]], po ní [[#Návštěvník\|Návštěvník]] a [[#Bouře\|Bouře]]. |
+| <span class="citation">Chapter 15: Werewolf Den (p. 201)</span> | Strahd použije [[#Rukojmí\|Rukojmí]]. |
+#### Rukojmí
+Při této strategii se Strahd snaží využít životy NPC, k nimž si hráči vytvořili vztah, aby hráče donutil pozvat ho dovnitř. Za tím účelem pomocí své sítě špehů a své schopnosti ***charm*** zjistí, se kterými NPC v okolí si hráči vybudovali vztah. Tyto NPC pak unese, okouzlí a na Beucephalovi je přiveze na místo poblíž místa odpočinku hráčů. (Pokud tímto způsobem unese více než tři NPC, Strahd sám na Beucephalovi nejede.)
 
-Strahd might kidnap the following groups of NPCs, or others that the players have grown attached to:
+Strahd může unést následující skupiny NPC nebo jiné, k nimž si hráči vytvořili vztah:
 
-* Milivoj and his two eldest younger siblings: Bogan (twelve years old) and Zondra (ten years old)
-* Anna, Ilya, and Kala Krezkova
-* Nikolai, Karl & Stella Wachter
+* Milivoje a jeho dva nejstarší mladší sourozence: Bogana (dvanáct let) a Zondru (deset let)
+* Annu, Ilju a Kalu Krezková
+* Nikolaie, Karla a Stellu Wachter
 
-However, Strahd doesn’t kidnap wereravens, occupants of St. Andral’s Church, or any NPC of Challenge Rating 1 or greater.
+Strahd však neunese havranodlaky, obyvatele kostela svatého Andrala ani žádné NPC s nebezpečností (Challenge Rating) 1 nebo vyšší.
 
-Upon arriving at the players’ resting place, Strahd dispatches the weakest and/or most sympathetic kidnapped NPC to greet the players (e.g., by knocking on the door or calling out for them). While the kidnapped NPC does so, Strahd and the remaining kidnapped NPCs linger at a location just out of sight of the players’ resting place (e.g., the <span class="citation">Z8. Ring of Stone (p. 205)</span> if the players are resting inside the werewolf den). 
+Po příchodu k místu odpočinku hráčů pošle Strahd nejslabší a/nebo nejsympatičtější unesené NPC, aby hráče pozdravilo (např. zaklepáním na dveře nebo zavoláním). Zatímco to unesené NPC dělá, Strahd a ostatní unesená NPC vyčkávají na místě těsně mimo dohled z místa odpočinku hráčů (např. u <span class="citation">Z8. Ring of Stone (p. 205)</span>, pokud hráči odpočívají ve vlčím doupěti). 
 
-Strahd also dispatches a **bat** to quietly accompany the dispatched NPC to the players’ resting place and report back should any issues arise. (A player notices the bat, which may be hanging from a nearby building’s eaves or tree branch, if they have a passive Wisdom (Perception) score of 12 or greater.)
+Strahd také vyšle netopýra (**bat**), aby vyslané NPC tiše doprovodil k místu odpočinku hráčů a podal hlášení, kdyby nastaly potíže. (Hráč si netopýra, který může viset z okapu blízké budovy nebo z větve stromu, všimne, má-li pasivní hodnotu Wisdom (Perception) 12 nebo vyšší.)
 
-Upon greeting the players, the dispatched NPC attempts to relay that "the others" are waiting outside and hoping to meet the players. If asked, the NPC is glad to confirm that "the others" include the other kidnapped NPCs and "Lord von Zarovich." (Because the kidnapped NPCs have been charmed by Strahd, the dispatched NPC doesn’t fear Strahd or believe that they’ve been kidnapped, and views him as a friend and protector. The dispatched NPC isn’t sure why Strahd wants to meet with the players, but is confident that he only desires good things for them.)
+Vyslané NPC po pozdravu hráčům sdělí, že „ostatní“ čekají venku a doufají, že se s hráči setkají. Na otázku vyslané NPC rádo potvrdí, že mezi „ostatní“ patří i další unesená NPC a „pan von Zarovich“. (Protože jsou unesená NPC okouzlená Strahdem, vyslané NPC se Strahda nebojí ani nevěří, že bylo uneseno, a považuje ho za přítele a ochránce. Neví, proč se chce Strahd s hráči setkat, ale je přesvědčeno, že jim přeje jen dobro.)
 
-> [!abstract]+ **Refusing the Call**
-> If the players decline to travel to Strahd’s location, the dispatched NPC warns them, with concern, that "Lord von Zarovich" said the other kidnapped NPCs may be in danger unless the players come. (The dispatched NPC isn’t sure why, but is convinced that Strahd’s words are true.) 
+> [!abstract]+ **Odmítnutí výzvy**
+> Pokud hráči odmítnou vydat se za Strahdem, vyslané NPC je ustaraně varuje, že „pan von Zarovich“ říkal, že ostatní unesená NPC by mohla být v nebezpečí, pokud hráči nepřijdou. (Vyslané NPC neví proč, ale je přesvědčeno, že Strahdova slova jsou pravdivá.) 
 >
-> If the players again refuse to travel to Strahd’s location, the lurking bat attempts to report back to Strahd. If it does so successfully, or if the bat fails to report back for twenty minutes or more, Strahd uses his ***bite*** to kill the two remaining kidnapped NPCs and leaves a parchment note, written in his recognizably elegant handwriting, in a suitably obvious place across the bodies. The note reads: "They cried out for you before they died—yet you were not there." 
+> Pokud hráči znovu odmítnou vydat se za Strahdem, číhající netopýr se pokusí podat Strahdovi hlášení. Pokud se mu to podaří, nebo pokud se netopýr nevrátí s hlášením do dvaceti minut, Strahd svým ***bite*** zabije dvě zbývající unesená NPC a přes jejich těla na dostatečně viditelném místě nechá pergamenový vzkaz napsaný jeho poznatelně elegantním rukopisem. Vzkaz zní: „Volali vás, než zemřeli – a vy jste tam nebyli.“ 
 
-When the players arrive at Strahd’s location, they find him lounging upon a suitable seat with the other kidnapped NPCs sitting or kneeling upon the ground beside him. (Strahd has dismissed Beucephalus back into the Ethereal Plane pending his departure from the players.)
+Když hráči dorazí za Strahdem, najdou ho pohodlně usazeného na vhodném sedadle a ostatní unesená NPC sedí nebo klečí na zemi vedle něj. (Strahd poslal Beucephala zpět na Éterickou úroveň, dokud od hráčů neodjede.)
 
-Strahd welcomes the players cordially. Should the players show concern for the kidnapped NPCs, Strahd assures them coolly that their friends "shall suffer no untoward harm—at least, should our meeting tonight resolve amicably."
+Strahd hráče zdvořile přivítá. Pokud hráči projeví o unesená NPC starost, Strahd je chladně ujistí, že jejich přátelům „nehrozí žádná nepatřičná újma – tedy pokud se naše dnešní setkání vyřeší přátelsky“.
 
-Strahd is willing to guarantee the kidnapped NPCs’ freedom and safety if the players agree to "play a game" before he departs. If the players agree to do so, proceed to [[#Strahd’s Game]].
-#### The Horde
-In this strategy, Strahd seeks to force the players to exit the tower at Lake Baratok by threatening to collapse it. To do so, he summons a horde of thirteen **zombies** from the Svalich Woods nearby and directs them, one by one, to attempt to break down the door. (Because the DC to break down the door is 25, and each zombie has a Strength modifier of +1, the zombies can’t break down the door.) 
+Strahd je ochoten zaručit svobodu a bezpečí unesených NPC, pokud hráči souhlasí, že si s ním před jeho odchodem „zahrají hru“. Pokud hráči souhlasí, pokračujte na [[#Strahdova hra|Strahdova hra]].
+#### Horda
+Při této strategii se Strahd snaží donutit hráče opustit věž u jezera Baratok tím, že pohrozí jejím zřícením. Za tím účelem přivolá z nedalekého Svalichského lesa hordu třinácti zombie (**zombies**) a jednu po druhé je posílá, aby se pokusily vyrazit dveře. (Protože DC k vyražení dveří je 25 a každá zombie má modifikátor Strength +1, zombie dveře vyrazit nedokážou.) 
 
-As the zombies attempt to break down the door, Strahd informs the players that they need only exit the tower and meet with him "like civilized individuals" if they wish for his creatures to stop.
+Zatímco se zombie snaží dveře vyrazit, Strahd hráčům oznámí, že stačí, aby z věže vyšli a setkali se s ním „jako civilizované bytosti“, pokud chtějí, aby jeho tvorové přestali.
 
-Each time a zombie attempts and fails to break down the door, a bolt of lightning blasts out from the door as described in [[Arc E - The Missing Vistana#1. The Tower Door|Arc E - The Missing Vistana]]. Each time this occurs, the tower responds as follows:
+Pokaždé, když se zombie pokusí dveře vyrazit a neuspěje, vyšlehne ze dveří blesk, jak je popsáno v [[Arc E - The Missing Vistana#1. The Tower Door|Oblouk E – Pohřešovaná Vistanka]]. Pokaždé, když se to stane, věž zareaguje takto:
 
-* **First Time**. The tower trembles slightly, causing bits of dust to fall from the ceiling.
-* **Second Time**. The tower groans and shakes, forcing each creature inside to succeed on a DC 10 Strength saving throw or fall prone. A creature that fails the saving throw also takes 1d4 bludgeoning damage from falling debris.
-* **Third Time**. The tower pitches and shakes, forcing each creature inside to succeed on a DC 15 Strength saving throw or fall prone and take 2d6 bludgeoning damage from falling debris. A creature that succeeds on the saving throw takes half damage.
-* **Fourth Time**. The tower collapses as described in <span class="citation">V2. Tower Door (p. 169)</span>.
+* **Poprvé**. Věž se lehce zachvěje a ze stropu se snese trocha prachu.
+* **Podruhé**. Věž zasténá a otřese se a každý tvor uvnitř musí uspět v záchranném hodu na Strength se DC 10, jinak upadne (prone). Tvor, který v záchranném hodu neuspěje, také utrpí 1d4 drtivého (bludgeoning) zranění od padající suti.
+* **Potřetí**. Věž se nakloní a otřese a každý tvor uvnitř musí uspět v záchranném hodu na Strength se DC 15, jinak upadne (prone) a utrpí 2d6 drtivého (bludgeoning) zranění od padající suti. Tvor, který v záchranném hodu uspěje, utrpí poloviční zranění.
+* **Počtvrté**. Věž se zřítí, jak je popsáno v <span class="citation">V2. Tower Door (p. 169)</span>.
 
-If the players exit the tower to speak with Strahd, proceed to [[#Strahd’s Game]]. 
+Pokud hráči vyjdou z věže, aby si se Strahdem promluvili, pokračujte na [[#Strahdova hra|Strahdova hra]]. 
 
-If the tower collapses, Strahd locates any party member not knocked unconscious by the tower’s collapse and kills them with his ***unarmed strike***, noting his disappointment with their "arrogance and cowardice." He and the zombie horde then depart.
-#### The Storm
-In this strategy, Strahd uses his *control weather* lair action to summon a thunderstorm covering the five-mile-radius area surrounding the players’ location. He then uses his *call lightning* lair action to strike the roof of the players’ resting place three times with lightning, setting the structure aflame. 
+Pokud se věž zřítí, Strahd najde každého člena družiny, kterého zřícení věže nesrazilo do bezvědomí, a zabije ho svým ***unarmed strike***, přičemž poznamená, jak ho zklamala jejich „arogance a zbabělost“. Pak i s hordou zombie odejde.
+#### Bouře
+Při této strategii použije Strahd svou akci doupěte *control weather* a přivolá bouři, která pokryje oblast o poloměru pěti mil kolem polohy hráčů. Pak svou akcí doupěte *call lightning* třikrát udeří bleskem do střechy místa odpočinku hráčů a stavbu zapálí. 
 
-When the players emerge from their resting place, they find Strahd standing a short distance away admiring the burning structure. Strahd greets them cordially, noting that he has "always been fascinated by the wildness of the lightning—and the hunger of the flames it leaves behind." Strahd then asks the players whether they will be "consumed by the flames they have called upon themselves." 
+Když hráči vyjdou ze svého úkrytu, najdou Strahda stát kousek opodál a obdivovat hořící stavbu. Strahd je zdvořile pozdraví a poznamená, že ho „vždy fascinovala divokost blesku – a hlad plamenů, které po sobě zanechává“. Pak se hráčů zeptá, zda je „pohltí plameny, které na sebe sami přivolali“. 
 
-Regardless of the players’ answer, Strahd informs them that "they have called the lightning—but it remains to be seen whether they yet may survive it." Proceed to [[#Strahd’s Game]].
-#### The Swarm
-In this strategy, Strahd seeks to terrorize the civilian inhabitants of the players’ current resting place in order to force the players to invite him inside. To do so, he sends a platoon of eleven **wights**, led by one **wight commander** and joined by two **plagues of rats**, to attack their resting place. When doing so, the wights and rats behave as follows:
+Ať hráči odpoví jakkoli, Strahd jim oznámí, že „přivolali blesk – ale teprve se ukáže, zda ho dokážou přežít“. Pokračujte na [[#Strahdova hra|Strahdova hra]].
+#### Roj
+Při této strategii se Strahd snaží terorizovat civilní obyvatele současného místa odpočinku hráčů, aby hráče donutil pozvat ho dovnitř. Za tím účelem pošle na místo jejich odpočinku četu jedenácti mátoh (**wights**), kterou vede jeden velitel mátoh (**wight commander**) a k níž se přidají dva krysí mory (**plagues of rats**). Mátohy a krysy se přitom chovají takto:
 
-* Eight of the **wights** attempt to enter the resting place simultaneously from alternate entrances (e.g., window and/or rear doors), aiming to engage any non-party NPCs with their ***life drain*** attacks. A wight can climb the outside of a building at half speed without making a Strength (Athletics) check, but must succeed on a DC 15 Strength check to break down a wooden door.
-* The **wight commander** and remaining three **wights** attempt to storm the resting place from the main entrance, aiming to engage and surround the players.
-* The **plagues of rats** enter the resting place by means of any holes or other entry points that can admit one or more rats, aiming to use their ***tide of vermin*** feature to prevent the players from protecting any noncombatants..
+* Osm mátoh (**wights**) se pokusí vniknout do místa odpočinku současně různými vchody (např. okny a/nebo zadními dveřmi) a zaměřit se svými útoky ***life drain*** na všechna NPC, která nepatří k družině. Mátoha dokáže šplhat po vnější stěně budovy poloviční rychlostí bez ověření Strength (Athletics), ale k vyražení dřevěných dveří musí uspět v ověření Strength se DC 15.
+* Velitel mátoh (**wight commander**) a zbývající tři mátohy (**wights**) se pokusí vtrhnout do místa odpočinku hlavním vchodem a střetnout se s hráči a obklíčit je.
+* Krysí mory (**plagues of rats**) vniknou do místa odpočinku jakýmikoli otvory či jinými vstupy, kudy proleze jedna či více krys, a snaží se svou schopností ***tide of vermin*** zabránit hráčům v ochraně nebojujících.
 
-At initiative count 0, if one or more non-party NPCs are at risk of imminent death from the **wights**, Strahd knocks three times on the door of the players’ resting place. When he does, all wights and rats immediately halt their attacks and turn toward Strahd’s location.
+Na iniciativě 0, pokud jednomu či více NPC mimo družinu hrozí od mátoh (**wights**) bezprostřední smrt, Strahd třikrát zaklepe na dveře místa odpočinku hráčů. Když tak učiní, všechny mátohy i krysy okamžitě přestanou útočit a otočí se směrem ke Strahdovi.
 
-If the players open the door, combat ends. Proceed to [[#The Visitor]] below. If the players ignore the door, continue attacking the wights and rats, or refuse Strahd entry, combat resumes, ending only when all wights and rats have been slain.
+Pokud hráči dveře otevřou, boj skončí. Pokračujte na [[#Návštěvník|Návštěvník]] níže. Pokud hráči dveře ignorují, dál útočí na mátohy a krysy nebo Strahdovi vstup odepřou, boj pokračuje a skončí, až když jsou všechny mátohy a krysy pobity.
 
 <div class="statblock">
 <h2>Wight Commander</h2>
@@ -495,189 +495,189 @@ If the players open the door, combat ends. Proceed to [[#The Visitor]] below. If
 <p><strong><em>Bites.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 0 ft., each creature in the swarm's space. <em>Hit:</em> 14 (4d6) piercing damage, or 7 (2d6) piercing damage if the swarm has half of its hit points or fewer.</p>
 </div>
 
-#### The Bat
+#### Netopýr
 
-In this strategy, Strahd seeks to charm one of the players in order to gain entry to their resting location. To do so, he uses his ***shapechange*** to assume the form of a **bat**, then hangs from a suitable location (e.g., a building’s eaves or tree branch) clearly visible from the vantage point of the player(s) currently on watch. 
+Při této strategii se Strahd snaží okouzlit jednoho z hráčů, aby získal přístup do místa jejich odpočinku. Za tím účelem na sebe pomocí ***shapechange*** vezme podobu netopýra (**bat**) a zavěsí se na vhodném místě (např. pod okapem budovy nebo na větvi stromu), které je dobře vidět z místa, kde hráč(i) právě drží hlídku. 
 
-Each round that one or more players can see him, Strahd uses his ***charm*** ability to attempt to charm one of those players. If successful, Strahd immediately flies from his current position to the door of the players’ resting place, assumes his ordinary form, and knocks three times on the door. 
+V každém kole, kdy ho jeden či více hráčů vidí, se Strahd pomocí své schopnosti ***charm*** pokusí jednoho z nich okouzlit. Pokud uspěje, okamžitě odletí ze svého místa ke dveřím místa odpočinku hráčů, vezme na sebe svou obvyklou podobu a třikrát zaklepe na dveře. 
 
-If the door is opened, Strahd greets the players cordially and asks the charmed player if he may enter. If the door isn’t opened within one round, Strahd calls out to the charmed player by name and says, "It is considered rude to leave a guest waiting on one’s front doorstep. Won’t you invite me in?"
+Pokud se dveře otevřou, Strahd hráče zdvořile pozdraví a zeptá se okouzleného hráče, zda smí vstoupit. Pokud se dveře do jednoho kola neotevřou, zavolá Strahd na okouzleného hráče jménem: „Nechat hosta čekat na prahu se považuje za nezdvořilé. Nepozvete mě dál?“
 
-> [!info]+ **Charmed by the Bat**
-> Upon encountering Strahd (by sight or by voice), a player charmed by Strahd’s **bat** form immediately recognizes Strahd as the same creature as the bat.
+> [!info]+ **Okouzlen netopýrem**
+> Hráč okouzlený Strahdem v podobě netopýra (**bat**) pozná, jakmile se se Strahdem setká (zrakem nebo hlasem), že jde o téhož tvora jako netopýr.
 
-If Strahd is invited to enter the players’ resting place, he does so. Proceed to [[#Strahd’s Game]].
+Pokud je Strahd pozván do místa odpočinku hráčů, vstoupí. Pokračujte na [[#Strahdova hra|Strahdova hra]].
 
-> [!info]+ **Blocking the Door**
-> If a player attempts to block Strahd from entering the players’ resting place after he is invited inside, he places a hand on the hilt of his longsword and asks the player quietly if they are interested in "testing their fortune" against him. (If the players didn’t fight him in [[#R3b. The Tyrant’s First Trial]], he adds: "It has been some time since I last dueled—but I do not believe it shall take long to refamiliarize myself.")
+> [!info]+ **Blokování dveří**
+> Pokud se hráč pokusí zabránit Strahdovi ve vstupu do místa odpočinku poté, co byl pozván dovnitř, položí Strahd ruku na jílec svého dlouhého meče a tiše se hráče zeptá, zda má chuť „pokoušet proti němu štěstí“. (Pokud s ním hráči v [[#R3b. Tyranova první zkouška|R3b. Tyranova první zkouška]] nebojovali, dodá: „Je to už nějaký čas, co jsem se naposledy utkal v souboji – ale nemyslím, že mi bude trvat dlouho, než si to připomenu.“)
 >
-> If the player continues to block Strahd from entering the resting place, he smiles coldly, says, "As you wish," and attacks, continuing until all defiant players have either died or escaped. (Strahd doesn’t accept those players’ surrender.) In combat, Strahd begins in his Soldier phase, rather than his Mage phase, and assumes his Vampire phase only once both his Soldier and Mage phases have been reduced to 0 hit points.
+> Pokud mu hráč dál brání ve vstupu, Strahd se chladně usměje, řekne: „Jak si přejete,“ a zaútočí; pokračuje, dokud všichni vzdorující hráči nezemřou nebo neuniknou. (Kapitulaci těchto hráčů Strahd nepřijme.) V boji začíná Strahd ve své fázi Vojáka, nikoli ve fázi Mága, a do fáze Upíra přejde až poté, co HP jeho fáze Vojáka i fáze Mága klesnou na 0.
 >
-> Once no defiant players remain, proceed to [[#Strahd’s Game]]. 
-#### The Command
-In this strategy, Strahd attempts to leverage his control over the **vampire spawn** Doru to force the players to invite him to enter their resting place. (If Doru isn’t alive, or isn’t present within the players’ current resting place, Strahd instead proceeds to the next available strategy.)
+> Jakmile nezůstanou žádní vzdorující hráči, pokračujte na [[#Strahdova hra|Strahdova hra]]. 
+#### Rozkaz
+Při této strategii se Strahd snaží využít svou moc nad upířím zplozencem (**vampire spawn**) Doruem, aby hráče donutil pozvat ho do místa jejich odpočinku. (Pokud Doru není naživu nebo není v současném místě odpočinku hráčů, Strahd místo toho přejde k další dostupné strategii.)
 
-To do so, Strahd uses one of the following methods, in order of descending preference:
+Za tím účelem použije Strahd jeden z následujících způsobů, v sestupném pořadí podle preference:
 
-* ***The Lure.*** Strahd lures Doru to a door or window (e.g., by quietly tapping on it) and asks to be invited inside.
-* ***The Request.*** Strahd knocks on the door and calls out to Doru, informing him that his "master has come to call."
-* ***The Command.*** Strahd calls out to Doru and orders him to bring him "the head of your betrothed" or "the head of your father"—"until your friends see fit to practice proper hospitality." (If Gertruda or Father Donavich is elsewhere, but nearby, Doru first attempts to escape the players’ current location, then attempts to track down his given target before carrying out Strahd’s command.)
+* ***Návnada.*** Strahd vyláká Dorua ke dveřím či oknu (např. tichým ťukáním) a požádá ho, aby ho pozval dovnitř.
+* ***Žádost.*** Strahd zaklepe na dveře a zavolá na Dorua, že „přišel jeho pán na návštěvu“.
+* ***Rozkaz.*** Strahd na Dorua zavolá a přikáže mu, aby mu přinesl „hlavu tvé snoubenky“ nebo „hlavu tvého otce“ – „dokud tví přátelé neuznají za vhodné projevit náležitou pohostinnost“. (Pokud je Gertruda či otec Donavich jinde, ale nablízku, Doru se nejprve pokusí uniknout z místa, kde jsou hráči, a pak se pokusí určený cíl vystopovat a Strahdův rozkaz vykonat.)
 
-> [!info]+ **Strahd’s Commands**
-> As one of Strahd’s vampire spawn, Doru must obey all orders Strahd expressly gives him. In addition, while Strahd is within one thousand feet of him, Doru is charmed by Strahd and carries out all of his orders faithfully, without question or hesitation.
+> [!info]+ **Strahdovy rozkazy**
+> Jako jeden ze Strahdových upířích zplozenců musí Doru poslechnout všechny rozkazy, které mu Strahd výslovně dá. Dokud je navíc Strahd do tisíce stop od něj, je Doru Strahdem okouzlen (charmed) a všechny jeho rozkazy věrně plní, bez otázek a bez zaváhání.
 
-If the players invite Strahd to enter their resting place, continue to [[#Strahd’s Game]].
-#### The Visitor
-In this strategy, Strahd seeks to gain an invitation to enter the players’ current resting place. To do so, he first knocks on the door (or equivalent) three times. If the door isn’t answered, Strahd calls out to the players and asks whether they would "be so rude as to leave a guest waiting upon your doorstep."
+Pokud hráči pozvou Strahda do místa svého odpočinku, pokračujte na [[#Strahdova hra|Strahdova hra]].
+#### Návštěvník
+Při této strategii se Strahd snaží získat pozvání do současného místa odpočinku hráčů. Za tím účelem nejprve třikrát zaklepe na dveře (nebo jejich obdobu). Pokud nikdo neotevře, zavolá Strahd na hráče a zeptá se, zda „budou tak nezdvořilí, že nechají hosta čekat na prahu“.
 
-If the door is answered, Strahd cordially requests permission to enter. If the players agree to do so, proceed to [[#Strahd’s Game]]. Otherwise, proceed to Strahd’s next available strategy.
-### Strahd’s Game
-Once he has successfully gained entry to the players’ resting place or lured the players outside, Strahd informs the players—if he hasn’t already—that he has visited them "for a simple reason: to play a game." Should the players appear reluctant to play his game, Strahd informs them that, if they do not play, they shall automatically forfeit—and at least one of them "shall not see the Moon set this night" (i.e., die).
+Pokud někdo otevře, Strahd zdvořile požádá o svolení vstoupit. Pokud hráči souhlasí, pokračujte na [[#Strahdova hra|Strahdova hra]]. Jinak přejděte ke Strahdově další dostupné strategii.
+### Strahdova hra
+Jakmile se Strahdovi podaří dostat do místa odpočinku hráčů nebo vylákat hráče ven, oznámí jim – pokud tak už neučinil –, že je navštívil „z prostého důvodu: aby si zahrál hru“. Pokud se hráči zdráhají jeho hru hrát, Strahd jim oznámí, že pokud hrát nebudou, automaticky prohrají – a alespoň jeden z nich „této noci neuvidí zapadat Měsíc“ (tj. zemře).
 
-Strahd explains the rules of the game as follows:
+Strahd vysvětlí pravidla hry takto:
 
-* From now until the game concludes, the players are forbidden from communicating or coordinating in any way. If Strahd believes that the players have broken this rule, they shall immediately forfeit.
+* Od této chvíle až do konce hry je hráčům zakázáno jakkoli spolu komunikovat či se domlouvat. Pokud Strahd usoudí, že hráči toto pravidlo porušili, okamžitě prohrávají.
 
-> [!warning]+ **No Talking!**
-> When Strahd informs the players of this rule, note out-of-character that the rule applies to *all* inter-player conversation, and that all out-of-character communications (e.g., players talking across the table or exchanging text messages) will be treated as in-character communications while Strahd’s game is ongoing. (This rule is necessary because the gameplay of Strahd’s games—in both [[#R3b. The Tyrant’s First Trial]] and [[#R4f. The Tyrant’s Second Trial]]—rely heavily on the players’ inability to communicate or coordinate their efforts.)
+> [!warning]+ **Žádné mluvení!**
+> Když Strahd hráčům toto pravidlo oznámí, poznamenejte mimo hru, že pravidlo se vztahuje na *veškerou* konverzaci mezi hráči a že veškerá komunikace mimo hru (např. hráči mluvící přes stůl nebo si posílající zprávy) bude, dokud Strahdova hra probíhá, považována za komunikaci ve hře. (Toto pravidlo je nutné, protože průběh Strahdových her – v [[#R3b. Tyranova první zkouška|R3b. Tyranova první zkouška]] i v [[#R4f. Tyranova druhá zkouška|R4f. Tyranova druhá zkouška]] – silně stojí na tom, že hráči nemohou komunikovat ani koordinovat své úsilí.)
 
-* Tonight, Strahd will drink the blood of one of their party. He will return each night to drink that player’s blood again, until that player dies and rises as a vampire spawn. "Unless you are far weaker than I anticipate, he notes, "the process will take several nights. Such an opportunity to savor one’s meals is disappointingly rare; I hope you shall not think poorly of me for taking advantage."
-* Each time a player is turned, Strahd will choose a new victim. However, it is for the players to decide which of them shall be the next to receive his "gift."
-* To vote for a victim, each player must hold the name of their chosen victim within their heads. Using his magic, Strahd will look into the players’ minds to discern who they have voted for.
-* The victim will be whichever player receives a plurality of the votes. If no player receives a plurality, the players shall immediately forfeit.
-* If the players forfeit, Strahd shall choose the victim himself.
-* If the players refuse to allow Strahd to drink from the chosen victim, he shall claim the victim’s life, instead of their blood. "I shall return the following night," he adds coldly, "whereupon we shall play this game again."
+* Dnes v noci se Strahd napije krve jednoho z členů družiny. Bude se vracet každou noc, aby se znovu napil krve téhož hráče, dokud tento hráč nezemře a nepovstane jako upíří zplozenec. „Pokud nejste mnohem slabší, než očekávám,“ poznamená, „potrvá to několik nocí. Taková příležitost vychutnat si jídlo je zklamáním vzácná; doufám, že si o mně nebudete myslet nic zlého, když jí využiji.“
+* Pokaždé, když je hráč proměněn, Strahd si zvolí novou oběť. Je však na hráčích, aby rozhodli, kdo z nich bude další, kdo obdrží jeho „dar“.
+* Při hlasování o oběti musí každý hráč myslet na jméno oběti, kterou volí. Strahd pomocí své magie nahlédne do mysli hráčů, aby zjistil, pro koho hlasovali.
+* Obětí bude ten hráč, který získá nejvíc hlasů. Pokud žádný hráč nezíská víc hlasů než ostatní, hráči okamžitě prohrávají.
+* Pokud hráči prohrají, Strahd si oběť zvolí sám.
+* Pokud hráči Strahdovi nedovolí napít se ze zvolené oběti, vezme si místo její krve její život. „Vrátím se příští noc,“ dodá chladně, „a pak si tuto hru zahrajeme znovu.“
 
-If the players protest the rules of the game, Strahd reminds them that refusal to play will mean an immediate forfeit. 
+Pokud hráči proti pravidlům hry protestují, Strahd jim připomene, že odmítnutí hry znamená okamžitou prohru. 
 
-> [!info]+ **Deceiving Strahd**
-> Any players who attempt to covertly communicate or coordinate their vote must succeed on a DC 25 Dexterity (Deception or Sleight of Hand) check, or a DC 18 Charisma (Deception) check if they have previously done so before Strahd’s arrival.
+> [!info]+ **Klamání Strahda**
+> Hráči, kteří se pokusí tajně komunikovat nebo koordinovat své hlasování, musí uspět v ověření Dexterity (Deception nebo Sleight of Hand) se DC 25, nebo v ověření Charisma (Deception) se DC 18, pokud se tak domluvili už před Strahdovým příchodem.
 >
-> If Strahd is aware that any players possess telepathy—or if any player begins to attempt to communicate telepathically while his *detect thoughts* spell is active—he warns them aloud that his magic allows him to look directly into their minds, and that being caught will result in an immediate forfeit.
+> Pokud Strahd ví, že někdo z hráčů ovládá telepatii – nebo pokud se některý hráč pokusí telepaticky komunikovat, zatímco je aktivní Strahdovo kouzlo *detect thoughts* –, nahlas je varuje, že jeho magie mu umožňuje hledět přímo do jejich myslí a že přistižení bude znamenat okamžitou prohru.
 
-> [!abstract]+ **Forfeiting the Game**
-> If the players break any of Strahd’s rules or otherwise forfeit, Strahd chooses the victim with the greatest priority, as given below:
+> [!abstract]+ **Prohra ve hře**
+> Pokud hráči poruší některé ze Strahdových pravidel nebo jinak prohrají, Strahd si zvolí oběť s nejvyšší prioritou podle následujícího:
 > 
-> * ***Ability Scores.*** Increase a character’s priority by 4 if they have a low Constitution score, and by 4 if they have a low Strength or Dexterity score.
-> * ***Skills.*** Decrease a character’s priority by 4 if they have proficiency in Athletics or Acrobatics.
-> * ***Armor Class.*** Increase a character’s priority by 3 if they have a low Armor Class (i.e., 15 or below).
-> * ***Hit Points.*** Increase a character’s priority by 3 if they have sixty hit points or fewer.
-> * ***Class.*** Decrease a character’s priority by 10 if they are a barbarian.
-> * ***Spellcasting.*** Decrease a character’s priority by 10 if Strahd or his spies or servants have previously seen them use teleportation magic (e.g., by casting *misty step* or *dimension door*) or the *shield* spell.
+> * ***Hodnoty vlastností.*** Zvyšte prioritu postavy o 4, má-li nízkou hodnotu Constitution, a o 4, má-li nízkou hodnotu Strength nebo Dexterity.
+> * ***Dovednosti.*** Snižte prioritu postavy o 4, má-li zdatnost v Athletics nebo Acrobatics.
+> * ***Obranné číslo.*** Zvyšte prioritu postavy o 3, má-li nízké Armor Class (tj. 15 nebo nižší).
+> * ***Hit pointy.*** Zvyšte prioritu postavy o 3, má-li šedesát hit pointů nebo méně.
+> * ***Povolání.*** Snižte prioritu postavy o 10, je-li to barbar.
+> * ***Sesílání kouzel.*** Snižte prioritu postavy o 10, pokud ji Strahd, jeho špehové či služebníci už dříve viděli použít teleportační magii (např. seslat *misty step* nebo *dimension door*) nebo kouzlo *shield*.
 
-To play Strahd’s game, each player must privately communicate their vote to the Dungeon Master (e.g., by a folded note or private message). Warn the players that any who attempt to communicate or coordinate *outside* of the game will be construed to have done so *inside* the game, and will therefore forfeit.
+Při Strahdově hře musí každý hráč soukromě sdělit svůj hlas Pánovi jeskyně (např. složeným lístkem nebo soukromou zprávou). Varujte hráče, že každý, kdo se pokusí komunikovat či domlouvat *mimo* hru, bude považován za toho, kdo tak učinil *ve* hře, a proto prohraje.
 
-Once Strahd or the players have chosen a victim, Strahd then attempts to drink that player’s blood, repeating his ***bite*** attack each round until they are reduced to 0 hit points. If successful, he retrieves a white silk handkerchief from his pocket, wipes his mouth and chin clean of any blood, and bids the players farewell. He then departs.
+Jakmile Strahd nebo hráči zvolí oběť, Strahd se pokusí napít krve tohoto hráče a opakuje svůj útok ***bite*** každé kolo, dokud hráč neklesne na 0 hit pointů. Pokud uspěje, vytáhne z kapsy bílý hedvábný kapesník, otře si z úst a brady krev a s hráči se rozloučí. Pak odejde.
 
-> [!warning]+ **Strahd’s Bite**
-> Strahd’s ***bite*** attack does two things at once: (1) it deals piercing and necrotic damage, and (2) it decreases your maximum hit points by the amount of necrotic damage dealt. For example:
-> * Imagine a player starts with 50 hit points
-> * The player takes 8 piercing + 10 necrotic damage, for a total of 18 damage. The player now has 32 hit points left out of 50.
-> * The player’s 50 maximum hit points are decreased by 10 (the amount of necrotic damage taken), and now equal 40. The player now has 32 hit points out of 40.
-> * If Strahd bites the player again and deals the same amount of damage—18 total damage, including 10 necrotic damage—the player now has 14 hit points out of 30.
-> * If Strahd bites the player again and deals the same amount of damage, the player now has 0 hit points out of 20. The player falls unconscious and starts making death saving throws.
-> * At this point, if Strahd keeps using his ***bite***, he risks killing the player with failed death saving throws before the player’s maximum hit points reach 0.
+> [!warning]+ **Strahdovo kousnutí**
+> Strahdův útok ***bite*** dělá dvě věci najednou: (1) způsobuje bodné (piercing) a nekrotické (necrotic) zranění a (2) snižuje vaše maximum hit pointů o hodnotu způsobeného nekrotického zranění. Například:
+> * Představte si, že hráč začíná s 50 hit pointy.
+> * Hráč utrpí 8 bodného + 10 nekrotického zranění, celkem 18 zranění. Hráči nyní zbývá 32 hit pointů z 50.
+> * Maximum hit pointů hráče, 50, se sníží o 10 (hodnotu utrpěného nekrotického zranění) a nyní činí 40. Hráč má nyní 32 hit pointů ze 40.
+> * Pokud Strahd hráče kousne znovu a způsobí stejné zranění – celkem 18, z toho 10 nekrotického –, má hráč nyní 14 hit pointů z 30.
+> * Pokud Strahd hráče kousne znovu a způsobí stejné zranění, má hráč nyní 0 hit pointů z 20. Hráč upadne do bezvědomí a začne házet záchranné hody proti smrti.
+> * V tuto chvíli, pokud Strahd dál používá svůj ***bite***, riskuje, že hráče zabije neúspěšnými záchrannými hody proti smrti dřív, než jeho maximum hit pointů klesne na 0.
 >
-> Once Strahd has drained a player, remember that the target’s maximum hit points recover at a rate of one hit die per night. (See Strahd’s [Vampire statblock](https://www.strahdreloaded.com/Chapter+2+-+The+Land+of+Barovia/Strahd+von+Zarovich#The+Vampire) for more information.)
+> Jakmile Strahd hráče vysaje, pamatujte, že maximum hit pointů cíle se obnovuje rychlostí jedné kostky životů za noc. (Více viz Strahdovy [statistiky Upíra](https://www.strahdreloaded.com/Chapter+2+-+The+Land+of+Barovia/Strahd+von+Zarovich#The+Vampire).)
 >
-> Note that, under the 2014 rules, the players’ long rest cannot be interrupted by Strahd’s visit. *See* <span class="citation">Long Rest (<em>Player’s Handbook 2014</em>, p. 186)</span>. However, under the 2024 rules, a player’s long rest can be interrupted by (1) rolling initiative, (2) casting a non-cantrip spell, or (3) taking any damage (e.g., from Strahd’s ***bite***), and requires 1 additional hour per interruption to finish. *See* <span class="citation">Long Rest (<em>Player’s Handbook 2024</em>, p. 370)</span>.
-### Strahd’s Penalty
-If Strahd is unable to drink the chosen victim’s blood (e.g., because the victim or the party are attempting to prevent him from doing so), he uses his ***unarmed strike*** to grapple them, then uses his movement speed and ***night’s retreat*** reaction to pull them away from the party. (In combat, Strahd begins in his Vampire phase, rather than his Mage phase, and assumes his Mage phase only once both his Vampire and Soldier phases have been reduced to 0 hit points.)
+> Podle pravidel z roku 2014 nemůže Strahdova návštěva dlouhý odpočinek hráčů přerušit. *Viz* <span class="citation">Long Rest (<em>Player’s Handbook 2014</em>, p. 186)</span>. Podle pravidel z roku 2024 však může být dlouhý odpočinek hráče přerušen (1) házením na iniciativu, (2) sesláním kouzla, které není trikem, nebo (3) utrpěním jakéhokoli zranění (např. od Strahdova ***bite***) a za každé přerušení je k jeho dokončení třeba 1 hodina navíc. *Viz* <span class="citation">Long Rest (<em>Player’s Handbook 2024</em>, p. 370)</span>.
+### Strahdův trest
+Pokud se Strahd nemůže napít krve zvolené oběti (např. proto, že mu v tom oběť nebo družina brání), sevře ji svým ***unarmed strike*** a pak ji pomocí své rychlosti pohybu a reakce ***night’s retreat*** odtáhne od družiny. (V boji začíná Strahd ve své fázi Upíra, nikoli ve fázi Mága, a do fáze Mága přejde až poté, co HP jeho fáze Upíra i fáze Vojáka klesnou na 0.)
 
-Each round that the victim remains grappled, Strahd uses his ***unarmed strike*** multiattack and ***bats’ frenzy*** bonus action to attack them, continuing until the victim is dead. If any other players attempt to stop Strahd from killing the victim, Strahd uses his first lair action to cast *change weather*, then uses his lair action to cast *call lightning* on each subsequent round that his Vampire phase survives.
+V každém kole, kdy zůstává oběť sevřená, na ni Strahd útočí svým multiattackem ***unarmed strike*** a bonusovou akcí ***bats’ frenzy***, dokud oběť nezemře. Pokud se ho ostatní hráči pokusí zastavit, Strahd svou první akcí doupěte sešle *change weather* a pak v každém dalším kole, kdy jeho fáze Upíra přežije, sešle akcí doupěte *call lightning*.
 
-Strahd departs only when the chosen victim is dead. When he does, he warns the players that he shall return again the following night—and that he hopes they shall be better-prepared to play his game when he does.
+Strahd odejde, až když je zvolená oběť mrtvá. Když tak učiní, varuje hráče, že se vrátí následující noc – a že doufá, že pak budou na jeho hru lépe připraveni.
 
-> [!warning]+ **Long Rest Rules**
-> Remember that, as per the <span class="citation">Player’s Handbook</span>, a player can benefit from a long rest once per twenty-four hours, and that taking damage during a long rest may prolong that long rest’s duration.
-# R4. Tsolenka Pass
+> [!warning]+ **Pravidla dlouhého odpočinku**
+> Pamatujte, že podle <span class="citation">Player’s Handbook</span> může hráč mít užitek z dlouhého odpočinku jednou za dvacet čtyři hodin a že utrpění zranění během dlouhého odpočinku může jeho trvání prodloužit.
+# R4. Průsmyk Tsolenka
 
-> [!warning]+ **Kasimir’s Spellbook**
-> Kasimir’s spellbook largely contains the spells described in <span class="citation">N9a. Kasimir’s Hovel (p. 121)</span>. However, remove *polymorph*, *counterspell*, *suggestion*, *nondetection*, and *fly* from the spells in his spellbook.
+> [!warning]+ **Kasimirova kniha kouzel**
+> Kasimirova kniha kouzel obsahuje převážně kouzla popsaná v <span class="citation">N9a. Kasimir’s Hovel (p. 121)</span>. Odstraňte z ní však kouzla *polymorph*, *counterspell*, *suggestion*, *nondetection* a *fly*.
 
-## R4a. Setting Off
-At dawn on the first day after the players inform Kasimir that they are ready to begin the journey up Mt. Ghakis, Kasimir meets them outside the front of his cottage bearing a backpack and simple traveler’s clothes to travel to the Amber Temple. If asked, Kasimir can share that the journey to the Temple is as follows:
+## R4a. Na cestu
+Za úsvitu prvního dne poté, co hráči Kasimirovi oznámí, že jsou připraveni vydat se na horu Ghakis, se s nimi Kasimir setká před svou chatrčí s batohem a prostým cestovním oděvem na cestu do Jantarového chrámu. Na požádání může Kasimir prozradit, že cesta do chrámu vypadá takto:
 
-* First, the party must travel west, toward Krezk. At the Raven River Crossroads, they will take the southern trail, which leads into the mountains.
-* The trail will lead them through Tsolenka Pass, whose frequent and heavy snows often obscure the path ahead.
-* Past Tsolenka Pass lies a gatehouse once guarded by the Order of the Silver Dragon, and an old stone bridge that crosses the Luna River far below. (Kasimir has gone no further than the gatehouse on his previous visits to the mountain.)
-* Past the bridge, they must ascend the switchback cliffs of Mt. Ghakis, first ascending the mountain’s western edge, then hugging the mountain’s northern cliffs until they approach the mountain’s second-largest peak.
-* There, they will find a hidden trail. Upon following it, they will find the Temple concealed between a pair of frozen cliffs beneath the highest peak.
+* Nejprve musí družina putovat na západ, ke Krezku. Na rozcestí u Havraní řeky se dá jižní stezkou, která vede do hor.
+* Stezka je provede průsmykem Tsolenka, kde častá a hustá sněžení často zakrývají cestu před nimi.
+* Za průsmykem Tsolenka leží strážnice, kterou kdysi střežil Řád stříbrného draka, a starý kamenný most, který se klene nad řekou Lunou hluboko dole. (Při svých dřívějších návštěvách hory se Kasimir dostal nejdál ke strážnici.)
+* Za mostem musí vystoupat po serpentinových útesech hory Ghakis – nejprve po západním okraji hory, pak podél jejích severních útesů, dokud se nepřiblíží k druhému nejvyššímu vrcholu.
+* Tam najdou skrytou stezku. Když po ní půjdou, najdou chrám ukrytý mezi dvojicí zamrzlých útesů pod nejvyšším vrcholem.
 
-> [!abstract]+ **Why Not Fly?**
-> If the players suggest flying directly to the Amber Temple, Kasimir informs them that frequent blizzards and storms would make flight in the mountain’s vicinity impossible—and that the roc of Mt. Ghakis guards the surrounding skies jealously.
+> [!abstract]+ **Proč neletět?**
+> Pokud hráči navrhnou letět přímo do Jantarového chrámu, Kasimir jim oznámí, že časté vánice a bouře by let v okolí hory znemožnily – a že rok z hory Ghakis žárlivě střeží okolní nebe.
 
-> [!abstract]+ **Kasimir’s Cold-Weather Clothing**
-> If any player asks Kasimir why he is not wearing cold-weather clothing, he smiles wryly and shows them the *ring of warmth* he wears on his left hand. "There are other ways of securing protection from the elements," he says. (He concedes, however, that it protects him only from the cold, and not from the wind or snow themselves.)
+> [!abstract]+ **Kasimirovo zimní oblečení**
+> Pokud se některý hráč Kasimira zeptá, proč nemá zimní oblečení, ironicky se usměje a ukáže jim *ring of warmth*, který nosí na levé ruce. „Jsou i jiné způsoby, jak se ochránit před živly,“ řekne. (Přizná však, že ho chrání jen před chladem, nikoli před větrem či sněhem.)
 
-Once he and the players have reached the Old Svalich Road, in addition to the information in [[#R1. Recruiting Kasimir]], Kasimir is willing to share the following information if the players swear themselves to secrecy and succeed on a DC 10 Charisma (Persuasion) check, succeeding automatically if the players have given him good reason to trust them (e.g., reuniting Arabelle with her family in [[Arc E - The Missing Vistana]]):
+Jakmile s hráči dorazí na Starou svalichskou cestu, je Kasimir kromě informací v [[#R1. Získání Kasimira|R1. Získání Kasimira]] ochoten prozradit následující, pokud hráči přísahají mlčenlivost a uspějí v ověření Charisma (Persuasion) se DC 10; uspějí automaticky, pokud mu dali dobrý důvod jim důvěřovat (např. shledali Arabelle s její rodinou v [[Arc E - The Missing Vistana|Oblouk E – Pohřešovaná Vistanka]]):
 
-* Four centuries ago, before King Barov II invaded the dusk elf principality of Othrondil, Kasimir was the scribe of Prince Erevan Löwenhart, their uncle, and Patrina his court mage. (Kasimir and Patrina were not direct blood relations of Erevan, who married their aunt, Lorelei.)
-* When King Barov II, aided by the treacherous Rahadin, Prince Erevan’s son, conquered Othrondil, killed Prince Erevan, and subjugated the dusk elf people, Kasimir and Patrina lost their homes, positions, and many members of their family. Though Kasimir urged his sister to make peace with their fate, Patrina’s rage continued to simmer for decades. 
-* When Barov died and was succeeded by his son, Strahd, Patrina joined the rebellion against him, determined to drive the invaders out of her homeland. Strahd, however, crushed the dusk elf rebellion brutally and swiftly, leaving the survivors to the Vistani as described in <span class="citation">Kasimir Velikov (p. 232)</span>. Kasimir again attempted to comfort a despondent Patrina, but to no avail.
-* For a time after they arrived in Barovia, Kasimir dared to believe Patrina may have made peace with their fate—but it wasn’t long before she began slipping away on odd, secretive errands, often for days at a time. Patrina refused to speak of where she went on these occasions, no matter how hard Kasimir pushed.
-* One night, less than a week after Strahd conquered Barovia, Patrina vanished from the dusk elf encampment. For the next year, Kasimir often sought to find her amidst the settlements and wild places of Barovia—but to no avail. He eventually came to accept that she had died, and joined his people in mourning her.
-* Shortly after the Mists descended upon Barovia, and four years after Strahd’s conquest of Barovia, Patrina abruptly returned to the dusk elves’ encampment. Though she begged Kasimir’s forgiveness for her long absence, she refused to disclose where she had been, or why she had not returned. A suspicious, but altogether grateful Kasimir welcomed her back into the fold, and aided her in building a new home for herself in the woods not far from the encampment.
-* Two months after Patrina’s return, Kasimir learned from a Vistani acquaintance that Patrina had not only become a consort of Strahd’s, but had in fact served as his arcane tutor for nearly a year before. Enraged, he stormed into her cottage, determined to confront her—and found instead the hidden entrance to an arcane laboratory she had built below it.
-* As he wandered amidst the trappings of black magic Patrina had left there, Kasimir began to suspect, with a dawning horror, just what had drawn her attention for the years she had been absent. But it was on the deepest floor of Patrina’s lair that Kasimir found the remnants of her most vile act: the corpses of seven kidnapped and tortured Vallakians, their disemboweled entrails stewing within a cauldron—and Patrina’s notes, written in a royal cipher that only the two of them remembered, that spoke of a potion that would allow its drinker to ascend to lichdom.
-* It was there that Kasimir found Patrina herself—evidently mere minutes away from imbibing the potion that would transform her. Horrified by what he had found, Kasimir demanded Patrina surrender herself and face justice. Patrina feigned contrition—but when she attacked Kasimir with dark magic, Kasimir struck back, weaving the same spells she had taught him long ago.
-* Patrina was by far the more powerful mage—but with much of her magic bound up in the potion of transformation, it was Kasimir who had the advantage. When the battle was done, Patrina’s laboratory lay in ruins—and Patrina herself lay dead on the floor. 
-* Kasimir collapsed Patrina’s laboratory and buried the Vallakians she had murdered. Determined to protect his sister’s once-sterling legacy, Kasimir told his people a half-truth: that she had become a consort of Strahd’s, and he had slain her to prevent her from becoming a vampire. When word of his lie reached Castle Ravenloft, however, Strahd dispatched Rahadin to punish him by killing every woman and girl that remained among the dusk elves.
+* Před čtyřmi stoletími, než král Barov II. vpadl do soumračného elfího knížectví Othrondil, byl Kasimir písařem prince Erevana Löwenharta, jejich strýce, a Patrina jeho dvorní mágyní. (Kasimir a Patrina nebyli s Erevanem přímo pokrevně spřízněni – Erevan si vzal jejich tetu Lorelei.)
+* Když král Barov II. s pomocí zrádného Rahadina, syna prince Erevana, Othrondil dobyl, prince Erevana zabil a soumračný elfí lid si podrobil, přišli Kasimir a Patrina o své domovy, postavení a mnoho členů rodiny. Přestože Kasimir naléhal na svou sestru, aby se se svým osudem smířila, Patrinin hněv doutnal celá desetiletí. 
+* Když Barov zemřel a nastoupil po něm jeho syn Strahd, Patrina se přidala ke vzpouře proti němu, odhodlaná vyhnat vetřelce ze své vlasti. Strahd však vzpouru soumračných elfů brutálně a rychle rozdrtil a přeživší přenechal Vistani, jak je popsáno v <span class="citation">Kasimir Velikov (p. 232)</span>. Kasimir se znovu pokusil zoufalou Patrinu utěšit, ale marně.
+* Nějakou dobu po příchodu do Barovie si Kasimir troufal věřit, že se Patrina se svým osudem možná smířila – ale netrvalo dlouho a začala se vytrácet na podivné, tajemné pochůzky, často na celé dny. Patrina odmítala mluvit o tom, kam při těchto příležitostech chodí, ať na ni Kasimir naléhal jakkoli.
+* Jedné noci, necelý týden poté, co Strahd dobyl Barovii, Patrina z tábora soumračných elfů zmizela. Celý následující rok se ji Kasimir často snažil najít v osadách i divočinách Barovie – ale marně. Nakonec se smířil s tím, že zemřela, a truchlil nad ní spolu se svým lidem.
+* Krátce poté, co se na Barovii snesly Mlhy, a čtyři roky po Strahdově dobytí Barovie se Patrina náhle vrátila do tábora soumračných elfů. Přestože prosila Kasimira o odpuštění za svou dlouhou nepřítomnost, odmítla prozradit, kde byla a proč se nevrátila. Podezíravý, ale především vděčný Kasimir ji přijal zpět mezi své a pomohl jí postavit si nový domov v lesích nedaleko tábora.
+* Dva měsíce po Patrinině návratu se Kasimir od jednoho známého z Vistani dozvěděl, že se Patrina nejen stala Strahdovou družkou, ale že mu téměř rok předtím dělala arkánní učitelku. Rozzuřený vtrhl do její chaty, odhodlaný ji konfrontovat – a místo toho našel skrytý vchod do arkánní laboratoře, kterou si pod ní postavila.
+* Když bloudil mezi náčiním černé magie, které tam Patrina zanechala, začal Kasimir s narůstající hrůzou tušit, co ji po léta její nepřítomnosti zaměstnávalo. Ale teprve v nejhlubším patře Patrinina doupěte našel pozůstatky jejího nejodpornějšího činu: mrtvoly sedmi unesených a umučených obyvatel Vallaki, jejichž vyňaté vnitřnosti se vařily v kotli – a Patrininy poznámky, psané královskou šifrou, kterou si pamatovali jen oni dva, které mluvily o lektvaru, jenž by tomu, kdo ho vypije, umožnil povznést se k lichství.
+* Právě tam Kasimir našel i samotnou Patrinu – zjevně jen pár minut od chvíle, kdy měla vypít lektvar, který by ji proměnil. Zděšen tím, co objevil, žádal Kasimir, aby se Patrina vzdala a postavila se spravedlnosti. Patrina předstírala lítost – ale když na Kasimira zaútočila temnou magií, Kasimir jí to oplatil a spřádal tatáž kouzla, která ho kdysi dávno naučila.
+* Patrina byla zdaleka mocnější mágyně – ale protože byla velká část její magie vázána v lektvaru proměny, měl výhodu Kasimir. Když boj skončil, ležela Patrinina laboratoř v troskách – a sama Patrina mrtvá na podlaze. 
+* Kasimir Patrininu laboratoř zasypal a obyvatele Vallaki, které zavraždila, pohřbil. Odhodlán ochránit kdysi bezúhonný odkaz své sestry, řekl Kasimir svému lidu polopravdu: že se stala Strahdovou družkou a on ji zabil, aby zabránil tomu, aby se stala upírkou. Když se však zpráva o jeho lži donesla na hrad Ravenloft, vyslal Strahd Rahadina, aby ho potrestal tím, že zabije každou ženu a dívku, která mezi soumračnými elfy zůstala.
 
-Upon concluding his tale, Kasimir, his hands trembling, gently lowers his hood to reveal his mutilated ears. "He took everything from our people," he says, his voice cracking, "and left me these to remember them by. Now, I shall never forget the blood my lie cost my people—or the pain my pride brought to them."
+Když Kasimir svůj příběh dokončí, třesoucíma se rukama jemně stáhne kápi a odhalí své zmrzačené uši. „Vzal našemu lidu všechno,“ řekne zlomeným hlasem, „a mně nechal tohle, abych na ně vzpomínal. Teď už nikdy nezapomenu na krev, kterou můj lid stála má lež – ani na bolest, kterou mu přinesla má pýcha.“
 
-If the players have sworn themselves to secrecy, Kasimir can also share the following information:
+Pokud hráči přísahali mlčenlivost, může Kasimir prozradit i následující:
 
-* Two months ago, shortly after Strahd awoke from his hibernation, Patrina sent Kasimir a cryptic dream: a vision of the Amber Temple, a promise of vengeance against Strahd, and a path to the amber sarcophagus where salvation purportedly lay. She whispered that she felt shame for her crimes, and that she wished merely to avenge the deaths of her sisters that had perished at Rahadin’s treacherous hands. 
-* As proof of her goodwill, Patrina told Kasimir of a map case, hidden away in the ruins of Argynvostholt, whose contents would lead him to the Temple’s long-lost location. Though Kasimir remained suspicious of Patrina’s motives, Strahd’s vengeance against the village of Barovia disturbed and alarmed him. With his sister’s dream weighing heavily on his mind, Kasimir journeyed to Argynvostholt, where he found the map Patrina had told him of. 
-* With Strahd’s darkness rapidly spreading once more across the valley, Kasimir set off for the slopes of Mt. Ghakis to reach Patrina’s promised vengeance. The journey, however, proved to be more than Kasimir could take. The first time, a wayward blizzard turned him back; the second, the demonic gargoyles that guarded the Tsolenka Pass gatehouse drove him to crash amidst a snow bluff in an icy chasm. Kasimir returned to his home in pain and shame, desperate to find a way to reach a goal that lay tantalizingly out of reach—and met the players soon thereafter.
+* Před dvěma měsíci, krátce poté, co se Strahd probudil ze svého spánku, seslala Patrina Kasimirovi záhadný sen: vidění Jantarového chrámu, příslib pomsty Strahdovi a cestu k jantarovému sarkofágu, kde prý leží spása. Šeptala, že se za své zločiny stydí a že si přeje jen pomstít smrt svých sester, které zahynuly zrádnou rukou Rahadina. 
+* Na důkaz své dobré vůle řekla Patrina Kasimirovi o pouzdru na mapy, ukrytém v troskách Argynvostholtu, jehož obsah ho dovede k dávno ztracenému místu chrámu. Přestože Kasimir zůstával vůči Patrininým pohnutkám podezíravý, Strahdova pomsta barovské vesnici ho znepokojila a vylekala. Se sestřiným snem, který mu těžce ležel na mysli, se Kasimir vydal do Argynvostholtu, kde našel mapu, o níž mu Patrina řekla. 
+* Zatímco se Strahdova temnota znovu rychle šířila údolím, vydal se Kasimir na svahy hory Ghakis za Patrininou slíbenou pomstou. Cesta však byla nad Kasimirovy síly. Poprvé ho obrátila zpět nečekaná vánice; podruhé ho démoničtí chrliči, kteří střežili strážnici průsmyku Tsolenka, zahnali, až se zřítil do sněhového převisu v ledové rokli. Kasimir se vrátil domů v bolesti a hanbě, zoufale hledaje způsob, jak dosáhnout cíle, který byl tak lákavě nedosažitelný – a brzy nato potkal hráče.
 
-If, after he has finished his story, the players ask Kasimir why he lied about his interest in the Amber Temple, he can share one or more of the following reasons:
+Pokud se hráči poté, co Kasimir dokončí svůj příběh, zeptají, proč lhal o svém zájmu o Jantarový chrám, může jim prozradit jeden či více z těchto důvodů:
 
-* The Temple is often associated with dark magic and evil powers, and he preferred to keep his interest in the Temple secret to avoid being labeled a dark wizard—or, worse, attracting the attention of unsavory individuals who might crave its power for their own dark designs. 
-* When Kasimir killed Patrina four centuries ago, he intentionally concealed the truth of her fall from grace in order to preserve her legacy as an intellectual leader of the dusk elves and an indomitable fighter for their freedom. Now, Kasimir dares not reveal the truth of her descent into dark magic, or her associations with the Amber Temple, for fear of tarnishing her legacy forever. 
-* Kasimir believes that the task Patrina has given him is his weight alone to bear. Though he knows the slopes of Mt. Ghakis are dangerous—and the Temple itself even moreso—Kasimir is unwilling to place more deaths on his conscience by permitting or inviting the players to accompany him.
-## R4b. The Druids’ Vengeance
-The journey from the dusk elf encampment to the Raven River Crossroads is four and one-quarter miles and takes one hour and twenty-five minutes.
+* Chrám je často spojován s temnou magií a zlými mocnostmi a Kasimir raději tajil svůj zájem o chrám, aby nebyl označen za temného čaroděje – nebo, což je horší, nepřitáhl pozornost pochybných jedinců, kteří by mohli toužit po jeho moci pro své vlastní temné záměry. 
+* Když Kasimir před čtyřmi stoletími zabil Patrinu, úmyslně zatajil pravdu o jejím pádu, aby zachoval její odkaz intelektuální vůdkyně soumračných elfů a nezdolné bojovnice za jejich svobodu. Teď se Kasimir neodvažuje odhalit pravdu o jejím sestupu k temné magii ani o jejím spojení s Jantarovým chrámem, ze strachu, že by její odkaz navždy pošpinil. 
+* Kasimir věří, že úkol, který mu Patrina dala, je břemenem, které musí nést sám. Přestože ví, že svahy hory Ghakis jsou nebezpečné – a sám chrám ještě víc –, nechce mít na svědomí další mrtvé tím, že by hráčům dovolil nebo je pozval, aby ho doprovázeli.
+## R4b. Pomsta druidů
+Cesta z tábora soumračných elfů na rozcestí u Havraní řeky je dlouhá čtyři a čtvrt míle a trvá hodinu a dvacet pět minut.
 
-This area is largely as described in <span class="citation">R. Raven River Crossroads (p. 40)</span>. However, the crossroads now hides three poisoned spiked pit traps (<span class="citation">Dungeon Master’s Guide, p. 122</span>), concealed as described in <span class="citation">False Trail (p. 30)</span>. A player with a passive Wisdom (Perception) score of 15 or greater or who succeeds on a DC 15 Wisdom (Perception) check spots the pit traps.
+Tato oblast do značné míry odpovídá popisu v <span class="citation">R. Raven River Crossroads (p. 40)</span>. Na rozcestí se však nyní skrývají tři jámy s otrávenými hroty (<span class="citation">Dungeon Master’s Guide, p. 122</span>), zamaskované, jak je popsáno v <span class="citation">False Trail (p. 30)</span>. Hráč s pasivní hodnotou Wisdom (Perception) 15 nebo vyšší, nebo hráč, který uspěje v ověření Wisdom (Perception) se DC 15, jámy odhalí.
 
-Together, the pit traps form a diagonal across the road that runs from the start of the path to Lake Baratok (lake path) to the start of the trail to Mt. Ghakis (mountain trail). A 2-foot-wide catwalk between each pit trap provides safe passage between them.
+Jámy společně tvoří úhlopříčku přes cestu, která vede od začátku cesty k jezeru Baratok (jezerní cesta) k začátku stezky na horu Ghakis (horská stezka). Mezi jednotlivými jámami vede 2 stopy široká lávka, po níž se lze mezi nimi bezpečně dostat.
 
-Three **druid assailants**, three **berserkers**, and two **rootspike triads** lurk amidst the Svalich Woods nearby, distributed as follows:
+V nedalekém Svalichském lese číhají tři druidští útočníci (**druid assailants**), tři berserkři (**berserkers**) a dvě kořenoostné trojice (**rootspike triads**), rozmístění takto:
 
-* Two druid assailants and one berserker east of the mountain trail
-* One druid assailant and two berserkers east of the lake path
-* One rootspike triad west of the lake path
-* One rootspike triad west of the mountain trail
+* Dva druidští útočníci a jeden berserkr východně od horské stezky
+* Jeden druidský útočník a dva berserkři východně od jezerní cesty
+* Jedna kořenoostná trojice západně od jezerní cesty
+* Jedna kořenoostná trojice západně od horské stezky
 
-> [!combat]- **Combat - The Druid's Vengeance**  
-> **Combat Level**: Bloody 
-> **Expected Character Level**: 8
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
-> **Expected HP Consumption:** 58%
+> [!combat]- **Boj – Pomsta druidů**  
+> **Úroveň boje**: Krvavý 
+> **Očekávaná úroveň postav**: 8
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
+> **Očekávaná ztráta HP:** 58%
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Berserker | 2 | 3 | 3 | 4 |
 > | Druid Assailant | 1 | 2 | 3 | 3 |
 > | Rootspike Triad | 2 | 2 | 2 | 2 |
 
 
-> [!lore]+ **Rootspike Triad**
-> Following the players’ victory over the Forest Folk in [[Arc J - The Stolen Gem]], several **druid naturalists** journeyed to the ruins of Berez, seeking the aid of the swamp witch Baba Lysaga in empowering their magic. The **rootspike triads** were the end result: trios of druid naturalists with wooden spikes driven into their eyes, bloody runes carved into their flesh, and a bark-like covering across their skin.
+> [!lore]+ **Kořenoostná trojice**
+> Po vítězství hráčů nad Lesním lidem v [[Arc J - The Stolen Gem|Oblouk J – Ukradený drahokam]] se několik druidských přírodovědců (**druid naturalists**) vydalo do trosek Berezu hledat pomoc močálové čarodějnice Baby Lysagy, aby posílila jejich magii. Výsledkem byly kořenoostné trojice (**rootspike triads**): trojice druidských přírodovědců s dřevěnými hroty vraženými do očí, krvavými runami vyřezanými do masa a kůrou podobným povlakem na kůži.
 
-The druid assailants have prepared *pass without trace* instead of *darkvision*. When the players arrive, one druid assailant in each group and the two rootspike triads are concentrating on the spell *pass without trace*, concealing each druid and berserker within range.
+Druidští útočníci mají místo *darkvision* připravené *pass without trace*. Když hráči dorazí, jeden druidský útočník v každé skupině a obě kořenoostné trojice se soustředí na kouzlo *pass without trace*, které skrývá každého druida a berserkra v jeho dosahu.
 
-The druids attack when any players fall into, discover, or bypass the pits. When they do, each player with a passive Wisdom (Perception) score of 19 or less is surprised.
+Druidové zaútočí, jakmile kterýkoli hráč spadne do jámy, objeví ji nebo ji obejde. Když se tak stane, je každý hráč s pasivní hodnotou Wisdom (Perception) 19 nebo nižší zaskočen (surprised).
 
-In combat, the druids and berserkers act as follows:
+V boji jednají druidové a berserkři takto:
 
-* The rootspike triad by the lake path casts *wrath of nature* on its first turn, then uses its action on subsequent turns to cast *blight* or its multiattack to cast *thorn whip*. 
-* The rootspike triad by the mountain trail casts *wall of fire* on its first turn—hoping to split the party in two—then uses its action on subsequent turns to cast *thunderwave* or its multiattack to cast *produce flame*.
-* The druid assailants and berserkers attack and corner any vulnerable players, preferring to attack targets with low hit points and/or low Armor Classes.
+* Kořenoostná trojice u jezerní cesty v prvním tahu sešle *wrath of nature* a v dalších tazích pak akcí sesílá *blight* nebo multiattackem *thorn whip*. 
+* Kořenoostná trojice u horské stezky v prvním tahu sešle *wall of fire* – v naději, že rozdělí družinu na dvě části – a v dalších tazích pak akcí sesílá *thunderwave* nebo multiattackem *produce flame*.
+* Druidští útočníci a berserkři útočí na zranitelné hráče a zahánějí je do kouta; přednostně útočí na cíle s nízkými hit pointy a/nebo nízkým Armor Class.
 
 
 <div class="statblock">
@@ -786,1220 +786,1220 @@ In combat, the druids and berserkers act as follows:
 
 
 
-As the fight unfolds, the druids condemn the players for their "treason" against "the Shadowed Lord"—Strahd—and the "crimes" they committed at Yester Hill in [[Arc J - The Stolen Gem]]. They further warn the players that Strahd, He Who Calls the Lightning, will "bring the wrath of the storm down upon their heads for their transgressions," and that his servants will find and eradicate "those who stand against him, root and branch."
+Jak boj probíhá, druidové odsuzují hráče za jejich „zradu“ na „Pánovi stínů“ – Strahdovi – a za „zločiny“, které spáchali na Yesterském vrchu v [[Arc J - The Stolen Gem|Oblouk J – Ukradený drahokam]]. Dále hráče varují, že Strahd, Ten, který přivolává blesk, „za jejich provinění na jejich hlavy svrhne hněv bouře“ a že jeho služebníci najdou a vyhladí „ty, kdo stojí proti němu, i s kořeny“.
 
-When the last druid dies, they spit that "Ravensbane" will soon punish the players’ arrogance and treachery. (Unbeknownst to the players, "Ravensbane" is one of the druids’ monikers for Baba Lysaga, the witch of Berez. The druid is referring to Baba Lysaga’s plot to kidnap the wereravens of the Wizard of Wines Winery, which the players will uncover in [[Arc U - Dreams of Dawn]].)
-## R4c. The Monument
-The journey from the Raven River Crossroads to the Tsolenka Pass gatehouse is nine miles long and takes three hours under normal conditions. When the players first set off from the crossroads read:
-
-<div class="description">
-<p>Here, the muddy earth of the Old Svalich Road turns into a crumbling gravel trail, which winds gently through the Svalich Woods as it slowly ascends up the slopes of Mt. Ghakis. Soon, the trees thin out and the elevation becomes steeper, the air growing colder with each step you take.</p>
-<p>As the evergreen woods fall away, the mountain’s smallest snow-capped peak rises before you, its steep cliffs shrouded in gray, creeping fog. The road switches back here, curving around the mountain as it steadily ascends above the valley below. The path grows narrower and more treacherous, and patches of frost and ice cling to the jagged rocks that line its eastern edge.</p>
-<p>An hour past the crossroads, snow begins to fall—at first, in small flurries, then, not thirty minutes later, in a steady, powdery veil that blankets the landscape and trail before you. Frozen gravel and packed snow crunch beneath your boots, and bitter gusts bite at your face and hands, swirling the snow into eddies that dance across the icy cliffs. To the west, a large, flat hill rises in the distance, its peak cloaked by storm clouds.</p>
-<p>Through the snow, you catch a glimpse of a silent shadow standing beside the trail ahead.</p>
-</div>
-
-The large hill is Yester Hill, and is recognizable to any player who succeeds on a DC 10 Intelligence (Investigation) check. If any player has a passive Wisdom (Perception) score of 26 or higher, add:
+Když poslední druid umírá, plivne, že „Havranozhouba“ brzy potrestá aroganci a zradu hráčů. (Hráči nevědí, že „Havranozhouba“ je jedna z druidských přezdívek pro Babu Lysagu, čarodějnici z Berezu. Druid mluví o spiknutí Baby Lysagy s cílem unést havranodlaky z vinařství Čaroděj vín, které hráči odhalí v [[Arc U - Dreams of Dawn|Oblouk U – Sny o úsvitu]].)
+## R4c. Monument
+Cesta z rozcestí u Havraní řeky ke strážnici průsmyku Tsolenka je dlouhá devět mil a za běžných podmínek trvá tři hodiny. Když se hráči poprvé vydají od rozcestí, přečtěte:
 
 <div class="description">
-<p>You briefly see a flickering silhouette in the snow a hundred feet behind you—but a blink later, it’s gone.</p>
+<p>Blátivá půda Staré svalichské cesty tu přechází v drolící se štěrkovou stezku, která se mírně vine Svalichským lesem a pomalu stoupá po svazích hory Ghakis. Brzy stromy řídnou a stoupání se zostřuje; vzduch je s každým krokem chladnější.</p>
+<p>Jak jehličnatý les ustupuje, zvedá se před vámi nejmenší zasněžený vrchol hory, jehož příkré útesy halí šedá, plíživá mlha. Cesta se tu stáčí v serpentinu a obtáčí horu, jak vytrvale stoupá nad údolím pod vámi. Stezka je užší a zrádnější a na zubatých skalách lemujících její východní okraj ulpívají plochy jinovatky a ledu.</p>
+<p>Hodinu za rozcestím začne sněžit – zprvu v drobných přeháňkách, pak, ani ne o třicet minut později, v hustém, prachovém závoji, který přikryje krajinu i stezku před vámi. Pod botami vám křupe zmrzlý štěrk a udusaný sníh, kousavé poryvy vás štípou do tváří a rukou a víří sníh do vírů, které tančí po zledovatělých útesech. Na západě se v dálce zvedá velký, plochý vrch, jehož vrchol halí bouřková mračna.</p>
+<p>Sněhem zahlédnete tichý stín, který stojí u stezky před vámi.</p>
 </div>
 
-The silhouette behind the players is Rahadin, who hopes to follow the players to the Amber Temple in order to claim the power he needs to defeat them. If approached, Rahadin swiftly conceals himself amidst the cliffs overlooking the trail. (Due to the heavy snow, Rahadin can’t be found unless the players follow him off the road.)
-
-The shadow ahead of the players is a broken monument to the roc of Mt. Ghakis, built by the First Folk long ago. If a player approaches the shadow or succeeds on a DC 15 Wisdom (Perception) check, read:
+Velký vrch je Yesterský vrch a pozná ho každý hráč, který uspěje v ověření Intelligence (Investigation) se DC 10. Pokud má některý hráč pasivní hodnotu Wisdom (Perception) 26 nebo vyšší, dodejte:
 
 <div class="description">
-<p>The shadow reveals itself to be an ancient, six-foot-tall stone monument. Though time and the elements have eroded its form into little more than a vague silhouette, its avian beak and talons remain unmistakable. Where wings might once have risen, however, there now lie only jagged remnants—stone wounds from which its upper limbs have long since crumbled away.</p>
+<p>Na okamžik zahlédnete ve sněhu sto stop za sebou mihotavou siluetu – ale než mrknete, je pryč.</p>
 </div>
 
-A player who succeeds on a DC 16 Wisdom (Perception) check, or who searches the area for a full minute, spots two small snowy mounds within a few yards of the monument. The mounds conceal the monument’s two broken wings, each of which remains largely in one piece.
+Silueta za hráči je Rahadin, který doufá, že bude hráče sledovat až do Jantarového chrámu, aby tam získal moc, kterou potřebuje k jejich porážce. Pokud se k němu někdo přiblíží, Rahadin se rychle skryje mezi útesy nad stezkou. (Kvůli hustému sněžení nelze Rahadina najít, pokud ho hráči nesledují mimo cestu.)
 
-Shortly after the players repair or move to depart the monument, they’re attacked by twelve **snow maidens**. Read:
+Stín před hráči je rozbitý monument roka z hory Ghakis, který kdysi dávno postavil Prvotní lid. Pokud se hráč ke stínu přiblíží nebo uspěje v ověření Wisdom (Perception) se DC 15, přečtěte:
 
 <div class="description">
-<p>The wind howls, its mournful cry cutting through the icy crags. A flurry of snow twirls across the cliffs—then seems to <em>literally</em> dance, a fleeting figure emerging from the white haze before dissolving into the air. The temperature plummets even further as several other indistinct figures, also forged of swirling powder, slowly flicker through the storm toward you.</p>
+<p>Ze stínu se vyloupne prastarý kamenný monument, šest stop vysoký. Přestože čas a živly ohlodaly jeho tvar na pouhou mlhavou siluetu, ptačí zobák a pařáty jsou stále nezaměnitelné. Tam, kde se kdysi možná zvedala křídla, však nyní zbývají jen zubaté pahýly – kamenné rány, z nichž se horní končetiny dávno rozpadly.</p>
 </div>
 
-> [!lore]+ **The Snow Maidens**
-> The snow maidens that dwell amidst the peaks of Mt. Ghakis were once the handmaidens of the Seeker. However, they have fallen under Strahd’s influence and control following his desecration and conquest of the Mountain Fane—the circle of standing stones dedicated to the Seeker that lies near Old Bonegrinder.
+Hráč, který uspěje v ověření Wisdom (Perception) se DC 16 nebo prohledává okolí celou minutu, zahlédne pár yardů od monumentu dva malé zasněžené pahorky. Pahorky skrývají dvě ulomená křídla monumentu, z nichž každé zůstalo z velké části vcelku.
 
-The players have one round to prepare themselves before the snow maidens attack. When the snow maidens attack, read:
+Krátce poté, co hráči monument opraví nebo se od něj chystají odejít, napadne je dvanáct sněžných panen (**snow maidens**). Přečtěte:
 
 <div class="description">
-<p>The howling wind splits into a chorus of many voices, the swirling snow assuming the forms of cruel-faced, skeletally thin young women. Three of the maidens wield spears that radiate a bone-chilling cold, and sit mounted upon shimmering snow-flurries shaped like enormous falcons with the heads of fanged stags.</p>
-<p>With a shriek, they descend upon you.</p>
+<p>Vítr zavyje a jeho žalostný nářek se prořízne ledovými skalisky. Po útesech se zatočí vír sněhu – a pak jako by <em>doslova</em> tančil; z bílého oparu se na okamžik vynoří prchavá postava a vzápětí se rozplyne ve vzduchu. Teplota klesne ještě níž, jak se k vám bouří pomalu mihotají další nezřetelné postavy, rovněž zrozené z vířícího prachového sněhu.</p>
 </div>
 
-The snow maidens are largely as described in <span class="citation">T6. Guard Tower Rooftop (p. 159)</span>, but with the following changes:
+> [!lore]+ **Sněžné panny**
+> Sněžné panny, které přebývají mezi vrcholy hory Ghakis, bývaly kdysi služebnicemi Hledačky. Poté, co Strahd znesvětil a dobyl Horskou svatyni – kruh menhirů zasvěcený Hledačce, který leží nedaleko Starého Kostimlýna –, se však dostaly pod jeho vliv a moc.
 
-* The maidens are elementals instead of undead 
-* The maidens have 76 (17d8) hit points each
-* The maidens lack the *incorporeal movement* and *sunlight sensitivity* features
-* The maidens aren’t immune to necrotic damage, and are vulnerable to fire damage
-* The three maidens with spears deal an additional 1d6 cold damage when they hit with their ***life drain*** attacks.
+Hráči mají jedno kolo na přípravu, než sněžné panny zaútočí. Když sněžné panny zaútočí, přečtěte:
 
-The three spear-wielding maidens are mounted upon **snow perytons**, which have the statistics of **perytons** with the following changes:
+<div class="description">
+<p>Kvílivý vítr se rozštěpí ve sbor mnoha hlasů a vířící sníh nabude podoby mladých žen s krutými tvářemi a kostnatě hubenými těly. Tři z panen třímají kopí, z nichž vyzařuje chlad, jenž mrazí až do morku kostí, a sedí na třpytivých sněhových vírech v podobě obrovských sokolů s hlavami jelenů s tesáky.</p>
+<p>S jekotem se na vás snesou.</p>
+</div>
 
-* The perytons are elementals instead of monstrosities
-* The perytons’ attacks deal cold damage instead of piercing damage
-* The perytons are immune to the following conditions: charmed, exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious
-* A peryton mount acts on the same initiative as its rider
+Sněžné panny do značné míry odpovídají popisu v <span class="citation">T6. Guard Tower Rooftop (p. 159)</span>, ale s těmito změnami:
 
-In combat, the spear-wielding maidens and their mounts target the toughest or healthiest-looking party members, while the unmounted maidens target the weakest. 
+* Panny jsou elementálové (elementals), nikoli nemrtví (undead) 
+* Každá panna má 76 (17d8) hit pointů
+* Pannám chybí vlastnosti *incorporeal movement* a *sunlight sensitivity*
+* Panny nejsou imunní vůči necrotic damage a jsou zranitelné (vulnerable) vůči fire damage
+* Tři panny s kopími způsobí při zásahu útokem ***life drain*** navíc 1d6 cold damage.
 
-> [!combat]- **Combat - The Monument**  
-> **Combat Level**: Bloody 
-> **Expected Character Level**: 8
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
-> **Expected HP Consumption:** 53%
+Tři panny s kopími jedou na sněžných perytonech (**snow perytons**), kteří mají statistiky perytonů (**perytons**) s těmito změnami:
+
+* Perytoni jsou elementálové (elementals), nikoli zrůdy (monstrosities)
+* Útoky perytonů způsobují cold damage místo piercing damage
+* Perytoni jsou imunní vůči těmto stavům: charmed, exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious
+* Peryton jedná ve stejném pořadí iniciativy jako jeho jezdec
+
+V boji útočí panny s kopími a jejich oři na nejodolnější či nejzdravěji vypadající členy družiny, zatímco panny bez oře útočí na nejslabší. 
+
+> [!combat]- **Boj – Monument**  
+> **Úroveň boje**: Krvavý 
+> **Očekávaná úroveň postav**: 8
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
+> **Očekávaná ztráta HP:** 53%
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Peryton | 2 | 3 | 3 | 4 |
 > | Snow Maiden | 8 | 6 | 9 | 8 |
 > | Spear-Wielding Snow Maiden | 2 | 3 | 3 | 4 |
 
 
-> [!abstract]+ **The Roc’s Blessing**
-> On initiative count 20 of the second round of combat, if the players repaired the monument’s wings (e.g., through the use of a *mending* spell) or otherwise paid homage to it, a player with a passive Wisdom (Perception) score of 13 or greater notices the statue’s eyes glimmer a cold, cerulean blue. The players then gain the benefits of a *wind wall* spell, placed in such a way as to obstruct or injure the greatest number of snow maidens possible. 
+> [!abstract]+ **Rokovo požehnání**
+> Na iniciativě 20 druhého kola boje, pokud hráči opravili křídla monumentu (např. kouzlem *mending*) nebo mu jinak vzdali úctu, si hráč s pasivní hodnotou Wisdom (Perception) 13 nebo vyšší všimne, že se oči sochy zalesknou chladnou blankytnou modří. Hráči pak získají výhody kouzla *wind wall*, umístěného tak, aby zatarasilo cestu či zranilo co nejvíce sněžných panen. 
 >
-> When cast in this way, the *wind wall* spell is 50 feet tall and prevents Medium or smaller flying creatures from passing through it. Snow maidens obstructed in this way shriek at the wall in frustration, then flee from battle.
-## R4d. The Blizzard
-As the players proceed past the monument, the road takes them into Tsolenka Pass proper. Read:
+> Takto seslané kouzlo *wind wall* je 50 stop vysoké a brání létajícím tvorům velikosti Medium či menším projít skrz. Sněžné panny, kterým takto zatarasí cestu, na zeď frustrovaně ječí a pak z boje uprchnou.
+## R4d. Vánice
+Jak hráči pokračují za monument, cesta je zavede do samotného průsmyku Tsolenka. Přečtěte:
 
 <div class="description">
-<p>Leaving the ancient monument behind, the road passes between two towering mountain peaks—one to the north that thrusts into the air like a thimble, and one to the south that sprawls lazily above the valley far below. It’s not long before the winding road weaves its way out of sight of the Svalich Woods entirely, the distant trees vanishing behind the edge of a low mountain spur.</p>
-<p>The wind picks up, shrieking through the mountain crags as the snowfall doubles in intensity. The thick, swirling squall makes it difficult to see more than a few feet ahead, and the fallen snow has already risen past your shins, concealing the road and forcing you to fight for every inch traveled. After another hour or more since departing the monument, you doubt you’ve traveled much more than a mile.</p>
-<p>Kasimir turns to you and pulls his flapping cloak tightly about him, shouting to be heard above the howling winds. "I don’t know how much further we can travel under these conditions!" he hollers hoarsely. "The gatehouse is only a few miles away, but it’s under guard—and if we stay out in this weather much longer, we might risk exhaustion, or worse."
+<p>Prastarý monument nechá cesta za sebou a prochází mezi dvěma tyčícími se horskými vrcholy – jedním na severu, který se zvedá do vzduchu jako náprstek, a jedním na jihu, který se líně rozvaluje nad údolím hluboko dole. Nedlouho poté se klikatá cesta zcela vytratí z dohledu Svalichského lesa; vzdálené stromy zmizí za okrajem nízkého horského ostrohu.</p>
+<p>Vítr zesílí, ječí mezi horskými skalisky a sněžení zhoustne na dvojnásobek. Hustá, vířící vichřice brání vidět dál než pár stop před sebe a napadaný sníh vám už sahá nad holeně; zakrývá cestu a nutí vás bojovat o každý píď. Po další hodině či víc od chvíle, kdy jste opustili monument, pochybujete, že jste urazili o moc víc než míli.</p>
+<p>Kasimir se k vám otočí, pevně se zahalí do vlajícího pláště a křičí, aby ho bylo slyšet přes kvílící vítr. „Nevím, jak daleko ještě v takových podmínkách dojdeme!“ volá chraplavě. „Strážnice je jen pár mil odtud, ale je střežená – a pokud v tomhle počasí zůstaneme venku ještě dlouho, riskujeme vyčerpání, nebo něco horšího.“
 </div>
 
-If asked, Kasimir can share that the gatehouse is guarded by a quartet of petrified flying demons, which animated and attacked him on his most recent visit when he tried to bypass the gatehouse by means of a rope.
+Na požádání může Kasimir prozradit, že strážnici střeží čtveřice zkamenělých létajících démonů, kteří ožili a napadli ho při jeho poslední návštěvě, když se pokusil strážnici obejít po laně.
 
-> [!info]+ **What Time Is It?**
-> At the time of Kasimir’s warning, the players have traveled for ten miles and four hours (not including short rests or other detours), leaving approximately six hours until nightfall and two and three-quarter miles until they reach [[#R4e. The Gatehouse]].
-### Seeking Shelter
-Players who choose to seek shelter from the storm can make a Wisdom (Survival) check to do so. The difficulty of finding shelter is as follows:
+> [!info]+ **Kolik je hodin?**
+> V okamžiku Kasimirova varování urazili hráči deset mil a čtyři hodiny cesty (nepočítaje krátké odpočinky a jiné zacházky), takže zbývá přibližně šest hodin do soumraku a dvě a tři čtvrtě míle do [[#R4e. Strážnice|R4e. Strážnice]].
+### Hledání úkrytu
+Hráči, kteří se rozhodnou hledat úkryt před bouří, mohou provést ověření Wisdom (Survival). Obtížnost nalezení úkrytu je následující:
 
-* **DC 5:** The players find a slight rocky overhang above a small depression in the snow, offering minimal protection from the elements. Players who shelter here can rest normally, but must make a DC 10 Constitution saving throw at the end of each hour the blizzard lasts, gaining a level of exhaustion on a failure.
-* **DC 10:** The players find a rocky alcove partially shielded by a stony outcrop, offering decent protection from the wind and snow. Players who shelter here can rest normally, but must make a DC 10 Constitution saving throw with advantage at the end of each hour the blizzard lasts, gaining a level of exhaustion on a failure.
-* **DC 15:** The players find a bulky rock formation that covers a large, dry space protected from most of the elements. Players who shelter here can rest normally, and don’t need to make saving throws against exhaustion from the blizzard.
-* **DC 20:** The players find a well-hidden, spacious cave. Players who shelter here can rest normally, and don’t need to make saving throws against exhaustion from the blizzard. Within the cave, the players find the remnants of an old camp, including decaying remnants of firewood and a small stash of old supplies, including dried rations and a crude grappling hook tied to an old, fifty-foot hemp rope. (If present, Kasimir recognizes the grappling hook as Mountain Folk make.) In addition, a player with a passive Wisdom (Perception) score of 13 or greater, or who explores the cave in greater depth, finds the three-pointed star of the Ladies Three carved into the wall near the entrance—a Mountain Folk marker designating the cave as a safe haven from the weather and monsters of Mt. Ghakis.
+* **DC 5:** Hráči najdou mírný skalní převis nad malou prohlubní ve sněhu, který před živly nabízí jen minimální ochranu. Hráči, kteří se tu ukryjí, mohou normálně odpočívat, ale na konci každé hodiny, kdy vánice trvá, si musí hodit záchranu na Constitution se DC 10; při neúspěchu získají jednu úroveň vyčerpání (exhaustion).
+* **DC 10:** Hráči najdou skalní výklenek částečně chráněný kamenným výběžkem, který nabízí slušnou ochranu před větrem a sněhem. Hráči, kteří se tu ukryjí, mohou normálně odpočívat, ale na konci každé hodiny, kdy vánice trvá, si musí hodit záchranu na Constitution se DC 10 s výhodou (advantage); při neúspěchu získají jednu úroveň vyčerpání (exhaustion).
+* **DC 15:** Hráči najdou mohutný skalní útvar, který kryje velký, suchý prostor chráněný před většinou živlů. Hráči, kteří se tu ukryjí, mohou normálně odpočívat a nemusí si házet záchrany proti vyčerpání z vánice.
+* **DC 20:** Hráči najdou dobře skrytou, prostornou jeskyni. Hráči, kteří se tu ukryjí, mohou normálně odpočívat a nemusí si házet záchrany proti vyčerpání z vánice. V jeskyni hráči najdou pozůstatky starého tábořiště, včetně trouchnivějících zbytků dříví a malé skrýše starých zásob, mezi nimiž jsou sušené příděly a hrubý hák s padesátistopým konopným lanem. (Pokud je Kasimir přítomen, pozná, že hák vyrobil Horský lid.) Hráč s pasivní hodnotou Wisdom (Perception) 13 nebo vyšší, nebo hráč, který jeskyni prozkoumá důkladněji, navíc najde do stěny u vchodu vyrytou trojcípou hvězdu Tří paní – značku Horského lidu, která označuje jeskyni jako bezpečné útočiště před počasím a nestvůrami hory Ghakis.
 
-The players can repeat the check as many times as they choose, taking an additional fifteen minutes to search each time. Each time that they do, each player must succeed on a DC 5 Constitution saving throw, gaining one level of exhaustion on a failure.
+Hráči mohou ověření opakovat, kolikrát chtějí; každé další hledání trvá patnáct minut. Pokaždé musí každý hráč uspět v záchraně na Constitution se DC 5, jinak získá jednu úroveň vyčerpání (exhaustion).
 
-While waiting for nightfall, Ireena asks the players what they plan to do once Strahd is dead. If involved in the conversation, she, Ezmerelda, and Kasimir answer the question as follows:
+Zatímco čekají na soumrak, zeptá se Ireena hráčů, co mají v plánu, až bude Strahd mrtvý. Pokud se rozhovoru účastní, odpovídají na otázku ona, Ezmerelda a Kasimir takto:
 
-* Ireena shares that she hopes to travel the world. If she is asked where she might go or who she might travel with, or at any other appropriate time, a player with a passive Wisdom (Insight) score of 15 or greater notices her cast a brief, blushing glance toward Ezmerelda. (If Ireena has developed romantic feelings for another character, she glances toward that character instead.)
-* Ezmerelda shares that she hopes to follow in Dr. Van Richten’s path and train other monster hunters to carry on the fight against the creatures of darkness. "I don’t think we’ll ever truly win," she says, somewhat morosely. "Even once Zarovich is dead, there will always be another. But the people we save are victory enough."
-* Kasimir chuckles weakly, and shares that he’s never truly entertained the concept of a "life after Strahd." "You must understand," he says. "Strahd von Zarovich and his family have defined my life since I was barely a few decades old. He took my parents from me, my uncle, my sister, and my friends." He sighs and stares into the distance, then adds: "Maybe one day, I’ll be able to trance in peace, and let the spirits of the dead finally rest. But until then, all I see is mist."
+* Ireena prozradí, že by ráda cestovala po světě. Pokud se jí někdo zeptá, kam by šla nebo s kým by cestovala, nebo v jakoukoli jinou vhodnou chvíli, všimne si hráč s pasivní hodnotou Wisdom (Insight) 15 nebo vyšší, že krátce a zardělá pohlédne na Ezmereldu. (Pokud Ireena chová romantické city k jiné postavě, pohlédne místo toho na ni.)
+* Ezmerelda prozradí, že by ráda kráčela ve šlépějích doktora Van Richtena a vycvičila další lovce nestvůr, kteří by pokračovali v boji proti tvorům temnoty. „Nemyslím, že kdy doopravdy vyhrajeme,“ řekne poněkud zasmušile. „I až bude Zarovich mrtvý, vždycky přijde další. Ale lidé, které zachráníme, jsou vítězství samo o sobě.“
+* Kasimir se slabě zasměje a prozradí, že nikdy doopravdy neuvažoval o „životě po Strahdovi“. „Musíte pochopit,“ řekne. „Strahd von Zarovich a jeho rodina určovali můj život od doby, kdy mi bylo sotva pár desítek let. Vzal mi rodiče, strýce, sestru i přátele.“ Povzdechne si, zahledí se do dálky a dodá: „Možná jednoho dne budu moci v klidu upadnout do transu a nechat duše mrtvých konečně odpočívat. Ale do té doby vidím jen mlhu.“
 
-Not long after the conversation winds down, each player with a passive Wisdom (Perception) score of 14 or greater notices Ireena shivering from the cold. If Ireena hasn’t developed romantic feelings for another character, and if not prevented by the players from doing so, Ezmerelda approaches her and offers to share her blanket. Ireena gratefully accepts the offer, though a player with a passive Wisdom (Insight) score of 15 or greater notices her face flushing faintly as Ezmerelda sweeps the blanket around her shoulders.
+Nedlouho poté, co rozhovor utichne, si každý hráč s pasivní hodnotou Wisdom (Perception) 14 nebo vyšší všimne, že se Ireena třese zimou. Pokud Ireena nechová romantické city k jiné postavě a hráči jí v tom nezabrání, přistoupí k ní Ezmerelda a nabídne jí, že se s ní podělí o svou přikrývku. Ireena nabídku vděčně přijme, ale hráč s pasivní hodnotou Wisdom (Insight) 15 nebo vyšší si všimne, že jí tvář slabě zrudne, když jí Ezmerelda přehodí přikrývku přes ramena.
 
-> [!warning]+ **Long Rest Limitations**
-> Note that players can’t begin their long rest early (e.g., as soon as they find shelter), and must wait until their normal long rest time to do so. See <span class="citation">Long Rest (<em>Player’s Handbook 2014</em>, p. 186)</span> or <span class="citation">Long Rest (<em>Player’s Handbook 2024</em>, p. 370)</span> for more information.
-### Proceeding Through the Blizzard
-If the players choose to proceed through the blizzard to the gatehouse, they must succeed on a DC 15 Constitution saving throw at the end of each hour they travel, gaining a level of exhaustion on a failure.
+> [!warning]+ **Omezení dlouhého odpočinku**
+> Pamatujte, že hráči nemohou začít dlouhý odpočinek dříve (např. hned, jak najdou úkryt), a musí počkat na svou obvyklou dobu dlouhého odpočinku. Více informací viz <span class="citation">Long Rest (<em>Player’s Handbook 2014</em>, p. 186)</span> nebo <span class="citation">Long Rest (<em>Player’s Handbook 2024</em>, p. 370)</span>.
+### Pokračování vánicí
+Pokud se hráči rozhodnou pokračovat vánicí ke strážnici, musí na konci každé hodiny cesty uspět v záchraně na Constitution se DC 15; při neúspěchu získají jednu úroveň vyčerpání (exhaustion).
 
-With the road buried beneath tall snowdrifts, one of the players must succeed on a DC 20 Wisdom (Survival) check to help the party navigate the pass safely. On a failure, have each player roll a d20 at the end of the first hour after proceeding into the storm. The player who rolls the lowest accidentally steps across a snow bridge and plummets into a crevasse. (If two or more players roll the lowest value, all of them fall into the crevasse.) Read:
+Protože cestu pohřbily vysoké závěje, musí jeden z hráčů uspět v ověření Wisdom (Survival) se DC 20, aby družinu průsmykem bezpečně provedl. Při neúspěchu nechte každého hráče na konci první hodiny cesty do bouře hodit d20. Hráč s nejnižším hodem nešťastně šlápne na sněhový most a zřítí se do ledovcové trhliny. (Pokud nejnižší hodnotu hodí dva či více hráčů, spadnou do trhliny všichni.) Přečtěte:
 
 <div class="description">
-<p>As you trudge through the swirling storm, you feel the snow beneath your foot abruptly give way with a loud <em>crack</em>. Before you can react, the ground collapses beneath you. You plunge downward, the wind rushing past as the icy walls close in around you.</p>
+<p>Jak se brodíte vířící bouří, ucítíte, jak sníh pod vaší nohou s hlasitým <em>prasknutím</em> náhle povolí. Než stačíte zareagovat, země se pod vámi propadne. Řítíte se dolů, vítr kolem vás sviští a ledové stěny se kolem vás uzavírají.</p>
 </div>
 
-Each falling player must make a DC 20 Dexterity saving throw. On a success, a falling player catches themselves on a narrow handhold five feet down. On a failure, a player falls thirty feet to the bottom of the crevasse, taking 3d6 bludgeoning damage and landing prone. If a player falls to the bottom, read:
+Každý padající hráč si musí hodit záchranu na Dexterity se DC 20. Při úspěchu se padající hráč zachytí úzkého výstupku pět stop pod okrajem. Při neúspěchu spadne hráč třicet stop na dno trhliny, utrpí 3d6 bludgeoning damage a dopadne na zem (prone). Pokud hráč spadne až na dno, přečtěte:
 
 <div class="description">
-<p>You land hard on a surface of packed, half-frozen snow, the cold air knocked from your lungs. The sheer, icy walls of the crevasse tower above you, the chill wind shrieking across the sky far above.</p>
+<p>Tvrdě dopadnete na udusaný, napůl zmrzlý sníh a ledový vzduch vám vyrazí dech z plic. Strmé, ledové stěny trhliny se tyčí vysoko nad vámi a mrazivý vítr ječí po obloze hluboko nahoře.</p>
 </div>
 
-> [!info]+ **Escaping the Crevasse**
-> A character attempting to ascend or descend the icy walls of the crevasse without the aid of magic or suitable equipment must make a DC 20 Strength (Athletics) check. If the check succeeds, the character moves at half speed up or down the wall, as desired. On a check result of 10-19, the character neither gains nor loses ground; on a result of 9 or less, the character falls and takes 1d6 bludgeoning damage per 10 feet fallen, landing prone at the base of the crevasse.
+> [!info]+ **Únik z trhliny**
+> Postava, která se pokouší vyšplhat nebo slézt po ledových stěnách trhliny bez pomoci magie či vhodného vybavení, musí provést ověření Strength (Athletics) se DC 20. Pokud v ověření uspěje, pohybuje se po stěně nahoru či dolů poloviční rychlostí, jak si přeje. Při výsledku 10–19 postava nezíská ani neztratí půdu pod nohama; při výsledku 9 nebo nižším postava spadne, utrpí 1d6 bludgeoning damage za každých 10 stop pádu a dopadne na zem (prone) na dně trhliny.
 
-Whether a player falls or not, add:
+Ať už hráč spadne, nebo ne, dodejte:
 
 <div class="description">
-<p>A distant howl cuts through the storm—far lower and more resonant than the wind itself.</p>
+<p>Bouří se prořízne vzdálené vytí – mnohem hlubší a zvučnější než vítr sám.</p>
 </div>
 
-The howl belongs to the leader of a pack of eight **winter wolves**, one of which is a packleader with AC 14 and 136 (20d8 + 40) hit points. The players have two rounds to prepare before the pack arrives.
+Vytí patří vůdci smečky osmi zimních vlků (**winter wolves**), z nichž jeden je vůdce smečky s AC 14 a 136 (20d8 + 40) hit pointy. Hráči mají dvě kola na přípravu, než smečka dorazí.
 
-In combat, the wolves fight in pairs, hoping to use their ***pack tactics*** in order to gain advantage on their attacks and using their ***cold breath*** whenever they can catch at least two victims in its range. (As servants of Strahd, however, the wolves ensure their cold breath never harms Ireena.) The wolves fight to the death.
+V boji bojují vlci ve dvojicích; snaží se využít ***pack tactics***, aby získali výhodu (advantage) při útocích, a ***cold breath*** použijí, kdykoli mohou zasáhnout alespoň dvě oběti. (Jako Strahdovi služebníci si však vlci dávají pozor, aby jejich cold breath nikdy nezranil Ireenu.) Vlci bojují až do smrti.
 
-> [!combat]- **Combat - The Blizzard**  
-> **Combat Level**: Brutal 
-> **Expected Character Level**: 8
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
-> **Expected HP Consumption:** 75%
+> [!combat]- **Boj – Vánice**  
+> **Úroveň boje**: Brutální 
+> **Očekávaná úroveň postav**: 8
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
+> **Očekávaná ztráta HP:** 75%
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Winter Wolf | 5 | 6 | 7 | 8 |
 > | Winter Wolf Packleader | 1 | 1 | 1 | 1 |
 
 
-> [!info]+ **Short Rests in the Blizzard**
-> Players seeking to take a short rest after the wolf attack can still seek out cover from the storm for the duration, as described in [[#Seeking Shelter]] above. However, players who roll a result of 20 or higher on the Wisdom (Survival) check to find shelter don’t find the Mountain Folk cave.
-## R4e. The Gatehouse
-The journey from the crevasse to the gatehouse is one and three-quarter miles long. It takes one hour and ten minutes if the players are traveling the day after the blizzard (due to the high snow banks), and two hours if the players are traveling during the blizzard.
+> [!info]+ **Krátký odpočinek ve vánici**
+> Hráči, kteří si chtějí po útoku vlků dopřát krátký odpočinek, mohou po jeho dobu stále hledat úkryt před bouří, jak je popsáno výše v [[#Hledání úkrytu|Hledání úkrytu]]. Hráči, kterým v ověření Wisdom (Survival) na nalezení úkrytu padne výsledek 20 nebo vyšší, však jeskyni Horského lidu nenajdou.
+## R4e. Strážnice
+Cesta od trhliny ke strážnici je dlouhá jednu a tři čtvrtě míle. Trvá hodinu a deset minut, pokud hráči putují den po vánici (kvůli vysokým závějím), a dvě hodiny, pokud putují během vánice.
 
-The players’ arrival at the gatehouse is largely as described in <span class="citation">T1. Gatehouse Portcullis (p. 157)</span>, <span class="citation">T2. Demon Statues (p. 157)</span>, and <span class="citation">T3. Curtain of Green Flame (p. 157)</span>. However, add the following sentence to the end of the description of <span class="citation">T1. Gatehouse Portcullis (p. 157)</span>:
+Příchod hráčů ke strážnici do značné míry odpovídá popisu v <span class="citation">T1. Gatehouse Portcullis (p. 157)</span>, <span class="citation">T2. Demon Statues (p. 157)</span> a <span class="citation">T3. Curtain of Green Flame (p. 157)</span>. Na konec popisu <span class="citation">T1. Gatehouse Portcullis (p. 157)</span> však přidejte tuto větu:
 
 <div class="description">
-<p>The tower perches upon the lip of an overhanging cliff, which juts out across the churning fog far below.</p>
+<p>Věž sedí na okraji převislého útesu, který vybíhá nad vířící mlhu hluboko dole.</p>
 </div>
 
-In addition, increase the number of petrified vrocks to four. (If present, Kasimir can identify the demon statues as guardians that attacked him the last time he came here, animating and pursuing him when he tried to bypass the gatehouse by means of a rope.)
+Navíc zvyšte počet zkamenělých vrocků (**vrocks**) na čtyři. (Pokud je Kasimir přítomen, pozná v sochách démonů strážce, kteří ho napadli, když tu byl naposledy – ožili a pronásledovali ho, když se pokusil strážnici obejít po laně.)
 
-> [!combat]- **Combat - The Gatehouse**  
-> **Combat Level**: Bloody 
-> **Expected Character Level**: 8
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
-> **Expected HP Consumption:** 54%
+> [!combat]- **Boj – Strážnice**  
+> **Úroveň boje**: Krvavý 
+> **Očekávaná úroveň postav**: 8
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
+> **Očekávaná ztráta HP:** 54%
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Vrock | 3 | 3 | 4 | 4 |
 
-A player who thinks to present the *amulet of knight’s passage* while within 30 feet of the portcullis can suppress the curtain of flame for 1 minute, as described in [[Arc M - The Dragon's Manor#Argynvostova pracovna|Arc M - The Dragon's Manor]].
+Hráč, kterého napadne předložit *amulet of knight’s passage*, když je do 30 stop od padací mříže, může plamennou clonu na 1 minutu potlačit, jak je popsáno v [[Arc M - The Dragon's Manor#Argynvostova pracovna|Oblouk M – Dračí sídlo]].
 
-The guard tower of the gatehouse is as described in <span class="citation">T4. Guard Tower, Ground Floor (p. 157)</span>, <span class="citation">T5. Guard Tower, Upper Floor (p. 159)</span>, and <span class="citation">T6. Guard Tower Rooftop (p. 159)</span>.
-## R4f. The Tyrant’s Second Trial
-No matter where the players choose to rest, the blizzard comes to an end shortly after they begin their long rest. Read:
+Strážní věž strážnice odpovídá popisu v <span class="citation">T4. Guard Tower, Ground Floor (p. 157)</span>, <span class="citation">T5. Guard Tower, Upper Floor (p. 159)</span> a <span class="citation">T6. Guard Tower Rooftop (p. 159)</span>.
+## R4f. Tyranova druhá zkouška
+Ať se hráči rozhodnou odpočívat kdekoli, vánice skončí krátce poté, co začnou svůj dlouhý odpočinek. Přečtěte:
 
 <div class="description">
-<p>Gradually, the howling wind fades. The torrent of snow, too, diminishes to mere flurries, then even those settle softly upon the landscape, forming a pristine, untouched expanse beneath the darkened sky above.</p>
-<p>Snow-covered trees stand still, their pale, white-laden boughs almost ethereal as they reflect a faint glimmer of moonlight. In the distance, the mountain’s slopes loom far above them, its tallest peaks vanishing into the low-lying clouds overhead. Though the bitter cold continues to gnaw through the layers of your clothing, a deep, unbroken silence hangs over the world, as though the mountain itself is holding its breath.</p>
+<p>Kvílivý vítr pozvolna utichá. I příval sněhu slábne na pouhé vločky, a pak i ty tiše usednou na krajinu a vytvoří neposkvrněnou, nedotčenou pláň pod potemnělou oblohou.</p>
+<p>Zasněžené stromy stojí bez hnutí a jejich bledé, bílým břemenem obtěžkané větve působí téměř éterně, jak odrážejí slabý záblesk měsíčního svitu. V dálce se nad nimi tyčí svahy hory a její nejvyšší vrcholy mizí v nízko visících mracích. Přestože se vám krutý mráz dál zakusuje skrz vrstvy oblečení, nad světem visí hluboké, nerušené ticho, jako by sama hora zadržovala dech.</p>
 </div>
 
-### Strahd’s Arrival
-One hour after the players have begun their long rest, Strahd again scries and visits them as described in [[#R3b. The Tyrant’s First Trial]].
+### Strahdův příchod
+Hodinu poté, co hráči začnou svůj dlouhý odpočinek, je Strahd znovu sleduje kouzlem a navštíví je, jak je popsáno v [[#R3b. Tyranova první zkouška|R3b. Tyranova první zkouška]].
 
-***The Gatehouse.*** If the players are resting in the tower of the Tsolenka Pass gatehouse, Strahd knocks on the front door three times. If the door isn’t answered, Strahd calls out to the players and asks whether they would "be so rude as to leave a guest waiting upon your doorstep." (If the players previously refused to permit Strahd entry in [[#R3b. The Tyrant’s First Trial]], Strahd instead asks, exasperated, if they "insist upon continuing these petulant games.")
+***Strážnice.*** Pokud hráči odpočívají ve věži strážnice průsmyku Tsolenka, Strahd třikrát zaklepe na přední dveře. Pokud nikdo neotevře, Strahd na hráče zavolá a zeptá se, zda „budou tak nezdvořilí, že nechají hosta čekat na prahu“. (Pokud hráči Strahdovi již v [[#R3b. Tyranova první zkouška|R3b. Tyranova první zkouška]] odmítli dovolit vstup, Strahd se místo toho podrážděně zeptá, zda „trvají na pokračování těchto dětinských her“.)
 
-If the door is answered, Strahd cordially requests permission to enter. If the players agree to do so, Strahd enters the tower, makes a critical comment regarding its interior and/or the players’ campsite, and instructs the players to meet him on the roof. He then assumes his mist form, flies to the tower roof, and resumes his original form. When the players join him, proceed to [[#Strahd’s Questions]].
+Pokud někdo dveře otevře, Strahd zdvořile požádá o svolení vstoupit. Pokud hráči souhlasí, Strahd vstoupí do věže, utrousí kritickou poznámku o jejím interiéru a/nebo tábořišti hráčů a vyzve hráče, aby se s ním setkali na střeše. Pak na sebe vezme svou mlžnou podobu, vyletí na střechu věže a znovu nabude své původní podoby. Když se k němu hráči připojí, pokračujte k [[#Strahdovy otázky|Strahdovy otázky]].
 
-Otherwise, Strahd smiles coldly and asks if the players are familiar with the topography upon which their ill-chosen resting place lies. "This mountain," he adds, his voice touched with a sharp amusement, "is ancient, its crags shaped by millennia of erosion. The tower in which you currently stand is perched upon a cliffside—one that, in turn, rests upon a natural overhang of stone. Nature’s formations are long-lived indeed, but to an immortal’s eyes, even they can grow withered with age." 
+V opačném případě se Strahd chladně usměje a zeptá se, zda hráči znají terén, na němž stojí jejich nešťastně zvolené místo odpočinku. „Tato hora,“ dodá s ostře pobaveným tónem, „je prastará a její skaliska formovala tisíciletí eroze. Věž, v níž právě stojíte, sedí na úbočí útesu – a ten zase spočívá na přirozeném kamenném převisu. Výtvory přírody jsou vskutku dlouhověké, ale v očích nesmrtelného mohou i ony věkem zchřadnout.“ 
 
-Strahd pauses and allows his words to linger before continuing: "This particular formation, I regret to inform you, has worn thinner with each passing century. Should it collide with a force of suitable strength, I fear this lofty perch may not rest quite so high as it does now. Yet I am the Land—and for as long as I wish it, no harm shall come to its foundations."
+Strahd se odmlčí a nechá svá slova doznít, než pokračuje: „Tento útvar, jak vás s politováním musím zpravit, s každým uplynulým stoletím slábne. Kdyby se střetl s dostatečně mocnou silou, obávám se, že by toto vznešené bidýlko už nemuselo sedět tak vysoko jako nyní. Já jsem však Země – a dokud si to budu přát, jejím základům se nic nestane.“
 
-Strahd’s eyebrows lift slightly, and he asks: "Do we have an understanding?"
+Strahd nepatrně povytáhne obočí a zeptá se: „Rozumíme si?“
 
-If the players subsequently invite Strahd inside, he offers them a cold, mocking thanks as he steps across the threshold. ("I had not thought you capable of such foresight," he adds. "Perhaps I was mistaken.") He then enters the tower, makes a critical comment regarding its interior and/or the players’ campsite, and instructs the players to meet him on the roof. He then assumes his mist form, flies to the tower roof, and resumes his original form. When the players join him, proceed to [[#Strahd’s Questions]].
+Pokud hráči Strahda následně pozvou dál, chladně a posměšně jim poděkuje, když překračuje práh. („Nemyslel jsem si, že jste schopni takové prozíravosti,“ dodá. „Snad jsem se mýlil.“) Pak vstoupí do věže, utrousí kritickou poznámku o jejím interiéru a/nebo tábořišti hráčů a vyzve hráče, aby se s ním setkali na střeše. Pak na sebe vezme svou mlžnou podobu, vyletí na střechu věže a znovu nabude své původní podoby. Když se k němu hráči připojí, pokračujte k [[#Strahdovy otázky|Strahdovy otázky]].
 
-> [!abstract]+ **The Collapsing Tower**
-> If the players decline to invite Strahd inside, read:
+> [!abstract]+ **Hroutící se věž**
+> Pokud hráči odmítnou Strahda pozvat dál, přečtěte:
 > 
 > <hr>
 >
-> *Strahd shakes his head. "It is truly a shame," he says. "I had hoped to avoid the loss of such a fine piece of historic architecture. But we all must live with the consequences of our decisions."*
+> *Strahd zavrtí hlavou. „To je opravdu škoda,“ řekne. „Doufal jsem, že se vyhnu ztrátě tak skvělého kusu historické architektury. Ale všichni musíme žít s následky svých rozhodnutí.“*
 >
-> *Slowly, Strahd’s figure begins to blur at its edges, his outlines wisping into the air like curls of silver mist. With a sound like a sigh, his form collapses, blowing away like a cloud in the wind.*
+> *Strahdova postava se pomalu začne rozmazávat na okrajích a jeho obrysy se rozplétají do vzduchu jako stříbřité kadeře mlhy. Se zvukem podobným povzdechu se jeho podoba zhroutí a odvane jako mrak ve větru.*
 > 
 > <hr>
 > 
-> Strahd then descends the cliff, recalls Beucephalus from the Ethereal Plane, mounts Beucephalus, and approaches the foundation of the tower’s cliff. Though the players can’t see his position from the tower or cliffside, they can hear and feel his preparations to destroy them. Read:
+> Strahd pak sestoupí z útesu, přivolá Beucephala z Éterické roviny, nasedne na něj a přiblíží se k základům útesu pod věží. Přestože hráči jeho polohu z věže ani z úbočí nevidí, slyší a cítí jeho přípravy na jejich zkázu. Přečtěte:
 > 
 > <hr>
 >
-> *The sound of distant crackling reaches your ears, even as the air turns sharp with the metallic scent of burning ozone. A tingling sensation creeps along your skin, the hairs rising on the back of your neck as the atmosphere grows heavy upon your shoulders.*
+> *K uším vám dolehne vzdálené praskání a vzduch zostří kovovým pachem spáleného ozónu. Po kůži vám přejede brnění, chloupky na zátylku se vám zježí a ovzduší vám těžce dolehne na ramena.*
 >
 > <hr> 
 > 
-> The characters have one round to vacate the tower. When the round ends, Strahd casts _lightning bolt_ to destroy the overhang supporting the cliff’s weight. Read:
+> Postavy mají jedno kolo na opuštění věže. Když kolo skončí, Strahd sešle _lightning bolt_, aby zničil převis, který nese váhu útesu. Přečtěte:
 > 
 > <hr>
 > 
-> *The sky beneath the cliff sears with a bright, jagged light, splitting the night with a thunderous roar. You hear the sound of stone shattering—feel the ground beneath your feet tremble.*
+> *Obloha pod útesem vzplane jasným, zubatým světlem a hromový řev rozetne noc. Slyšíte, jak se tříští kámen – cítíte, jak se vám země pod nohama chvěje.*
 > 
-> *For a brief, hopeful moment, the night falls calm once again—until the earth itself seems to groan beneath you. The tower shudders—and then the floor tilts sharply. Dust and debris fall from the ceiling as the very walls begin to buckle.*
+> *Na krátkou, nadějnou chvíli se noc opět utiší – dokud se pod vámi nezačne sténat sama země. Věž se otřese – a pak se podlaha prudce nakloní. Ze stropu padá prach a suť a samy stěny se začínají prohýbat.*
 > 
 > <hr>
 > 
-> Each character remaining in the tower must immediately make a DC 13 Dexterity saving throw. On a failure, a character falls against the eastern wall of the tower and falls prone. 
+> Každá postava, která zůstane ve věži, si musí okamžitě hodit záchranu na Dexterity se DC 13. Při neúspěchu padne postava na východní stěnu věže a skončí na zemi (prone). 
 > 
-> Roll initiative. To escape the collapsing tower, a character within 10 feet of the door or a western-facing window must use their action and succeed on a DC 10 Strength (Athletics) check. On a failure, the player slides 10 feet east.
+> Hoďte na iniciativu. Aby postava unikla z hroutící se věže, musí být do 10 stop od dveří nebo okna orientovaného na západ, použít svou akci a uspět v ověření Strength (Athletics) se DC 10. Při neúspěchu sklouzne hráč o 10 stop na východ.
 > 
-> At initiative count 20 of the second round of combat, read:
+> Na iniciativě 20 druhého kola boje přečtěte:
 > 
 > <hr>
 >
-> *The sound of cracking stone grows louder, more insistent, as the tower lurches heavily to the east, the structure listing at a forty-five-degree angle to the cliff. Outside, the cliffside has begun to crumble, with huge chunks of earth plunging into the void below.*
+> *Praskání kamene sílí a je naléhavější, jak se věž těžce zakymácí na východ a nakloní se k útesu pod úhlem pětačtyřiceti stupňů. Venku se úbočí útesu začíná drolit a obrovské kusy země se řítí do prázdnoty pod vámi.*
 > 
 > <hr>
 > 
-> When this occurs:
+> Když k tomu dojde:
 > 
-> * The interior of the tower becomes difficult terrain due to its steep slope
-> * Any Strength (Athletics) checks made to escape the collapsing tower are made with advantage
+> * Vnitřek věže se kvůli strmému sklonu stává náročným terénem (difficult terrain)
+> * Všechna ověření Strength (Athletics) k úniku z hroutící se věže se provádějí s výhodou (advantage)
 > 
-> At initiative count 0 of the second round of combat, read:
-> 
-> <hr>
-> 
-> *With a deafening roar, the ground beneath the tower gives way entirely. For a split second, everything seems to hang in the air—before the entire structure begins to plummet down the cliffside, its walls cracking and buckling as stone and debris hurtle through the air.*
+> Na iniciativě 0 druhého kola boje přečtěte:
 > 
 > <hr>
 > 
-> Once this occurs, a flying character with a sufficient carrying capacity can rescue any characters caught in the collapsing tower by succeeding on a DC 20 Dexterity (Acrobatics) check, made with disadvantage if the flying character is attempting to rescue two or more other characters. (The DC decreases to 10 if the flying character is able to magically teleport themselves and any rescued characters out of the tower.) If the check fails by 10 or more, the flying character is caught in the collapsing tower as well.
+> *S ohlušujícím řevem se země pod věží zcela propadne. Na zlomek vteřiny jako by všechno viselo ve vzduchu – než se celá stavba začne řítit po úbočí útesu; zdi praskají a prohýbají se a vzduchem sviští kámen a suť.*
 > 
-> The tower’s remains collide with the ground at initiative count 0 of the third round of combat. When this occurs, each creature still within the tower takes 242 (44d10) bludgeoning damage. 
+> <hr>
 > 
-> The collapse destroys the tower and all of its contents. Any items or remains within the tower require 2d8 + 4 hours of digging through rubble to find.
+> Jakmile k tomu dojde, může létající postava s dostatečnou nosností zachránit postavy uvězněné v hroutící se věži, pokud uspěje v ověření Dexterity (Acrobatics) se DC 20, prováděném s nevýhodou (disadvantage), pokud se létající postava pokouší zachránit dvě či více dalších postav. (DC klesne na 10, pokud se létající postava dokáže i se zachráněnými postavami z věže magicky teleportovat.) Pokud ověření selže o 10 či více, je létající postava uvězněna v hroutící se věži také.
+> 
+> Trosky věže dopadnou na zem na iniciativě 0 třetího kola boje. Když k tomu dojde, utrpí každý tvor, který je stále ve věži, 242 (44d10) bludgeoning damage. 
+> 
+> Zřícení zničí věž i veškerý její obsah. Nalezení jakýchkoli předmětů či ostatků ve věži vyžaduje 2d8 + 4 hodiny kopání v sutinách.
 >
-> When the tower has finished collapsing, Strahd again dismisses Beucephalus to the Ethereal Plane and returns to the cliff to greet any survivors. Proceed to [[#Strahd’s Questions]].
+> Když se věž přestane hroutit, Strahd znovu odešle Beucephala na Éterickou rovinu a vrátí se na útes, aby pozdravil případné přeživší. Pokračujte k [[#Strahdovy otázky|Strahdovy otázky]].
 
-***The Mountain Folk Cave.*** If the players are resting in the Mountain Folk cave described in [[#Seeking Shelter]], Strahd approaches the entrance to the cavern and greets them cordially. Continue:
+***Jeskyně Horského lidu.*** Pokud hráči odpočívají v jeskyni Horského lidu popsané v [[#Hledání úkrytu|Hledání úkrytu]], Strahd přistoupí ke vchodu jeskyně a zdvořile je pozdraví. Pokračujte:
 
 <div class="description">
-<p>Strahd regards the cramped cavern with evident disdain. "Charming," he remarks, his tone dripping with sarcasm. "I had not been aware of your initiation among the ranks of the vermin of the highlands." His gaze turns, lingering on the long shadows that stretch across the snow outside. "You shall depart this burrow, so that we may speak in more civilized surroundings."</p>
+<p>Strahd si stísněnou jeskyni prohlíží se zjevným opovržením. „Rozkošné,“ poznamená tónem, z něhož kape sarkasmus. „Netušil jsem, že jste byli přijati do řad horské havěti.“ Jeho pohled se stočí ven a spočine na dlouhých stínech, které se táhnou po sněhu. „Opustíte tuto noru, abychom mohli hovořit v civilizovanějším prostředí.“</p>
 </div>
 
-If the players do so, continue to [[#Strahd’s Questions]]. 
+Pokud tak hráči učiní, pokračujte k [[#Strahdovy otázky|Strahdovy otázky]]. 
 
-Otherwise, Strahd smiles coldly and asks if the players are familiar with the topography of Mt. Ghakis. "The savages of the Balinok Mountains know this peak as a man knows his wife—yet even their havens may become traps for the unwary." His gaze flickers briefly to the cliffs above the cavern, and he adds: "Ghakis especially is a treacherous, ancient thing, her slopes carved from crumbling rock and blanketed by layers of weighty ice. The snow itself is constantly shifting—and the cliffs that support it can be surprisingly brittle."
+V opačném případě se Strahd chladně usměje a zeptá se, zda hráči znají terén hory Ghakis. „Divoši z Balinockých hor znají tento vrchol, jako muž zná svou ženu – a přece se i jejich útočiště mohou stát pastí pro neopatrné.“ Jeho pohled krátce zabloudí k útesům nad jeskyní a dodá: „Ghakis je obzvlášť zrádná, prastará věc; její svahy jsou vytesány z drolící se skály a přikryty vrstvami těžkého ledu. Sníh se neustále pohybuje – a útesy, které ho nesou, mohou být překvapivě křehké.“
 
-Strahd pauses and allows his words to linger before continuing: "It would take but a slight disturbance, I fear—perhaps the shift of a single stone, or the wrong vibration—for the mountain to turn the safest shelter into a silent tomb. Yet I am the Land, and no harm shall come to those who seek safety in Ghakis’s embrace while I will it."
+Strahd se odmlčí a nechá svá slova doznít, než pokračuje: „Obávám se, že by stačilo jen nepatrné vyrušení – snad posun jediného kamene či nesprávné zachvění –, aby hora proměnila nejbezpečnější úkryt v tichou hrobku. Já jsem však Země a těm, kdo hledají bezpečí v náručí Ghakis, se nic nestane, dokud to budu chtít.“
 
-Strahd’s eyebrows lift slightly, and he asks: "Do we have an understanding?"
+Strahd nepatrně povytáhne obočí a zeptá se: „Rozumíme si?“
 
-If the players subsequently exit the cave, he notes his "delight" that they have "seen sense." Proceed to [[#Strahd’s Questions]].
+Pokud hráči následně jeskyni opustí, prohlásí, že ho „těší“, že „dostali rozum“. Pokračujte k [[#Strahdovy otázky|Strahdovy otázky]].
 
-> [!abstract]+ **The Collapsing Ice**
-> If the players decline to invite Strahd inside, read:
+> [!abstract]+ **Hroutící se led**
+> Pokud hráči odmítnou Strahda pozvat dál, přečtěte:
 > 
 > <hr>
 >
-> *Strahd shakes his head. "It is a shame," he says. "I shall have to extend my regrets to the creatures that carved this hole. But we all must live with the consequences of our decisions."*
+> *Strahd zavrtí hlavou. „To je škoda,“ řekne. „Budu muset vyjádřit svou lítost tvorům, kteří tuto díru vyhloubili. Ale všichni musíme žít s následky svých rozhodnutí.“*
 >
 > <hr>
 >
-> Strahd’s eyes then flash a deep, stormy grey. Read:
+> Strahdovy oči pak zablesknou temnou, bouřkově šedou barvou. Přečtěte:
 >
 > <hr>
 >
-> *The sound of distant crackling reaches your ears, even as the air turns sharp with the metallic scent of burning ozone. A tingling sensation creeps along your skin, the hairs rising on the back of your neck as the atmosphere grows heavy upon your shoulders.*
->
-> <hr>
-> 
-> The characters have one round to vacate the cave. At initiative count 20 of the following round, if the players have failed to do so, Strahd uses his lair action to cast _call lightning_, targeting a point approximately 100 feet above the top of the cave. Read:
->
-> <hr>
->
-> *A deafening crack splits the sky as the snow outside the cave flashes a bright, blinding white. As the light fades, the ground begins to tremble, dust and debris filtering down from the cavern’s ceiling as the mountain rumbles in protest beneath you.*
+> *K uším vám dolehne vzdálené praskání a vzduch zostří kovovým pachem spáleného ozónu. Po kůži vám přejede brnění, chloupky na zátylku se vám zježí a ovzduší vám těžce dolehne na ramena.*
 >
 > <hr>
 > 
-> The characters have one additional round to vacate the cave. At the end of that round, a cascade of earth and ice crashes down from the cliffs above, burying the cave beneath a fifteen-foot-thick seal of ice, rock, and snow. Any creature within 5 feet of the entrance must succeed on a DC 15 Dexterity saving throw or take 22 (4d10) bludgeoning damage from falling debris.
+> Postavy mají jedno kolo na opuštění jeskyně. Na iniciativě 20 následujícího kola, pokud tak hráči neučinili, použije Strahd svou akci doupěte k seslání _call lightning_, zacíleného na bod přibližně 100 stop nad vrcholem jeskyně. Přečtěte:
 >
-> The sealed cave contains enough air for the players to breathe for the following ten minutes. When five minutes have passed, a player with a passive Wisdom (Perception) score of 14 or higher notices that any non-magical flames have begun to burn lower, while a player with a Constitution score of 11 or less notices that the air has grown thinner, making it increasingly difficult to breathe.
+> <hr>
 >
-> A character can try to clear away a two-and-a-half-foot-square section of icy debris, which requires 1 minute and a successful DC 15 Strength check. If the character has a pickaxe, shovel, or other relevant tool, the attempt requires only thirty seconds and a successful DC 10 Strength check.
->
-> One round after the players successfully dig a hole through the collapsed debris, the cave begins to collapse. Read:
+> *Oblohu rozetne ohlušující prasknutí a sníh před jeskyní se rozzáří jasnou, oslepující bělobou. Jak světlo slábne, země se začne chvět; ze stropu jeskyně se sype prach a suť a hora pod vámi protestně duní.*
 >
 > <hr>
 > 
-> *The wall of icy rock shudders, sending flurries of muddy snow spinning through the air. Behind you, the roof of the cavern begins to rumble and groan.*
+> Postavy mají ještě jedno kolo na opuštění jeskyně. Na konci tohoto kola se z útesů nahoře sesype lavina zeminy a ledu, která jeskyni pohřbí pod patnáct stop silnou pečetí z ledu, skály a sněhu. Každý tvor do 5 stop od vchodu musí uspět v záchraně na Dexterity se DC 15, jinak utrpí 22 (4d10) bludgeoning damage od padající suti.
+>
+> V zapečetěné jeskyni je dost vzduchu, aby hráči mohli dýchat následujících deset minut. Po pěti minutách si hráč s pasivní hodnotou Wisdom (Perception) 14 nebo vyšší všimne, že všechny nemagické plameny začaly hořet slaběji, zatímco hráč s hodnotou Constitution 11 nebo nižší si všimne, že vzduch zřídl a dýchá se čím dál hůř.
+>
+> Postava se může pokusit odklidit úsek ledové suti o rozměrech dvě a půl na dvě a půl stopy, což vyžaduje 1 minutu a úspěšné ověření Strength se DC 15. Pokud má postava krumpáč, lopatu či jiný vhodný nástroj, vyžaduje pokus jen třicet sekund a úspěšné ověření Strength se DC 10.
+>
+> Jedno kolo poté, co hráči úspěšně prokopou otvor skrz zřícenou suť, se jeskyně začne hroutit. Přečtěte:
+>
+> <hr>
+> 
+> *Stěna z ledové skály se otřese a vzduchem se rozvíří chuchvalce zabláceného sněhu. Za vámi začne strop jeskyně dunět a sténat.*
 >
 > <hr>
 >
-> Unless stabilized, the cave collapses one round later. Each creature inside the cave when it collapses takes 132 (24d10) bludgeoning damage. The collapse destroys the cave and all of its contents. Any items or remains within the cave require 2d8 + 4 hours of digging through rubble to find.
+> Pokud jeskyni nikdo nezpevní, zhroutí se o jedno kolo později. Každý tvor, který je v jeskyni ve chvíli jejího zřícení, utrpí 132 (24d10) bludgeoning damage. Zřícení zničí jeskyni i veškerý její obsah. Nalezení jakýchkoli předmětů či ostatků v jeskyni vyžaduje 2d8 + 4 hodiny kopání v sutinách.
 >
-> When the cave has finished collapsing, Strahd greets any survivors. Proceed to [[#Strahd’s Questions]].
+> Když se jeskyně přestane hroutit, Strahd pozdraví případné přeživší. Pokračujte k [[#Strahdovy otázky|Strahdovy otázky]].
 
-***Arcane Sanctuary.*** If the players are resting in a magically-created haven, Strahd approaches them as follows:
+***Arkánní útočiště.*** Pokud hráči odpočívají v magicky vytvořeném útočišti, Strahd k nim přistoupí takto:
 
-* **Leomund’s Tiny Hut.** Strahd casts _dispel magic_ from atop Beucephalus, 120 feet above the top of the *tiny hut*. He then dismisses Beucephalus into the Ethereal Plane, descends in mist form, and resumes his original form.
-* **Mordenkainen’s Private Sanctum.** Strahd steps through the barrier of the warded area.
+* **Leomund’s Tiny Hut.** Strahd sešle _dispel magic_ ze hřbetu Beucephala, 120 stop nad vrcholem *tiny hut*. Pak odešle Beucephala na Éterickou rovinu, sestoupí v mlžné podobě a znovu nabude své původní podoby.
+* **Mordenkainen’s Private Sanctum.** Strahd projde bariérou chráněného prostoru.
 
-In either case, proceed to [[#Strahd’s Questions]].
+V obou případech pokračujte k [[#Strahdovy otázky|Strahdovy otázky]].
 
-***In the Open.*** If the players are resting in the open, Strahd approaches them directly. Proceed to [[#Strahd’s Questions]].
-### Strahd’s Questions
-When the players first join Strahd in his chosen meeting place, read:
+***Pod širým nebem.*** Pokud hráči odpočívají pod širým nebem, Strahd k nim přistoupí přímo. Pokračujte k [[#Strahdovy otázky|Strahdovy otázky]].
+### Strahdovy otázky
+Když se hráči poprvé připojí ke Strahdovi na jím zvoleném místě setkání, přečtěte:
 
 <div class="description">
-<p>Strahd’s eyes flicker up, toward the shadowed peak of Mt. Ghakis. "Before we begin," he says, "I cannot help but wonder what might possibly bring a group of outlanders to the slopes of the Balinok Mountains." His steady, crimson gaze slowly returns to you. "Perhaps you would care to enlighten me?"</p>
+<p>Strahdovy oči zabloudí vzhůru, k zastíněnému vrcholu hory Ghakis. „Než začneme,“ řekne, „nemohu se ubránit otázce, co asi mohlo přivést skupinku cizinců na svahy Balinockých hor.“ Jeho klidný, karmínový pohled se k vám pomalu vrátí. „Snad byste mě rádi osvítili?“</p>
 </div>
 
-Depending on the players’ response, Strahd responds as follows:
+V závislosti na odpovědi hráčů Strahd reaguje takto:
 
-* If the players tell Strahd they’ve journeyed to Mt. Ghakis to find a weapon capable of destroying him, Strahd raises an eyebrow and says: "I regret to inform you that but one weapon was capable of such a thing—and it was destroyed long ago." 
-* If the players tell Strahd they’ve journeyed to Mt. Ghakis to find a "sword of sunlight," Strahd chuckles coldly and informs them that "the weapon they seek was destroyed long ago."
-* If the players falsely tell Strahd they’ve journeyed to Mt. Ghakis to seek power or knowledge from the Amber Temple, have the responding players roll a DC 19 group Charisma (Deception) check. Regardless of the result, Strahd curiously asks who told them of the Temple’s existence. Regardless of the players’ response, Strahd notes that "few have the strength or will to claim the power that lies dormant within its vaults," adding: "Forgive me, but I hold my doubts as to your capabilities in this regard."
-* If the players provide Strahd with any other false reason, have the responding players roll a DC 19 group Charisma (Deception) check, made with disadvantage if the reason is particularly poor. On a success, Strahd makes any appropriate response. On a failure, Strahd’s gaze grows icy. He informs the players that "he has refrained from speaking any falsehood before them," and shares his regrets that they "have not seen fit to return the courtesy."
-### Strahd’s Challenge
-Regardless of the players’ response, Strahd then turns to the player he bit the previous night. "Many in this valley name me ‘tyrant,’" he says, "but I have always respected the choices of my subjects." He then retrieves a small item from an inner pocket of his cloak and holds his hand forward, the item clenched in his fist. 
+* Pokud hráči Strahdovi řeknou, že přišli na horu Ghakis najít zbraň, která ho dokáže zničit, Strahd povytáhne obočí a řekne: „S politováním vám musím oznámit, že jen jediná zbraň byla něčeho takového schopna – a ta byla zničena už dávno.“ 
+* Pokud hráči Strahdovi řeknou, že přišli na horu Ghakis najít „meč slunečního světla“, Strahd se chladně zasměje a oznámí jim, že „zbraň, kterou hledají, byla zničena už dávno“.
+* Pokud hráči Strahdovi lživě řeknou, že přišli na horu Ghakis hledat moc či vědění v Jantarovém chrámu, nechte odpovídající hráče provést skupinové ověření Charisma (Deception) se DC 19. Bez ohledu na výsledek se Strahd zvědavě zeptá, kdo jim o existenci chrámu řekl. Bez ohledu na odpověď hráčů Strahd poznamená, že „jen málokdo má sílu či vůli zmocnit se moci, která dřímá v jeho trezorech“, a dodá: „Odpusťte, ale o vašich schopnostech v tomto ohledu chovám jisté pochybnosti.“
+* Pokud hráči Strahdovi uvedou jakýkoli jiný lživý důvod, nechte odpovídající hráče provést skupinové ověření Charisma (Deception) se DC 19, s nevýhodou (disadvantage), pokud je důvod obzvlášť chabý. Při úspěchu Strahd odpoví, jak se hodí. Při neúspěchu Strahdův pohled zledovatí. Oznámí hráčům, že „se před nimi zdržel jakékoli nepravdy“, a vyjádří lítost, že „neuznali za vhodné mu tuto zdvořilost oplatit“.
+### Strahdova výzva
+Bez ohledu na odpověď hráčů se pak Strahd obrátí k hráči, kterého minulou noc kousl. „Mnozí v tomto údolí mě nazývají ‚tyranem‘,“ řekne, „ale vždy jsem respektoval rozhodnutí svých poddaných.“ Pak vytáhne z vnitřní kapsy pláště malý předmět a natáhne ruku před sebe, předmět sevřený v pěsti. 
 
-"When last we met, Fate chose your blood to be the first I tasted," Strahd says. "Yet it is mortalkind’s lot to rage against the whims of Fate. Tonight, I shall give you an opportunity to do so."
+„Když jsme se viděli naposledy, Osud vybral vaši krev, abych ji ochutnal jako první,“ řekne Strahd. „Je však údělem smrtelníků bouřit se proti rozmarům Osudu. Dnes v noci vám k tomu dám příležitost.“
 
-Strahd turns to the rest of the group and reiterates that, as with the previous night’s "game," the players are forbidden from communicating or coordinating in any way, and that if he believes they have done so, they shall immediately forfeit. Continue:
+Strahd se obrátí ke zbytku skupiny a zopakuje, že stejně jako při „hře“ předchozí noci mají hráči zakázáno jakkoli spolu komunikovat či se domlouvat, a pokud usoudí, že tak učinili, okamžitě prohrávají. Pokračujte:
 
 <div class="description">
-<p>Strahd’s fist unfurls, revealing a small leather pouch.</p>
-<p>"This bag," Strahd says, "contains a number of red and black stones in equal amounts."</p>
-<p>He loosens the pouch’s drawstring, then retrieves two small, polished stones: one red, one black. "Each of you shall receive one of each color."</p>
-<p>Strahd continues: "When I instruct you to do so, each will secretly place one of your stones in the bag—black or red. The stones shall then be counted."</p>
-<p>Strahd holds the black stone into the air. "If at least half are black, I shall drink from none of you tonight."</p>
-<p>Strahd then tucks the black stone into his fist and holds the red stone into the air. "Otherwise, I shall spare each of you who chose a red stone, and drink my fill from each who chose black."</p>
+<p>Strahdova pěst se rozevře a odhalí malý kožený váček.</p>
+<p>„Tento váček,“ řekne Strahd, „obsahuje stejný počet červených a černých kamenů.“</p>
+<p>Uvolní šňůrku váčku a vytáhne dva malé, vyleštěné kameny: jeden červený, jeden černý. „Každý z vás dostane jeden od každé barvy.“</p>
+<p>Strahd pokračuje: „Až vám to přikážu, každý z vás tajně vloží jeden ze svých kamenů do váčku – černý, nebo červený. Kameny se pak spočítají.“</p>
+<p>Strahd zvedne černý kámen do vzduchu. „Pokud bude alespoň polovina černých, nenapiji se dnes v noci z nikoho z vás.“</p>
+<p>Strahd pak schová černý kámen do pěsti a zvedne do vzduchu červený. „V opačném případě ušetřím každého z vás, kdo zvolil červený kámen, a dosyta se napiji z každého, kdo zvolil černý.“</p>
 </div>
 
-> [!info]+ **How Strahd’s Game Works**
-> Strahd’s game, [inspired by the linked dilemma](https://x.com/lisatomic5/status/1690904441967575040), takes advantage of two key facets of human reasoning and psychology:
-> * There is no downside to choosing a red stone, while a player who chooses a black stone is voluntarily placing themselves at risk and thereby forcing their companions to "save" them. As such, because all players will avoid being bitten if all of them choose red, the **rational** response is for each player to choose red.
-> * Strahd’s phrasing of the rules suggests that a black stone represents "saving" the other players, and that choosing a red stone represents betrayal. As such, the **emotional** response is for each player to choose black.
+> [!info]+ **Jak funguje Strahdova hra**
+> Strahdova hra, [inspirovaná odkazovaným dilematem](https://x.com/lisatomic5/status/1690904441967575040), využívá dvě klíčové stránky lidského uvažování a psychologie:
+> * Volba červeného kamene nemá žádnou nevýhodu, zatímco hráč, který zvolí černý kámen, se dobrovolně vystavuje riziku, a tím nutí své společníky, aby ho „zachránili“. Protože se všichni hráči vyhnou kousnutí, pokud všichni zvolí červenou, je **racionální** odpovědí, aby každý hráč zvolil červenou.
+> * Strahdova formulace pravidel naznačuje, že černý kámen představuje „záchranu“ ostatních hráčů a že volba červeného kamene představuje zradu. **Emocionální** odpovědí je proto, aby každý hráč zvolil černou.
 >
-> Each of these responses will appear "obvious" to the players who pick them. Accordingly, the goal of this game is to ensure that at least some players choose differently from others, thereby maximizing the probability of a worst-case split (i.e., a majority of players choose red, while a sizable minority of players choose black.).
+> Každá z těchto odpovědí se bude hráčům, kteří ji zvolí, zdát „samozřejmá“. Cílem této hry je proto zajistit, aby alespoň někteří hráči zvolili jinak než ostatní, a tím maximalizovat pravděpodobnost nejhoršího možného rozdělení (tj. většina hráčů zvolí červenou, zatímco početná menšina zvolí černou).
 
-If the players protest the rules of the game, Strahd reminds them that refusal to play will mean an immediate forfeit. (If the players break any of Strahd’s rules or otherwise forfeit, proceed to ***Strahd’s Penalty*** below.)
+Pokud hráči proti pravidlům hry protestují, Strahd jim připomene, že odmítnutí hrát znamená okamžitou prohru. (Pokud hráči poruší kterékoli ze Strahdových pravidel nebo jinak prohrají, pokračujte k ***Strahdův trest*** níže.)
 
-Strahd is glad to allow the players to inspect the bag and its contents, both of which are nonmagical. The stones, which a DC 15 Intelligence (Nature) check identifies as basalt (black) and jasper (red), respectively, have been carefully carved and filed into small, rounded pebbles, each slightly wider than a gold piece.
+Strahd hráčům rád dovolí prohlédnout si váček i jeho obsah; obojí je nemagické. Kameny, v nichž ověření Intelligence (Nature) se DC 15 rozpozná čedič (černé) a jaspis (červené), byly pečlivě vyřezány a vybroušeny do malých, oblých oblázků, z nichž každý je o něco širší než zlaťák.
 
-> [!info]+ **Deceiving Strahd**
-> Any players who attempt to covertly communicate or coordinate their vote must succeed on a DC 25 Dexterity (Deception or Sleight of Hand) check, or a DC 18 Charisma (Deception) check if they have previously done so before Strahd’s arrival.
-### Playing the Game
-When the players are ready to begin the game, Strahd places a pair of stones in each player’s hands—one red and one black.
+> [!info]+ **Klamání Strahda**
+> Každý hráč, který se pokusí skrytě komunikovat či se domluvit ohledně své volby, musí uspět v ověření Dexterity (Deception nebo Sleight of Hand) se DC 25, nebo v ověření Charisma (Deception) se DC 18, pokud se tak domluvili již před Strahdovým příchodem.
+### Průběh hry
+Když jsou hráči připraveni začít hru, vloží Strahd každému hráči do dlaní dvojici kamenů – jeden červený a jeden černý.
 
-Once each player has received and privately inspected their stones, they must secretly place their chosen stone(s) in Strahd’s bag. To do so, each player must privately communicate their vote to the Dungeon Master (e.g., by a folded note or private message). Warn the players that any who attempt to communicate or coordinate *outside* of the game will be construed to have done so *inside* the game, and will therefore forfeit.
+Jakmile každý hráč obdrží své kameny a v soukromí si je prohlédne, musí tajně vložit zvolený kámen (či kameny) do Strahdova váčku. Každý hráč k tomu musí svou volbu soukromě sdělit PJ (např. přeloženým lístkem nebo soukromou zprávou). Varujte hráče, že každý, kdo se pokusí komunikovat či domlouvat *mimo* hru, bude považován za toho, kdo tak učinil *ve* hře, a tudíž prohrává.
 
-Once all players have placed their stones inside of the bag, Strahd offers it to Ireena and invites "Lady Kolyana" to "tally the votes." (If Ireena is not present, Strahd offers it to Ezmerelda instead.)
+Jakmile všichni hráči vloží své kameny do váčku, nabídne ho Strahd Ireeně a vyzve „lady Kolyanu“, aby „sečetla hlasy“. (Pokud Ireena není přítomna, nabídne ho místo toho Ezmereldě.)
 
-Ireena then spills the bag’s contents into her hand, silently counts them, and announces the results. As she does, she reacts as follows:
+Ireena pak vysype obsah váčku do dlaně, mlčky kameny spočítá a oznámí výsledek. Přitom reaguje takto:
 
-* If at least half of the stones are black, Ireena exhales with clear relief.
-* If all of the stones are black, Ireena beams with pride.
-* If more than half of the stones are red, Ireena pales, a look of horror dawning upon her face.
-* If all of the stones are red, Ireena exhales with clear relief.
+* Pokud je alespoň polovina kamenů černých, Ireena viditelně úlevou vydechne.
+* Pokud jsou všechny kameny černé, Ireena se pyšně rozzáří.
+* Pokud je více než polovina kamenů červených, Ireena zbledne a na tváři se jí objeví výraz hrůzy.
+* Pokud jsou všechny kameny červené, Ireena viditelně úlevou vydechne.
 
-Once she has announced the results, Ireena displays the chosen stones for all the players to see.
+Jakmile oznámí výsledek, ukáže Ireena zvolené kameny všem hráčům.
 
-***The Players Win.*** If half or more of the stones are black, or if all of the stones are red, Strahd congratulates the players on their foresight. As per his promise, he declines to drink from any of them that night. He then wishes them "pleasant dreams," and departs into the night, vanishing into mist.
+***Hráči vyhrávají.*** Pokud je polovina či více kamenů černých, nebo pokud jsou všechny kameny červené, Strahd hráčům pogratuluje k jejich prozíravosti. Jak slíbil, nenapije se té noci z nikoho z nich. Pak jim popřeje „příjemné sny“ a odejde do noci, kde se rozplyne v mlhu.
 
-***The Players Lose.*** Otherwise, Strahd shakes his head solemnly and quietly condemns the "folly of the martyr"—those who, in their zeal, "allow compassion to blind and entrap them," thereby endangering not only themselves, but all those who might follow them into delusion. "Yet the stones have been cast," he says grimly, "and it is time for me to take what is due."
+***Hráči prohrávají.*** V opačném případě Strahd vážně zavrtí hlavou a tiše odsoudí „pošetilost mučedníka“ – těch, kdo ve své horlivosti „nechají soucit, aby je oslepil a chytil do pasti“, a tím ohrožují nejen sebe, ale i všechny, kdo by je mohli následovat do jejich bludu. „Kameny však byly vrženy,“ řekne zachmuřeně, „a je čas, abych si vzal, co mi náleží.“
 
-To identify how each player voted, Strahd directs the players to reveal the stones remaining in their possession. As given in the rules of the game, Strahd then attempts to drink the blood of each player who chose a black stone, repeating his ***bite*** attack each round until they are reduced to 0 hit points. If successful, he retrieves a white silk handkerchief from his pocket, wipes his mouth and chin clean of any blood, and bids the players farewell. He then departs.
+Aby zjistil, jak každý hráč hlasoval, vyzve Strahd hráče, aby ukázali kameny, které jim zůstaly. Podle pravidel hry se pak Strahd pokusí napít krve každého hráče, který zvolil černý kámen, a každé kolo opakuje svůj útok ***bite***, dokud jeho HP neklesnou na 0. Pokud uspěje, vytáhne z kapsy bílý hedvábný kapesník, otře si z úst a brady všechnu krev a s hráči se rozloučí. Pak odejde.
 
-> [!abstract]+ **The Wounded Victim**
-> If Strahd’s first victim chose a black stone and is bloodied (i.e., has half of their current maximum hit points or fewer), Strahd turns to the party’s cleric, paladin, or other healer, if one is present, and instructs them to heal that victim fully before he drinks of them. "It would not do for your friend to die so soon," Strahd notes, a cold smile upon his lips. (If the first victim is themselves capable of healing magic, Strahd instructs them to "heal thyself" before proceeding.)
+> [!abstract]+ **Zraněná oběť**
+> Pokud Strahdova první oběť zvolila černý kámen a je zkrvavená (bloodied, tj. má polovinu svého současného maximálního počtu hit pointů nebo méně), obrátí se Strahd ke klerikovi, paladinovi či jinému léčiteli družiny, je-li přítomen, a přikáže mu, aby oběť plně vyléčil, než se z ní napije. „Nebylo by vhodné, aby váš přítel zemřel tak brzy,“ poznamená Strahd s chladným úsměvem na rtech. (Pokud první oběť sama ovládá léčivou magii, přikáže jí Strahd, aby se „vyléčila sama“, než pokračuje.)
 >
-> A player who falsely claims that the players are incapable of healing the victim (e.g., because they do not know or have not prepared healing magic, they have no more spell slots to cast, and/or they have no healing potions) must succeed on a DC 20 Charisma (Deception) check to convince Strahd that they are telling the truth. 
+> Hráč, který lživě tvrdí, že hráči nejsou schopni oběť vyléčit (např. proto, že neznají či nemají připravenou léčivou magii, nemají už žádné pozice kouzel nebo nemají léčivé lektvary), musí uspět v ověření Charisma (Deception) se DC 20, aby Strahda přesvědčil, že mluví pravdu. 
 >
-> If Strahd sees through the players’ lies, he shakes his head and warns them that he shall take the blood that is owed, one way or another—and that defiance shall likely end with the victim’s immediate death. If the players again refuse to heal the victim, Strahd uses his ***bite*** attack against the victim to reduce them to 0 hit points, then continues biting them until they have failed three death saving throws.
+> Pokud Strahd lži hráčů prohlédne, zavrtí hlavou a varuje je, že si krev, která mu náleží, tak či onak vezme – a že vzdor nejspíš skončí okamžitou smrtí oběti. Pokud hráči znovu odmítnou oběť vyléčit, Strahd na ni použije svůj útok ***bite***, aby její HP srazil na 0, a pak ji kouše dál, dokud neselže ve třech záchranách proti smrti.
 >
-> If the players are truly incapable of healing the first victim, Strahd chides them for their lack of foresight. "You have chosen a dangerous path," he warns them, "yet you waste your strength on pittances and trifles, rather than nursing it for the challenges that lie ahead." Strahd promises that, out of "pity" for the players’ foolishness, he shall endeavor to drink only enough to slake his thirst—though the victim’s life will thereafter be in the players’ hands. He then uses his ***bite*** attack against the victim to reduce them to 0 hit points, bites the victim an additional time to force them to automatically fail two death saving throws, and drops the victim’s unconscious body before the players to stabilize (e.g., with a DC 10 Wisdom (Medicine) check or healer’s kit) before they die.
+> Pokud hráči opravdu nejsou schopni první oběť vyléčit, Strahd je pokárá za nedostatek prozíravosti. „Zvolili jste nebezpečnou cestu,“ varuje je, „a přece plýtváte silou na drobnosti a maličkosti, místo abyste si ji šetřili na zkoušky, které vás čekají.“ Strahd slíbí, že se z „lítosti“ nad pošetilostí hráčů pokusí vypít jen tolik, aby ukojil žízeň – ačkoli život oběti pak bude v rukou hráčů. Pak na oběť použije svůj útok ***bite***, aby její HP srazil na 0, kousne ji ještě jednou, aby automaticky selhala ve dvou záchranách proti smrti, a hodí bezvědomé tělo oběti před hráče, aby ho stabilizovali (např. ověřením Wisdom (Medicine) se DC 10 nebo léčitelskou brašnou), než zemře.
 
-Strahd departs when he has taken all blood owed to him, vanishing into mist.
+Strahd odejde, jakmile si vezme všechnu krev, která mu náleží, a rozplyne se v mlhu.
 
-***Strahd’s Penalty.*** If any player resists Strahd’s attacks, Strahd warns them that betrayal of the terms of their game will result in a forfeit—and the death of one of their number. If any players continue to resist Strahd’s attacks, he uses his ***unarmed strike*** to grapple them, then uses his movement speed and ***night’s retreat*** reaction to pull them away from the party. (In combat, Strahd begins in his Vampire phase, rather than his Mage phase, and assumes his Mage phase only once both his Vampire and Soldier phases have been reduced to 0 hit points.)
+***Strahdův trest.*** Pokud se kterýkoli hráč Strahdovým útokům brání, Strahd ho varuje, že porušení podmínek hry bude znamenat prohru – a smrt jednoho z nich. Pokud se kterýkoli hráč jeho útokům brání dál, sevře ho Strahd svým ***unarmed strike*** a pak ho pomocí své rychlosti pohybu a reakce ***night’s retreat*** odtáhne od družiny. (V boji začíná Strahd ve své fázi Upíra, nikoli ve fázi Mága, a do fáze Mága přejde až poté, co HP jeho fáze Upíra i fáze Vojáka klesnou na 0.)
 
-Each round that the victim remains grappled, Strahd uses his ***unarmed strike*** multiattack and ***bats’ frenzy*** bonus action to attack them, continuing until the victim is dead. If any other players attempt to stop Strahd from killing the victim, Strahd uses his first lair action to cast *change weather*, then uses his lair action to cast *call lightning* on each subsequent round that his Vampire phase survives.
+V každém kole, kdy zůstává oběť sevřená, na ni Strahd útočí svým multiattackem ***unarmed strike*** a bonusovou akcí ***bats’ frenzy***, dokud oběť nezemře. Pokud se ho ostatní hráči pokusí zastavit, Strahd svou první akcí doupěte sešle *change weather* a pak v každém dalším kole, kdy jeho fáze Upíra přežije, sešle akcí doupěte *call lightning*.
 
-Strahd departs only when the chosen victim is dead. When he does, he warns the players that he shall return again the following night—and that he hopes they shall be better prepared to play his game when he does. He then vanishes into mist.
-## R4g. The Rider on the Bridge
-When the players awaken the following morning, the weather is crisp and cold, with a heavy layer of snow covering the road from the previous night.
+Strahd odejde, až když je zvolená oběť mrtvá. Když tak učiní, varuje hráče, že se vrátí následující noc – a že doufá, že pak budou na jeho hru lépe připraveni. Pak se rozplyne v mlhu.
+## R4g. Jezdec na mostě
+Když se hráči následujícího rána probudí, je počasí svěží a mrazivé a cestu pokrývá silná vrstva sněhu z předchozí noci.
 
-> [!info]+ **Heavy Snow**
-> Following the blizzard, the road and surrounding areas are covered with heavy snow, which is difficult terrain. While traveling through heavy snow, the players move at half the speed described in <span class="citation">Travel Pace (Player’s Handbook, p. 181)</span>.
+> [!info]+ **Hluboký sníh**
+> Po vánici pokrývá cestu i okolí hluboký sníh, který je náročným terénem (difficult terrain). Při cestě hlubokým sněhem se hráči pohybují poloviční rychlostí oproti popisu v <span class="citation">Travel Pace (Player’s Handbook, p. 181)</span>.
 
-> [!info]+ **Traveling to the Gatehouse**
-> If the players chose to find shelter instead of proceeding toward the gatehouse the previous night, the journey from their place of shelter to the gatehouse is two-and-three-quarter miles long and takes one hour and fifty minutes. 
+> [!info]+ **Cesta ke strážnici**
+> Pokud se hráči předchozí noc rozhodli hledat úkryt místo pokračování ke strážnici, je cesta z jejich úkrytu ke strážnici dlouhá dvě a tři čtvrtě míle a trvá hodinu a padesát minut. 
 > 
-> The players’ arrival at the gatehouse is largely as described in <span class="citation">T1. Gatehouse Portcullis (p. 157)</span>, <span class="citation">T2. Demon Statues (p. 157)</span>, and <span class="citation">T3. Curtain of Green Flame (p. 157)</span>. However, add the following sentence to the end of the description of <span class="citation">T1. Gatehouse Portcullis (p. 157)</span>:
+> Příchod hráčů ke strážnici do značné míry odpovídá popisu v <span class="citation">T1. Gatehouse Portcullis (p. 157)</span>, <span class="citation">T2. Demon Statues (p. 157)</span> a <span class="citation">T3. Curtain of Green Flame (p. 157)</span>. Na konec popisu <span class="citation">T1. Gatehouse Portcullis (p. 157)</span> však přidejte tuto větu:
 >
 > <hr>
 > 
-> *The tower perches upon the lip of an overhanging cliff, which juts out across the churning fog far below.*
+> *Věž sedí na okraji převislého útesu, který vybíhá nad vířící mlhu hluboko dole.*
 > 
 > <hr>
 > 
-> In addition, increase the number of petrified vrocks to four. (If present, Kasimir can identify the demon statues as guardians that attacked him the last time he came here, animating and pursuing him when he tried to bypass the gatehouse by means of a rope.)
+> Navíc zvyšte počet zkamenělých vrocků (**vrocks**) na čtyři. (Pokud je Kasimir přítomen, pozná v sochách démonů strážce, kteří ho napadli, když tu byl naposledy – ožili a pronásledovali ho, když se pokusil strážnici obejít po laně.)
 > 
-> A player who thinks to present the *amulet of knight’s passage* while within 30 feet of the portcullis can suppress the curtain of flame for 1 minute, as described in [[Arc M - The Dragon's Manor#Argynvostova pracovna|Arc M - The Dragon's Manor]].
+> Hráč, kterého napadne předložit *amulet of knight’s passage*, když je do 30 stop od padací mříže, může plamennou clonu na 1 minutu potlačit, jak je popsáno v [[Arc M - The Dragon's Manor#Argynvostova pracovna|Oblouk M – Dračí sídlo]].
 > 
-> The guard tower of the gatehouse is as described in <span class="citation">T4. Guard Tower, Ground Floor (p. 157)</span>, <span class="citation">T4. Guard Tower, Upper Floor (p. 159)</span>, and <span class="citation">T6. Guard Tower Rooftop (p. 159)</span>.
+> Strážní věž strážnice odpovídá popisu v <span class="citation">T4. Guard Tower, Ground Floor (p. 157)</span>, <span class="citation">T4. Guard Tower, Upper Floor (p. 159)</span> a <span class="citation">T6. Guard Tower Rooftop (p. 159)</span>.
 
-The bridge beyond the gatehouse is largely as described in <span class="citation">T7. Western Arch (p. 159)</span>, <span class="citation">T8. Stone Bridge (p. 159)</span>, and <span class="citation">T9. Eastern Arch (p. 159)</span>. However, remove the description of the black-cloaked rider from the text of <span class="citation">T8. Stone Bridge (p. 159)</span>.
+Most za strážnicí do značné míry odpovídá popisu v <span class="citation">T7. Western Arch (p. 159)</span>, <span class="citation">T8. Stone Bridge (p. 159)</span> a <span class="citation">T9. Eastern Arch (p. 159)</span>. Z textu <span class="citation">T8. Stone Bridge (p. 159)</span> však odstraňte popis jezdce v černém plášti.
 
-As the players depart the bridge, read:
-
-<div class="description">
-<p>The narrow, snow-covered road hugs the mountainside as it climbs, its slope growing steeper as it approaches a small crest.</p>
-<p>To the left, the stark, gray stone of Mt. Ghakis rises far above you; to the right, the earth itself falls away, revealing a several-hundred-foot sheer drop into the misty woodlands below. In the distance to the west, you can see a river feeding into a large lake, its surface glinting a cold, steely gray.</p>
-</div>
-
-The river is the Luna River, while the lake is Lake Luna. 
-
-Fifty minutes after the players first departed the bridge, if any player has a passive Wisdom (Perception) score of 15 or greater, read:
+Když hráči opouštějí most, přečtěte:
 
 <div class="description">
-<p>Far in the distance behind and below you, the gatehouse’s bridge seems to lie like a crude matchstick across the gaping chasm below. A shape seems to be moving across it from the north.</p>
+<p>Úzká, zasněžená cesta se při stoupání tiskne k úbočí hory a její sklon je strmější, jak se blíží k malému hřebeni.</p>
+<p>Nalevo se vysoko nad vámi zvedá holý, šedý kámen hory Ghakis; napravo se země sama propadá a odhaluje několik set stop hlubokou kolmou propast do mlhavých lesů dole. V dálce na západě vidíte řeku, která se vlévá do velkého jezera, jehož hladina se chladně leskne ocelovou šedí.</p>
 </div>
 
-A player can make a DC 20 Wisdom (Perception) check to identify the shape. On a success, read:
+Řeka je řeka Luna a jezero je jezero Luna. 
+
+Padesát minut poté, co hráči opustili most, pokud má některý hráč pasivní hodnotu Wisdom (Perception) 15 nebo vyšší, přečtěte:
 
 <div class="description">
-<p>The shape is a black-cloaked rider on a charcoal-colored horse. As you watch, it crosses the halfway point of the bridge—then lifts its head slightly in your direction, as though it has noticed your gaze.</p>
+<p>Daleko za vámi a pod vámi leží most strážnice přes zející propast jako hrubá zápalka. Zdá se, že po něm od severu cosi postupuje.</p>
 </div>
 
-The rider is Rahadin, though the cloak he wears hides his features from view. Regardless of the players’ response, the rider then returns its attention to the bridge before it, vanishing from sight behind a mountain cliff upon reaching <span class="citation">T9. Eastern Arch (p. 159)</span>.
-
-> [!abstract]+ **Ambushing Rahadin**
-> If the players indicate an interest in lying in wait and ambushing the rider, Kasimir points out that the road here is far too narrow and bare to easily serve as a hiding place. "More significantly," he adds, "we appear to be on a timeline—should we fail to reach our destination, we may lose one of our number when Zarovich returns tonight." Although he notes his willingness to defer to the players’ decision, Kasimir warns them that further delays may jeopardize their mission.
->
-> If the players nonetheless attempt to find a place to ambush the rider, all members of the ambush party must make a DC 24 group Dexterity (Stealth) check. On a failure, when he arrives fifty minutes later, Rahadin detects their presence and flees in the direction from whence he came before approaching within two hundred feet. Rahadin also flees if the players attack, fighting only if cornered.
-## R4h. The Mountain Crossroad
-As the players continue up the road, read:
+Hráč může provést ověření Wisdom (Perception) se DC 20, aby ten tvar rozpoznal. Při úspěchu přečtěte:
 
 <div class="description">
-<p>The road continues to climb, the air growing colder and the wind growing harsher with each step you take. To the right, the mountain cliffs fall away into a sea of drifting mist, its gray surface broken only by the very tops of tall, ancient pines that rise from hundreds of feet below you.</p>
-<p>As you continue, the road curves with the mountainside, eventually rising to reach a narrow crossroads that stands precipitously against a sheer five-hundred-foot cliff. Here, the road splits in two; the southern branch soars along a high, craggy path that soon vanishes into a wall of mist that rises as far as the eye can see, while the northern branch switches back before curving behind a tall, icy plateau.</p>
+<p>Ten tvar je jezdec v černém plášti na koni barvy uhlu. Jak se díváte, přejede polovinu mostu – a pak mírně zvedne hlavu vaším směrem, jako by si všiml vašeho pohledu.</p>
 </div>
 
-If a player has a passive Wisdom (Perception) score of 16 or greater, add:
+Jezdec je Rahadin, ačkoli plášť, který nosí, skrývá jeho rysy. Bez ohledu na reakci hráčů jezdec pak znovu obrátí pozornost k mostu před sebou a zmizí z dohledu za horským útesem, jakmile dorazí k <span class="citation">T9. Eastern Arch (p. 159)</span>.
+
+> [!abstract]+ **Přepadení Rahadina**
+> Pokud hráči projeví zájem číhat na jezdce a přepadnout ho, Kasimir upozorní, že cesta je tu příliš úzká a holá, než aby snadno posloužila jako úkryt. „A co je důležitější,“ dodá, „zdá se, že nás tlačí čas – pokud nedorazíme do cíle, můžeme o jednoho z nás přijít, až se Zarovich dnes v noci vrátí.“ Přestože přizná, že se rozhodnutí hráčů podřídí, Kasimir je varuje, že další zdržení může ohrozit jejich výpravu.
+>
+> Pokud se hráči přesto pokusí najít místo k přepadení jezdce, musí všichni členové přepadové skupiny provést skupinové ověření Dexterity (Stealth) se DC 24. Při neúspěchu Rahadin, když o padesát minut později dorazí, jejich přítomnost odhalí a uprchne směrem, odkud přijel, ještě než se přiblíží na dvě stě stop. Rahadin uprchne i tehdy, pokud hráči zaútočí; bojuje, jen pokud je zahnán do kouta.
+## R4h. Horské rozcestí
+Jak hráči pokračují vzhůru po cestě, přečtěte:
 
 <div class="description">
-<p>You catch a flicker of movement among the cliffs, approximately one hundred feet overhead: a gray-clothed figure camouflaged against the dark stone of the mountain.</p>
+<p>Cesta dál stoupá; vzduch je s každým krokem chladnější a vítr krutější. Napravo se horské útesy propadají do moře plující mlhy, jejíž šedou hladinu narušují jen samé vrcholky vysokých, prastarých borovic, které se zvedají ze stovek stop pod vámi.</p>
+<p>Jak pokračujete, cesta se stáčí s úbočím hory a nakonec vystoupá k úzkému rozcestí, které se nebezpečně tiskne k pět set stop vysokému kolmému útesu. Tady se cesta dělí ve dví; jižní větev se vznáší po vysoké, rozeklané stezce, která brzy mizí ve stěně mlhy, jež se zvedá, kam až oko dohlédne, zatímco severní větev se stáčí v serpentinu a pak zahýbá za vysokou, zledovatělou plošinu.</p>
 </div>
 
-The figure is a male Mountain Folk scout named Kalaris (use the statistics of a **scout**, but replace the ***longbow*** with a pair of ***spears***). 
+Pokud má některý hráč pasivní hodnotu Wisdom (Perception) 16 nebo vyšší, dodejte:
 
-Kalaris has been sent from Soldav to search for Thiadicem, a Mountain Folk scout who failed to return the previous day. A player who succeeds on a DC 16 Wisdom (Perception) check can identify that the figure, which is wearing a dark gray cloak and a dark headscarf wrapped around its face, appears to have a short blade hanging from its waist and a pair of spears strapped to its back.
+<div class="description">
+<p>Mezi útesy, přibližně sto stop nad vámi, zahlédnete záblesk pohybu: postavu v šedém oděvu, splývající s tmavým kamenem hory.</p>
+</div>
 
-If a player notices Kalaris, he swiftly retreats from sight and vanishes behind the cliffs.
+Postava je zvěd Horského lidu jménem Kalaris (použijte statistiky zvěda (**scout**), ale nahraďte ***longbow*** dvojicí ***spears***). 
 
-> [!abstract]+ **Chasing Kalaris**
-> Players with means of flight or teleportation can easily find and catch Kalaris before he can lose them among the mountain ridges. If they approach within thirty feet of him and don’t try to conceal themselves, he draws one of his spears and commands them, in gruff, accented Common, to identify themselves and state their intentions.
->
-> The players can win Kalaris’s trust by mentioning their interest in Soldav, sharing their goal of defeating Strahd (who Kalaris calls "the Great Shadow"), and succeeding on a DC 20 Charisma (Persuasion) check. The check is made with advantage if the players mention their interest in restoring the Fanes of the Ladies Three, and succeeds automatically if the players show Kalaris the *Spear of the Huntress* after obtaining it from King Dostron’s tomb in [[Arc P - Ravenloft Heist]].
->
-> If the players win Kalaris’s trust, he agrees to descend the cliffs and lead them to Soldav, following the same path as Kasimir. Otherwise, if the players fail to win his trust, Kalaris brandishes his spear, insists that Soldav "has left the valley in peace since the Horned King first conquered it," and demands that the players allow him to depart in peace. 
->
-> If the players refuse to allow Kalaris to depart in peace, he turns and attempts to flee up the mountain. If Kalaris isn’t outnumbered, he hurls his spear at the player who followed him before doing so, hoping to distract or wound them.
->
-> If the players give chase, run their pursuit as described in <span class="citation">Chases (<em>Dungeon Master’s Guide</em>, (p. 252)</span>, using the **Alpine Chase Complications** table below. Due to his familiarity with the terrain, Kalaris has advantage on Dexterity (Stealth) checks made to hide while fleeing.
+Kalarise vyslali ze Soldavu hledat Thiadicema, zvěda Horského lidu, který se předchozího dne nevrátil. Hráč, který uspěje v ověření Wisdom (Perception) se DC 16, rozpozná, že postava, která má na sobě tmavě šedý plášť a tmavý šátek omotaný kolem obličeje, má zřejmě u pasu zavěšenou krátkou čepel a na zádech připoutanou dvojici kopí.
 
-> [!info]+ **Alpine Chase Complications**
-> | d20 | Complication |
+Pokud si Kalarise některý hráč všimne, rychle ustoupí z dohledu a zmizí za útesy.
+
+> [!abstract]+ **Pronásledování Kalarise**
+> Hráči, kteří umějí létat nebo se teleportovat, mohou Kalarise snadno najít a dostihnout, než se jim ztratí mezi horskými hřebeny. Pokud se k němu přiblíží na třicet stop a nesnaží se skrývat, tasí jedno ze svých kopí a drsnou, přízvukem zabarvenou obecnou řečí jim přikáže, aby se představili a vyjevili své úmysly.
+>
+> Hráči mohou získat Kalarisovu důvěru, pokud se zmíní o svém zájmu o Soldav, prozradí svůj cíl porazit Strahda (kterého Kalaris nazývá „Velkým stínem“) a uspějí v ověření Charisma (Persuasion) se DC 20. Ověření se provádí s výhodou (advantage), pokud se hráči zmíní o svém zájmu obnovit svatyně Tří paní, a uspěje automaticky, pokud hráči ukážou Kalarisovi *Kopí Lovkyně* poté, co ho získali z hrobky krále Dostrona v [[Arc P - Ravenloft Heist|Oblouk P – Loupež v Ravenloftu]].
+>
+> Pokud hráči získají Kalarisovu důvěru, souhlasí, že sleze z útesů a dovede je do Soldavu stejnou cestou jako Kasimir. Pokud jeho důvěru nezískají, Kalaris zamává kopím, trvá na tom, že Soldav „nechal údolí na pokoji od chvíle, kdy ho Rohatý král poprvé dobyl“, a žádá, aby ho hráči nechali v míru odejít. 
+>
+> Pokud hráči Kalarisovi odmítnou dovolit odejít v míru, otočí se a pokusí se uprchnout vzhůru do hor. Pokud Kalaris není v přesile, předtím ještě mrští kopím po hráči, který ho sledoval, v naději, že ho rozptýlí či zraní.
+>
+> Pokud se hráči dají do pronásledování, veďte honičku podle popisu v <span class="citation">Chases (<em>Dungeon Master’s Guide</em>, (p. 252)</span> s pomocí tabulky **Komplikace horské honičky** níže. Protože Kalaris terén dobře zná, má při útěku výhodu (advantage) při ověřeních Dexterity (Stealth) na skrytí.
+
+> [!info]+ **Komplikace horské honičky**
+> | d20 | Komplikace |
 > | :---: | :-----|
-> |1|Your foot cracks through a layer of thin ice and is caught beneath a heavy rock. Make a DC 14 Dexterity saving throw. On a failure, your speed is reduced to 0. As an action, you or another creature can make a DC 14 Strength check, freeing you on a success.|
-> |2-3| A patch of loose gravel under the snow causes you to lose your footing. Make a DC 15 Dexterity saving throw or fall prone.|
-> |4-5|Loose rocks from the cliffs above crash onto the path. Make a DC 14 Dexterity saving throw or take 2d6 bludgeoning damage and be knocked prone.|
-> |6-7|A hidden ice patch has made the ground beneath you slick. Make a DC 13 Dexterity saving throw or fall prone. If the save fails by 5 or more, you slide across the edge of the cliff and must make an additional DC 5 Dexterity saving throw, catching yourself on the edge of the cliff on a success. On a failure, you fall from the cliff and land prone on a precarious icy ledge ten feet below. (Due to its location, the ledge is buffeted by <span class="citation">strong winds (<em>Dungeon Master’s Guide</em>, p. 110)</span>.|
-> |8-10| A powerful gust of wind and snow momentarily blinds you. Make a DC 12 Constitution saving throw or be blinded and slowed until the end of your next turn. (While slowed, a creature must spend 1 extra foot of movement for every foot it moves using its speed, attack rolls against it have advantage, and it has disadvantage on Dexterity saving throws.)|
-> |11-20|No complication.|
+> |1|Noha ti prorazí vrstvu tenkého ledu a uvízne pod těžkým kamenem. Hoď si záchranu na Dexterity se DC 14. Při neúspěchu klesne tvá rychlost na 0. Ty nebo jiný tvor můžete akcí provést ověření Strength se DC 14; při úspěchu jsi volný.|
+> |2-3| Kvůli fleku sypkého štěrku pod sněhem ztratíš rovnováhu. Hoď si záchranu na Dexterity se DC 15, jinak padneš na zem (prone).|
+> |4-5|Na stezku se z útesů nahoře řítí uvolněné kameny. Hoď si záchranu na Dexterity se DC 14, jinak utrpíš 2d6 bludgeoning damage a jsi sražen na zem (prone).|
+> |6-7|Skrytá ledová plocha udělala zem pod tebou kluzkou. Hoď si záchranu na Dexterity se DC 13, jinak padneš na zem (prone). Pokud záchrana selže o 5 či více, sklouzneš přes okraj útesu a musíš si hodit další záchranu na Dexterity se DC 5; při úspěchu se zachytíš okraje útesu. Při neúspěchu spadneš z útesu a dopadneš na zem (prone) na vratkou ledovou římsu deset stop pod okrajem. (Kvůli své poloze je římsa vystavena <span class="citation">strong winds (<em>Dungeon Master’s Guide</em>, p. 110)</span>.|
+> |8-10| Mocný poryv větru a sněhu tě na okamžik oslepí. Hoď si záchranu na Constitution se DC 12, jinak jsi do konce svého příštího tahu oslepen (blinded) a zpomalen (slowed). (Zpomalený tvor musí za každou stopu pohybu svou rychlostí utratit 1 stopu pohybu navíc, hody na útok proti němu mají výhodu (advantage) a má nevýhodu (disadvantage) při záchranách na Dexterity.)|
+> |11-20|Žádná komplikace.|
 
-When the players are ready to proceed, Kasimir informs them that, according to his dreams, the northern branch leads toward their destination. If any player asks or wonders aloud about the wall of mist to the south, Kasimir replies that it is the southern border of Barovia—the Mists that keep the land entrapped in Strahd’s domain.
-## R4i. The Avalanche
-When the players continue down the north branch of the mountain crossroad, read:
-
-<div class="description">
-<p>The road doubles back over itself as it climbs; far beneath your feet, you can see the road before the crossroad clinging tightly to the mountainside, the sea of fog curling lazily a thousand feet below.</p>
-<p>It’s not long, however, before the lower road vanishes from sight once again, the high road mounting a flat, snow-covered plain. The path here is far less steep, descending into a shallow valley before rising again to cross a long, white plateau that curls around the mountain’s northwestern flank like a skirt.</p>
-<p>Five miles and more than three hours since crossing it, the tiny shape of the gatehouse bridge emerges through the fog more than one thousand feet below you, the long, gray ribbon of the Luna River twisting beneath it even further below. The road, however, continues around the base of the mountain’s northwest peak, the icy plain narrowing once again to a thin, treacherous path that snakes beneath Ghakis’s northern cliffs.</p>
-<p>One hundred feet ahead, the road curves with the mountainside, curling right toward the mountain peak before swerving left again and vanishing around a bend another hundred feet away. Where the road swerves, you can just faintly see a dark void in the rocky cliffs—a cave.</p>
-</div>
-
-Pause and allow the players a moment to respond. After they have done so, or if no players respond, continue:
+Když jsou hráči připraveni pokračovat, Kasimir jim oznámí, že podle jeho snů vede k cíli severní větev. Pokud se některý hráč zeptá na stěnu mlhy na jihu nebo nahlas uvažuje, co to je, Kasimir odpoví, že je to jižní hranice Barovie – Mlhy, které drží zemi uvězněnou ve Strahdově panství.
+## R4i. Lavina
+Když hráči pokračují severní větví horského rozcestí, přečtěte:
 
 <div class="description">
-<p>The wind suddenly shifts, changing direction from north to south. Far below, a flock of small birds takes off from a lower mountain cliff, their cries echoing across the cliffs as they fly north—away from the mountain.</p>
+<p>Cesta se při stoupání stáčí zpět sama nad sebe; hluboko pod nohama vidíte cestu před rozcestím, která se úzce tiskne k úbočí hory, a moře mlhy, které se líně vlní tisíc stop pod vámi.</p>
+<p>Nedlouho poté však dolní cesta znovu zmizí z dohledu a horní cesta vystoupá na plochou, zasněženou pláň. Stezka je tu mnohem méně strmá; klesá do mělkého údolí a pak znovu stoupá přes dlouhou, bílou plošinu, která se ovíjí kolem severozápadního úbočí hory jako sukně.</p>
+<p>Pět mil a víc než tři hodiny od chvíle, kdy jste ho přešli, se mlhou víc než tisíc stop pod vámi vynoří drobný tvar mostu strážnice a ještě hlouběji pod ním se vine dlouhá, šedá stuha řeky Luny. Cesta však pokračuje kolem úpatí severozápadního vrcholu hory a ledová pláň se znovu zužuje v tenkou, zrádnou stezku, která se plazí pod severními útesy Ghakis.</p>
+<p>Sto stop před vámi se cesta stáčí s úbočím hory – zahýbá doprava k vrcholu hory a pak znovu doleva, kde o dalších sto stop dál mizí za zatáčkou. Tam, kde cesta zahýbá, sotva rozeznáte ve skalnatých útesech temnou prázdnotu – jeskyni.</p>
 </div>
 
-A player with a passive Wisdom (Perception) score of 15 or greater hears a deep, muted thud reverberate from the mountainside above them—as if the mountain itself is exhaling and shifting beneath the weight of the snow upon it. (If Kalaris is accompanying the players, he hears the thud and warns them that the "mountain is shifting" above them. He advises the players to move quickly to safety—either into the cave or, if the players feel confident in their swiftness, past the avalanche zone entirely.)
-
-One round later, each player hears a distant, sharp crack pierce the air. Continue:
+Odmlčte se a dopřejte hráčům chvíli na reakci. Až zareagují, nebo pokud nezareaguje žádný hráč, pokračujte:
 
 <div class="description">
-<p>For a moment, the world seems to hold its breath. Then, far above, a low rumbling fills the air, like a thousand stones shifting all at once. The sound swells to a distant growl, deep and resonant, as though something massive has awoken from deep within the mountain.</p>
+<p>Vítr se náhle otočí a místo od severu vane od jihu. Hluboko dole vzlétne z nižšího horského útesu hejno malých ptáků; jejich křik se rozléhá po útesech, jak letí na sever – pryč od hory.</p>
 </div>
 
-The players each have one round to react. When the round ends, the avalanche begins. Read:
+Hráč s pasivní hodnotou Wisdom (Perception) 15 nebo vyšší uslyší z úbočí hory nad sebou hluboké, tlumené zadunění – jako by sama hora vydechla a pohnula se pod tíhou sněhu, který na ní leží. (Pokud hráče doprovází Kalaris, zadunění uslyší a varuje je, že se nad nimi „hora pohybuje“. Poradí hráčům, aby se rychle dostali do bezpečí – buď do jeskyně, nebo, pokud si hráči věří ve své rychlosti, úplně mimo dosah laviny.)
+
+O jedno kolo později uslyší každý hráč, jak vzduch prořízne vzdálené, ostré prasknutí. Pokračujte:
 
 <div class="description">
-<p>The growl bursts into a thunderous roar, the slope above giving way with a deafening crash. Snow and ice break free in waves, toppling trees and stone formations alike, as a section of the mountain thunders down toward you.</p>
+<p>Na okamžik jako by svět zadržel dech. Pak vysoko nahoře naplní vzduch hluboké dunění, jako by se naráz pohnulo tisíc kamenů. Zvuk zesílí ve vzdálené vrčení, hluboké a zvučné, jako by se v hlubinách hory probudilo cosi obrovského.</p>
 </div>
 
-Have the players roll initiative. Set the players’ starting location as follows:
+Každý hráč má jedno kolo na reakci. Když kolo skončí, lavina se dá do pohybu. Přečtěte:
 
-* If the players haven’t moved from their initial position, they begin one hundred feet from the cave.
-* For each round that the players have walked toward the cave, they begin fifteen feet closer to the cave. (For example, if the players began walking upon hearing the crack, they begin eighty-five feet from the cave.)
-* For each round that the players have run toward the cave, they begin thirty feet closer to the cave. (For example, if the players began running upon hearing the crack, they begin seventy feet from the cave.)
+<div class="description">
+<p>Vrčení přeroste v hromový řev a svah nad vámi s ohlušujícím rachotem povolí. Sníh a led se utrhnou ve vlnách a vyvracejí stromy i skalní útvary, jak se na vás řítí celý kus hory.</p>
+</div>
 
-A player who succeeds on a DC 10 Intelligence (Investigation) check predicts that the avalanche will likely impact a section of the road from three hundred feet behind them to two hundred feet ahead of them. A player who succeeds on a DC 10 Intelligence (Survival) check predicts that, due to the angle of the mountain above them, the cave is likely to provide a safe refuge from the avalanche’s path—though it’s likely that the avalanche will block off this entrance to the cave once it’s impacted.
+Nechte hráče hodit na iniciativu. Výchozí polohu hráčů určete takto:
 
-> [!info]+ **Escaping the Avalanche**
-> Due to the width and placement of the avalanche, it can’t be escaped by fleeing in the direction the players came. To avoid it, the players must either seek refuge in the cave, outrun the avalanche, or escape the avalanche by magical means (e.g., flight).
+* Pokud se hráči ze své původní polohy nepohnuli, začínají sto stop od jeskyně.
+* Za každé kolo, kdy hráči šli k jeskyni, začínají o patnáct stop blíž k jeskyni. (Pokud například hráči vyrazili, když uslyšeli prasknutí, začínají osmdesát pět stop od jeskyně.)
+* Za každé kolo, kdy hráči k jeskyni běželi, začínají o třicet stop blíž k jeskyni. (Pokud například hráči začali běžet, když uslyšeli prasknutí, začínají sedmdesát stop od jeskyně.)
 
-> [!warning]+ **Heavy Snow**
-> Remember that, due to the heavy snow that covers it, the road is difficult terrain.
+Hráč, který uspěje v ověření Intelligence (Investigation) se DC 10, předpoví, že lavina nejspíš zasáhne úsek cesty od tří set stop za nimi do dvou set stop před nimi. Hráč, který uspěje v ověření Intelligence (Survival) se DC 10, předpoví, že kvůli sklonu hory nad nimi poskytne jeskyně nejspíš bezpečné útočiště před drahou laviny – ačkoli je pravděpodobné, že lavina po dopadu tento vchod do jeskyně zatarasí.
 
-> [!lore]+ **The Will of Strahd**
-> Strahd has sent the avalanche to test the players’ speed and ingenuity, weaken them in advance of his visit the next night, and drive them into the cave, where he has hidden the *shard of the Vampyr* for them to find.
+> [!info]+ **Útěk před lavinou**
+> Kvůli šířce a poloze laviny jí nelze uniknout útěkem tím směrem, odkud hráči přišli. Aby se jí vyhnuli, musí hráči buď hledat útočiště v jeskyni, lavinu předběhnout, nebo jí uniknout magickými prostředky (např. letem).
 
-The avalanche begins eight hundred feet above the players. At initiative count 0 of each round, the avalanche advances as follows:
+> [!warning]+ **Hluboký sníh**
+> Pamatujte, že kvůli hlubokému sněhu, který ji pokrývá, je cesta náročným terénem (difficult terrain).
 
-* **Round One.** The avalanche descends one hundred feet, ending seven hundred feet above the players. A player with a passive Wisdom (Perception) score of 14 or greater notices that the avalanche appears to be accelerating in speed.
-* **Round Two.** The avalanche descends two hundred feet, ending five hundred feet above the players. A player with a passive Wisdom (Perception) score of 10 or greater notices that the avalanche appears to be accelerating in speed.
-* **Round Three.** The avalanche descends three hundred feet, ending two hundred feet above the players. 
-* **Round Four.** The avalanche impacts the road. Each creature on the road must make a DC 25 Strength saving throw, taking 33 (6d10) bludgeoning damage on a failure, or half as much on a success. On a failure, a creature is swept off of the cliff by the avalanche and immediately falls fifty feet. While caught in the avalanche, a creature is blinded and restrained.
-* **Round Five.** The avalanche, and each creature caught in it, plummets through the air and lands on a snowy mountain precipice one thousand feet below. Each creature caught in the avalanche takes 70 (20d6) bludgeoning damage and is buried beneath the snow. (See **Caught in the Avalanche** below.)
+> [!lore]+ **Strahdova vůle**
+> Strahd seslal lavinu, aby vyzkoušel rychlost a důvtip hráčů, oslabil je před svou návštěvou příští noci a zahnal je do jeskyně, kde pro ně ukryl *shard of the Vampyr*, aby ho našli.
 
-If the players flee the avalanche on foot, run their escape from the avalanche as described in <span class="citation">Chases (<em>Dungeon Master’s Guide</em>, (p. 252)</span>, using the following **Alpine Chase Complications** table:
+Lavina začíná osm set stop nad hráči. Na iniciativě 0 každého kola postupuje lavina takto:
 
-| d20 | Complication |
+* **První kolo.** Lavina sestoupí o sto stop a skončí sedm set stop nad hráči. Hráč s pasivní hodnotou Wisdom (Perception) 14 nebo vyšší si všimne, že lavina zřejmě zrychluje.
+* **Druhé kolo.** Lavina sestoupí o dvě stě stop a skončí pět set stop nad hráči. Hráč s pasivní hodnotou Wisdom (Perception) 10 nebo vyšší si všimne, že lavina zřejmě zrychluje.
+* **Třetí kolo.** Lavina sestoupí o tři sta stop a skončí dvě stě stop nad hráči. 
+* **Čtvrté kolo.** Lavina dopadne na cestu. Každý tvor na cestě si musí hodit záchranu na Strength se DC 25; při neúspěchu utrpí 33 (6d10) bludgeoning damage, při úspěchu polovinu. Při neúspěchu lavina tvora smete z útesu a ten okamžitě padá padesát stop. Tvor zachycený lavinou je oslepen (blinded) a zadržen (restrained).
+* **Páté kolo.** Lavina se i se všemi tvory, které zachytila, zřítí vzduchem a dopadne na zasněženou horskou římsu tisíc stop pod cestou. Každý tvor zachycený lavinou utrpí 70 (20d6) bludgeoning damage a je pohřben pod sněhem. (Viz **Pohřbeni lavinou** níže.)
+
+Pokud hráči před lavinou prchají po svých, veďte jejich útěk podle popisu v <span class="citation">Chases (<em>Dungeon Master’s Guide</em>, (p. 252)</span> s pomocí této tabulky **Komplikace horské honičky**:
+
+| d20 | Komplikace |
 | :---: | :-----|
-|1|Your foot cracks through a layer of thin ice and is caught beneath a heavy rock. Make a DC 14 Dexterity saving throw. On a failure, your speed is reduced to 0. As an action, you or another creature can make a DC 14 Strength check, freeing you on a success.|
-|2-3| A patch of loose gravel under the snow causes you to lose your footing. Make a DC 15 Dexterity saving throw or fall prone.|
-|4-5|Loose rocks from the cliffs above crash onto the path. Make a DC 14 Dexterity saving throw or take 2d6 bludgeoning damage and be knocked prone.|
-|6-7|A hidden ice patch has made the ground beneath you slick. Make a DC 13 Dexterity saving throw or fall prone. If the save fails by 5 or more, you slide across the edge of the cliff and must make an additional DC 5 Dexterity saving throw, catching yourself on the edge of the cliff on a success. On a failure, you fall from the cliff and land prone on a precarious icy ledge ten feet below. (Due to its location, the ledge is buffeted by <span class="citation">strong winds (<em>Dungeon Master’s Guide</em>, p. 110)</span>.|
-|8-10| A powerful gust of wind and snow momentarily blinds you. Make a DC 12 Constitution saving throw or be blinded and slowed until the end of your next turn. (While slowed, a creature must spend 1 extra foot of movement for every foot it moves using its speed, attack rolls against it have advantage, and it has disadvantage on Dexterity saving throws.)|
-|11-20|No complication.|
+|1|Noha ti prorazí vrstvu tenkého ledu a uvízne pod těžkým kamenem. Hoď si záchranu na Dexterity se DC 14. Při neúspěchu klesne tvá rychlost na 0. Ty nebo jiný tvor můžete akcí provést ověření Strength se DC 14; při úspěchu jsi volný.|
+|2-3| Kvůli fleku sypkého štěrku pod sněhem ztratíš rovnováhu. Hoď si záchranu na Dexterity se DC 15, jinak padneš na zem (prone).|
+|4-5|Na stezku se z útesů nahoře řítí uvolněné kameny. Hoď si záchranu na Dexterity se DC 14, jinak utrpíš 2d6 bludgeoning damage a jsi sražen na zem (prone).|
+|6-7|Skrytá ledová plocha udělala zem pod tebou kluzkou. Hoď si záchranu na Dexterity se DC 13, jinak padneš na zem (prone). Pokud záchrana selže o 5 či více, sklouzneš přes okraj útesu a musíš si hodit další záchranu na Dexterity se DC 5; při úspěchu se zachytíš okraje útesu. Při neúspěchu spadneš z útesu a dopadneš na zem (prone) na vratkou ledovou římsu deset stop pod okrajem. (Kvůli své poloze je římsa vystavena <span class="citation">strong winds (<em>Dungeon Master’s Guide</em>, p. 110)</span>.|
+|8-10| Mocný poryv větru a sněhu tě na okamžik oslepí. Hoď si záchranu na Constitution se DC 12, jinak jsi do konce svého příštího tahu oslepen (blinded) a zpomalen (slowed). (Zpomalený tvor musí za každou stopu pohybu svou rychlostí utratit 1 stopu pohybu navíc, hody na útok proti němu mají výhodu (advantage) a má nevýhodu (disadvantage) při záchranách na Dexterity.)|
+|11-20|Žádná komplikace.|
 
-> [!warning]+ **Rolling Complications**
-> Remember that players roll complications at the end of their turns, and that a rolled complication affects the next player in initiative order—not the player who rolled it.
+> [!warning]+ **Házení komplikací**
+> Pamatujte, že hráči házejí na komplikace na konci svých tahů a že komplikace, která padne, postihne dalšího hráče v pořadí iniciativy – nikoli hráče, který na ni hodil.
 
-During the chase, the players’ NPC companions act as follows, modifying their behavior as-needed should a player require assistance:
+Během honičky jednají spojenecká NPC hráčů takto, přičemž své chování podle potřeby upraví, pokud některý hráč potřebuje pomoc:
 
-* **Ireena.** Each turn, Ireena uses her ***cunning action*** to take the Dash action as a bonus action, then uses her action to Dash an additional time.
-* **Ezmerelda.** Ezmerelda takes the Dash action each turn. If she runs out of Dashes, she casts *zephyr strike* as a bonus action, then uses her action to attack the "air" in front of her in order to increase her movement speed.
-* **Kasimir.** Kasimir casts _misty step_ as a bonus action each turn.
+* **Ireena.** Každý tah použije Ireena svou ***cunning action*** k bonusové akci Dash a pak svou akcí provede Dash ještě jednou.
+* **Ezmerelda.** Ezmerelda každý tah provede akci Dash. Pokud jí Dashe dojdou, sešle bonusovou akcí *zephyr strike* a pak svou akcí zaútočí na „vzduch“ před sebou, aby zvýšila svou rychlost pohybu.
+* **Kasimir.** Kasimir každý tah sešle bonusovou akcí _misty step_.
 
-If the players outrun the avalanche or escape it by magical means (e.g., flight), continue to [[#R5. Soldav]]. If the players sought refuge in the cave, continue to [[#R4j. The Bodaks’ Lair]].
+Pokud hráči lavinu předběhnou nebo jí uniknou magickými prostředky (např. letem), pokračujte k [[#R5. Soldav|R5. Soldav]]. Pokud hráči hledali útočiště v jeskyni, pokračujte k [[#R4j. Doupě bodaků|R4j. Doupě bodaků]].
 
-> [!abstract]+ **Caught in the Avalanche**
-> If any players were caught in the avalanche and fell from the cliff to the precipice below, their bodies lie buried beneath 14 (4d6) feet of snow and debris. While buried in this way, a creature is blinded, restrained, deafened, and can’t breathe. (See <span class="citation">Suffocating (<em>Player’s Handbook</em>, p. 183)</span>.
+> [!abstract]+ **Pohřbeni lavinou**
+> Pokud lavina zachytila některé hráče a ti spadli z útesu na římsu pod ním, leží jejich těla pohřbená pod 14 (4d6) stopami sněhu a suti. Takto pohřbený tvor je oslepen (blinded), zadržen (restrained), ohlušen (deafened) a nemůže dýchat. (Viz <span class="citation">Suffocating (<em>Player’s Handbook</em>, p. 183)</span>.
 >
-> If a player survived the impact, they can attempt a DC 15 Strength (Athletics) check to attempt to dig their way out of the avalanche. On a success, they successfully dig 3 (1d6) feet upward through the compacted snow. If the check fails by 10 or more, the player destabilizes the snow above them, burying them beneath an additional 2 (1d4) feet of snow.
+> Pokud hráč dopad přežil, může se pokusit vyhrabat z laviny ověřením Strength (Athletics) se DC 15. Při úspěchu se prokope o 3 (1d6) stopy vzhůru udusaným sněhem. Pokud ověření selže o 10 či více, rozvíří hráč sníh nad sebou a ten ho pohřbí pod dalšími 2 (1d4) stopami sněhu.
 >
-> Three rounds after the players first fall from the cliff, two Mountain Folk **berserkers** named Zia and Corylla approach the fallen snow and begin to dig them out using the flat sides of their stone greataxes. (Zia and Corylla hope to rescue the players if they’re still alive, and loot their bodies if not.) Each round Zia and Corylla dig through the snow, they each remove 3 (1d6) feet of snow above a player’s fallen form, removing 5 (1d10) feet instead if working together.
+> Tři kola poté, co hráči poprvé spadnou z útesu, se k napadanému sněhu přiblíží dvě berserkry Horského lidu (**berserkers**) jménem Zia a Corylla a začnou hráče vyhrabávat plochými stranami svých kamenných obouručních seker. (Zia a Corylla doufají, že hráče zachrání, pokud jsou ještě naživu, a pokud ne, že oberou jejich těla.) Každé kolo, kdy Zia a Corylla kopou ve sněhu, odstraní každá 3 (1d6) stopy sněhu nad tělem padlého hráče; pokud pracují společně, odstraní místo toho 5 (1d10) stop.
 >
-> If they find the players alive, Zia and Corylla haul them roughly onto the snow. Zia then gruffly thrusts the point of her greataxe toward them and demands to know "what could bring Barovians to the shoulders of Sarmizegetusa." (If asked, Zia can explain that "Sarmizegetusa" is her people’s ancient name for the mountain—what the Barovians call "Mount Ghakis").
+> Pokud najdou hráče živé, Zia a Corylla je hrubě vytáhnou na sníh. Zia pak na ně bručivě namíří hrot své sekery a žádá, aby jí řekli, „co by mohlo přivést Barovany na ramena Sarmizegetusy“. (Na požádání může Zia vysvětlit, že „Sarmizegetusa“ je prastaré jméno, jímž její lid nazývá horu – tu, kterou Barované nazývají „horou Ghakis“.)
 >
-> Once they’ve rescued any players (or looted the bodies), Zia and Corylla prefer to direct the players toward a ridge that will lead them down to the swamp below, then depart quietly back into the mountains.  The players can win their trust by mentioning their interest in Soldav, sharing their goal of defeating Strahd (who Zia and Corylla call "the Great Shadow"), and succeeding on a DC 20 Charisma (Persuasion) check. The check is made with advantage if the players mention their interest in restoring the Fanes of the Ladies Three, and succeeds automatically if the players show Zia and Corylla the Spear of the Huntress after obtaining it from King Dostron’s tomb in [[Arc P - Ravenloft Heist]].
+> Jakmile zachrání případné hráče (nebo oberou těla), Zia a Corylla nejraději hráče nasměrují k hřebeni, který je dovede dolů do bažiny pod horou, a pak se tiše vrátí do hor.  Hráči mohou získat jejich důvěru, pokud se zmíní o svém zájmu o Soldav, prozradí svůj cíl porazit Strahda (kterého Zia a Corylla nazývají „Velkým stínem“) a uspějí v ověření Charisma (Persuasion) se DC 20. Ověření se provádí s výhodou (advantage), pokud se hráči zmíní o svém zájmu obnovit svatyně Tří paní, a uspěje automaticky, pokud hráči ukážou Zie a Corylle Kopí Lovkyně poté, co ho získali z hrobky krále Dostrona v [[Arc P - Ravenloft Heist|Oblouk P – Loupež v Ravenloftu]].
 >
-> If the players win Zia and Corylla’s trust, they agree to lead them up the cliffs to Soldav, following a secret path along the ridges known only to the Mountain Folk. Otherwise, if the players fail to win their trust, the two women brandish their greataxes and warn the players to "leave them alone, unless they want to be thrown back in the snow." 
+> Pokud hráči získají důvěru Zii a Corylly, souhlasí, že je dovedou po útesech vzhůru do Soldavu tajnou stezkou po hřebenech, kterou zná jen Horský lid. Pokud jejich důvěru nezískají, obě ženy zamávají sekerami a varují hráče, aby „je nechali na pokoji, pokud nechtějí, aby je hodily zpátky do sněhu“. 
 >
-> If the players attempt to pursue them despite their warnings, Zia and Corylla attack them with ***unarmed strikes***, attempting to knock them out before departing. If their efforts are unsuccessful, or if they’re outnumbered, the two women instead turn and flee toward the mountain. 
+> Pokud se je hráči přes jejich varování pokusí pronásledovat, Zia a Corylla na ně zaútočí ***unarmed strikes*** a pokusí se je omráčit, než odejdou. Pokud jejich snaha neuspěje nebo pokud jsou v menšině, obě ženy se místo toho otočí a prchnou k hoře. 
 >
-> If the players give chase, run their pursuit as described in <span class="citation">Chases (<em>Dungeon Master’s Guide</em>, (p. 252)</span>, using the Alpine Chase Complications table below. Due to their familiarity with the terrain, Zia and Corylla have advantage on Dexterity (Stealth) checks made to hide while fleeing.
-## R4j. The Bodaks’ Lair
-If the players enter the cave, read:
+> Pokud se hráči dají do pronásledování, veďte honičku podle popisu v <span class="citation">Chases (<em>Dungeon Master’s Guide</em>, (p. 252)</span> s pomocí tabulky Komplikace horské honičky níže. Protože Zia a Corylla terén dobře znají, mají při útěku výhodu (advantage) při ověřeních Dexterity (Stealth) na skrytí.
+## R4j. Doupě bodaků
+Pokud hráči vstoupí do jeskyně, přečtěte:
 
 <div class="description">
-<p>The cave entrance leads to a small, rocky chamber no more than twenty feet across. A narrow natural corridor splits from the chamber’s right side, bending further into the depths of the mountain before winding out of sight.</p>
+<p>Vstup do jeskyně ústí do malé skalnaté komory, jež nemá víc než dvacet stop napříč. Z pravé strany komory se odděluje úzká přírodní chodba, která se stáčí hlouběji do nitra hory, až se ztrácí z dohledu.</p>
 </div>
 
 ![[Bodak_Lair_4k_NoGrid_60x40_68PPI_Gloom.png]]
 
 ![[Bodak_Lair_Labeled.jpg]]
-<span class="credit">"Bodak Lair" by DM Andy Maps. High resolution versions available <a href="https://www.patreon.com/posts/public-version-120933240">here!</a></span>
+<span class="credit">„Doupě bodaků“ – autor: DM Andy Maps. Verze ve vysokém rozlišení najdete <a href="https://www.patreon.com/posts/public-version-120933240">zde!</a></span>
 
-> [!lore]+ **The Bodaks**
-> Several decades ago, two siblings bearing amber shards named Cassius and Deirdre found their way through the Mists into Barovia. Their shards led them to the Amber Temple, where they accepted the dark gift of the vestige Sykane, the Soul Hungerer in order to resurrect their mother. Both succumbed to Sykane’s corruption, however, transforming into dark, twisted husks with the statistics of **bodaks** before they could escape the mountain or Mists. 
+> [!lore]+ **Bodakové**
+> Před několika desetiletími našli dva sourozenci nesoucí jantarové střepy, Cassius a Deirdre, cestu skrze Mlhy do Barovie. Jejich střepy je dovedly k Jantarovému chrámu, kde přijali temný dar pozůstatku Sykane, Hladovitele duší, aby vzkřísili svou matku. Oba však podlehli Sykanině zkaženosti a dřív, než stačili uniknout z hory či z Mlh, se proměnili v temné, zkroucené schránky se statistikami bodaků (**bodaks**).
 >
-> Cassius and Deirdre still linger in this cave today, each having claimed a separate chamber as their "nest." Though the natural chimney in [[#The Trash Heap]] connects their cavern to [[#R4k. The Ice Caves]], the **shoosuva** that dwells there is too large to descend the chimney to the bodaks’ cave, while the bodaks have no interest in contesting the shoosuva’s territory.
+> Cassius a Deirdre v této jeskyni přebývají dodnes a každý si zabral samostatnou komoru jako své „hnízdo“. Přestože přírodní komín ve [[#Smetiště|Smetiště]] spojuje jejich jeskyni s [[#R4k. Ledové jeskyně|R4k. Ledové jeskyně]], shoosuva (**shoosuva**), která tam sídlí, je příliš velká, aby komínem sestoupila do jeskyně bodaků, a bodakové zase nemají zájem s ní o její území soupeřit.
 >
-> The first time the players observe a bodak’s full form, read:
+> Když hráči poprvé spatří bodaka v celé jeho podobě, přečtěte:
 >
 > <hr>
 >
-> *Ragged, filthy robes cloak this creature’s hunched, skeletal frame. Its arms and legs are long, thin, and bony, ending in elongated, claw-like fingers and twisted, knobbly feet. Its head is a hollow, mask-like visage, its mouth a gaping black maw and its eyes a pair of voidlike sockets.*
+> *Shrbenou, kostlivou postavu tohoto tvora halí otrhané, špinavé roucho. Jeho paže a nohy jsou dlouhé, tenké a kostnaté a končí protáhlými prsty podobnými drápům a zkroucenými, hrbolatými chodidly. Jeho hlava je dutá tvář připomínající masku, ústa zející černý jícen a oči dvojice důlků prázdných jako bezedná nicota.*
 
-> [!info]+ **Disturbing the Bodaks**
-> If the players declare an intention to move quietly down the corridor and succeed on a DC 15 group Dexterity (Stealth) check, the two **bodaks** are dormant when the players first enter. If the players don’t declare such an intention, or if the players fail the check, the bodaks are active when the players first enter.
+> [!info]+ **Vyrušení bodaků**
+> Pokud hráči ohlásí, že chtějí chodbou postupovat potichu, a uspějí ve skupinovém ověření Dexterity (Stealth) se DC 15, oba bodakové (**bodaks**) při prvním vstupu hráčů dřímají. Pokud hráči takový úmysl neohlásí nebo v ověření neuspějí, jsou bodakové při prvním vstupu hráčů bdělí.
 
-> [!info]+ **The Stalking Bodaks**
-> When dormant, the bodak that was once Cassius dwells in [[#The Western Nest]], while the bodak that was once Deirdre dwells in [[#The Room of Regret]].
+> [!info]+ **Slídící bodakové**
+> Když dřímají, bodak, jímž býval Cassius, přebývá v [[#Západní hnízdo|Západní hnízdo]], kdežto bodak, jímž bývala Deirdre, přebývá v [[#Komnata lítosti|Komnata lítosti]].
 >
-> If the siblings are active, their location constantly shifts as they attempt to corner the players. For example, their locations might change as follows as the players progress through the cavern:
-> * When the players first enter[[#The Junction]], Cassius peers into [[#The Trash Heap]], while Deirdre enters [[#The Amber Shrine]].
-> * If the players proceed to [[#The Room of Regret]] or [[#The Trash Heap]], Cassius returns to [[#The Western Nest]] and Deirdre enters [[#The Junction]], cutting off the players’ exit. If the players then attempt to ascend [[#The Trash Heap]], the bodaks attack. Otherwise, if the players subsequently proceed to [[#The Western Nest]], Cassius retreats to [[#The Room of Regret]], while Deirdre advances to [[#The Trash Heap]].
-> * If the players proceed to [[#The Amber Shrine]], Deirdre returns to [[#The Eastern Nest]] and Cassius enters [[#The Junction]], cutting off the players’ exit. If the players subsequently proceed to [[#The Eastern Nest]], Deirdre retreats to [[#The Room of Regret]], while Cassius advances to [[#The Amber Shrine]].
+> Pokud jsou sourozenci bdělí, jejich poloha se neustále mění, jak se snaží hráče zahnat do kouta. Jejich poloha se například může s postupem hráčů jeskyní měnit takto:
+> * Když hráči poprvé vstoupí na [[#Křižovatka|Křižovatka]], Cassius nahlíží do [[#Smetiště|Smetiště]], kdežto Deirdre vstoupí do [[#Jantarová svatyně|Jantarová svatyně]].
+> * Pokud hráči pokračují do [[#Komnata lítosti|Komnata lítosti]] nebo do [[#Smetiště|Smetiště]], Cassius se vrátí do [[#Západní hnízdo|Západní hnízdo]] a Deirdre vstoupí na [[#Křižovatka|Křižovatka]], čímž hráčům odřízne ústup. Pokud se pak hráči pokusí vyšplhat ze [[#Smetiště|Smetiště]], bodakové zaútočí. Jinak, pokud hráči následně pokračují do [[#Západní hnízdo|Západní hnízdo]], Cassius se stáhne do [[#Komnata lítosti|Komnata lítosti]], kdežto Deirdre postoupí na [[#Smetiště|Smetiště]].
+> * Pokud hráči pokračují do [[#Jantarová svatyně|Jantarová svatyně]], Deirdre se vrátí do [[#Východní hnízdo|Východní hnízdo]] a Cassius vstoupí na [[#Křižovatka|Křižovatka]], čímž hráčům odřízne ústup. Pokud hráči následně pokračují do [[#Východní hnízdo|Východní hnízdo]], Deirdre se stáhne do [[#Komnata lítosti|Komnata lítosti]], kdežto Cassius postoupí do [[#Jantarová svatyně|Jantarová svatyně]].
 >
-> No matter what, the bodaks activate their ***auras of annihilation*** if the players (1) enter [[#The Western Nest]], (2) enter [[#The Eastern Nest]], or (3) attempt to ascend [[#The Trash Heap]]. (See **Fighting the Bodaks** below for more information.)
+> Ať se děje cokoli, bodakové aktivují své ***auras of annihilation***, pokud hráči (1) vstoupí do [[#Západní hnízdo|Západní hnízdo]], (2) vstoupí do [[#Východní hnízdo|Východní hnízdo]] nebo (3) se pokusí vyšplhat ze [[#Smetiště|Smetiště]]. (Více informací viz **Boj s bodaky** níže.)
 >
-> Each time a bodak enters or exits a chamber adjacent to the players, a player with a passive Wisdom (Perception) score of 16 or greater hears a quiet shuffling noise echo from that chamber’s direction.
+> Pokaždé, když bodak vstoupí do komory sousedící s hráči nebo ji opustí, uslyší hráč s pasivní hodnotou Wisdom (Perception) 16 nebo vyšší, jak se z jejího směru ozývá tiché šoupání.
 
-> [!info]+ **Fighting the Bodaks**
-> Cassius and Deirdre have the statistics of **bodaks** (<span class="citation">Mordenkainen Presents: Monsters of the Multiverse, p. 64</span>), but with the following changes:
-> * Increase each bodak’s hit points to 136 (21d8 + 42).
-> * Give each bodak the following action: "***Multiattack.*** The bodak attacks twice with its fist."
-> * A creature that fails its saving throw against a bodak's ***death gaze*** by 5 or more is reduced to half its current hit points (rounded up), rather than 0.
+> [!info]+ **Boj s bodaky**
+> Cassius a Deirdre mají statistiky bodaků (**bodaks**) (<span class="citation">Mordenkainen Presents: Monsters of the Multiverse, p. 64</span>), ale s následujícími změnami:
+> * Zvyšte HP každého bodaka na 136 (21d8 + 42).
+> * Dejte každému bodakovi následující akci: „***Multiattack.*** Bodak zaútočí dvakrát pěstí.“
+> * Tvor, který neuspěje v záchranném hodu proti bodakově ***death gaze*** o 5 nebo více, klesne na polovinu svých současných HP (zaokrouhleno nahoru), a ne na 0.
 >
-> If the bodaks encounter the players while dormant, each bodak uses its first bonus action to activate its ***aura of annihilation***. It then uses its ***multiattack*** if any player is within melee range, and its ***withering gaze*** otherwise.
+> Pokud bodakové narazí na hráče, když dřímají, použije každý bodak svou první bonusovou akci k aktivaci své ***aura of annihilation***. Pak použije svůj ***multiattack***, pokud je některý hráč na dosah boje zblízka, a jinak svůj ***withering gaze***.
 >
-> If the bodaks corner the players while active (i.e., after the players have entered [[#The Eastern Nest]] or [[#The Western Nest]], or as the players first attempt to ascend the chimney in [[#The Trash Heap]]), each bodak quietly activates its ***aura of annihilation*** from a separate adjacent room and waits for the players to die. (Because a bodak’s ***aura of annihilation*** is an aura, rather than a spell or attack, the damage dealt by the aura spreads around corners.) 
+> Pokud bodakové zaženou hráče do kouta, když jsou bdělí (tj. poté, co hráči vstoupili do [[#Východní hnízdo|Východní hnízdo]] nebo do [[#Západní hnízdo|Západní hnízdo]], nebo když se hráči poprvé pokusí vyšplhat komínem ve [[#Smetiště|Smetiště]]), každý bodak potichu aktivuje svou ***aura of annihilation*** z jiné sousední místnosti a čeká, až hráči zemřou. (Protože bodakova ***aura of annihilation*** je aura, a nikoli kouzlo či útok, šíří se zranění, které aura způsobuje, i za rohy.)
 >
-> If the players subsequently pursue and attack either bodak, the bodak uses its ***withering gaze*** and retreats to a new room on its turn, hoping to avoid the players’ attacks until they succumb to its ***aura of annihilation***.
+> Pokud hráči následně některého z bodaků pronásledují a napadnou, bodak použije svůj ***withering gaze*** a ve svém tahu ustoupí do jiné místnosti v naději, že se útokům hráčů vyhne, dokud nepodlehnou jeho ***aura of annihilation***.
 > 
-> The first time a bodak activates its ***aura of annihilation***, read:
+> Když bodak poprvé aktivuje svou ***aura of annihilation***, přečtěte:
 >
 > <hr>
 > 
-> *The room darkens, the temperature plummeting as a dull, low hum resonates through the air. An unnatural, bone-chilling cold suddenly gnaws against your flesh, even as the bitter scents of ash and decay claw at your throats and lungs.*
+> *Místnost potemní a teplota prudce klesne, zatímco vzduchem se rozezní tupé, hluboké hučení. Do vašeho masa se náhle zahryzne nepřirozený chlad, který mrazí až do morku kostí, a hořký pach popela a rozkladu vám drásá hrdla a plíce.*
 >
-> *Shadows gather, slithering across the ground and creeping up the walls as colors fade to shades of pale, lifeless gray. All around you, the warmth and light of the world seem to seep away—as though drawn into a cold and distant void.*
+> *Stíny se shlukují, plazí se po zemi a šplhají po stěnách, zatímco barvy blednou do odstínů mdlé, mrtvé šedi. Všude kolem vás jako by teplo a světlo světa prosakovaly pryč – jako by je vsávala studená, vzdálená prázdnota.*
 
-> [!combat]- **Combat - The Bodak's Lair**  
-> **Combat Level**: Bruising 
-> **Expected Character Level**: 8
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
-> **Expected HP Consumption:** 30%
+> [!combat]- **Boj – Doupě bodaků**  
+> **Úroveň boje**: Bolestivý 
+> **Očekávaná úroveň postav**: 8
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), Kasimir Velikov (CR 6)
+> **Očekávaná ztráta HP:** 30 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Bodak | 2 | 2 | 2 | 2 |
 > 
-> ### **Balancing:**
-> If you have fewer or more than 5 players, modify the encounter in the following ways:
+> ### **Vyvážení:**
+> Pokud máte méně nebo více než 5 hráčů, upravte střetnutí následovně:
 >
-> | Number of Players | Modification |
+> | Počet hráčů | Úprava |
 > |-|-|
-> | 3 | Reduce the hit points of each **bodak** to 103. Reduce the damage of their Fist attack to 4 (1d4 + 2) bludgeoning damage plus 5 (2d4) necrotic damage. Reduce the damage of their ***death gaze*** to 12 (5d4) psychic damage. Reduce the damage of their ***withering gaze*** to 17 (5d6) necrotic damage. |
-> | 4 | Reduce the hit points of each **bodak** to 119. Reduce the damage of their Fist attack to 4 (1d4 + 2) bludgeoning damage plus 7 (2d6) necrotic damage. Reduce the damage of their ***death gaze*** to 14 (4d6) psychic damage. Reduce the damage of their ***withering gaze*** to 18 (4d8) necrotic damage. |
-> | 6 | Increase the hit points of each **bodak** to 153. Increase the damage of their Fist attack to 4 (1d4 + 2) bludgeoning damage plus 11 (2d10) necrotic damage. Increase the damage of their ***death gaze*** to 18 (4d8) psychic damage. Increase the damage of their ***withering gaze*** to 24 (5d8) necrotic damage. |
+> | 3 | Snižte HP každého bodaka (**bodak**) na 103. Snižte zranění jejich útoku Fist na 4 (1d4 + 2) drtivého (bludgeoning) zranění plus 5 (2d4) nekrotického (necrotic) zranění. Snižte zranění jejich ***death gaze*** na 12 (5d4) psychického (psychic) zranění. Snižte zranění jejich ***withering gaze*** na 17 (5d6) nekrotického (necrotic) zranění. |
+> | 4 | Snižte HP každého bodaka (**bodak**) na 119. Snižte zranění jejich útoku Fist na 4 (1d4 + 2) drtivého (bludgeoning) zranění plus 7 (2d6) nekrotického (necrotic) zranění. Snižte zranění jejich ***death gaze*** na 14 (4d6) psychického (psychic) zranění. Snižte zranění jejich ***withering gaze*** na 18 (4d8) nekrotického (necrotic) zranění. |
+> | 6 | Zvyšte HP každého bodaka (**bodak**) na 153. Zvyšte zranění jejich útoku Fist na 4 (1d4 + 2) drtivého (bludgeoning) zranění plus 11 (2d10) nekrotického (necrotic) zranění. Zvyšte zranění jejich ***death gaze*** na 18 (4d8) psychického (psychic) zranění. Zvyšte zranění jejich ***withering gaze*** na 24 (5d8) nekrotického (necrotic) zranění. |
 
 
-### The Junction
-If a player follows the corridor, read:
-
-<div class="description">
-<p>The corridor curves through the dark, gray stone before opening into a shadowed junction. A pale, gray-green lichen crawls across the frozen earth of the floor, while ice-sheathed stalactites dangle like knives from the ceiling above.</p>
-<p>Three natural tunnels cut through the earth here: one to the west, one to the east, and one to the south. A low, haunting moan emanates intermittently from the western tunnel, while a smeared trail of dark crimson leads deeper into the southern tunnel. The eastern tunnel stands quietly amidst the shadows.</p>
-</div>
-
-The western path leads to [[#The Trash Heap]], the eastern path leads to [[#The Amber Shrine]], and the southern path leads to [[#The Room of Regret]]. Each tunnel curves out of sight, obscuring whatever lies beyond.
-
-
-
-If the bodaks are active when the players enter this area, a player with a passive Wisdom (Perception) score of 16 or greater notices a silhouette briefly flicker across the wall of the eastern tunnel (leading to [[#The Amber Shrine]]). (The silhouette belongs to Deirdre, who has vacated [[#The Eastern Nest]] to investigate the newcomers. If the players approach the eastern tunnel, Deirdre exits [[#The Amber Shrine]] and returns to [[#The Eastern Nest]].)
-
-A player who succeeds on a DC 15 Wisdom (Perception) check identifies the "moan" as the distant sound of the outside wind, while a successful DC 10 Wisdom (Medicine) check confirms the "smear" to be dried blood. On a result of 15 or more, a player who made a Wisdom (Medicine) check to investigate the blood learns that the trail is little more than a day old.
-### The Trash Heap
-When the players enter this room, read:
+### Křižovatka
+Pokud se některý hráč vydá chodbou, přečtěte:
 
 <div class="description">
-<p>Large, pale stalagmites rise in clusters across the floor of this small, cramped room, the earth around them blanketed with a carpet of bleached-white bones.</p>
-<p>To the left, a narrow tunnel leads deeper into the cavern. On the far side of the room, the distant wind moans softly down a natural chimney, whose rugged, jagged walls ascend out of sight.</p>
+<p>Chodba se stáčí temným šedým kamenem a pak ústí do stinné křižovatky. Po zmrzlé zemi se plazí bledý šedozelený lišejník a ze stropu nad vámi visí jako nože krápníky obalené ledem.</p>
+<p>Zemí se tu prořezávají tři přírodní tunely: jeden na západ, jeden na východ a jeden na jih. Ze západního tunelu se přerušovaně ozývá tiché, strašidelné sténání, kdežto do hloubi jižního tunelu vede rozmazaná stopa tmavé karmínové barvy. Východní tunel tiše čeká mezi stíny.</p>
 </div>
 
-The bones on the floor are the remnants of Cassius’s meals. They crunch loudly underfoot, and creatures have disadvantage on Dexerity (Stealth) checks made to move silently through this area. A player who inspects the bones and succeeds on a DC 12 Wisdom (Medicine or Nature) check discerns sharp teeth marks along their lengths, as well as places where the marrow has been sucked clean.
+Západní cesta vede na [[#Smetiště|Smetiště]], východní cesta do [[#Jantarová svatyně|Jantarová svatyně]] a jižní cesta do [[#Komnata lítosti|Komnata lítosti]]. Každý tunel se stáčí z dohledu a zakrývá vše, co leží za ním.
 
-The tunnel to the left leads to [[#The Western Nest]]. The chimney, which is two-and-a-half feet in diameter, begins ten feet above the floor before rising sixty feet through the stone to [[#R4k. The Ice Caves]]. 
 
-> [!info]+ **Ascending the Chimney**
-> The walls beside the chimney, smoothed from years of erosion, are bereft of natural handholds. To climb the walls to the chimney’s entrance, a character must succeed on a DC 25 Strength (Athletics) check.
+
+Pokud jsou bodakové při vstupu hráčů do této oblasti bdělí, hráč s pasivní hodnotou Wisdom (Perception) 16 nebo vyšší si všimne, jak se po stěně východního tunelu (vedoucího do [[#Jantarová svatyně|Jantarová svatyně]]) krátce mihne silueta. (Silueta patří Deirdre, která opustila [[#Východní hnízdo|Východní hnízdo]], aby prozkoumala nově příchozí. Pokud se hráči k východnímu tunelu přiblíží, Deirdre opustí [[#Jantarová svatyně|Jantarová svatyně]] a vrátí se do [[#Východní hnízdo|Východní hnízdo]].)
+
+Hráč, který uspěje v ověření Wisdom (Perception) se DC 15, rozpozná, že „sténání“ je vzdálený zvuk větru zvenčí, kdežto úspěšné ověření Wisdom (Medicine) se DC 10 potvrdí, že „šmouha“ je zaschlá krev. Při výsledku 15 nebo vyšším zjistí hráč, který krev zkoumal pomocí ověření Wisdom (Medicine), že stopa není starší než den.
+### Smetiště
+Když hráči vstoupí do této místnosti, přečtěte:
+
+<div class="description">
+<p>Po dně této malé, stísněné místnosti se ve shlucích zvedají velké, bledé krápníky a zemi kolem nich pokrývá koberec vybělených kostí.</p>
+<p>Vlevo vede úzký tunel hlouběji do jeskyně. Na protější straně místnosti tiše sténá vzdálený vítr, který sem proniká přírodním komínem, jehož drsné, rozeklané stěny stoupají až z dohledu.</p>
+</div>
+
+Kosti na zemi jsou pozůstatky Cassiových hostin. Pod nohama hlasitě křupou a tvorové mají nevýhodu v ověřeních Dexterity (Stealth), jimiž se snaží touto oblastí projít potichu. Hráč, který kosti prozkoumá a uspěje v ověření Wisdom (Medicine nebo Nature) se DC 12, rozpozná po jejich délce stopy ostrých zubů i místa, odkud byl dočista vysát morek.
+
+Tunel vlevo vede do [[#Západní hnízdo|Západní hnízdo]]. Komín, který má v průměru dvě a půl stopy, začíná deset stop nad zemí a stoupá šedesát stop skálou až do [[#R4k. Ledové jeskyně|R4k. Ledové jeskyně]]. 
+
+> [!info]+ **Výstup komínem**
+> Stěny pod komínem, ohlazené léty eroze, postrádají přirozené chyty. Aby postava vyšplhala po stěnách k ústí komína, musí uspět v ověření Strength (Athletics) se DC 25.
 >
-> Once within the chimney, a character attempting to ascend or descend the chimney shaft without the aid of magic or equipment must make a DC 10 Strength (Athletics) check. If the check succeeds, the character moves at half speed up or down the shaft, as desired. On a check result of 6-9, the character neither gains nor loses ground; on a result of 5 or less, the character falls and takes 1d6 bludgeoning damage per 10 feet fallen, landing prone at the base of the shaft.
+> Jakmile je postava v komíně, musí při pokusu vystoupat nebo sestoupit šachtou komína bez pomoci magie či vybavení provést ověření Strength (Athletics) se DC 10. Pokud v ověření uspěje, pohybuje se šachtou nahoru nebo dolů, jak si přeje, poloviční rychlostí. Při výsledku 6–9 postava nezíská ani neztratí půdu pod nohama; při výsledku 5 nebo nižším spadne, utrží 1d6 drtivého (bludgeoning) zranění za každých 10 stop pádu a dopadne k zemi (prone) u paty šachty.
 
-> [!info]+ **Where Are the Bodaks?**
-> If the full party enters this room while the bodaks are active, Cassius is lurking in [[#The Western Nest]], while Deirdre attempts to sneak behind the players via [[#The Junction]]. Otherwise, if the players alert the bodaks while in this room (e.g., by stepping on the bones), Cassius moves to [[#The Western Nest]] while Deirdre moves to [[#The Amber Shrine]], followed by [[#The Junction]].
+> [!info]+ **Kde jsou bodakové?**
+> Pokud do této místnosti vstoupí celá družina, když jsou bodakové bdělí, Cassius číhá v [[#Západní hnízdo|Západní hnízdo]], kdežto Deirdre se snaží připlížit se hráčům za záda přes [[#Křižovatka|Křižovatka]]. Jinak, pokud hráči bodaky v této místnosti vyruší (např. tím, že šlápnou na kosti), Cassius se přesune do [[#Západní hnízdo|Západní hnízdo]], kdežto Deirdre se přesune do [[#Jantarová svatyně|Jantarová svatyně]] a poté na [[#Křižovatka|Křižovatka]].
 >
-> If the players attempt to ascend the chimney while the bodaks are active, Cassius and Deirdre immediately activate their ***auras of annihilation***, then enter the room the following round to attack.
-### The Room of Regret
-When the players enter this room, read:
+> Pokud se hráči pokusí vyšplhat komínem, když jsou bodakové bdělí, Cassius a Deirdre okamžitě aktivují své ***auras of annihilation*** a v následujícím kole vstoupí do místnosti, aby zaútočili.
+### Komnata lítosti
+Když hráči vstoupí do této místnosti, přečtěte:
 
 <div class="description">
-<p>Two tunnels split off from this small room: one to the left, and one to the right. The far wall is covered with a large number of carvings, which appear to depict words.</p>
-<p>A man’s corpse lies across the center of the chamber, its naked flesh tinged a strange, sickly gray. Its eye sockets are gaping, bloody holes, and its intestines have been carved open and strewn across the floor around it.</p>
+<p>Z této malé místnosti se oddělují dva tunely: jeden vlevo a jeden vpravo. Protější stěnu pokrývá velké množství rytin, které zřejmě zobrazují slova.</p>
+<p>Uprostřed komory leží mužská mrtvola, její nahé maso je zbarvené podivnou, chorobnou šedí. Oční důlky jsou zející krvavé díry a vnitřnosti má rozpárané a rozházené po zemi kolem sebe.</p>
 </div>
 
-If the bodaks are inactive when the players first enter this chamber, add:
+Pokud bodakové nejsou při prvním vstupu hráčů do této komory bdělí, dodejte:
 
 <div class="description">
-<p>A hunched, skeletal creature crouches low over the corpse, the creature’s ragged cloak draped unevenly across a twisted, protruding spine. A guttural slurping noise emanates from its front, even as its long, bony arms stretch out across the flesh before it.</p>
+<p>Nad mrtvolou se nízko krčí shrbený, kostlivý tvor; jeho otrhaný plášť visí nerovnoměrně přes zkroucenou, vyčnívající páteř. Zepředu se ozývá hrdelní srkání a jeho dlouhé, kostnaté paže se natahují po mase před ním.</p>
 </div>
 
-The creature is Cassius, and is in the process of devouring a section of the corpse’s entrails. If the players attack it or otherwise reveal their presence, Cassius wails in rage and attacks.
+Tvor je Cassius a právě požírá část vnitřností mrtvoly. Pokud ho hráči napadnou nebo jinak prozradí svou přítomnost, Cassius vzteky zakvílí a zaútočí.
 
-> [!abstract]+ **The Corpse**
-> A player who inspects the corpse learns that its flesh has begun to slough from its bones, its skin and muscles rotting and its organs scorched a dark, sickly gray. A successful DC 15 Wisdom (Medicine) check reveals that the corpse’s torso was torn by long, sharp claws no more than twenty-four hours prior—and that its innards appear far more decayed than the freshness of the corpse would indicate.
+> [!abstract]+ **Mrtvola**
+> Hráč, který mrtvolu prozkoumá, zjistí, že maso se jí začalo odlupovat od kostí, kůže a svaly hnijí a orgány jsou spálené do temné, chorobné šedi. Úspěšné ověření Wisdom (Medicine) se DC 15 odhalí, že trup mrtvoly roztrhaly dlouhé, ostré drápy ne dříve než před čtyřiadvaceti hodinami – a že vnitřnosti se zdají mnohem rozloženější, než by odpovídalo čerstvosti mrtvoly.
 >
-> If the Mountain Folk Kalaris is present, he grimly identifies the corpse as Thiadicem—the Mountain Folk scout he had been dispatched to find. Upon inspecting Thiadicem’s wounds, if the players haven't yet encountered either of the bodaks, Kalaris pales and warns them that this necrosis is "the mark of the Gray Twins"—monsters that haunt the crags of Mount Ghakis and savor human flesh. (If asked, Kalaris can inform the players that the very air around the Gray Twins consumes the life of those that linger nearby, devouring victims’ vitality with each passing second.)
+> Pokud je přítomen Kalaris z Horského lidu, zachmuřeně v mrtvole pozná Thiadicema – zvěda Horského lidu, kterého byl vyslán najít. Pokud hráči dosud nenarazili na žádného z bodaků, Kalaris při prohlídce Thiadicemových ran zbledne a varuje je, že tato nekróza je „znamením Šedých dvojčat“ – nestvůr, které straší ve skalách hory Ghakis a pochutnávají si na lidském mase. (Pokud se ho hráči zeptají, může jim Kalaris prozradit, že samotný vzduch kolem Šedých dvojčat stravuje život těch, kdo poblíž prodlévají, a s každou uplynulou vteřinou požírá životní sílu obětí.)
 
-The carvings on the far wall form a number of rough inscriptions. The largest inscription, which is written in Common, reads: "THE SHADOWS LIE." Below, around, and above it are carved several dozen repetitions of a single phrase, written in Abyssal: "Do not accept their gifts."
+Rytiny na protější stěně tvoří řadu hrubých nápisů. Největší nápis, psaný obecnou řečí (Common), zní: „STÍNY LŽOU.“ Pod ním, kolem něj i nad ním je vyryto několik desítek opakování jediné věty psané v jazyce Abyssal: „Nepřijímejte jejich dary.“
 
-> [!lore]+ **The Carvings**
-> Cassius and Deirdre carved these words, which refer to the vestiges of the Amber Temple, onto the cavern walls while some aspect of their humanity still lingered in the days following their transformation. However, any shred of conscience has long since dissolved in the years they have spent in these cold, darkened caves.
+> [!lore]+ **Rytiny**
+> Tato slova, která odkazují na pozůstatky v Jantarovém chrámu, vyryli Cassius a Deirdre do stěn jeskyně ve dnech po své proměně, kdy v nich ještě přetrvával kousek lidskosti. Za léta, která strávili v těchto studených, potemnělých jeskyních, se však jakýkoli zbytek svědomí dávno rozplynul.
 
-> [!info]+ **Where Are the Bodaks?**
-> If the full party enters this room while the bodaks are active, Cassius is lurking in [[#The Western Nest]], while Deirdre attempts to sneak behind the players via [[#The Junction]]. Otherwise, if the players alert the bodaks while within this room (i.e., by disturbing or attacking Cassius), Deirdre enters combat the following round from [[#The Eastern Nest]].
-### The Amber Shrine
-When the players enter this room, read:
+> [!info]+ **Kde jsou bodakové?**
+> Pokud do této místnosti vstoupí celá družina, když jsou bodakové bdělí, Cassius číhá v [[#Západní hnízdo|Západní hnízdo]], kdežto Deirdre se snaží připlížit se hráčům za záda přes [[#Křižovatka|Křižovatka]]. Jinak, pokud hráči bodaky v této místnosti vyruší (tj. tím, že Cassia vyruší nebo napadnou), Deirdre se v následujícím kole zapojí do boje z [[#Východní hnízdo|Východní hnízdo]].
+### Jantarová svatyně
+Když hráči vstoupí do této místnosti, přečtěte:
 
 <div class="description">
-<p>This small room is cramped and shrouded in darkness, with a chill that clings to the air. Small pools of ice lie scattered across the uneven floor, with trails of icy meltwater frozen to the walls above them.</p>
-<p>To the right, a narrow tunnel leads deeper into the cave. A large carving stands upon the far wall, flanked by a pair of small objects that dangle from natural rocky protrusions.</p>
+<p>Tato malá místnost je stísněná a zahalená tmou a ve vzduchu lpí chlad. Po nerovné podlaze jsou roztroušené malé kaluže ledu a nad nimi ke stěnám přimrzly pramínky ledové tavné vody.</p>
+<p>Vpravo vede úzký tunel hlouběji do jeskyně. Na protější stěně se nachází velká rytina, po jejíchž stranách visí z přirozených skalních výčnělků dva malé předměty.</p>
 </div>
 
-The tunnel leads to [[#The Eastern Nest]].
+Tunel vede do [[#Východní hnízdo|Východní hnízdo]].
 
-The carving depicts a thick-bordered equilateral triangle containing an inverted equilateral triangle, which in turn contains a vertical wavy line. A player who has previously read the *Tome of Strahd* recognizes it as the same symbol depicted therein. If Kasimir is present, he can share that the carving is the symbol of the Amber Temple, which Patrina first showed to him in his dreams.
+Rytina zobrazuje silně orámovaný rovnostranný trojúhelník, v němž je vepsán obrácený rovnostranný trojúhelník a v něm svislá vlnitá čára. Hráč, který dříve četl *Strahdův foliant*, v ní pozná tentýž symbol, který je v něm vyobrazen. Pokud je přítomen Kasimir, může prozradit, že rytina je symbolem Jantarového chrámu, který mu Patrina poprvé ukázala v jeho snech.
 
-Each dangling object is an *amber shard of Sykane* (see the [[Amber Shards#Sykane, Hladovitel duší|Amber Shards]] appendix).
+Každý z visících předmětů je *jantarový střep Sykane* (viz příloha [[Amber Shards#Sykane, Hladovitel duší|Jantarové střepy]]).
 
-> [!info]+ **Where Are the Bodaks?**
-> If the full party enters this room while the bodaks are active, Deirdre is lurking in [[#The Eastern Nest]], while Cassius attempts to sneak behind the players via [[#The Junction]].
-### The Western Nest
-When the players enter this chamber, read:
+> [!info]+ **Kde jsou bodakové?**
+> Pokud do této místnosti vstoupí celá družina, když jsou bodakové bdělí, Deirdre číhá v [[#Východní hnízdo|Východní hnízdo]], kdežto Cassius se snaží připlížit se hráčům za záda přes [[#Křižovatka|Křižovatka]].
+### Západní hnízdo
+Když hráči vstoupí do této komory, přečtěte:
 
 <div class="description">
-<p>This room contains a large, strange nest made of rotted fabric, gnawed bones, and a circle of dark, lumpy stones.</p>
+<p>V této místnosti se nachází velké, podivné hnízdo ze ztrouchnivělé látky, ohlodaných kostí a kruhu tmavých, hrbolatých kamenů.</p>
 </div>
 
-If the players entered this chamber via [[#The Trash Heap]], add:
+Pokud hráči vstoupili do této komory ze [[#Smetiště|Smetiště]], dodejte:
 
 <div class="description">
-<p>A dark, narrow tunnel branches off from the left side of this chamber.</p>
+<p>Z levé strany této komory odbočuje temný, úzký tunel.</p>
 </div>
 
-This tunnel leads to [[#The Room of Regret]].
+Tento tunel vede do [[#Komnata lítosti|Komnata lítosti]].
 
-Otherwise, if the players entered it via [[#The Room of Regret]], add:
+Pokud do ní hráči naopak vstoupili z [[#Komnata lítosti|Komnata lítosti]], dodejte:
 
 <div class="description">
-<p>A dark, narrow tunnel branches off from the right side of this chamber.</p>
+<p>Z pravé strany této komory odbočuje temný, úzký tunel.</p>
 </div>
 
-This tunnel leads to [[#The Trash Heap]].
+Tento tunel vede na [[#Smetiště|Smetiště]].
 
-***Treasure.*** A player who investigates the nest finds an old *explorer’s pack* containing, in addition to its ordinary contents, 12 bloodstained platinum pieces and 56 gold pieces. The pack also contains an old, torn parchment letter. It reads:
+***Poklad.*** Hráč, který hnízdo prohledá, najde starou *badatelskou výbavu* (*explorer’s pack*), v níž je kromě obvyklého obsahu i 12 krví potřísněných platinových mincí a 56 zlatých mincí. Ve výbavě je také starý, roztržený pergamenový dopis. Stojí v něm:
 
 <div class="description">
-<p>Cassius,</p>
-<p>I know I’m breaking my promise, but I can’t ignore these visions any longer. If there is a way to bring Mother back, I must take it—no matter the risk.</p>
+<p>Cassie,</p>
+<p>vím, že porušuji svůj slib, ale tyhle vize už nemohu dál přehlížet. Pokud existuje způsob, jak přivést Matku zpět, musím ho využít – ať je to jakkoli riskantní.</p>
 <p>Deirdre</p>
 </div>
 
-### The Eastern Nest
-When the players enter this chamber, read:
+### Východní hnízdo
+Když hráči vstoupí do této komory, přečtěte:
 
 <div class="description">
-<p>This room contains a large, strange nest made of rotted fabric, gnawed bones, and a circle of dark, lumpy stones.</p>
+<p>V této místnosti se nachází velké, podivné hnízdo ze ztrouchnivělé látky, ohlodaných kostí a kruhu tmavých, hrbolatých kamenů.</p>
 </div>
 
-If the players entered this chamber via [[#The Amber Shrine]], add:
+Pokud hráči vstoupili do této komory z [[#Jantarová svatyně|Jantarová svatyně]], dodejte:
 
 <div class="description">
-<p>A dark, narrow tunnel branches off from the right side of the chamber.</p>
+<p>Z pravé strany komory odbočuje temný, úzký tunel.</p>
 </div>
 
-Otherwise, if the players entered it via [[#The Room of Regret]], add:
+Pokud do ní hráči naopak vstoupili z [[#Komnata lítosti|Komnata lítosti]], dodejte:
 
 <div class="description">
-<p>A dark, narrow tunnel branches off from the left side of the chamber.</p>
+<p>Z levé strany komory odbočuje temný, úzký tunel.</p>
 </div>
 
-In either case, if the bodaks aren’t yet active, Deirdre can be found resting in her "nest," playing with a set of humanoid bones. Read:
+V obou případech, pokud bodakové ještě nejsou bdělí, najdou hráči Deirdre odpočívat v jejím „hnízdě“, kde si hraje s hromádkou kostí humanoidů. Přečtěte:
 
 <div class="description">
-<p>A hunched, skeletal creature sits at the center of the "nest," its ragged cloak draped unevenly across a twisted, protruding spine. Its long, bony arms stretch out into the air above it, hefting a bleached-white skull as low, alien coos emanate from its chest.</p>
+<p>Uprostřed „hnízda“ sedí shrbený, kostlivý tvor; jeho otrhaný plášť visí nerovnoměrně přes zkroucenou, vyčnívající páteř. Dlouhé, kostnaté paže natahuje do vzduchu nad sebou a zvedá v nich vybělenou lebku, zatímco z jeho hrudi se linou tiché, cizí vrkavé zvuky.</p>
 </div>
 
-If the players attack it or otherwise reveal their presence, Deirdre wails in rage and attacks.
+Pokud ho hráči napadnou nebo jinak prozradí svou přítomnost, Deirdre vzteky zakvílí a zaútočí.
 
-***Treasure.*** A player who investigates the nest finds a set of shredded common clothes, a crumpled map of Mount Ghakis (including a point marking the approximate location of the Amber Temple, which Kasimir can confirm), and a worn cloth purse containing 6 silver pieces.
-## R4k. The Ice Caves
-A player who fully ascends the natural chimney in [[#The Trash Heap]] emerges into a system of ice caves. Read:
+***Poklad.*** Hráč, který hnízdo prohledá, najde roztrhané obyčejné šaty, zmačkanou mapu hory Ghakis (na níž je vyznačena přibližná poloha Jantarového chrámu, kterou může Kasimir potvrdit) a obnošený látkový měšec se 6 stříbrnými mincemi.
+## R4k. Ledové jeskyně
+Hráč, který komínem ve [[#Smetiště|Smetiště]] vyšplhá až nahoru, se vynoří v soustavě ledových jeskyní. Přečtěte:
 
 <div class="description">
-<p>The rough-hewn rock of the chimney gives way to a large, icy cavern approximately eighty feet across. Ice-sheathed stalactites dangle from the frost-covered ceiling, the wind howling across a jagged gap in the stone fifty feet above.</p>
-<p>To the west, a narrow gap splits the cavern wall, forming a tight passageway that disappears into the mountain. To the north, a low, rounded opening leads into an adjoining space, its edges illuminated by a dim, flickering red glow.</p>
+<p>Hrubě otesaná skála komína ustoupí velké ledové jeskyni, jež má napříč zhruba osmdesát stop. Z jinovatkou pokrytého stropu visí krápníky obalené ledem a padesát stop nad vámi skučí vítr rozeklanou trhlinou ve skále.</p>
+<p>Na západě stěnu jeskyně rozděluje úzká škvíra, která tvoří těsný průchod mizející v nitru hory. Na severu vede nízký, zaoblený otvor do přilehlé prostory; jeho okraje ozařuje slabá, mihotavá rudá záře.</p>
 </div>
 
-The western gap leads to [[#The Cave of Daggers]]. A player who inspects the gap notices a shaft of pale, cold light illuminating one of the walls inside.
+Západní škvíra vede do [[#Jeskyně dýk|Jeskyně dýk]]. Hráč, který škvíru prozkoumá, si všimne paprsku bledého, studeného světla, který uvnitř ozařuje jednu ze stěn.
 
-The northern opening, which is tall enough to admit a Small or smaller creature, or a Medium creature crawling, leads to [[#The Frozen Vault]].
+Severní otvor, který je dost vysoký, aby jím prošel tvor velikosti Small či menší nebo prolezl tvor velikosti Medium, vede do [[#Zamrzlá klenba|Zamrzlá klenba]].
 
-> [!abstract]+ **The Gap Above**
-> The gap in the ceiling is three feet across—wide enough to allow Medium-sized creatures or smaller to slip through it. However, due to the architecture of the cavern, it’s inaccessible without the aid of magic or a climber’s kit.
+> [!abstract]+ **Trhlina nahoře**
+> Trhlina ve stropě je tři stopy široká – dost na to, aby se jí protáhli tvorové velikosti Medium či menší. Kvůli tvaru jeskyně je však bez pomoci magie nebo horolezecké soupravy (climber’s kit) nedostupná.
 >
-> If the players escape through the gap in the ceiling, they can easily find and descend to their original path, bypassing the segments that the avalanche blocked off.
-### The Frozen Vault
-If a player enters this chamber, read:
+> Pokud hráči uniknou trhlinou ve stropě, snadno najdou svou původní cestu a sestoupí k ní, čímž obejdou úseky, které zatarasila lavina.
+### Zamrzlá klenba
+Pokud do této komory vstoupí některý hráč, přečtěte:
 
 <div class="description">
-<p>The opening leads to a small stone cavern no more than twelve feet across and approximately ten feet high. Its walls, sheathed in ice, form a natural mirror, reflecting your blurry, fractured silhouette across every angle as you pass inside. Every sound here seems amplified, bouncing off the frozen surfaces with an eerie, echoing clarity.</p>
-<p>An enormous, lone icicle hangs from the center of the ceiling, easily three feet tall and ten inches wide at the base. A deep, pulsating red light flickers from something frozen inside of it.</p>
+<p>Otvor vede do malé kamenné jeskyně, jež nemá víc než dvanáct stop napříč a je zhruba deset stop vysoká. Její stěny obalené ledem tvoří přirozené zrcadlo, které při vstupu odráží vaši rozmazanou, roztříštěnou siluetu ze všech úhlů. Každý zvuk tu jako by byl zesílený a s děsivou, zvučnou jasností se ozvěnou odráží od zmrzlých povrchů.</p>
+<p>Ze středu stropu visí obrovský osamělý rampouch, snadno tři stopy dlouhý a u kořene deset palců široký. Z něčeho, co je v něm zamrzlé, prosvítá sytě rudé, pulzující světlo.</p>
 </div>
 
 ![[Frozen-Vault.png]]
-<span class="credit">"The Frozen Vault" by DM Andy Maps. High resolution versions available <a href="https://www.patreon.com/posts/124574173">here!</a></span>
+<span class="credit">„Zamrzlá klenba“ – autor: DM Andy Maps. Verze ve vysokém rozlišení najdete <a href="https://www.patreon.com/posts/124574173">zde!</a></span>
 
-The icicle, which ends seven feet above the ground and falls easily if melted or broken, contains a frozen *ironblood pendant* (see below), whose iron chain dangles from a natural stone hook on the ceiling. The pendant falls if the icicle falls, or becomes exposed if the icicle is melted. 
+Rampouch, který končí sedm stop nad zemí a snadno spadne, pokud se roztaví nebo zlomí, skrývá zamrzlý *přívěsek železné krve* (*ironblood pendant*; viz níže), jehož železný řetízek visí z přirozeného kamenného háčku ve stropě. Přívěsek spadne, pokud spadne rampouch, nebo se odhalí, pokud rampouch roztaje. 
 
-When the pendant first becomes visible, read:
+Když se přívěsek poprvé ukáže, přečtěte:
 
 <div class="description">
-<p>The interior of the icicle conceals a triangular iron pendant attached to an iron chain. The center of the pendant bears a chunk of jagged, crimson resin that pulses with a low, steady light.</p>
+<p>Uvnitř rampouchu se skrývá trojúhelníkový železný přívěsek na železném řetízku. Uprostřed přívěsku je zasazen kus zubaté, karmínové pryskyřice, která pulzuje tichým, stálým světlem.</p>
 </div>
 
-> [!item]+ **Ironblood Pendant**
-> This nonmagical iron pendant is shaped like a triangle and attached to an iron chain. The chunk of resin mounted at its center is, secretly, an *amber shard of the Vampyr*.
+> [!item]+ **Přívěsek železné krve (Ironblood Pendant)**
+> Tento nemagický železný přívěsek má tvar trojúhelníku a visí na železném řetízku. Kus pryskyřice zasazený v jeho středu je ve skutečnosti tajně *jantarový střep Vampyra*.
 >
-> The first time a player possessing the pendant would be knocked unconscious or die, or if a player attempts to commune with the shard, read:
->
-> <hr>
->
-> *You find yourself standing amidst a dark, endless void, illuminated by no light but a flickering, crimson glow. The light exudes from a chunk of blood-red resin—no longer mounted upon the iron pendant you wear, but hovering in the air before you, unmoored from matter or the pull of gravity. A shadow stirs in the resin’s heart, and you feel the weight of an ancient, interested gaze fall upon you.*
->
-> *"You are fragile, little mortal," the shadow whispers. "I taste the fear of death upon you. Yet I smell, too, a desire for strength—a will that would bend Death to its service. Accept this small fragment of my gift, and you may yet survive what is to come."*
->
-> *A small, blood-red spark floats forth from the resin’s depths, hovering patiently in the air before you.*
+> Když by hráč, který přívěsek vlastní, poprvé upadl do bezvědomí nebo zemřel, nebo pokud se hráč pokusí se střepem spojit, přečtěte:
 >
 > <hr>
 >
-> If the player asks the shadow to identify itself, read:
+> *Ocitáte se uprostřed temné, nekonečné prázdnoty, kterou neozařuje žádné světlo kromě mihotavé karmínové záře. To světlo vyzařuje z kusu krvavě rudé pryskyřice – už nezasazeného do železného přívěsku, který nosíte, ale vznášejícího se ve vzduchu před vámi, odpoutaného od hmoty i od tíže. V srdci pryskyřice se pohne stín a vy cítíte, jak na vás dopadá tíha prastarého, zvídavého pohledu.*
+>
+> *„Jsi křehký, malý smrtelníku,“ zašeptá stín. „Cítím na tobě strach ze smrti. A přece cítím i touhu po síle – vůli, která by si podmanila samotnou Smrt. Přijmi tento malý úlomek mého daru a možná přečkáš, co přijde.“*
+>
+> *Z hlubin pryskyřice vyplave malá, krvavě rudá jiskra a trpělivě se vznáší ve vzduchu před vámi.*
 >
 > <hr>
 >
-> *A cold, distant laugh echoes from the blood-red depths. "I am the Ancient—the Undying One. Through my gift, the first Immortals were born from mortalkind, defying the cold and hollow destiny the gods have ordained. Through my gift, so too may you splinter the shackles that bind you to the grave—should you have the courage and strength to seek it."*
+> Pokud hráč požádá stín, aby se představil, přečtěte:
 >
 > <hr>
 >
-> If the player notes the shadow’s resemblance to the vestiges of the amber shards, it scoffs, noting its disdain for "lesser shades that skulk amidst amber shadows." "They have lost themselves in their imprisonment," the shadow scorns, "rendering their gifts a poison to those who would accept them. Mine is pure—untainted by time’s corruption or the weakness of petty fiends."
+> *Z krvavě rudých hlubin se rozlehne chladný, vzdálený smích. „Jsem Prastarý – Nehynoucí. Skrze můj dar se ze smrtelníků zrodili první Nesmrtelní, kteří se vzepřeli chladnému a prázdnému osudu, jejž jim určili bohové. Skrze můj dar můžeš i ty roztříštit okovy, jež tě poutají k hrobu – budeš-li mít odvahu a sílu jej hledat.“*
 >
-> If the player refuses to accept the spark, they return to ordinary unconsciousness.
+> <hr>
+>
+> Pokud hráč poznamená, že se stín podobá pozůstatkům z jantarových střepů, stín si odfrkne a dá najevo své pohrdání „nižšími stíny, které se plíží mezi jantarovými stíny“. „Ve svém vězení ztratily samy sebe,“ pohrdavě pronese stín, „a jejich dary se staly jedem pro ty, kdo by je přijali. Můj dar je čistý – neposkvrněný zkázou času ani slabostí malicherných běsů.“
+>
+> Pokud hráč jiskru odmítne, vrátí se do obyčejného bezvědomí.
 > 
-> If the player grasps or otherwise accepts the spark, or if they ask the shadow about its "gift," it laughs softly and invites them to seek it out "beyond the faceless god, in the amber vault where ancient power dwells." If the player accepted the spark, they then awaken with the benefits of a long rest, as well as the ***darkvision***, ***deathless nature***, ***spider climb***, and ***vampiric bite*** traits of a <span class="citation">dhampir (<em>Van Richten’s Guide to Ravenloft</em>, p. 16).</span> The player also gains the following traits:
+> Pokud hráč jiskru uchopí nebo ji jinak přijme, nebo pokud se stínu zeptá na jeho „dar“, stín se tiše zasměje a vyzve ho, aby jej hledal „za bohem bez tváře, v jantarové klenbě, kde přebývá prastará moc“. Pokud hráč jiskru přijal, probudí se s výhodami dlouhého odpočinku a se schopnostmi ***darkvision***, ***deathless nature***, ***spider climb*** a ***vampiric bite***, jaké má <span class="citation">dhampir (<em>Van Richten’s Guide to Ravenloft</em>, p. 16).</span> Hráč navíc získá následující rysy:
 >
-> * ***Hidden Fangs.*** Your vampiric fangs are naturally concealed. You can extend or retract your fangs as a bonus action on your turn.
-> * ***Curse.*** The amber shard is cursed. A character that accepts the shadow’s gift is secretly cursed until targeted by a *greater restoration* spell or similar magic. As long as the character remains cursed, the character cannot discard the pendant or shard, which immediately teleports back around their neck.
+> * ***Skryté tesáky.*** Tvé upíří tesáky jsou přirozeně skryté. Ve svém tahu můžeš bonusovou akcí tesáky vysunout nebo zatáhnout.
+> * ***Kletba.*** Jantarový střep je prokletý. Postava, která přijme dar stínu, je tajně prokletá, dokud se na ni nezaměří kouzlo *greater restoration* nebo podobná magie. Dokud je postava prokletá, nemůže se přívěsku ani střepu zbavit – okamžitě se jí teleportuje zpět na krk.
 >
-> If a character accepts the dark gift of the Vampyr in <span class="citation">X42. Amber Vault (p. 195)</span> and fulfills the conditions to become a **vampire** while cursed in this way, the character falls under Strahd’s permanent control, as if he turned them into a **vampire spawn**.
+> Pokud postava přijme temný dar Vampyra v <span class="citation">X42. Amber Vault (p. 195)</span> a splní podmínky, aby se stala upírem (**vampire**), zatímco je takto prokletá, upadne natrvalo pod Strahdovu moc, jako by ji proměnil v upířího zplozence (**vampire spawn**).
 
-> [!lore]+ **The Cursed Pendant**
-> Strahd intentionally placed this pendant here the night of [[#R4f. The Tyrant’s Second Trial]], hoping that one of the players might take it with them to the Amber Temple and accept the Vampyr’s dark gift—thereby giving him a full-blooded vampire under his control. (The vestige of the Vampyr doesn’t know that the pendant is cursed.)
+> [!lore]+ **Prokletý přívěsek**
+> Strahd tento přívěsek úmyslně umístil sem v noci [[#R4f. Tyranova druhá zkouška|R4f. Tyranova druhá zkouška]] v naději, že si ho některý z hráčů vezme s sebou do Jantarového chrámu a přijme Vampyrův temný dar – čímž by Strahd získal plnokrevného upíra pod svou vládou. (Pozůstatek Vampyra neví, že je přívěsek prokletý.)
 >
-> The amber shard embedded in the pendant is the same one the Dark Powers bestowed upon Strahd on the day of Sergei’s wedding, thereby allowing him to accept the dark gift of the Vampyr before his brother could be wed. (Due to his prior encounter with the Vampyr’s sarcophagus under Patrina Velikovna’s guidance, Strahd didn’t need to return to the Amber Temple in person in order to accept the Vampyr’s dark gift by means of the amber shard.)
-### The Cave of Daggers
+> Jantarový střep zasazený v přívěsku je tentýž, který Strahdovi propůjčily Temné mocnosti v den Sergeiovy svatby a který mu umožnil přijmout temný dar Vampyra dřív, než se mohl jeho bratr oženit. (Díky svému dřívějšímu setkání s Vampyrovým sarkofágem pod vedením Patriny Velikovny se Strahd nemusel vracet do Jantarového chrámu osobně, aby temný dar Vampyra prostřednictvím jantarového střepu přijal.)
+### Jeskyně dýk
 
-The gap in [[#R4k. The Ice Caves]] bends around the western wall of the entry cavern, then bends west again, soon widening into a tunnel. Read:
+Škvíra v [[#R4k. Ledové jeskyně|R4k. Ledové jeskyně]] se ohýbá podél západní stěny vstupní jeskyně, pak se znovu stáčí na západ a brzy se rozšiřuje v tunel. Přečtěte:
 
 <div class="description">
-<p>The rocky, frost-coated crack broadens into a long, rounded tunnel. Rippled, wave-like ice sheets cover the walls, forming a near-perfect circular passage through the mountain. The ice glimmers faintly, shimmering as if filled with thousands of distant stars.</p>
-<p>The tunnel continues long into the distance ahead, soon vanishing into darkness.</p>
+<p>Skalnatá, jinovatkou pokrytá puklina se rozšiřuje v dlouhý, zaoblený tunel. Stěny pokrývají zvlněné ledové plochy připomínající vlny a tvoří horou téměř dokonale kruhový průchod. Led se slabě třpytí a mihotá, jako by v sobě skrýval tisíce vzdálených hvězd.</p>
+<p>Tunel pokračuje daleko před vámi, až se brzy ztrácí ve tmě.</p>
 </div>
 
 ![[The-Cave-of-Daggers.png]]
 
-<span class="credit">"The Cave of Daggers" by DM Andy Maps. High resolution versions available <a href="https://www.patreon.com/posts/124574173">here!</a></span>
+<span class="credit">„Jeskyně dýk“ – autor: DM Andy Maps. Verze ve vysokém rozlišení najdete <a href="https://www.patreon.com/posts/124574173">zde!</a></span>
 
-If the players follow the tunnel, read:
+Pokud se hráči vydají tunelem, přečtěte:
 
 <div class="description">
-<p>The tunnel winds nearly a mile east through the mountain, curving faintly through the ice sheet as you tread through the darkness.</p>
-<p>Eventually, the tunnel widens further, its walls flanked by tall, hourglass-like ice structures with bulbous bases, where frozen meltwater has formed elongated ice "stalactites" and "stalagmites" that meet and meld in-between. Not far away, frozen cascades have formed eerie, ghostlike silhouettes, with long, crystalline tendrils hanging from rounded, overhanging "caps."</p>
-<p>Ahead, a ring of swollen icicles mark your entrance to a much larger space. As you pass beneath them, you find the tunnel ends upon a narrow, icy shelf overlooking a vast, cathedral-like ice cavern below.</p>
-<p>Beams of soft, pale light filter in from far above, illuminating hundreds of jagged, tapering ice formations that glisten with radiant, ethereal beauty. An endless array of enormous icicles, ranging from a foot in length to the height of a man, dangle delicately from the ceiling overhead, their darkened reflections shimmering in a thin layer of frigid water that covers the cavern’s floor.</p>
-<p>Ten feet to the left, at the edge of your current perch, a five-foot fallen icicle stands amidst a large patch of hoarfrost—a carpet of lacelike, feathery ice crystals—its sharpened end splitting the frozen earth like a lance through flesh. Forty feet ahead and to the right, an opening to an adjoining chamber stands atop another icy shelf that looms fifteen feet above the floor below.</p>
-<p>One hundred feet ahead, the light illuminates the glittering surface of a fifty-foot frozen lake. Beyond the lake, the pale, gray glow of daylight flickers through a yawning cavern mouth.</p>
+<p>Tunel se vine téměř míli na východ skrze horu a zatímco kráčíte tmou, mírně se stáčí ledovým příkrovem.</p>
+<p>Nakonec se tunel ještě víc rozšíří a jeho stěny lemují vysoké ledové útvary podobné přesýpacím hodinám s baňatými základnami, kde zamrzlá tavná voda vytvořila protáhlé ledové „krápníky“ shora i zdola, které se uprostřed setkávají a slévají. Nedaleko vytvořily zamrzlé kaskády děsivé, přízračné siluety s dlouhými, křišťálovými úponky visícími ze zaoblených, převislých „klobouků“.</p>
+<p>Před vámi označuje vstup do mnohem větší prostory prstenec nabobtnalých rampouchů. Když pod nimi projdete, zjistíte, že tunel končí na úzké ledové římse, z níž se otevírá výhled na obrovskou ledovou jeskyni pod vámi, podobnou katedrále.</p>
+<p>Shora sem dopadají paprsky měkkého, bledého světla a ozařují stovky zubatých, zašpičatělých ledových útvarů, které se třpytí zářivou, éterickou krásou. Ze stropu nad vámi křehce visí nekonečná řada obrovských rampouchů od stopy dlouhých až po ty vysoké jako muž; jejich ztemnělé odrazy se třpytí v tenké vrstvě ledové vody, která pokrývá dno jeskyně.</p>
+<p>Deset stop vlevo, na okraji vaší vyvýšeniny, stojí uprostřed velké plochy jinovatky – koberce krajkových, peříčkovitých ledových krystalů – pět stop dlouhý spadlý rampouch, jehož zaostřený konec proráží zmrzlou zem jako kopí maso. Čtyřicet stop před vámi a vpravo se na další ledové římse, která se tyčí patnáct stop nade dnem, otevírá vstup do přilehlé komory.</p>
+<p>Sto stop před vámi ozařuje světlo třpytivou hladinu padesát stop širokého zamrzlého jezera. Za jezerem prosvítá zející jeskynní tlamou bledá, šedá záře denního světla.</p>
 </div>
 
-A player who succeeds on a DC 15 Intelligence (Nature) check recognizes the cave as an icefall cave: a cavern where meltwater refreezes into large, fragile icicles and ice formations that can collapse suddenly, forming a deadly chain-reaction cascade and cave-in if triggered with loud sounds, vibrations, or changes in temperature. (If Kalaris is present, he immediately and breathlessly relays this information to the players in a whisper, warning them to remain quiet in order to avoid setting off the icicles.)
+Hráč, který uspěje v ověření Intelligence (Nature) se DC 15, rozpozná, že jde o jeskyni ledopádu: jeskyni, kde tavná voda znovu zamrzá ve velké, křehké rampouchy a ledové útvary, které se mohou náhle zřítit a vyvolat smrtící řetězovou kaskádu a zával, pokud je spustí hlasité zvuky, otřesy nebo změny teploty. (Pokud je přítomen Kalaris, okamžitě a bez dechu to hráčům šeptem sdělí a varuje je, aby zůstali potichu, aby rampouchy neuvedli do pohybu.)
 
-> [!info]+ **Icicle Cascade**
-> Each time the players perform one of the following acts, roll a d100. If the result falls within the "Warning" range for that act, the icicles overhead tremble faintly, clinking together and causing bits of frost to filter down from above, but otherwise remain undisturbed. However, if the result falls within the "Cascade" range for that act, an icicle cascade begins. 
+> [!info]+ **Kaskáda rampouchů**
+> Pokaždé, když hráči provedou jeden z následujících činů, hoďte d100. Pokud výsledek spadá do rozsahu „Varování“ pro daný čin, rampouchy nad nimi se slabě zachvějí, zacinkají o sebe a shora se snese trocha jinovatky, ale jinak zůstanou nedotčené. Pokud však výsledek spadá do rozsahu „Kaskáda“ pro daný čin, začne kaskáda rampouchů. 
 >
-> | Action | Cascade Range | Warning Range |
+> | Čin | Rozsah kaskády | Rozsah varování |
 > |:---|:---:|:--:|
-> | Ordinary Noises | 00-09 | 10-49 |
-> | Weak Heat | 00-09 | 10-49 |
-> | Loud Noises | 00-49 | 50-99 |
-> | Strong Heat | 00-49 | 50-99 |
-> | Explosive Noises | 00-99 | - |
-> | Searing Heat | 00-99 | - |
+> | Běžný hluk | 00-09 | 10-49 |
+> | Slabé teplo | 00-09 | 10-49 |
+> | Hlasitý hluk | 00-49 | 50-99 |
+> | Silné teplo | 00-49 | 50-99 |
+> | Výbušný hluk | 00-99 | - |
+> | Spalující žár | 00-99 | - |
 >
-> Examples of each action include:
-> * **Ordinary Noises.** Talking at a normal volume; slipping and falling
-> * **Weak Heat.** Casting a cantrip that deals fire damage
-> * **Loud Noises.** Shouting; clashing swords; crashing through ice
-> * **Strong Heat.** Casting a 1st- or 2nd-level fire spell, or a 3rd-level or higher fire spell that targets a single creature
-> * **Explosive Noises.** Casting a spell that deals thunder damage
-> * **Searing Heat.** Casting a 3rd-level or higher fire spell that targets an area of effect
+> Příklady jednotlivých činů:
+> * **Běžný hluk.** Hovor běžnou hlasitostí; uklouznutí a pád
+> * **Slabé teplo.** Seslání triku, který způsobuje ohnivé (fire) zranění
+> * **Hlasitý hluk.** Křik; řinčení mečů; proboření ledu
+> * **Silné teplo.** Seslání ohnivého kouzla 1. nebo 2. úrovně nebo ohnivého kouzla 3. či vyšší úrovně, které cílí na jediného tvora
+> * **Výbušný hluk.** Seslání kouzla, které způsobuje hromové (thunder) zranění
+> * **Spalující žár.** Seslání ohnivého kouzla 3. či vyšší úrovně, které cílí na oblast účinku
 >
-> If an icicle cascade is triggered, it acts as follows:
-> * All icicles immediately above the triggering action enter the cascade range.
-> * At the start of each creature’s turn, if that creature is beneath the cascade range, it must succeed on a DC 15 Dexterity saving throw or take 2d10 piercing damage.
-> * At initiative count 0 of each round, the cascade range grows by thirty feet in every direction.
-> * The cascade ends at the end of the sixth round after triggering.
+> Pokud se kaskáda rampouchů spustí, probíhá takto:
+> * Všechny rampouchy bezprostředně nad místem spouštěcího činu se ocitnou v oblasti kaskády.
+> * Na začátku tahu každého tvora, který se nachází pod oblastí kaskády, musí tento tvor uspět v záchranném hodu na Dexterity se DC 15, jinak utrží 2d10 bodného (piercing) zranění.
+> * Na iniciativě 0 v každém kole se oblast kaskády rozšíří o třicet stop všemi směry.
+> * Kaskáda skončí na konci šestého kola po spuštění.
 >
-> A creature takes half damage from an icicle cascade if it’s completely submerged in water, and no damage if it’s at least ten feet from the water’s surface.
+> Tvor utrží od kaskády rampouchů poloviční zranění, pokud je zcela ponořen ve vodě, a žádné zranění, pokud je alespoň deset stop pod hladinou.
 
-The players’ current ledge stands twenty feet above the cavern floor. A player without the aid of equipment or magic can descend the ledge with a successful DC 10 Strength Athletics) check; if the check fails by 5 or more, the player plummets to the ground, taking 2d6 bludgeoning damage, landing prone, and causing a loud noise (see **Icicle Cascade** above).
+Římsa, na níž hráči stojí, se nachází dvacet stop nad dnem jeskyně. Hráč bez pomoci vybavení či magie může z římsy sestoupit úspěšným ověřením Strength (Athletics) se DC 10; pokud v ověření neuspěje o 5 nebo více, zřítí se na zem, utrží 2d6 drtivého (bludgeoning) zranění, dopadne k zemi (prone) a způsobí hlasitý hluk (viz **Kaskáda rampouchů** výše).
 
-When a player first descends to the cavern floor, read:
+Když hráč poprvé sestoupí na dno jeskyně, přečtěte:
 
 <div class="description">
-<p>An inch of frigid water splashes beneath your boots, its dark, rippling surface reflecting the distorted, sharpened points of the weighty icicles overhead.</p>
-<p>Forty feet to the right, a frost-covered cliff ascends to the icy shelf and the cavern entrance atop it. One hundred feet ahead, the floor slopes up gently to meet the frozen lake’s banks, the gray Barovian sky waiting beyond.</p>
+<p>Pod vašimi botami šplouchne palec ledové vody a její temná, zčeřená hladina odráží zkreslené, ostré hroty těžkých rampouchů nad vámi.</p>
+<p>Čtyřicet stop vpravo stoupá jinovatkou pokrytý sráz k ledové římse a ke vstupu do jeskyně na jejím vrcholu. Sto stop před vámi se dno mírně zvedá k břehům zamrzlého jezera, za nímž čeká šedá barovská obloha.</p>
 </div>
 
-***The Ice Shelf.*** A player without the aid of equipment or magic can climb the cliff at the base of the ice shelf with a successful DC 10 Strength (Athletics) check.
+***Ledová římsa.*** Hráč bez pomoci vybavení či magie může vyšplhat po srázu u paty ledové římsy úspěšným ověřením Strength (Athletics) se DC 10.
 
-When a player reaches the top of the shelf, read:
+Když hráč dosáhne vrcholu římsy, přečtěte:
 
 <div class="description">
-<p>The ledge forms a jagged strip of ice and rock, shadowed overhead by massive, glistening icicles that hang from the ceiling like serrated fangs. Ahead, a wide crack in the ice shelf forms the entrance to a larger stone chamber.</p>
+<p>Římsa tvoří rozeklaný pruh ledu a skály, nad nímž vrhají stín obrovské, třpytivé rampouchy, které visí ze stropu jako zubaté tesáky. Před vámi tvoří široká trhlina v ledové římse vstup do větší kamenné komory.</p>
 </div>
 
-If a player peers into or enters the chamber, read:
+Pokud hráč do komory nahlédne nebo do ní vstoupí, přečtěte:
 
 <div class="description">
-<p>Your nostrils are immediately met with the stench of cold blood, mingling with the cold, biting chill of the ice. A faint mist curls across a shallow, twenty-foot depression in the frozen earth, which stands at the center of this forty-foot cavern. The crater’s edges are lined with an assortment of grisly remains—shredded hides, cracked bones, and brittle, matted tufts of fur. Deep scratches gouge the walls and floor, leaving a lattice of marks across the stone and ice alike.</p>
-<p>Scattered objects dot the chamber: the twisted remnants of armor, shattered weapons, and broken baubles, many half-encased in icy shells. Gold, silver, and other coins lie strewn across the floor, interspersed with glittering precious stones and heaps of white bones. No trophies or trinkets decorate the crater, however—save for a small, amber object that lies at its center.</p>
+<p>Do nosu vás okamžitě udeří zápach studené krve, který se mísí se studeným, kousavým chladem ledu. Nad mělkou, dvacet stop širokou prohlubní ve zmrzlé zemi uprostřed této čtyřicet stop široké jeskyně se vine slabá mlha. Okraje kráteru lemuje směsice příšerných ostatků – rozervané kůže, prasklé kosti a křehké, slepené chomáče srsti. Stěny i podlahu brázdí hluboké škrábance, které na kameni i ledu zanechávají spleť stop.</p>
+<p>Komnatu posévají roztroušené předměty: pokroucené zbytky zbrojí, roztříštěné zbraně a rozbité tretky, mnohé napůl uvězněné v ledových krustách. Po zemi se válejí zlaté, stříbrné a jiné mince promíšené s třpytivými drahokamy a hromadami bílých kostí. Kráter však nezdobí žádné trofeje ani cetky – kromě malého jantarového předmětu, který leží uprostřed.</p>
 </div>
 
-The den contains 3 pp, 107 gp, 389 sp, 780 cp, seven 10-gp azurites, three 50-gp bloodstones, and two 100-gp diamonds. The amber object at the center of the crater is an *amber shard of Yog the Invincible* mounted on a stiff hemp cord.
+V doupěti se nachází 3 pp, 107 gp, 389 sp, 780 cp, sedm azuritů po 10 gp, tři heliotropy po 50 gp a dva diamanty po 100 gp. Jantarový předmět uprostřed kráteru je *jantarový střep Yoga Neporazitelného* na tuhé konopné šňůrce.
 
-> [!lore]+ **The Shoosuva’s Den**
-> This cave is the den of one of the **elder shoosuva** that the players encounter in [[#R5a. The Twin Falls]].
+> [!lore]+ **Shoosuvino doupě**
+> Tato jeskyně je doupětem jedné ze starších shoosuv (**elder shoosuva**), na které hráči narazí v [[#R5a. Dvojité vodopády|R5a. Dvojité vodopády]].
 
-> [!abstract]+ **Journey to the Lake**
-> If a player travels from the shoosuva’s den to the frozen lake, they encounter a **forsaken soldier** (see below) half-buried in a pile of snow along the way, its body frozen in the icy floor beneath the waist. 
+> [!abstract]+ **Cesta k jezeru**
+> Pokud hráč putuje ze shoosuvina doupěte k zamrzlému jezeru, narazí cestou na zavrženého vojáka (**forsaken soldier**; viz níže), napůl pohřbeného v hromadě sněhu a od pasu dolů přimrzlého k ledové podlaze. 
 >
-> If a player approaches within 10 feet of it, read:
+> Pokud se k němu hráč přiblíží na 10 stop, přečtěte:
 >
 > <hr>
 > 
-> *Ahead, you see a pile of black rags strewn amidst a snow bank.*
+> *Před sebou vidíte hromadu černých hadrů rozházených v závěji.*
 > 
 > <hr>
 >
-> If that player has a passive Wisdom (Perception) score of 15 or greater, add:
+> Pokud má tento hráč pasivní hodnotu Wisdom (Perception) 15 nebo vyšší, dodejte:
 >
 > <hr>
 > 
-> *Pale, frozen fingertips and the barest hint of a gray, desiccated face poke through the snow’s surface.*
+> *Povrchem sněhu prosvítají bledé, zmrzlé konečky prstů a sotva patrný náznak šedé, vyschlé tváře.*
 > 
 > <hr>
 >
-> The soldier, which bears an old, blackened shortsword, animates and attacks the first creature that approaches within 5 feet of it. While its legs are frozen in the ice, its movement speed is 0.
+> Voják, který třímá starý, zčernalý krátký meč, ožije a zaútočí na prvního tvora, který se k němu přiblíží na 5 stop. Dokud má nohy přimrzlé v ledu, je jeho rychlost pohybu 0.
 
-***The Frozen Lake.*** When the players first arrive at the lake’s banks, read:
+***Zamrzlé jezero.*** Když hráči poprvé dorazí k břehům jezera, přečtěte:
 
 <div class="description">
-<p>The frost-veined ice of the frozen lake spreads out before you, its surface dotted with several small, rocky, snow-dusted, rocky isles that rise several feet above the ice below. Past the lake, and beyond the cavern mouth’s toothy threshold, the steely cliffs of Mount Ghakis rise sharply against the gray Barovian sky.</p>
+<p>Před vámi se rozprostírá mrazem prožilkovaný led zamrzlého jezera, jehož povrch posévá několik malých, skalnatých, sněhem poprášených ostrůvků, které se zvedají několik stop nad led. Za jezerem a za zubatým prahem jeskynní tlamy se proti šedé barovské obloze strmě tyčí ocelově šedé útesy hory Ghakis.</p>
 </div>
 
-The lake, which fills the entire width of this section of the cave, is covered with <span class="citation">thin ice (<em>Dungeon Master’s Guide</em>, p. 111)</span>, except for the near and far banks, which are bordered by 5 feet of <span class="citation">slippery ice (<em>Dungeon Master’s Guide</em>, p. 110)</span>. All thin ice along the lake’s surface has a weight tolerance of 165 pounds.
+Jezero, které vyplňuje celou šíři tohoto úseku jeskyně, pokrývá tenký led (<span class="citation">thin ice (<em>Dungeon Master’s Guide</em>, p. 111)</span>), s výjimkou bližšího a vzdálenějšího břehu, které lemuje pětistopý pás kluzkého ledu (<span class="citation">slippery ice (<em>Dungeon Master’s Guide</em>, p. 110)</span>). Veškerý tenký led na hladině jezera má nosnost 165 liber.
 
-If a player has a passive Wisdom (Perception) score of 15 or greater, add:
+Pokud má hráč pasivní hodnotu Wisdom (Perception) 15 nebo vyšší, dodejte:
 
 <div class="description">
-<p>You catch a glimpse of several still, dark shadows beneath the ice of the frozen lake’s surface.</p>
+<p>Zahlédnete pod ledem na hladině zamrzlého jezera několik nehybných, temných stínů.</p>
 </div>
 
-The shadows are thirteen **forsaken soldiers** (see below), and are placed as depicted in the map below, with orange representing solid earth, blue representing slippery ice, white representing thin ice, and green stars representing **forsaken soldiers** beneath the ice:
+Stíny jsou třináct zavržených vojáků (**forsaken soldiers**; viz níže), rozmístěných podle mapy níže, kde oranžová představuje pevnou zem, modrá kluzký led, bílá tenký led a zelené hvězdičky zavržené vojáky (**forsaken soldiers**) pod ledem:
 
 ![[The Frozen Lake.png]]
 
-> [!info]+ **Slippery Ice**
-> A creature that crawls across doesn't need to make a saving throw to avoid falling prone. 
+> [!info]+ **Kluzký led**
+> Tvor, který se po něm plazí, nemusí provádět záchranný hod, aby nespadl k zemi (prone). 
 >
-> To jump from a square covered in slippery ice, a creature must make a DC 10 Dexterity (Acrobatics) check. On a failure, the creature jumps only half the distance and lands prone. (A creature or object that lands on thin ice in this way is treated as though its weight is five times as heavy. A creature or object that breaks through thin ice generates a loud noise, as described in **icicle cascade** above.)
+> Aby tvor skočil z políčka pokrytého kluzkým ledem, musí provést ověření Dexterity (Acrobatics) se DC 10. Při neúspěchu doskočí jen na poloviční vzdálenost a dopadne k zemi (prone). (Tvor nebo předmět, který takto dopadne na tenký led, se počítá, jako by vážil pětkrát víc. Tvor nebo předmět, který se proboří tenkým ledem, způsobí hlasitý hluk, jak je popsáno v **kaskádě rampouchů** výše.)
 
-> [!info]+ **Thin Ice**
-> A player who succeeds on a DC 13 Wisdom (Nature) check can identify where the slippery ice turns into thin ice. In addition, a player who succeeds on a DC 20 Wisdom (Nature) check accurately estimates the thin ice’s weight tolerance.
+> [!info]+ **Tenký led**
+> Hráč, který uspěje v ověření Wisdom (Nature) se DC 13, dokáže určit, kde kluzký led přechází v tenký. Hráč, který uspěje v ověření Wisdom (Nature) se DC 20, navíc přesně odhadne nosnost tenkého ledu.
 
-> [!info]+ **Frigid Water**
-> A creature that falls through the ice suffers the effects of <span class="citation">frigid water (<em>Dungeon Master’s Guide</em>, p. 110)</span>. However, a creature can only be immersed in frigid water for a number of minutes equal to its Constitution modifier, rather than its Constitution score, before suffering any ill effects. (Creatures immune to exhaustion, such as a **forsaken soldier**, suffer no such effects from doing so.)
+> [!info]+ **Ledová voda**
+> Tvor, který se proboří ledem, trpí účinky ledové vody (<span class="citation">frigid water (<em>Dungeon Master’s Guide</em>, p. 110)</span>). Tvor však může být v ledové vodě ponořen jen tolik minut, kolik činí jeho opravná hodnota Constitution, a ne jeho hodnota Constitution, než začne trpět nepříznivými účinky. (Tvorové imunní vůči vyčerpání (exhaustion), například zavržený voják (**forsaken soldier**), takovými účinky netrpí.)
 
-> [!abstract]+ **The Shoosuva’s Prints**
-> A player with a passive Wisdom (Perception) score of 10 or more who stands upon one of the two northernmost isles notices that the powdered snow atop their surfaces bears a number of enormous paw prints, each one larger than a dinner plate. A successful DC 13 Wisdom (Nature) check identifies the prints as bearing superficial similarities to both canine and feline prints, with deep claw marks, rounded toes, and an elongated, triangular central pad. On a result of a 20 or more, the player recognizes that the prints resemble those of a hyena—but with a far greater size.
+> [!abstract]+ **Shoosuviny stopy**
+> Hráč s pasivní hodnotou Wisdom (Perception) 10 nebo vyšší, který stojí na jednom ze dvou nejsevernějších ostrůvků, si všimne, že prachový sníh na jejich povrchu nese několik obrovských otisků tlap, z nichž každý je větší než jídelní talíř. Úspěšné ověření Wisdom (Nature) se DC 13 odhalí, že otisky se povrchně podobají psím i kočičím stopám – s hlubokými otisky drápů, zaoblenými prsty a protáhlým, trojúhelníkovým středním polštářkem. Při výsledku 20 nebo vyšším hráč pozná, že otisky připomínají stopy hyeny – ovšem mnohem větší.
 >
-> The prints belong to an **elder shoosuva** (see [[#R5a. The Twin Falls]]), which uses these isles to cross the lake when it departs or returns to its den.
+> Stopy patří starší shoosuvě (**elder shoosuva**; viz [[#R5a. Dvojité vodopády|R5a. Dvojité vodopády]]), která po těchto ostrůvcích přechází jezero, když ze svého doupěte odchází nebo se do něj vrací.
 
-The forsaken soldiers attack any creature that falls through the ice. If a forsaken soldier successfully grapples a player, it attempts to pull them underwater before attacking them with its ***shortsword*** or ***spear***. (See **frigid water** above for more information on the effects of frigid water, as well as <span class="citation">Underwater Combat (<em>Player’s Handbook</em>, p. 198)</span> and <span class="citation">Suffocating (<em>Player’s Handbook</em>, p. 183)</span> for more information about underwater combat.)
+Zavržení vojáci zaútočí na každého tvora, který se proboří ledem. Pokud zavržený voják úspěšně uchvátí (grapple) hráče, pokusí se ho stáhnout pod vodu a pak na něj zaútočí svým ***shortsword*** nebo ***spear***. (Více o účincích ledové vody viz **Ledová voda** výše; více o boji pod vodou viz <span class="citation">Underwater Combat (<em>Player’s Handbook</em>, p. 198)</span> a <span class="citation">Suffocating (<em>Player’s Handbook</em>, p. 183)</span>.)
 
-> [!info]+ **Forsaken Soldiers**
-> A **forsaken soldier** has the statistics of a **wight**, but with the following changes:
-> * It has no damage resistances.
-> * It has no ***sunlight sensitivity*** feature.
-> * It has no ***life drain*** attack.
-> * Replace its ***longsword*** attack with a ***shortsword*** attack (+4 to hit, 1d6 + 2 piercing damage) or ***spear*** attack (+4 to hit, 1d6 + 2 piercing damage, or 1d8 + 2 piercing damage if used with two hands).
-> * Replace its ***longbow*** attack with the following: ***Fist.*** *Melee Weapon Attack:* +4 to hit, reach 5 ft., one creature. *Hit:* 3 bludgeoning damage and the target is grappled (escape DC 12).
-> * It is unable to speak.
+> [!info]+ **Zavržení vojáci**
+> Zavržený voják (**forsaken soldier**) má statistiky mátohy (**wight**), ale s následujícími změnami:
+> * Nemá žádné odolnosti vůči zranění.
+> * Nemá schopnost ***sunlight sensitivity***.
+> * Nemá útok ***life drain***.
+> * Jeho útok ***longsword*** nahraďte útokem ***shortsword*** (+4 k zásahu, 1d6 + 2 bodného (piercing) zranění) nebo útokem ***spear*** (+4 k zásahu, 1d6 + 2 bodného (piercing) zranění, nebo 1d8 + 2 bodného (piercing) zranění při použití oběma rukama).
+> * Jeho útok ***longbow*** nahraďte následujícím: ***Fist.*** *Melee Weapon Attack:* +4 to hit, reach 5 ft., one creature. *Hit:* 3 bludgeoning damage and the target is grappled (escape DC 12).
+> * Neumí mluvit.
 >
-> The first time a player sees a **forsaken soldier** directly, read:
+> Když hráč poprvé spatří zavrženého vojáka (**forsaken soldier**) přímo, přečtěte:
 > 
 > <hr>
 >
-> *A dark shadow drifts beneath the water’s surface: a skeletal figure with desiccated, sunken flesh. Its pale gray skin clings to its bones like a thin sheet, with frost forming jagged, crystalline patterns around the exposed cavities of its torso. Its partially-exposed rib cage is visible through gaps in its corroded armor, the thin, splintered ribs coated in a delicate rime of frost.*
+> *Pod hladinou se vznáší temný stín: kostlivá postava s vyschlým, propadlým masem. Bledě šedá kůže lne k jejím kostem jako tenká blána a kolem odhalených dutin trupu vytváří jinovatka zubaté, krystalické vzory. Mezerami v zkorodované zbroji je vidět částečně obnažený hrudní koš; tenká, roztříštěná žebra pokrývá jemná vrstvička jinovatky.*
 >
-> *Its bony, claw-like hands are clasped tightly around the hilt of an old, chipped iron blade, ice crystals creeping through its frayed leather gloves and nesting beneath its pitch-black fingernails. Straps of leather, cracked and blackened with age, crisscross its torso, and a few remnants of cloth cling to its collar, their colors long since faded with age.*
+> *Kostnaté ruce podobné drápům pevně svírají jílec staré, otlučené železné čepele; ledové krystaly se plíží skrze roztřepené kožené rukavice a hnízdí pod smolně černými nehty. Trup křižují kožené řemeny, popraskané a zčernalé stářím, a u límce lpí několik cárů látky, jejichž barvy dávno vybledly.*
 >
-> *A bronze, devil-horned helm sits atop its head, its leather interior seemingly fused to the corpse’s head from cold and time. For a moment, the figure seems to drift peacefully below the frigid waters—until its eyes snap open, revealing bright, startlingly blue irises that stare blankly into yours. With the faint, creaking sound of cracking ice, it begins to stir, its bony arms reaching toward you.*
+> *Na hlavě má bronzovou přilbu s ďábelskými rohy, jejíž kožená vnitřní výstelka jako by se chladem a časem s hlavou mrtvoly spojila v jedno. Chvíli se zdá, že postava pod ledovou hladinou poklidně pluje – dokud náhle neotevře oči a neodhalí jasně, až zarážejícím způsobem modré duhovky, které vám prázdně hledí do očí. S tichým vrzáním praskajícího ledu se začne hýbat a natahuje k vám své kostnaté paže.*
 # R5. Soldav
-## R5a. The Twin Falls
-If the players exit [[#R4k. The Ice Caves]] via [[#The Cave of Daggers]], read:
+## R5a. Dvojité vodopády
+Pokud hráči opustí [[#R4k. Ledové jeskyně|R4k. Ledové jeskyně]] přes [[#Jeskyně dýk|Jeskyně dýk]], přečtěte:
 
 <div class="description">
-<p>You emerge from the cave mouth onto a narrow, snow-dusted ledge. It winds around the cliffs toward the south, soon vanishing around a bend. In the distance, you can see it join a cliffside trail that hugs the mountain’s southern edge.</p>
+<p>Vyjdete z jeskynní tlamy na úzkou, sněhem poprášenou římsu. Vine se kolem útesů k jihu a brzy mizí za ohybem. V dálce vidíte, jak se napojuje na stezku podél útesu, která se tiskne k jižnímu okraji hory.</p>
 </div>
 
-A player with a passive Wisdom (Survival) score of 12 or greater recognizes that the trail appears to travel in the same direction, and at approximately the same altitude, as the trail where they encountered the avalanche.
+Hráč s pasivní hodnotou Wisdom (Survival) 12 nebo vyšší pozná, že stezka zřejmě vede stejným směrem a přibližně ve stejné výšce jako stezka, na níž je zastihla lavina.
 
-If the players follow the ledge down to the trail, read:
+Pokud hráči sestoupí po římse dolů ke stezce, přečtěte:
 
 <div class="description">
-<p>You descend the winding ledge, the frozen snow crunching once more beneath your boots. As your path joins with the trail below, you can see, a mile behind you, a place where the path has been covered by fallen snow and debris, approximately where you recall the avalanche occurring.</p>
+<p>Sestupujete po klikaté římse a zmrzlý sníh vám pod botami opět křupe. Když se vaše cesta napojí na stezku pod vámi, vidíte míli za sebou místo, kde stezku zasypal spadlý sníh a suť – přibližně tam, kde si vzpomínáte, že vás zastihla lavina.</p>
 </div>
 
-If the players continue down the trail, or if the players escaped the avalanche without seeking refuge in [[#R4j. The Bodaks’ Lair]], read:
+Pokud hráči pokračují po stezce dál, nebo pokud lavině unikli, aniž by hledali útočiště v [[#R4j. Doupě bodaků|R4j. Doupě bodaků]], přečtěte:
 
 <div class="description">
-<p>The cliffside trail continues eastward, rising and circling the base of a cloud-shrouded peak before emerging onto a flat, snowy plateau. Here, where no fog chokes the air, and where the air is crisp and clear, the entirety of the valley opens up before you.</p>
-<p>To the northeast, you see twin spurs of Mount Ghakis snaking down into the valley, each winding ridge reaching toward the mountains that surround Castle Ravenloft far away. Between the two spurs, a cascading river feeds a storm-gray mountain lake nestled within the mountain’s arms, which, in turn, feeds a long, scraggly river that winds around a thin, narrow ridge before vanishing out of sight.</p>
-<p>To the north, the mist-shrouded swamps of Berez cling to the Luna River like a tick. Through the distant fog, the proud manor of Argynvostholt looms above the flooded plains far below, its beacon shining with a fierce, defiant light. Far beyond both, the great expanse of Lake Zarovich extends beneath the base of Mount Baratok, its dark, mirrorlike waters fed by a quartet of mountain streams that flow forth from the titan’s wooded foothills.</p>
-<p>To the northwest, past the gleaming beacon, you can see the distant waters of Lake Baratok. Further westward, past the snow-cloaked plateaus of Tsolenka Pass, you think you can just barely see a rolling vineyard at the edge of a dark, shrouded forest.</p>
-<p>From here, you can truly see them for the first time: the walls of mist that rise thousands of feet above the land below. They hem the valley in on every side, extending to the overcast skies that drift far, far overhead. Even the mountains seem small to them—and, from this angle, it seems almost that these walls of mist are leaning *forward*, as if to catch a better glimpse of the ants that dart across the earth far below.</p>
+<p>Stezka podél útesu pokračuje na východ, stoupá a obtáčí úpatí mraky zahaleného štítu, až nakonec vyústí na rovnou, zasněženou náhorní plošinu. Tady, kde vzduch nedusí mlha, kde je vzduch svěží a čistý, se před vámi otevírá celé údolí.</p>
+<p>Na severovýchodě vidíte dva ostrohy hory Ghakis, které se plazí dolů do údolí; každý z klikatých hřbetů se natahuje k horám, jež v dálce obklopují hrad Ravenloft. Mezi oběma ostrohy napájí kaskádovitá řeka bouřkově šedé horské jezero schoulené v náruči hory, z něhož zase vytéká dlouhá, rozervaná řeka, jež obtáčí tenký, úzký hřbet, než zmizí z dohledu.</p>
+<p>Na severu lpí mlhou zahalené bažiny Berezu na řece Luně jako klíště. Vzdálenou mlhou prosvítá hrdé sídlo Argynvostholt, které se tyčí nad zaplavenými pláněmi hluboko dole a jehož maják září prudkým, vzdorným světlem. Daleko za oběma se pod úpatím hory Baratok rozprostírá široká hladina jezera Zarovich, jehož temné, zrcadlové vody napájí čtveřice horských potoků, které vytékají ze zalesněného podhůří toho obra.</p>
+<p>Na severozápadě, za zářícím majákem, vidíte vzdálené vody jezera Baratok. Ještě dál na západ, za sněhem zahalenými plošinami průsmyku Tsolenka, jako byste jen stěží rozeznávali zvlněnou vinici na okraji temného, zastřeného lesa.</p>
+<p>Odsud je poprvé skutečně vidíte: stěny mlhy, které se zvedají tisíce stop nad krajinou pod nimi. Svírají údolí ze všech stran a sahají až k zataženému nebi, které pluje vysoko, vysoko nad vámi. I hory se vedle nich zdají malé – a z tohoto úhlu se skoro zdá, že se ty stěny mlhy naklánějí *vpřed*, jako by si chtěly lépe prohlédnout mravence, kteří pobíhají po zemi hluboko pod nimi.</p>
 </div>
 
-Pause for a moment to allow the players an opportunity to interject. If no player does, or if the players indicate an interest in exploring the plateau, continue:
+Na chvíli se odmlčte, abyste hráčům dali příležitost se ozvat. Pokud se nikdo neozve, nebo pokud hráči projeví zájem plošinu prozkoumat, pokračujte:
 
 <div class="description">
-<p>To the south, hundreds of feet below the cloud-shrouded peak above, and far below the stark, white slopes of the mountain’s highest point, a flat, snow-covered plateau approximately a quarter-mile across extends before you.</p>
-<p>A thin, frozen stream cuts the plateau in half, beginning from the southern edge and cascading over the northeastern cliffs, where it runs down to join the mountain lake that awaits there. Old ruins flank the stream on either side: to the east, a crumbling, six-foot wall marks a rectangular stone foundation, while, to the west, a low row of stonework stands beside a small depression in the earth marked by lonely stone footings.</p>
-<p>South of the ruins, the frozen stream splits, fed by two frozen waterfalls that plummet from the cliffs far above. Between them, past the rotted, wooden foundations of two ancient footbridges, stand the steps to an old stone shrine carved into the base of the cliff face.</p>
+<p>Na jihu, stovky stop pod mraky zahaleným štítem nad vámi a hluboko pod strohými, bílými svahy nejvyššího bodu hory, se před vámi rozprostírá rovná, zasněžená plošina zhruba čtvrt míle široká.</p>
+<p>Plošinu půlí tenký zamrzlý potok, který začíná na jejím jižním okraji a stéká přes severovýchodní útesy dolů, kde se vlévá do horského jezera, jež tam čeká. Na obou březích potoka stojí staré zříceniny: na východě vymezuje rozpadající se šestistopá zeď obdélníkový kamenný základ, kdežto na západě stojí nízká řada kamenného zdiva vedle malé prohlubně v zemi, kterou označují osamělé kamenné patky.</p>
+<p>Jižně od zřícenin se zamrzlý potok rozděluje; napájejí ho dva zamrzlé vodopády, které se řítí z útesů vysoko nahoře. Mezi nimi, za ztrouchnivělými dřevěnými základy dvou prastarých lávek, stoupají schody ke staré kamenné svatyni vytesané do úpatí skalní stěny.</p>
 </div>
 
-> [!lore]+ **The Ruins**
-> These ruins mark the point where the Order of the Silver Dragon once established a trading post with the First Folk and an outpost from which to guard the Amber Temple. 
+> [!lore]+ **Zříceniny**
+> Tyto zříceniny označují místo, kde Řád stříbrného draka kdysi zřídil obchodní stanici s Prvotním lidem a předsunutou hlídku, z níž střežil Jantarový chrám. 
 >
-> The rectangular foundation to the east marks the main hall, which once provided sleeping quarters and a hearth for knights and squires. The stone foundation to the west marks the knights’ stable, while the depression near it once marked a storage shed used to store equipment and supplies. 
+> Obdélníkový základ na východě označuje hlavní síň, která kdysi poskytovala rytířům a panošům nocleh a krb. Kamenný základ na západě označuje rytířskou stáj, kdežto prohlubeň poblíž ní byla kdysi kůlnou, v níž se skladovalo vybavení a zásoby. 
 >
-> The shrine, which was carved by the Order and First Folk together, was dedicated to both the Morninglord and the Ladies Three: the Morninglord’s sigil facing east, toward the rising sun, and the Ladies’ sigil facing west, toward the mythical land from which the Ladies first came.
+> Svatyně, kterou společně vytesali Řád a Prvotní lid, byla zasvěcena Jitřnímu pánovi i Třem paním: pečeť Jitřního pána hledí na východ, k vycházejícímu slunci, a pečeť Paní na západ, k bájné zemi, z níž Paní kdysi přišly.
 
-> [!abstract]+ **The Path to the Amber Temple**
-> Exploration of the plateau’s eastern perimeter reveals a hidden, narrow, switchback path that leads toward the mountain’s southern peak. If the players find this path, proceed to [[#The Amber-Touched]]. 
+> [!abstract]+ **Cesta k Jantarovému chrámu**
+> Průzkum východního okraje plošiny odhalí skrytou, úzkou serpentinovou stezku, která vede k jižnímu štítu hory. Pokud hráči tuto stezku najdou, pokračujte oddílem [[#Poznamenaní jantarem|Poznamenaní jantarem]]. 
 
-A player who investigates the rectangular foundation of the main hall finds a crumbling hearth set into the sole remaining wall, as well as an assortment of collapsed timber beams rotted into long mounds, a number of rusted iron fittings and hinges, and an assortment of stones that have fallen from the wall where the snow and wind eroded the mortar connecting them.
+Hráč, který prozkoumá obdélníkový základ hlavní síně, najde rozpadající se krb zasazený do jediné zbylé zdi, dále hromadu zřícených trámů, které ztrouchnivěly v dlouhé valy, řadu zrezivělého železného kování a pantů a směsici kamenů, které vypadly ze zdi tam, kde sníh a vítr vymlely maltu, jež je spojovala.
 
-Investigation of the row of stonework reveals a few post holes where the stable’s main supports once stood. Nothing further remains of the storage shed.
+Průzkum řady kamenného zdiva odhalí několik děr po kůlech, kde kdysi stály hlavní podpěry stáje. Z kůlny nezbylo nic dalšího.
 
 ![[The-Twin-Falls_4k_NoGrid_40x50_82PPI_Frozen_Snow.jpg]]
-<span class="credit">"Twin Falls" by DM Andy Maps. High resolution versions available <a href="https://ko-fi.com/s/901b225d88">here!</a></span>
-### The Shrine
-When a player approaches the shrine, read:
+<span class="credit">„Dvojité vodopády“ – autor: DM Andy Maps. Verze ve vysokém rozlišení najdete <a href="https://ko-fi.com/s/901b225d88">zde!</a></span>
+### Svatyně
+Když se hráč přiblíží ke svatyni, přečtěte:
 
 <div class="description">
-<p>Across the frozen stream, between and beneath the sources of the frozen waterfalls far above, this small, stone shrine appears to have been carved from the edge of the mountain face itself. Twin sets of stairs ascend to either side of a pentagonal platform, which bears a triangular altar that points southward, into the heart of the mountain itself.</p>
-<p>Along the top left and top right faces of the platform, a pair of smooth, seven-foot stone panels rises above the altar below. On the right panel, facing northeast, the proud sigil of the Morninglord’s sunburst stands carved into the stonework. On the left panel, facing northwest, is engraved a three-pointed star encircled by a series of nine smaller carvings.</p>
-<p>A set of footprints crosses the stream here, climbs the platform’s right stairs, then descends its left stairs, continuing through the snow beneath the left-side waterfall.</p>
+<p>Za zamrzlým potokem, mezi prameny zamrzlých vodopádů vysoko nahoře a pod nimi, stojí malá kamenná svatyně, která jako by byla vytesána přímo z okraje horské stěny. Po obou stranách pětiúhelníkové plošiny stoupají dvě schodiště; na plošině stojí trojúhelníkový oltář, jehož hrot míří k jihu, do samotného srdce hory.</p>
+<p>Podél horní levé a horní pravé strany plošiny se nad oltářem tyčí dvojice hladkých, sedm stop vysokých kamenných desek. Na pravé desce, obrácené k severovýchodu, je do kamene vytesána hrdá pečeť Jitřního pána – sluneční paprsky. Na levé desce, obrácené k severozápadu, je vyryta trojcípá hvězda obklopená řadou devíti menších rytin.</p>
+<p>Přes potok tu vede řada stop, které vystupují po pravém schodišti plošiny, sestupují po levém a pokračují sněhem pod levým vodopádem.</p>
 </div>
 
-***The Altar.*** The triangular stone altar is bare. However, close inspection of the stonework reveals motifs of ravens and vines worked into the molding. Furthermore, the altar’s three sides feature a trio of scenes depicting a grove of trees in three different seasons: budding, with flowers blooming amidst their bases (spring); in thick, verdant growth (summer); and bare, with fallen leaves covering the roots below (fall). 
+***Oltář.*** Trojúhelníkový kamenný oltář je holý. Při bližším zkoumání kamene však vyjdou najevo motivy havranů a šlahounů vpracované do lišt. Tři strany oltáře navíc zdobí trojice výjevů, které zobrazují háj stromů ve třech různých ročních obdobích: rašící, s květy rozkvétajícími u kmenů (jaro); v hustém, svěžím porostu (léto); a holý, s opadaným listím pokrývajícím kořeny (podzim). 
 
-A player who inspects the scenes closely and succeeds on a DC 12 Wisdom (Perception) check identifies a spider amidst the flowers in the scene of spring, a wolf behind the tree in the scene of summer, and a raven perched atop the branches in the scene of fall.
+Hráč, který výjevy pozorně prozkoumá a uspěje v ověření Wisdom (Perception) se DC 12, rozpozná pavouka mezi květy na jarním výjevu, vlka za stromem na letním výjevu a havrana sedícího ve větvích na podzimním výjevu.
 
-***The Footprints.*** The footprints lead up the right-side stairs, pause by the carving of the three-pointed star, then descend the left-side stairs. They continue beneath the shadow of the left-side waterfall, then turn and end at the bare stone of the cliff’s base. 
+***Stopy.*** Stopy vedou nahoru po pravém schodišti, zastaví se u rytiny trojcípé hvězdy a pak sestupují po levém schodišti. Pokračují ve stínu levého vodopádu, pak se stočí a končí u holé skály na úpatí útesu. 
 
-A player who succeeds on a DC 12 Wisdom (Survival) check discerns that the footprints are fresh—no more than six hours old—while a player who succeeds on a DC 15 Intelligence (Investigation) check can identify that the cliff face conceals a secret stone door—and that there appears to have no means of opening it from this side.
+Hráč, který uspěje v ověření Wisdom (Survival) se DC 12, rozpozná, že stopy jsou čerstvé – ne starší než šest hodin –, kdežto hráč, který uspěje v ověření Intelligence (Investigation) se DC 15, dokáže rozpoznat, že skalní stěna skrývá tajné kamenné dveře – a že z této strany zřejmě neexistuje žádný způsob, jak je otevřít.
 
-> [!info]+ **The Secret Door**
-> The secret door is the main entrance into the Mountain Folk settlement of Soldav. Without the aid of powerful magic, however, such as a *telekinesis* spell, it can only be opened from the inside.
+> [!info]+ **Tajné dveře**
+> Tajné dveře jsou hlavním vchodem do soldavské osady Horského lidu. Bez pomoci mocné magie, například kouzla *telekinesis*, je však lze otevřít jen zevnitř.
 
-***The Sigil of the Morninglord.*** A thin layer of white lichen covers much of the wall around the sigil of the Morninglord.
+***Pečeť Jitřního pána.*** Velkou část zdi kolem pečeti Jitřního pána pokrývá tenká vrstva bílého lišejníku.
 
-***The Three-Pointed Star.*** A player that has previously seen the monuments to the Ladies three in [[Arc C - Into the Valley]] (near Old Bonegrinder), [[Arc I - The Walls of Krezk]] or [[Arc M - The Dragon's Manor]] (near Berez), or [[Arc J - The Stolen Gem]] (near the Wizard of Wines) recognizes the three-pointed star as the same symbol engraved into each monument. (A player also recognizes the symbol if they possess the [[Character Creation#Harmony—The Stone Crest|the stone crest]] Barovian relic, which bears the same mark.)
+***Trojcípá hvězda.*** Hráč, který dříve viděl pomníky Tří paní v [[Arc C - Into the Valley|Oblouk C – Do údolí]] (u Starého Kostimlýna), v [[Arc I - The Walls of Krezk|Oblouk I – Hradby Krezku]] či [[Arc M - The Dragon's Manor|Oblouk M – Dračí sídlo]] (u Berezu) nebo v [[Arc J - The Stolen Gem|Oblouk J – Ukradený drahokam]] (u vinařství Čaroděj vín), pozná v trojcípé hvězdě tentýž symbol, který je vyryt do každého z pomníků. (Symbol pozná i hráč, který vlastní barovskou relikvii [[Character Creation#Harmony—The Stone Crest|kamenný erb]], jež nese totéž znamení.)
 
-Unlike the sigil of the Morninglord, no lichen covers the star or the carvings around it. The nine carvings that encircle the star of the Ladies Three include the following stylized animal features: an eight-pointed web (spider), a curved fang (wolf), a feather (raven), a thick, rounded paw (bear), an antler (elk), a spiral horn (goat), an eye with a slitted, elliptical pupil (mountain lion), an avian foot with a hooked claw and talons (hawk), and two peaked tufts (owl).
+Na rozdíl od pečeti Jitřního pána nepokrývá hvězdu ani rytiny kolem ní žádný lišejník. Devět rytin, které obklopují hvězdu Tří paní, zahrnuje tyto stylizované zvířecí znaky: osmicípou pavučinu (pavouk), zahnutý tesák (vlk), pero (havran), silnou, zaoblenou tlapu (medvěd), paroh (los), spirálovitý roh (koza), oko se štěrbinovitou eliptickou zornicí (horský lev), ptačí nohu se zahnutým drápem a pařáty (jestřáb) a dva špičaté chomáčky peří (sova).
 
-A player who succeeds on a DC 13 Intelligence (Nature) check can correctly match a feature to its corresponding animal or type (e.g., the slitted pupil belongs to a feline, while the hooked claw belongs to a bird of prey). A player who inspects the carvings closely and succeeds on a DC 13 Wisdom (Perception) check identifies that the stone of the web, fang, and feather carvings seems far cleaner—almost polished—compared to the others. On a result of a 15 or greater, the player also observes that those three carvings also bear numerous small indentations, as though impacted by heavy weights countless times over many years.
+Hráč, který uspěje v ověření Intelligence (Nature) se DC 13, dokáže správně přiřadit znak k odpovídajícímu zvířeti nebo druhu (např. štěrbinovitá zornice patří kočkovité šelmě, kdežto zahnutý dráp dravému ptáku). Hráč, který rytiny pozorně prozkoumá a uspěje v ověření Wisdom (Perception) se DC 13, rozpozná, že kámen rytin pavučiny, tesáku a pera se zdá mnohem čistší – téměř vyleštěný – než u ostatních. Při výsledku 15 nebo vyšším si hráč navíc všimne, že tyto tři rytiny nesou také četné drobné důlky, jako by do nich po mnoho let nesčetněkrát narážela těžká závaží.
 
-> [!info]+ **The Carvings**
-> The nine animal carvings surrounding the three-pointed star of the Ladies Three are a coded "doorbell" system. Each carving, if struck by a blunt object (e.g., the blunt side of an axe), creates a low, distinct, resonant tone that echoes through the cliff, which the Mountain Folk can hear from beyond the secret door. 
+> [!info]+ **Rytiny**
+> Devět zvířecích rytin, které obklopují trojcípou hvězdu Tří paní, tvoří šifrovaný „zvonek“. Každá rytina, udeří-li se do ní tupým předmětem (např. tupou stranou sekery), vydá hluboký, zřetelný, zvučný tón, který se rozlehne útesem a který Horský lid za tajnými dveřmi uslyší. 
 >
-> A character can use their action to tap out a sequence of notes using the carvings on the wall. The correct sequence is: web (representing the spider of the Weaver), fang (representing the wolf of the Huntress), then feather (representing the raven of the Seeker).
+> Postava může svou akcí vyťukat na rytinách na zdi sled tónů. Správný sled je: pavučina (představující pavouka Tkadleny), tesák (představující vlka Lovkyně) a pak pero (představující havrana Hledačky).
 >
-> If the Mountain Folk Kalaris, Zia, or Corylla are present, they swiftly tap the correct sequence using the blunt edges of their spears or greataxes, respectively. They then beckon the players toward the secret door beneath the waterfall.
+> Pokud jsou přítomni Kalaris, Zia nebo Corylla z Horského lidu, rychle vyťukají správný sled tupými konci svých kopí, respektive obouručních seker. Pak hráčům pokynou k tajným dveřím pod vodopádem.
 
-> [!abstract]+ **The Stone Crest**
-> If a player is carrying the [[Character Creation#Harmony—The Stone Crest|the stone crest]] Barovian relic, it emits a low hum, releasing a scent of pine needles and earthy soil. As it does, a faint viridian light emits from the carving upon its surface. If the player shines the light onto the animal carvings, the web, fang, and feather seem to shimmer beneath its glow.
-### The Amber-Touched
-When the players have begun making progress in solving the puzzle of the shrine, but before they’ve come to a solution, read:
-
-<div class="description">
-<p>A deep roar rings out from around the eastern cliffs. A heartbeat later, it’s answered by a chorus of four echoing bellows.</p>
-</div>
-
-The players have one round to prepare before they’re attacked by six **barlgura**. When the barlgura attack, read:
+> [!abstract]+ **Kamenný erb**
+> Pokud má hráč u sebe barovskou relikvii [[Character Creation#Harmony—The Stone Crest|kamenný erb]], ta tiše zabzučí a vydá vůni jehličí a hlíny. Přitom z rytiny na jejím povrchu vyzařuje slabé viridiánové světlo. Pokud hráč tímto světlem posvítí na zvířecí rytiny, pavučina, tesák a pero se v jeho záři zatřpytí.
+### Poznamenaní jantarem
+Když hráči v řešení hádanky svatyně pokročí, ale dřív, než přijdou na řešení, přečtěte:
 
 <div class="description">
-<p>Six hulking, ape-like figures burst into view around the eastern cliffs, their red-orange fur matted with filth and their eyes flashing with primal fury. They alight onto the ground before you, their eight-foot frames trembling with rage as their massive arms pound the earth before them. Each fiend’s lower jaw juts forward at a sharp angle, with top and bottom rows of filed teeth framed by a pair of long, upward-facing tusks. </p>
-<p>With a shrieking howl, they charge toward you!</p>
+<p>Zpoza východních útesů se rozlehne hluboký řev. O úder srdce později mu odpoví sbor čtyř rozléhajících se zařvání.</p>
 </div>
 
-Have the players roll initiative. In combat, each barlgura gains the additional action option:
+Hráči mají jedno kolo na přípravu, než na ně zaútočí šest barlgur (**barlgura**). Když barlgury zaútočí, přečtěte:
+
+<div class="description">
+<p>Zpoza východních útesů se vyřítí šest mohutných postav podobných opicím, s rudooranžovou srstí slepenou špínou a s očima plápolajícíma prvotní zuřivostí. Dopadnou na zem před vámi; jejich osm stop vysoká těla se třesou vztekem a jejich mohutné paže buší do země před nimi. Spodní čelist každého běsa ostře vyčnívá vpřed a horní i dolní řadu zbroušených zubů rámuje dvojice dlouhých, vzhůru zahnutých klů. </p>
+<p>S ječivým vytím se na vás vrhnou!</p>
+</div>
+
+Nechte hráče hodit na iniciativu. V boji získá každá barlgura následující dodatečnou možnost akce:
 
 * ***Rock.*** *Ranged Weapon Attack:* +5 to hit, range 30/60 ft., one target. *Hit:* 7 (1d10 + 2) bludgeoning damage.
 
-In addition, when using its ***multiattack***, a barlgura can make two ***rock*** attacks instead of attacking with its bite and its fists.
+Při použití svého ***multiattack*** navíc může barlgura místo útoku kousnutím a pěstmi provést dva útoky ***rock***.
 
-> [!info]+ **Running Leap**
-> If a player is flying above the battlefield, a barlgura prefers to attack them by using its **climb** speed to ascend the rock face, then use its ***running leap*** feature to leap toward and grapple them. (A barlgura only uses its ***rock*** attack if it needs to hit a distant combatant and can’t reach it with its ***running leap*** feature.)
+> [!info]+ **Skok s rozběhem**
+> Pokud hráč letí nad bojištěm, barlgura na něj přednostně útočí tak, že pomocí své rychlosti šplhání (**climb**) vyleze po skalní stěně a pak pomocí své schopnosti ***running leap*** k němu skočí a uchvátí ho (grapple). (Barlgura použije svůj útok ***rock*** jen tehdy, když potřebuje zasáhnout vzdáleného protivníka a nemůže na něj dosáhnout svou schopností ***running leap***.)
 
-At the start of the first round of combat, if the players triggered the icicle cascade in [[#R4k. The Ice Caves]], they’re also attacked by two **elder shoosuva**. Read:
+Pokud hráči v [[#R4k. Ledové jeskyně|R4k. Ledové jeskyně]] spustili kaskádu rampouchů, zaútočí na ně na začátku prvního kola boje také dvě starší shoosuvy (**elder shoosuva**). Přečtěte:
 
 <div class="description">
-<p>A piercing, keening howl cuts through the air—joined a moment later by a matching twin. From the western cliffs, a massive, monstrous beast leaps forth, landing on the plateau below with an earthshaking crack. It’s followed soon after by its companion—another beast of similar appearance and size—whose enormous, dinner-plate-sized paws splinter the ice beneath its tremendous weight.</p>
-<p>Each beast resembles a gaunt, twisted hyena, but far larger, rising nearly twelve feet at the shoulder. Thick, purplish-red spikes run along their spines, each of which terminates in a long, smooth, insectile tail dotted with spikes and tipped with a long, wicked-looking stinger.</p>
-<p>Tufts of fur have fallen away in great patches across their hides, and a sickly yellow light emanates from the space between their ribs. As each fiend opens its muzzle in a growl, long strands of whitish saliva run down its black gums, the same yellow light shining across rows of jagged, yellow teeth. Above each beast’s muzzle, two hateful, crimson eyes glint with hunger and unrelenting rage.</p>
+<p>Vzduch prořízne pronikavé, kvílivé vytí – a o okamžik později se k němu přidá druhé, totožné. Ze západních útesů vyskočí obrovská, zrůdná bestie a dopadne na plošinu pod sebou s otřesným praskotem. Brzy ji následuje její společnice – další bestie podobného vzhledu i velikosti –, jejíž obrovské tlapy velké jako jídelní talíře pod její ohromnou vahou tříští led.</p>
+<p>Každá z bestií připomíná vychrtlou, zkroucenou hyenu, ovšem mnohem větší – v kohoutku měří téměř dvanáct stop. Po hřbetech jim vedou silné, purpurově rudé ostny a každý hřbet končí dlouhým, hladkým, hmyzím ocasem posetým bodlinami a zakončeným dlouhým, zlověstně vyhlížejícím žihadlem.</p>
+<p>Z jejich kůží vypadaly ve velkých plochách chomáče srsti a z prostor mezi žebry vyzařuje chorobně žluté světlo. Když každý z běsů otevře tlamu k zavrčení, stékají mu po černých dásních dlouhé provázky bělavých slin a totéž žluté světlo prosvítá řadami zubatých, žlutých zubů. Nad tlamou každé bestie se lesknou dvě nenávistné, karmínové oči plné hladu a neutuchající zuřivosti.</p>
 </div>
 
-An elder shoosuva has the same statistics as an ordinary **shoosuva** (<span class="citation">Mordenkainen Presents: Monsters of the Multiverse, p. 216</span>), but with the following changes:
+Starší shoosuva má stejné statistiky jako obyčejná shoosuva (**shoosuva**) (<span class="citation">Mordenkainen Presents: Monsters of the Multiverse, p. 216</span>), ale s následujícími změnami:
 
-* It has a size of Huge.
-* It has an Armor Class of 16 and 241 (23d12 + 92) hit points.
-* It has a speed of 50 feet.
-* It has a Strength score of 20 and a Constitution score of 19.
-* Its has +10 to hit, and the DC of its tail stinger is 17.
-* The damage of its ***bite*** increases to 31 (4d12 + 5) and the damage of its tail stinger increases to 16 (2d10 + 5) piercing damage plus 14 (4d6) poison damage.
-* The reach of its ***bite*** increases to 10 feet, and the reach of its ***tail stinger*** increases to 20 feet.
-* It gains the following additional action: ***Claws.*** *Melee Weapon Attack:* +10 to hit, reach 10 ft., one creature. *Hit:* 14 (2d8 + 5) slashing damage and the target must succeed on a DC 18 Strength saving throw or be knocked 5 feet away and fall prone.
-* It gains the following additional action: ***Fetid Cloud (1/day).*** The shoosuva exhales a cloud of foul-smelling yellow smoke in a twenty-foot cone. Each creature within that cone must succeed on a DC 17 Constitution saving throw or be poisoned until the end of the shoosuva’s next turn. While poisoned in this way, a creature is also blinded.
-* It gains the additional reaction: ***Swipe.*** *Trigger:* A hostile creature hits or misses the shoosuva with a melee attack. *Effect*: The shoosuva makes a ***Claws*** attack against that creature.
+* Má velikost Huge.
+* Má AC 16 a 241 (23d12 + 92) HP.
+* Má rychlost 50 stop.
+* Má Strength 20 a Constitution 19.
+* Má +10 k zásahu a DC jejího ocasního žihadla je 17.
+* Zranění jejího ***bite*** se zvýší na 31 (4d12 + 5) a zranění jejího ocasního žihadla (tail stinger) na 16 (2d10 + 5) bodného (piercing) zranění plus 14 (4d6) jedového (poison) zranění.
+* Dosah jejího ***bite*** se zvýší na 10 stop a dosah jejího ***tail stinger*** na 20 stop.
+* Získá následující dodatečnou akci: ***Claws.*** *Melee Weapon Attack:* +10 to hit, reach 10 ft., one creature. *Hit:* 14 (2d8 + 5) slashing damage and the target must succeed on a DC 18 Strength saving throw or be knocked 5 feet away and fall prone.
+* Získá následující dodatečnou akci: ***Fetid Cloud (1/den).*** Shoosuva vydechne oblak páchnoucího žlutého kouře ve dvacetistopém kuželu. Každý tvor v tomto kuželu musí uspět v záchranném hodu na Constitution se DC 17, jinak je až do konce dalšího tahu shoosuvy otráven (poisoned). Dokud je tvor takto otráven, je také oslepen (blinded).
+* Získá následující dodatečnou reakci: ***Swipe.*** *Spouštěč:* Nepřátelský tvor zasáhne shoosuvu útokem na blízko nebo ji mine. *Účinek*: Shoosuva provede proti tomuto tvoru útok ***Claws***.
 
-In combat, the territorial barlgura and shoosuva split their attacks between each other and the players, each side competing to claim the players as prey and to claim the plateau as their territory.
+V boji si teritoriální barlgury a shoosuvy rozdělují útoky mezi sebe navzájem a hráče; každá strana soupeří o to, aby si hráče uloupila jako kořist a plošinu zabrala jako své území.
 
-> [!info]+ **Adjustments On the Fly**
-> You can adjust the demons’ targets depending on how well the players are doing at any given time: if the players are struggling, you can have the demons prioritize attacking each other that round; if the players are doing too well, you can have the demons prioritze attacking them instead. As you do so, work to flavor the combat as a tug-of-war between three factions: two competing predator factions and a third prey faction that the predators don’t want to gain the upper hand.
-### Como’s Rally
-As the fight unfolds, the Mountain Folk open the secret door to Soldav on initiative count 0 of the first round any of the following conditions are met:
+> [!info]+ **Úpravy za běhu**
+> Cíle démonů můžete upravovat podle toho, jak si hráči v danou chvíli vedou: pokud hráči mají potíže, můžete démony nechat v tom kole útočit přednostně na sebe navzájem; pokud si hráči vedou až příliš dobře, můžete démony nechat útočit přednostně na ně. Přitom se snažte boj vylíčit jako přetahovanou mezi třemi stranami: dvěma soupeřícími skupinami predátorů a třetí skupinou kořisti, které predátoři nechtějí dovolit získat navrch.
+### Comův výpad
+Zatímco boj probíhá, Horský lid otevře tajné dveře do Soldavu na iniciativě 0 v prvním kole, v němž je splněna kterákoli z následujících podmínek:
 
-* The players tap the sequence of shrine carvings in the correct order (spider, wolf, raven)
-* The Mountain Folk see or hear that the players are joined by Kalaris, Zia, or Corylla 
-* The Mountain Folk see that the players possess the *spear of the Huntress*
-* At least half of the party is unconscious
+* Hráči vyťukají sled na rytinách svatyně ve správném pořadí (pavouk, vlk, havran)
+* Horský lid vidí nebo slyší, že hráče doprovázejí Kalaris, Zia nebo Corylla 
+* Horský lid vidí, že hráči mají *Kopí Lovkyně* (*spear of the Huntress*)
+* Alespoň polovina družiny je v bezvědomí
 
-Otherwise, the Mountain Folk intervene at initiative count 0 of the third round of combat.
+Jinak Horský lid zasáhne na iniciativě 0 ve třetím kole boje.
 
-> [!lore]+ **The Guardians of Soldav**
-> Today, the door to Soldav is guarded by the Mountain Folk Scorilo (use the statistics of a **gladiator** with 120 (16d8 + 48) hit points and an Intelligence of 14 (+2)), one of the three adult children of the Mountain Folk chieftess Diegia. He’s joined in his guard by two Mountain Folk **scouts**.
+> [!lore]+ **Strážci Soldavu**
+> Dnes střeží dveře do Soldavu Scorilo z Horského lidu (použijte statistiky gladiátora (**gladiator**) se 120 (16d8 + 48) HP a Intelligence 14 (+2)), jedno ze tří dospělých dětí náčelnice Horského lidu Diegie. Na stráži mu dělají společnost dva zvědové Horského lidu (**scouts**).
 >
-> Following reports of outsiders’ arrival outside Soldav from lookouts’ outposts using peepholes on the cliff above, Scorilo’s contingent is joined by his twin brother Como (use the statistics of a **gladiator** with a Dexterity of 10 (+0), a Wisdom of 15 (+2) and a Charisma of 16 (+3) ) and three of Como’s **berserker** friends. Despite Scorilo’s suspicion and paranoia that the players might be Strahd’s spies or otherwise endanger Soldav, the friendlier Como urges him to admit the players inside to grant them shelter from the balrgura and shoosuva.
+> Poté, co hlídky ze svých stanovišť skrze průzory v útesu nad vchodem ohlásí příchod cizinců před Soldavem, se ke Scorilovu oddílu připojí jeho dvojče Como (použijte statistiky gladiátora (**gladiator**) s Dexterity 10 (+0), Wisdom 15 (+2) a Charisma 16 (+3)) a tři Comovi přátelé, berserkeři (**berserker**). Navzdory Scorilově podezíravosti a paranoie, že hráči by mohli být Strahdovi zvědové nebo Soldav jinak ohrozit, na něj přívětivější Como naléhá, aby hráče vpustil dovnitř a poskytl jim úkryt před barlgurami a shoosuvami.
 >
-> The players’ companions (i.e., Kalaris, Zia, or Corylla), possessions (i.e., the legendary *spear of the Huntress*), or familiarity with the Mountain Folks’ faith (i.e., their skill in solving the puzzle of the carvings) dictate the ease with which Como can convince Scorilo’s guards to open the door. Como also successfully convinces the guards to rally out if the players appear to be at a clear risk of dying to the barlgura and shoosuva.
+> Společníci hráčů (tj. Kalaris, Zia nebo Corylla), jejich majetek (tj. legendární *Kopí Lovkyně*) nebo jejich obeznámenost s vírou Horského lidu (tj. jejich zručnost při řešení hádanky rytin) určují, jak snadno Como přesvědčí Scorilovy strážce, aby dveře otevřeli. Como strážce úspěšně přesvědčí k výpadu také tehdy, pokud se zdá, že hráčům zjevně hrozí, že barlgurám a shoosuvám podlehnou.
 
-> [!combat]- **Combat - The Amber-Touched**  
-> **Combat Level**: Bruising 
-> **Expected Character Level**: 8
-> **Allies:** Two Scouts (CR 1/2), three Berserkers (CR 2) Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), two Gladiators (CR 5), Kasimir Velikov (CR 6)
-> **Expected HP Consumption:** 31%
+> [!combat]- **Boj – Poznamenaní jantarem**  
+> **Úroveň boje**: Bolestivý 
+> **Očekávaná úroveň postav**: 8
+> **Spojenci:** dva zvědové (Scouts; CR 1/2), tři berserkeři (Berserkers; CR 2), Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4), dva gladiátoři (Gladiators; CR 5), Kasimir Velikov (CR 6)
+> **Očekávaná ztráta HP:** 31 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Barlgura | 6 | 6 | 6 | 6 |
 > | Berserker | 5 | 4 | 3 | 2 |
@@ -2007,467 +2007,467 @@ Otherwise, the Mountain Folk intervene at initiative count 0 of the third round 
 > | Scout | 5 | 4 | 2 | 1 |
 > | Shoosuva | 2 | 2 | 2 | 2|
 
-> [!profile]+ **Scorilo & Como**
-> **Roleplaying Information**
-> ***Resonance.*** Scorilo should inspire anger and irritation with his condescension and suspicion, and endearment for his stubborn, near-zealous devotion to his people. Como should inspire amusement with his jolly, literal-minded personality, endearment for his drive to prove himself as worthy a fighter as his siblings, and gratitude for his warmth and thoughtful selflessness.
+> [!profile]+ **Scorilo a Como**
+> **Pro hraní role**
+> ***Vyznění.*** Scorilo by měl budit hněv a podráždění svou povýšeností a podezíravostí a náklonnost svou umíněnou, téměř fanatickou oddaností svému lidu. Como by měl budit pobavení svou žoviální, vše doslovně chápající povahou, náklonnost svou snahou dokázat, že je stejně hodným bojovníkem jako jeho sourozenci, a vděčnost svou vřelostí a ohleduplnou nezištností.
 >
-> ***Emotions.*** Scorilo most often feels paranoid, suspicious, irritated, proud, angry, melancholy, impatient, resigned, or thoughtful. Como most often feels jolly, curious, excited, thoughtful, or amused.
+> ***Emoce.*** Scorilo nejčastěji cítí paranoiu, podezíravost, podráždění, hrdost, hněv, melancholii, netrpělivost, odevzdanost nebo zamyšlení. Como nejčastěji cítí veselí, zvědavost, nadšení, zamyšlení nebo pobavení.
 >
-> ***Motivations.*** Both Scorilo and Como want to protect Soldav and prove themselves worthy of their family’s leadership of the Mountain Folk. Scorilo wants to prove his strength in order to take his place at the right-hand side of his elder sister, Diona, while Como wants to prove to his mother that he’s equally as capable as the smarter, tougher Scorilo.
+> ***Motivace.*** Scorilo i Como chtějí chránit Soldav a dokázat, že jsou hodni toho, aby jejich rod vedl Horský lid. Scorilo chce prokázat svou sílu, aby zaujal místo po pravici své starší sestry Diony, kdežto Como chce matce dokázat, že je stejně schopný jako chytřejší a tvrdší Scorilo.
 >
-> ***Inspirations.*** When playing Scorilo, channel Geralt of Rivia (*The Witcher*), Seto Kaiba (*Yu-Gi-Oh!*), and Vegeta (*Dragon Ball Z*). When playing Como, channel Bolin (*The Legend of Korra*), Steven Universe (*Steven Universe*), and Peter Parker (*Spider-Man*).
+> ***Inspirace.*** Při hraní Scorila čerpejte z postav Geralt of Rivia (*The Witcher*), Seto Kaiba (*Yu-Gi-Oh!*) a Vegeta (*Dragon Ball Z*). Při hraní Coma čerpejte z postav Bolin (*The Legend of Korra*), Steven Universe (*Steven Universe*) a Peter Parker (*Spider-Man*).
 >
-> **Character Information**
-> ***Persona.*** To the world, Scorilo is a gruff, no-nonsense warrior, while Como is a friendly, jolly fighter. To those they trust, Scorilo is a zealot desperate to protect his people, while Como is a thoughtful, creative friend. Only Scorilo knows the depth of his need to avoid succumbing to weakness, while only Como knows the depth of his need to prove himself and emerge from his sister and twin brother’s shadows.
+> **O postavě**
+> ***Tvář.*** Před světem je Scorilo drsný, nekompromisní válečník, kdežto Como je přátelský, žoviální bojovník. Pro ty, jimž důvěřují, je Scorilo fanatik, který zoufale touží chránit svůj lid, kdežto Como je přemýšlivý, vynalézavý přítel. Jen Scorilo ví, jak hluboce potřebuje nepodlehnout slabosti, a jen Como ví, jak hluboce potřebuje dokázat svou hodnotu a vystoupit ze stínu své sestry a svého dvojčete.
 > 
-> ***Morale.*** In a fight, Scorilo and Como would gladly team up to defend themselves or their home—though Como would attempt to first negotiate a peace if doing so was at all possible.
+> ***Morálka.*** V boji by se Scorilo a Como ochotně spojili, aby bránili sebe nebo svůj domov – ačkoli Como by se nejprve pokusil vyjednat mír, pokud by to bylo jen trochu možné.
 >
-> ***Relationships.*** Scorilo and Como are twin brothers, and the youngest children of the Mountain Folk cheiftess Diegia. Their elder sister, Diona, is currently away at the Amber Temple with a contingent of trusted friends, where she is proving her worthiness for the position of chieftess by enduring the Temple’s darkness and corruption.
+> ***Vztahy.*** Scorilo a Como jsou dvojčata a nejmladší děti náčelnice Horského lidu Diegie. Jejich starší sestra Diona je v současné době se skupinou věrných přátel v Jantarovém chrámu, kde dokazuje, že je hodna úřadu náčelnice, tím, že odolává temnotě a zkaženosti chrámu.
 
-When the Mountain Folk first emerge, read:
+Když se Horský lid poprvé objeví, přečtěte:
 
 <div class="description">
-<p>The deep sound of grating stone fills the air, and the base of the cliff behind the eastern waterfall begins to shift—revealing a narrow tunnel ten feet across that delves into the stone of the mountain.</p>
-<p>Three muscled figures, clad in cloaks of dark fur and weathered leather and wielding stone greataxes, emerge from the tunnel, their blades glinting faintly in the gray light. They’re followed by a pair of fur-clad figures bearing nocked bows, their faces shrouded by dark headscarfs.</p>
-<p>At the contingent’s head strides a pair of tall, broad-shouldered men, each one’s frame thick with muscle. The man to the left bears a long, jagged scar across his scowling chin, his shoulders draped in the pelt of a great beast and the skull of a massive hound strapped to his shoulder as a pauldron. The man to the right bears a softer, rounder face, his hair woven into two long, thick braids woven with raven’s feathers. Despite their slight differences, their features are otherwise near-identical, with each one also bearing a massive spear and a round wooden shield.</p>
-<p>"To us!" the braided man calls out, brandishing his spear. "Into the tunnel! We’ll hold the line."</p>
+<p>Vzduch naplní hluboký skřípot kamene o kámen a úpatí útesu za východním vodopádem se začne posouvat – a odhaluje úzký, deset stop široký tunel, který se noří do kamene hory.</p>
+<p>Z tunelu vyjdou tři svalnaté postavy oděné v pláštích z tmavé kožešiny a ošlehané kůže, s kamennými obouručními sekerami v rukou, jejichž čepele se v šedém světle slabě lesknou. Za nimi kráčí dvojice postav v kožešinách s nasazenými šípy v lucích a s tvářemi zahalenými tmavými šátky.</p>
+<p>V čele skupiny kráčí dva vysocí muži s širokými rameny, oba mohutně osvalení. Muž vlevo má přes zamračenou bradu dlouhou, zubatou jizvu, ramena mu halí kožešina velké šelmy a k rameni má jako nárameník připoutanou lebku obrovského psa. Muž vpravo má měkčí, kulatější tvář a vlasy spletené do dvou dlouhých, silných copů, do nichž jsou vpletena havraní pera. Navzdory drobným rozdílům jsou si jinak téměř k nerozeznání podobní a oba nesou mohutné kopí a kulatý dřevěný štít.</p>
+<p>„K nám!“ zavolá muž s copy a zamává kopím. „Do tunelu! My udržíme linii.“</p>
 </div>
 
-The scarred man is Scorilo, while the braided man is Como. The figures wielding greataxes are Como’s three **berserker** friends, while the two figures wielding bows are the **scouts** assigned to guard the tunnel door.
+Muž s jizvou je Scorilo, muž s copy Como. Postavy s obouručními sekerami jsou tři Comovi přátelé, berserkeři (**berserkers**), a dvě postavy s luky jsou zvědové (**scouts**) přidělení ke střežení dveří tunelu.
 
-In combat, Scorilo and Como lead the charge to aid the players, with the berserkers offering melee support and the scouts offering covering fire from behind. If any berserker is bloodied, they swiftly retreat behind friendly lines, then fling spears at the demons to aid the players’ fight. (Use the following attack for the berserkers’ spears: ***Spear.*** *Ranged Weapon Attack:* +5 to hit, reach 5 ft. and range 20/60 ft., one target. *Hit:* 6 (1d6 + 3) piercing damage or 7 (1d8 + 4) piercing damage if used with two hands to make a melee attack.)
+V boji Scorilo a Como vedou útok na pomoc hráčům, berserkeři je podporují v boji zblízka a zvědové poskytují krycí palbu zezadu. Pokud je některý berserker zkrvavený (bloodied), rychle se stáhne za vlastní linie a pak na démony vrhá oštěpy, aby hráčům v boji pomohl. (Pro berserkerská kopí použijte následující útok: ***Spear.*** *Ranged Weapon Attack:* +5 to hit, reach 5 ft. and range 20/60 ft., one target. *Hit:* 6 (1d6 + 3) piercing damage or 7 (1d8 + 4) piercing damage if used with two hands to make a melee attack.)
 
-Scorilo and Como don’t prioritize attacking the demons unless (1) a demon nearby is close to death, or (2) the players are clearly winning the fight. Instead, they work to draw the demons’ attention, then take the Dodge action while urging the players to retreat into the tunnel. (Scorilo and Como are unwilling to risk their companions’ lives, and would prefer to flee the fight without any loss of life or permanent injuries.)
+Scorilo a Como na démony přednostně neútočí, ledaže (1) je některý démon poblíž blízko smrti nebo (2) hráči boj zjevně vyhrávají. Místo toho se snaží odlákat pozornost démonů na sebe, pak použijí akci Dodge a naléhají na hráče, aby se stáhli do tunelu. (Scorilo a Como nejsou ochotni riskovat životy svých druhů a raději by z boje uprchli bez ztrát na životech a bez trvalých zranění.)
 
-When the Mountain Folk arrive, any surviving barlgura and shoosuva put aside their differences and focus their efforts on attacking the players and any Mountain Folk within reach. The barlgura flee if all shoosuva and at least half of their own number have been killed, and vice-versa.
+Když Horský lid dorazí, všechny přeživší barlgury a shoosuvy odloží své spory a soustředí se na útoky na hráče a na příslušníky Horského lidu, na něž dosáhnou. Barlgury uprchnou, pokud byly zabity všechny shoosuvy a alespoň polovina jich samotných, a naopak.
 
-When all Mountain Folk and players have entered the tunnel, Scorilo or Como rolls the secret door back into place.
-## R5b. The Tunnel
-When the players enter the secret tunnel behind the frozen waterfall, read:
+Když všichni příslušníci Horského lidu a hráči vstoupí do tunelu, Scorilo nebo Como zavalí tajné dveře zpět na místo.
+## R5b. Tunel
+Když hráči vstoupí do tajného tunelu za zamrzlým vodopádem, přečtěte:
 
 <div class="description">
-<p>This ten-foot-wide, seven-foot-tall tunnel seems to be carved from the stone of the mountain itself. Its length stretches for more than a hundred feet, with a patch of pale, gray light emanating from an exit at the far end.</p>
+<p>Tento deset stop široký a sedm stop vysoký tunel jako by byl vytesán přímo z kamene hory. Táhne se přes sto stop a z východu na jeho vzdáleném konci prosvítá skvrna bledého, šedého světla.</p>
 </div>
 
-As soon as Scorilo is able to, he attempts to pin the most threatening-looking player against one of the walls using the shaft of his spear. Have Scorilo attempt to grapple that player. Whether the grapple succeeds or fails, Scorilo snarls: "Why have you come here? Speak!"
+Jakmile to Scorilo dokáže, pokusí se násadou svého kopí přirazit hráče, který vypadá nejnebezpečněji, k jedné ze stěn. Nechte Scorila, ať se pokusí tohoto hráče uchvátit (grapple). Ať se uchvácení podaří, či nikoli, Scorilo zavrčí: „Proč jste sem přišli? Mluvte!“
 
-> [!abstract]+ **Como the Peacemaker**
-> If the players show any interest in attacking, the **berserkers** and **scouts** brandish and ready their weapons. Before any hostilities can break out, however, Como steps between any hostile parties and insists that he’s sure that they can "work out an understanding," adding that "any enemy of the Amber-Cursed is a friend of ours."
+> [!abstract]+ **Como mírotvorce**
+> Pokud hráči projeví jakoukoli snahu zaútočit, berserkeři (**berserkers**) a zvědové (**scouts**) zamávají zbraněmi a připraví si je. Dřív, než může propuknout jakékoli nepřátelství, se však Como postaví mezi znepřátelené strany a trvá na tom, že je si jistý, že se „dokážou dohodnout“, a dodá, že „každý nepřítel jantarem prokletých je naším přítelem“.
 
-Whether the players answer Scorilo’s question or not, Scorilo growls: "The skies whisper ill omens, and you come waltzing in like lambs to slaughter—lambs with daggers, perhaps. Perhaps we should interrogate you properly, seize your weapons, and toss you back out for the mountain to deal with." 
+Ať hráči na Scorilovu otázku odpoví, nebo ne, Scorilo zavrčí: „Nebesa šeptají zlá znamení, a vy si sem vkráčíte jako jehňata na porážku – nejspíš jehňata s dýkami. Možná bychom vás měli pořádně vyslechnout, sebrat vám zbraně a vyhodit vás zpátky ven, ať si s vámi poradí hora.“ 
 
-If asked, Como can share the following information:
+Pokud se ho hráči zeptají, může Como prozradit následující:
 
-* This is the tunnel to Soldav, the last bastion of the Tauta—who the Barovians call the "Mountain Folk," and who were the first residents of the valley, which they call Girvisa (meaning "fertile valley").
-* Though he doesn’t know what they’re supposed to be called, the Tauta call the demons the players fought "amber-cursed"—remnants of pilgrims who sought power from the "mountain’s amber wound," and lost themselves in it.
-* The amber-cursed have grown more active lately, acting in strange, reckless ways. "Strange signs have been seen in the skies, as well," Scorilo growls, chiming in. "The Great Shadow’s steed has been seen in the skies overhead. The castle’s eye lingers on Mount Ghakis. Who are we to say that these ones are not more of the same?"
+* Toto je tunel do Soldavu, poslední bašty Tauty – lidu, kterému Barované říkají „Horský lid“ a který jako první obýval údolí, jež nazývá Girvisa (což znamená „úrodné údolí“).
+* Ačkoli neví, jak se jim správně říká, Tauta nazývá démony, s nimiž hráči bojovali, „jantarem prokletými“ – jsou to zbytky poutníků, kteří hledali moc v „jantarové ráně hory“ a ztratili se v ní.
+* Jantarem prokletí jsou v poslední době čilejší a chovají se podivně a lehkomyslně. „Na nebesích se ukázala i podivná znamení,“ zavrčí Scorilo a vloží se do hovoru. „Nad námi na nebi byl spatřen oř Velkého stínu. Oko hradu spočívá na hoře Ghakis. Jak můžeme vědět, že tihle nejsou další z téhož?“
 
-> [!abstract]+ **The Spear of the Huntress**
-> If any of the players bear *the Spear of the Huntress*, both Como and Scorilo immediately recognize it as the spear of legend. Either brother can share that the weapon was stolen from their people by the Horned Scourge, King Dostron, many centuries ago—though Como is awed that the players have found and returned it, while Scorilo is suspicious that the players have stolen or somehow tainted it.
+> [!abstract]+ **Kopí Lovkyně**
+> Pokud některý z hráčů nese *Kopí Lovkyně*, Como i Scorilo v něm okamžitě poznají legendární kopí. Kterýkoli z bratrů může prozradit, že zbraň jejich lidu před mnoha staletími ukradl král Dostron, zvaný Rohatá metla – ale zatímco Como žasne nad tím, že ji hráči našli a vrátili, Scorilo podezírá hráče, že ji ukradli nebo nějak poskvrnili.
 >
-> If the players ask about Kavan, King Dostron, the Forest Folk, or Strahd, Scorilo demands that they explain themselves fully before his people reveal any further information. Any answer the players might provide, however, is interrupted by the arrival of Chief Diegia (see below), though Como and any other friendly Mountain Folk are glad to answer the players’ questions later on.
+> Pokud se hráči zeptají na Kavana, krále Dostrona, Lesní lid nebo Strahda, Scorilo požaduje, aby se nejprve plně vysvětlili, než jim jeho lid prozradí cokoli dalšího. Jakoukoli odpověď, kterou by hráči mohli dát, však přeruší příchod náčelnice Diegie (viz níže), i když Como a ostatní přátelsky naladění příslušníci Horského lidu hráčům na jejich otázky později rádi odpoví.
 
-At any suitable point when Scorilo has just threatened, questioned, or otherwise shown hostility to the players, Chief Diegia (use the statistics of a **champion**) enters the tunnel and reprimands him. Read: 
+Ve vhodnou chvíli, kdy Scorilo hráčům právě vyhrožoval, vyslýchal je nebo k nim jinak projevil nepřátelství, vstoupí do tunelu náčelnice Diegia (použijte statistiky šampiona (**champion**)) a pokárá ho. Přečtěte: 
 
 <div class="description">
-<p>A deep woman’s voice rings out from the far end of the tunnel. "That’s enough, Scorilo."</p>
-<p>A tall, muscled woman strides down the tunnel, her fur-lined cloak clasped with a brooch of polished bronze set with flashing amethyst. Her dark, silver-streaked hair hangs down in a long, tightly-coiled braid, the hilt of a heavy greatsword visible beyond her thick, corded shoulders. She moves with the grace of a seasoned predator, her steely eyes sharp, but unyielding. Two fur-clad warriors bearing greataxes flank her on either side, their steps echoing in time with hers.</p>
+<p>Ze vzdáleného konce tunelu zazní hluboký ženský hlas. „To stačí, Scorilo.“</p>
+<p>Tunelem kráčí vysoká, svalnatá žena; její kožešinou podšitý plášť spíná spona z leštěného bronzu se zasazeným zářícím ametystem. Tmavé vlasy protkané stříbrem jí splývají v dlouhém, pevně spleteném copu a za jejími mohutnými, šlachovitými rameny je vidět jílec těžkého obouručního meče. Pohybuje se s ladností zkušené šelmy, ocelové oči má bystré a neoblomné. Po obou jejích stranách kráčí dva válečníci v kožešinách s obouručními sekerami a jejich kroky se ozývají v rytmu s jejími.</p>
 </div>
 
 ![[Chief_Diegia_transparent.png]]
-<span class="credit">"Chief Diegia" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+<span class="credit">„Náčelnice Diegia“ – autor: Caleb Cleveland. Podpořte ho na <a href="https://patreon.com/calebisdrawing/">Patreonu!</a></span>
 
-Pause for a moment to allow the players to interject. If none do, or Chief Diegia is allowed to approach, continue:
+Na chvíli se odmlčte, abyste hráčům dali příležitost se ozvat. Pokud se nikdo neozve nebo pokud náčelnici Diegii nechají přiblížit se, pokračujte:
 
 <div class="description">
-<p>The woman stops just short of your group, her gaze locking onto Scorilo’s like a hawk’s. "Is this how we greet those who find their way to Soldav? With threats and axes drawn?"</p>
+<p>Žena se zastaví těsně před vaší skupinou a upře na Scorila pohled jako jestřáb. „Takhle vítáme ty, kdo najdou cestu do Soldavu? Výhrůžkami a taseným ostřím?“</p>
 </div>
 
-Unless the players interrupt or intervene, the conversation unfolds as follows:
+Pokud hráči rozhovor nepřeruší nebo nezasáhnou, odvíjí se takto:
 
-* Scorilo tightens his grip on his spear, his jaw clenched. "The skies have shown us ill omens, Mother," he replies. "Shadows move where they shouldn’t, and strangers wander where they’ve no right. Caution isn’t a crime."
-* Diegia’s brow furrows, but her voice remains calm. "And paranoia isn’t strength. Your fears do not excuse you from our laws. Como made his choice to bring them here, and if that choice was a mistake, the mountain will make it clear soon enough."
-* Scorilo exhales sharply, stepping back reluctantly and lowering his eyes. "Very well," he mutters, his gaze flickering to the players. "But if their deeds don’t match their words, I’ll be there."
-* Diegia nods, then turns to the players, her expression softening while her eyes remain watchful. "You must forgive my son’s . . . enthusiasm," she begins. "His eye for danger makes him a fine warrior—but Soldav is not without its hospitality."
+* Scorilo sevře kopí pevněji a zatne čelist. „Nebesa nám ukázala zlá znamení, matko,“ odpoví. „Stíny se pohybují tam, kde nemají, a cizinci bloudí tam, kde nemají co dělat. Opatrnost není zločin.“
+* Diegia svraští čelo, ale její hlas zůstává klidný. „A paranoia není síla. Tvé obavy tě nezprošťují našich zákonů. Como se rozhodl je sem přivést, a pokud to rozhodnutí bylo chybou, hora to brzy dá najevo.“
+* Scorilo prudce vydechne, neochotně ustoupí a sklopí oči. „Dobrá,“ zamumlá a pohled mu zalétne k hráčům. „Ale pokud jejich činy nebudou odpovídat jejich slovům, budu u toho.“
+* Diegia přikývne, pak se obrátí k hráčům; výraz jí změkne, ale oči zůstávají ostražité. „Musíte prominout horlivost… mého syna,“ začne. „Jeho oko pro nebezpečí z něj dělá skvělého válečníka – ale Soldav není bez pohostinnosti.“
 
-Chief Diegia is glad to admit the players to Soldav, and to grant them hospitality at her home, so long as they agree to the following conditions:
+Náčelnice Diegia hráče ráda vpustí do Soldavu a poskytne jim pohostinství ve svém domě, pokud přijmou následující podmínky:
 
-* They keep their weapons and arcane focii sheathed, and offer no violence to anyone within Soldav’s walls.
-* They comport themselves with honor, and offend none who greet them with grace and hospitality.
+* Své zbraně a magická ohniska (arcane focus) budou mít uložené a uvnitř zdí Soldavu nikomu neublíží.
+* Budou se chovat čestně a neurazí nikoho, kdo je přijme vlídně a pohostinně.
 
-> [!lore]+ **The Secret of Soldav**
-> Chief Diegia isn’t fearful that the players might reveal Soldav’s location to its enemies. She knows that Elder Burebis’s protective enchantments—which act as a *private sanctum* spell across the settlement and as a *modify memory* spell to any who depart Soldav with ill intent—ensure that the players could not betray Soldav even if they wished to.
+> [!lore]+ **Tajemství Soldavu**
+> Náčelnice Diegia se nebojí, že by hráči mohli prozradit polohu Soldavu jeho nepřátelům. Ví, že ochranná kouzla stařešiny Burebise – která na celou osadu působí jako kouzlo *private sanctum* a na každého, kdo Soldav opouští se zlými úmysly, jako kouzlo *modify memory* – zajistí, že hráči by Soldav nemohli zradit, ani kdyby chtěli.
 
-If the players agree to Diegia’s conditions, she beckons for them to follow, guiding them into Soldav.
+Pokud hráči na Diegiiny podmínky přistoupí, pokyne jim, aby ji následovali, a zavede je do Soldavu.
 
-> [!abstract]+ **Secrets of the Fanes**
-> If the players express an interest in learning about the Fanes of Barovia, Diegia informs them that "Elder Burebis" is the keeper of the Fanes' memory. "He is old in years, however," she adds, "and will not see visitors unless he wishes to. If you would like me to, I shall send a messenger to his sanctum to inform him of your interest."
+> [!abstract]+ **Tajemství svatyní**
+> Pokud hráči projeví zájem dozvědět se o barovských svatyních, Diegia jim oznámí, že strážcem paměti svatyní je „stařešina Burebis“. „Je však již v letech,“ dodá, „a nepřijímá návštěvy, pokud sám nechce. Budete-li si přát, pošlu do jeho svatostánku posla, aby mu o vašem zájmu oznámil.“
 > 
-> If the players accept Diegia's offer, she promises to send such a messenger to Elder Burebis once she has brought them to her longhouse.
-## R5c. Into Soldav
-As the players enter Soldav, read:
+> Pokud hráči Diegiinu nabídku přijmou, slíbí, že takového posla ke stařešinovi Burebisovi pošle, jakmile je dovede do svého dlouhého domu.
+## R5c. Do Soldavu
+Když hráči vstoupí do Soldavu, přečtěte:
 
 <div class="description">
-<p>The tunnel opens into a mountain crater perhaps a thousand feet across, its walls rising steeply around you like a giant bowl. Snow blankets the ground here in soft layers, broken by a rocky central avenue that splits off into dozens of smaller paths and trails crisscrossed by footprints and animal tracks.</p>
-<p>Nearly two-dozen wooden huts rise from the snow along the crater's edges, their pitched roofs heavy with frost. Elevated stone and wooden terraces, accessible by narrow ledges or wooden ladders, provide access to additional structures hewn from the stone of the crater itself. Other terraces, their recently sown soil carefully cleared of snow, host hardy crops and herbs that sprout defiantly from the frozen earth.</p>
-<p>Across the crater, wooden palisades encircle small pens where handfuls of goats bleat softly. The rocky, muddy central "road" winds between them, ending at a larger longhouse built against the far side of the crater. Smoke curls lazily from its chimney, vanishing amidst a thick layer of white fog that covers the crater's top like a lid.</p>
-<p>The village hums with quiet activity—but at your approach, the rhythm of daily life slows, then falters. A young girl leading a pair of goats toward one of the pens freezes, clutching the animals' ropes with wide eyes, while a trio of men splitting logs lower their axes, murmuring to one another in hushed tones. A group of playing children atop a wooden terrace pause, then stare at you with rapt fascination, while an elderly man sharpening an iron blade stop his hut's wooden step spares only a quiet, wary scowl. Above you, a pair of adolescent sentries peer down curiously from a set of ramshackle wooden scaffolding, a shortbow slung loosely over each teen's shoulder.</p>
+<p>Tunel ústí do horského kráteru, snad tisíc stop širokého, jehož stěny se kolem vás příkře zvedají jako obří mísa. Zem tu pokrývají měkké vrstvy sněhu, přerušené skalnatou hlavní třídou, která se rozbíhá do desítek menších cest a stezek zbrázděných stopami lidí i zvířat.</p>
+<p>Podél okrajů kráteru se ze sněhu zvedají téměř dvě desítky dřevěných chat, jejichž sedlové střechy tíží jinovatka. Vyvýšené kamenné a dřevěné terasy, přístupné po úzkých římsách či dřevěných žebřících, vedou k dalším stavbám vytesaným přímo do kamene kráteru. Na jiných terasách, jejichž čerstvě oseté půdě pečlivě odklidili sníh, vzdorovitě raší ze zmrzlé země odolné plodiny a byliny.</p>
+<p>Na druhé straně kráteru obklopují dřevěné palisády malé ohrady, kde tiše mečí hrstky koz. Mezi nimi se vine skalnatá, blátivá hlavní „cesta“, která končí u většího dlouhého domu postaveného u protější stěny kráteru. Z jeho komína se líně vine kouř a mizí v husté vrstvě bílé mlhy, která přikrývá vršek kráteru jako poklice.</p>
+<p>Vesnice tiše bzučí činorodostí – ale když se blížíte, rytmus všedního života zpomalí a pak zakolísá. Mladá dívka, která vede dvě kozy k jedné z ohrad, ztuhne a s vytřeštěnýma očima svírá provazy zvířat, zatímco trojice mužů štípajících polena spustí sekery a šeptem si cosi mumlají. Skupinka dětí hrajících si na dřevěné terase se zarazí a pak na vás uchváceně zírají, zatímco postarší muž, který na dřevěném schodu své chaty brousí železnou čepel, vám věnuje jen tichý, ostražitý zamračený pohled. Nad vámi na vás z rozvrzaného dřevěného lešení zvědavě shlížejí dva dospívající strážní, každý s krátkým lukem volně přehozeným přes rameno.</p>
 </div>
 
-Pause to allow the players a moment to respond. If none do, or at an appropriate time, Chief Diegia spares a nod or reassuring smile for each Soldavian onlooker, each of whom then returns to their tasks.
+Odmlčte se a dopřejte hráčům chvíli na reakci. Pokud nikdo nezareaguje, nebo ve vhodnou chvíli, věnuje náčelnice Diegia každému přihlížejícímu Soldavanovi kývnutí či uklidňující úsměv a ti se pak vrátí ke svým úkolům.
 
-If asked, Diegia or Como are glad to provide the following information about Soldav:
+Na požádání Diegia či Como rádi prozradí o Soldavu následující:
 
-* Centuries ago, while the Tauta were still a half-dozen tribes scattered across the Balinok Mountains and the woodlands below, Soldav was the center of their faith—the place where the spirits of the Ladies Three were said to dwell.
-* Over five hundred winters ago, however, Kavan the Merciless stole the *Spear of the Huntress* from her Fane, conquered the Balinok Mountains, and ruthlessly united the tribes beneath his own banner. He took Soldav as his seat of power, and exiled the druids that protested his desecration of the Ladies' sacred places.
-* When Kavan reached his twilight years, the valley was invaded by outsiders—men who bore steel blades and devil-horned helmets, led by one they called King Dostron the Hellborn. Kavan died in battle alongside his children, and was buried in a place of dishonor far from the cairns of Yester Hill, where all Tauta chieftains had once been buried.
-* When Dostron died, his forces withdrew from the valley, leaving beyond an abandoned fortress atop a pillarstone mountain amidst the eastern peaks. By now, however, the warriors of the Tauta had made Soldav their home, while the druidic circles once exiled by Kavan had made their homes amidst the trees and earth of the forests below.
-* When the Great Shadow—the one known as Strahd von Zarovich—arrived and built his keep atop the ruins of Dostron's fortress, the Tauta expected him to bring blood and fire upon them, just as he had done to the enemies he had tracked to the valley. Fearful of reprisal, the woodland druids approached von Zarovich in secret with an offer of trade: his promise of protection in exchange for the secrets of the Ladies' places of power—the three Fanes. Strahd accepted—and soon claimed the Fanes for his own with profane rituals of blood and shadow.
-* The druids' betrayal rocked the Tauta to their core; for this, they were forever exiled from Soldav. Those that remained in Soldav became known to the Barovian people as the Mountain Folk; those that joined the druids became known as the Forest Folk.
-* Since then, the Mountain Folk—who consider themselves the true Tauta, and the Forest Folk to be sniveling servants of the Great Shadow—have remained largely within Soldav's walls, venturing forth into the Balinok Mountains to gather food and supplies, but remaining careful to avoid the Great Shadow's notice. "The Castle and its servants are ignorant of Soldav's existence," Diegia adds, sniffing. "So long as the Great Shadow believes us to be disparate bands of savages scratching through the snow for morsels, we remain safe from his attentions." 
+* Před staletími, když byli Tauta ještě půltuctem kmenů roztroušených po Balinockých horách a lesích pod nimi, byl Soldav středem jejich víry – místem, kde prý přebývali duchové Tří paní.
+* Před více než pěti sty zimami však Kavan Nemilosrdný ukradl *Kopí Lovkyně* z její svatyně, dobyl Balinocké hory a nemilosrdně sjednotil kmeny pod svou vlastní korouhví. Soldav si zvolil za sídlo své moci a vyhnal druidy, kteří protestovali proti tomu, že znesvětil posvátná místa Paní.
+* Když Kavan dospěl k soumraku svých let, vpadli do údolí cizinci – muži s ocelovými čepelemi a přilbami s ďábelskými rohy, které vedl ten, jemuž říkali král Dostron Pekelný. Kavan padl v bitvě po boku svých dětí a byl pohřben na místě hanby, daleko od mohyl Yesterského vrchu, kde kdysi pohřbívali všechny náčelníky Tauta.
+* Když Dostron zemřel, jeho vojska se z údolí stáhla a zanechala za sebou opuštěnou pevnost na vrcholu skalního pilíře mezi východními štíty. Tou dobou si však válečníci Tauta již udělali ze Soldavu svůj domov, zatímco druidské kruhy, které kdysi Kavan vyhnal, si vybudovaly domovy mezi stromy a zemí lesů pod horami.
+* Když přišel Velký stín – ten, jehož znají jako Strahda von Zaroviche – a postavil svůj hrad na troskách Dostronovy pevnosti, očekávali Tauta, že na ně přinese krev a oheň, stejně jako to učinil nepřátelům, které vystopoval až do údolí. Lesní druidové ze strachu před odvetou za von Zarovichem tajně přišli s nabídkou obchodu: jeho příslib ochrany výměnou za tajemství míst moci Paní – tří svatyní. Strahd přijal – a brzy si svatyně přivlastnil bezbožnými rituály krve a stínu.
+* Zrada druidů otřásla Tauta v samých základech; za ni byli navždy vyhnáni ze Soldavu. Ti, kdo v Soldavu zůstali, se stali pro barovský lid Horským lidem; ti, kdo se přidali k druidům, se stali Lesním lidem.
+* Od té doby zůstává Horský lid – který sám sebe považuje za pravé Tauta a Lesní lid za ufňukané služebníky Velkého stínu – převážně za zdmi Soldavu. Do Balinockých hor vyráží sbírat potravu a zásoby, ale pečlivě se vyhýbá pozornosti Velkého stínu. „Hrad a jeho služebníci o existenci Soldavu nevědí,“ dodá Diegia a popotáhne. „Dokud nás Velký stín považuje za roztroušené tlupy divochů, kteří škrábou ve sněhu o drobty, jsme před jeho pozorností v bezpečí.“ 
 
-> [!abstract]+ **Soldav's Protections**
-> If asked why the Forest Folk haven't led Strahd to Soldav, Diegia smiles. "Exile from Soldav is more than merely a word. Ancient enchantments protect us from those who would wish us harm, cleansing their memories of Soldav's location and obstructing their gazes from perceiving it." (Though she won't say so here, Diegia is referring to the enchantments sustained by Elder Burebis, the ancient **storm giant** dwelling in [[#R5f. The Shrine of the Rozana]].)
+> [!abstract]+ **Ochrana Soldavu**
+> Pokud se někdo zeptá, proč Lesní lid Strahda do Soldavu nedovedl, Diegia se usměje. „Vyhnanství ze Soldavu je víc než pouhé slovo. Prastará kouzla nás chrání před těmi, kdo by nám chtěli ublížit; očišťují jejich paměť od polohy Soldavu a brání jejich pohledům, aby ho spatřily.“ (Přestože to tu neřekne, Diegia mluví o kouzlech, která udržuje stařešina Burebis, prastarý bouřný obr (**storm giant**) sídlící v [[#R5f. Svatyně Rozany|R5f. Svatyně Rozany]].)
 
-As they proceed through Soldav, Diegia guides the players toward the longhouse at the far end of the crater—"my home, and our meeting place," she explains. When the players arrive outside of the longhouse, read:
+Jak hráči procházejí Soldavem, vede je Diegia k dlouhému domu na druhém konci kráteru – „můj domov a naše shromaždiště,“ vysvětlí. Když hráči dorazí před dlouhý dům, přečtěte:
 
 <div class="description">
-<p>The longhouse rises before you, its sturdy timbers dark with age and weathered by countless winters. Thick beams frame its entrance, their surfaces etched with intricate carvings of wolves, ravens, and spiders. Smoke curls from a stone chimney at the rear of the building, carrying with it the rich scent of burning pine.</p>
-<p>Two tall wooden poles stand flanking the entrance, each carved with a watchful wolf's visage at its base, a spider's web at its center, and a perched raven at its peak. The faint glow of warm firelight escapes through the seams of the heavy wooden door beyond.</p>
-<p>Chief Diegia pauses at the threshold, turning to you with a slight nod. "Welcome," she says, "to my family's home." She pushes open the door, allowing the warm firelight to spill out into the cold air beyond.</p>
+<p>Před vámi se zvedá dlouhý dům, jehož pevné trámy věkem ztmavly a ošlehaly je nespočetné zimy. Vchod rámují silné trámy, do jejichž povrchu jsou vyřezány spletité podoby vlků, havranů a pavouků. Z kamenného komína v zadní části budovy se vine kouř a nese s sebou sytou vůni hořící borovice.</p>
+<p>Po stranách vchodu stojí dva vysoké dřevěné sloupy; u paty každého je vyřezána ostražitá vlčí tvář, uprostřed pavučina a na vrcholu sedící havran. Spárami těžkých dřevěných dveří za nimi prosakuje slabá záře teplého ohně.</p>
+<p>Náčelnice Diegia se na prahu zastaví a mírně vám kývne. „Vítejte,“ řekne, „v domě mé rodiny.“ Otevře dveře a teplé světlo ohně se vylije ven do chladného vzduchu.</p>
 </div>
 
-## R5d. Chief's Longhouse
-When the players enter the longhouse, continue:
+## R5d. Náčelnicin dlouhý dům
+Když hráči vstoupí do dlouhého domu, pokračujte:
 
 <div class="description">
-<p>You step past the heavy wooden door, and the warmth of the longhouse envelops you like a blanket, chasing the mountain chill from your bones. Here, the faint scent of pine smoke mingles with the aroma of roasted meat and dried herbs, while a fire at the center of the room crackles in a wide stone hearth, its embers leaping and popping in a merry, spiraling dance amidst the smoke that rises through a central chimney.</p>
-<p>Rows of thick wooden beams support the roof above, their surfaces carved with intricate patterns and designs, while bundles of dried herbs and strings of garlic dangle from the rafters above. Upon a raised platform at the far end of the chamber, and overlooking a cluster of wooden benches that ring the central hearth, is a large, elaborately carved wooden chair draped in thick animal pelts and flanked by stone braziers that burn with golden flames. Beyond it, a tapestry depicting a lush mountain valley hangs against the old stone wall.</p>
-<p>To the left, a heavy curtain made of thick wool hangs across an arched doorway, its edge swaying slightly in the draft. To the right, a reinforced wooden door stands beside a smaller opening framed with carved wooden panels.</p>
+<p>Projdete těžkými dřevěnými dveřmi a teplo dlouhého domu vás obejme jako přikrývka a vyžene vám z kostí horský chlad. Slabá vůně borového kouře se tu mísí s vůní pečeného masa a sušených bylin a uprostřed místnosti praská oheň v širokém kamenném ohništi; jeho uhlíky poskakují a praskají ve veselém, spirálovitém tanci mezi kouřem, který stoupá středovým komínem.</p>
+<p>Střechu nesou řady silných dřevěných trámů pokrytých spletitými vyřezávanými vzory a ornamenty a z krokví visí svazky sušených bylin a šňůry česneku. Na vyvýšeném stupni na druhém konci síně, nad hloučkem dřevěných lavic, které obklopují středové ohniště, stojí velké, bohatě vyřezávané dřevěné křeslo přikryté hustými zvířecími kožešinami, lemované kamennými pánvemi, v nichž hoří zlaté plameny. Za ním visí na staré kamenné zdi tapiserie zobrazující bujné horské údolí.</p>
+<p>Nalevo visí přes klenutý průchod těžký závěs z husté vlny, jehož okraj se v průvanu lehce pohupuje. Napravo stojí zpevněné dřevěné dveře vedle menšího otvoru, který rámují vyřezávané dřevěné panely.</p>
 </div>
 
-The carved chair is Chief Diegia's throne, from which she settles disputes and issues instructions. The curtain to the left leads to the private living quarters of Diegia's family, which include a small common area furnished with a low table surrounded by woolen cushions for meals; smaller sleeping quarters furnished with low wooden frames piled with furs; and a small, well-worn shrine adorned with carvings of wolves, spiders, and ravens. The reinforced door leads to a storage room containing preserved food, equipment, and supplies, while the carved wooden door leads to a smaller room used by Diegia to meet with the village's elders.
-### Kaldur Attacks!
-As or shortly after the players enter the longhouse, Diegia's eight-year-old nephew, Kaldur, attempts to drop from the rafters onto the largest player's shoulders. Read:
+Vyřezávané křeslo je trůn náčelnice Diegie, z něhož urovnává spory a vydává pokyny. Závěs nalevo vede do soukromých obytných komnat Diegiiny rodiny, k nimž patří malý společný prostor zařízený nízkým stolem obklopeným vlněnými poduškami pro stolování; menší ložnice zařízené nízkými dřevěnými rámy navršenými kožešinami; a malá, hojně užívaná svatyňka zdobená řezbami vlků, pavouků a havranů. Zpevněné dveře vedou do spíže se zásobami jídla, vybavením a potřebami, zatímco vyřezávaný otvor vede do menší místnosti, kde se Diegia schází s vesnickými stařešiny.
+### Kaldur útočí!
+Když hráči vstoupí do dlouhého domu, nebo krátce nato, pokusí se Diegiin osmiletý synovec Kaldur seskočit z krokví na ramena nejmohutnějšího hráče. Přečtěte:
 
 <div class="description">
-<p>A giggle echoes from overhead. A heartbeat later, a small, furry shadow plummets from the rafters above—aimed directly for your shoulders!</p>
+<p>Shora se ozve zahihňání. O úder srdce později se z krokví zřítí malý, chlupatý stín – přímo na vaše ramena!</p>
 </div>
 
-A player with a passive Wisdom (Perception) score of 13 or greater notices that the shadow is actually a small child bundled in furs, and can choose to avoid Kaldur's "piggyback attack" by succeeding on a DC 13 Dexterity saving throw. If a player fails to notice or avoid Kaldur's "attack," or declines to do so, read:
+Hráč s pasivní hodnotou Wisdom (Perception) 13 nebo vyšší si všimne, že stín je ve skutečnosti malé dítě zabalené do kožešin, a může se Kaldurovu „útoku na koníčka“ vyhnout, pokud uspěje v záchraně na Dexterity se DC 13. Pokud si hráč Kaldurova „útoku“ nevšimne, nevyhne se mu nebo se mu vyhnout odmítne, přečtěte:
 
 <div class="description">
-<p>A heavy weight drops squarely onto your shoulders with a <em>thump!</em>, followed immediately by a gleeful cackle. The shadow—a young boy no more than eight years old, bundled in furs and sporting a wide, determined grin—hugs your head to his chest, his wild hair bouncing as he clutches tightly to his perch.</p>
-<p>"You're the prisoner of the Wolf of Soldav!" he hollers. He hefts a whittled, blunted wooden dagger in his hand and whoops gleefully. "Surrender, stranger!" </p>
+<p>Na ramena vám s <em>žuchnutím</em> přistane těžká váha, okamžitě následovaná rozjařeným chechotem. Stín – malý chlapec, kterému není víc než osm let, zabalený do kožešin a s širokým, odhodlaným úsměvem – vám tiskne hlavu k hrudi, divoké vlasy mu poskakují a pevně se drží svého bidýlka.</p>
+<p>„Jsi zajatcem Vlka ze Soldavu!“ hulákne. Zamává v ruce vyřezávanou, tupou dřevěnou dýkou a rozjařeně vykřikne. „Vzdej se, cizinče!“ </p>
 </div>
 
-If a player noticed and successfully avoids Kaldur's "attack," however, read:
+Pokud si však hráč Kaldurova „útoku“ všiml a úspěšně se mu vyhnul, přečtěte:
 
 <div class="description">
-<p>The shadow drops to the ground like a stone, thumping against the hard wooden floor with a yelp.</p>
-<p>"Ow!" the shadow—a young boy no more than eight years old and bundled in furs—cries, hugging a knee to his chest as his wild hair falls over his face. "You're not supposed to do that!"
+<p>Stín spadne na zem jako kámen a s vyjeknutím žuchne na tvrdou dřevěnou podlahu.</p>
+<p>„Au!“ vykřikne stín – malý chlapec, kterému není víc než osm let, zabalený do kožešin – a tiskne si koleno k hrudi, zatímco mu divoké vlasy padají do obličeje. „Tohle se nedělá!“
 </div>
 
-Kaldur, who calls himself the "Wolf of Soldav," becomes endeared to any players willing to play along with his mock-capture (if he successfully lands on a player), and is sullenly grateful to any players who compassionately tend to the bruise on his knee (if he lands on the floor instead).
+Kaldur, který si říká „Vlk ze Soldavu“, si oblíbí každého hráče, který je ochoten přistoupit na jeho hrané zajetí (pokud úspěšně přistane na hráči), a je zachmuřeně vděčný každému hráči, který se soucitně postará o modřinu na jeho koleni (pokud místo toho přistane na podlaze).
 
-> [!lore]+ **Kaldur's Parents**
-> Seven years ago, Kaldur's parents—Diegia's younger sister, Zia, and her husband, Tarbus—were killed by an amber-touched **armanite** while hunting wild game along the mountain. A sixteen-year-old Scorilo was the sole survivor, pushed by Zia into a deep, snow-packed ravine beyond the armanite's reach after he initially refused to flee.
+> [!lore]+ **Kaldurovi rodiče**
+> Před sedmi lety zabil Kaldurovy rodiče – Diegiinu mladší sestru Ziu a jejího manžela Tarbuse – jantarem poznamenaný armanit (**armanite**), když lovili zvěř na hoře. Jediným přeživším byl tehdy šestnáctiletý Scorilo, kterého Zia strčila do hluboké, sněhem zaváté rokle mimo dosah armanita poté, co zprvu odmítl uprchnout.
 > 
-> Since then, Diegia has raised her nephew Kaldur as her own. Although Kaldur doesn't remember his parents well, he occasionally visits their graves along the western edge of the village.
+> Od té doby vychovává Diegia svého synovce Kaldura jako vlastního. Přestože si Kaldur své rodiče příliš nepamatuje, občas navštěvuje jejich hroby na západním okraji vesnice.
 
-As the players' encounter with Kaldur unfolds, Diegia sighs in mock exasperation, rubbing her temples as she scolds him for "ambushing our guests." ("A wise hunter always attacks from ambush!" Kaldur retorts, puffing out his chest and brandishing his wooden dagger.) A player with a passive Wisdom (Insight) score of 13 or greater notices Diegia smiling fondly in spite of herself, despite her scolding.
-### Oroles' Inquiry 
-As the players' encounter with Kaldur draws to a close, Chief Diegia's husband, Oroles, enters the room from their family's private quarters. Read:
+Zatímco se setkání hráčů s Kaldurem odvíjí, Diegia hraně podrážděně vzdychne, mne si spánky a hubuje ho, že „přepadá naše hosty“. („Moudrý lovec vždycky útočí ze zálohy!“ odsekne Kaldur, vypne hruď a zamává dřevěnou dýkou.) Hráč s pasivní hodnotou Wisdom (Insight) 13 nebo vyšší si všimne, že se Diegia navzdory svému hubování proti své vůli něžně usmívá.
+### Orolesův dotaz 
+Když se setkání hráčů s Kaldurem chýlí ke konci, vstoupí do místnosti ze soukromých komnat rodiny manžel náčelnice Diegie, Oroles. Přečtěte:
 
 <div class="description">
-<p>The wool curtain beside the left curtain stirs, and a mountain of a man steps through. He is broad-shouldered and muscular, with a height noticeably above six feet and a shaggy, black, grey-striped beard that extends to his chest. His ruddy cheeks, however, are crinkled with the lines of old smiles, and his blue eyes are bright and warm.</p>
-<p>"Is that Diona?" he asks, ducking through the threshold. His gaze falls on you, and the hopeful grin on his face fades to a quieter, more subdued smile. "Ah. I see we have guests."</p>
+<p>Vlněný závěs nalevo se pohne a vstoupí jím muž jako hora. Je širokých ramen a svalnatý, znatelně vyšší než šest stop, s rozcuchaným černým, šedě pruhovaným plnovousem, který mu sahá až na hruď. Jeho rudé tváře jsou však zvrásněné vráskami starých úsměvů a jeho modré oči jsou jasné a vřelé.</p>
+<p>„To je Diona?“ zeptá se a sehne se pod překladem. Jeho pohled padne na vás a nadějný úsměv na jeho tváři pohasne v tišší, tlumenější úsměv. „Aha. Vidím, že máme hosty.“</p>
 </div>
 
 ![[Oroles_Transparent.png]]
-<span class="credit">"Oroles" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+<span class="credit">„Oroles“ – autor: Caleb Cleveland. Podpořte ho na <a href="https://patreon.com/calebisdrawing/">Patreonu!</a></span>
 
-Diegia is glad to introduce the players to her husband, Oroles (use the statistics of a **gladiator**), whose features are visibly similar to Como and Scorilo's. A player who succeeds on a DC 12 Wisdom (Insight) check discerns that Oroles, though doing his best to appear friendly, seems to be disappointed by the players' identities.
+Diegia hráčům ráda představí svého manžela Orolese (použijte statistiky gladiátora (**gladiator**)), jehož rysy se viditelně podobají Comovým a Scorilovým. Hráč, který uspěje v ověření Wisdom (Insight) se DC 12, rozpozná, že Oroles, ačkoli se ze všech sil snaží působit přátelsky, je zřejmě zklamaný tím, kdo hráči jsou.
 
-Diegia, Oroles, or either of their sons can share the following information at the players' request:
+Diegia, Oroles či kterýkoli z jejich synů mohou na žádost hráčů prozradit následující:
 
-* Diona is Oroles and Diegia's eldest daughter, and the heir to inherent Diegia's chiefdom.
-* To prove her strength, wisdom, and will, Diona has undertaken a journey to the Halls of Amber Shadow—the Mountain Folks' name for the Amber Temple—where, accompanied by three trusted companions, she must meditate upon the nature of leadership without succumbing to the darkness that dwells there.
-* Diona departed for the Halls three days ago, and is due to return in three days' time, as per the requirements of the rite. ("Three days for the past, and three days for the future," Diegia muses before chiding Oroles for forgetting how long his daughter would be away. "Surely," she notes dryly, "you haven't forgotten my own rite of passage in the Amber Halls." "How could I forget?" Oroles replies with a chipped smile, wrapping his arms around her shoulders. "You only nearly killed me twice.")
-* The Tauta have dwelled in the shadow of the Amber Temple for as long as their people can remember. "Our spoken histories go back over a thousand years," Diegia muses, "but for as long as we can recall, the Halls of Amber Shadow have stood atop Soldav's sister peak, long since abandoned by whichever people once raised them."
+* Diona je nejstarší dcerou Orolese a Diegie a dědičkou Diegiina náčelnictví.
+* Aby prokázala svou sílu, moudrost a vůli, vydala se Diona na cestu do Síní jantarového stínu – jak Horský lid nazývá Jantarový chrám –, kde musí v doprovodu tří důvěryhodných společníků rozjímat o podstatě vůdcovství, aniž by podlehla temnotě, která tam přebývá.
+* Diona odešla do Síní před třemi dny a podle požadavků obřadu se má vrátit za tři dny. („Tři dny pro minulost a tři dny pro budoucnost,“ zamyslí se Diegia, než pokárá Orolese, že zapomněl, jak dlouho bude jeho dcera pryč. „Jistě,“ poznamená suše, „jsi nezapomněl na můj vlastní obřad přechodu v Jantarových síních.“ „Jak bych mohl zapomenout?“ odpoví Oroles s polámaným úsměvem a obejme ji kolem ramen. „Málem jsi mě zabila jen dvakrát.“)
+* Tauta žijí ve stínu Jantarového chrámu, co jejich lid pamatuje. „Naše vyprávěné dějiny sahají přes tisíc let nazpět,“ zamyslí se Diegia, „ale co pamatujeme, stály Síně jantarového stínu na sesterském vrcholu Soldavu, dávno opuštěné lidem, který je kdysi vztyčil.“
 
-If the players indicate an interest in journeying to the Amber Temple, Diegia warns them that the Halls of Amber Shadow harbor deep and terrible dangers, of which the amber-touched—such as the fiends the players faced outside of Soldav's walls—are the least. "The lure of amber has long lingered across these mountains," she says, "its song a honeyed whisper that draws fools and madmen from all corners of the valley—and even beyond the Mists themselves."
+Pokud hráči projeví zájem vydat se do Jantarového chrámu, Diegia je varuje, že Síně jantarového stínu skrývají hluboká a strašlivá nebezpečí, z nichž jantarem poznamenaní – jako ďáblové, s nimiž se hráči utkali před zdmi Soldavu – jsou to nejmenší. „Vábení jantaru se nad těmito horami vznáší odedávna,“ řekne, „jeho píseň je medový šepot, který sem láká blázny a šílence ze všech koutů údolí – a dokonce i zpoza samotných Mlh.“
 
-If the players ask Diegia for information about the Amber Temple, she refuses to share what she knows unless they first share their reasons for traveling there and succeed on a DC 15 Charisma (Persuasion or Deception) check. (The DC decreases to 5 if the players honestly share that they're traveling to the Temple in search of a weapon capable of defeating Strahd.) On a success, Diegia promises to share what she knows before the players depart Soldav.
-### Diegia’s Invitation
-At a suitable point after welcoming the players to the longhouse, Diegia expressly invites them to stay the night as guests at her hearth, adding: "You may lay your bedrolls beside our fire, share in our meat and mead, and trust that no harm shall come to you within our walls." If the players accept, she turns to Como and Scorilo (if present) or Oroles and asks them to prepare places for the players near the hearth after the evening meal.
+Pokud hráči požádají Diegiu o informace o Jantarovém chrámu, odmítne prozradit, co ví, dokud jí nejprve neprozradí své důvody, proč tam putují, a neuspějí v ověření Charisma (Persuasion nebo Deception) se DC 15. (DC klesne na 5, pokud hráči upřímně prozradí, že do chrámu putují hledat zbraň schopnou porazit Strahda.) Při úspěchu Diegia slíbí, že prozradí, co ví, než hráči ze Soldavu odejdou.
+### Diegiino pozvání
+Ve vhodnou chvíli poté, co hráče přivítá v dlouhém domě, je Diegia výslovně pozve, aby u jejího krbu přenocovali jako hosté, a dodá: „Můžete si rozložit lůžka u našeho ohně, podělit se s námi o maso a medovinu a věřit, že se vám v našich zdech nic zlého nestane.“ Pokud hráči přijmou, obrátí se na Coma a Scorila (jsou-li přítomni) nebo na Orolese a požádá je, aby hráčům po večeři připravili místa u ohniště.
 
-If the players asked Diegia for information about the Fanes, or if they do so now, she asks Kaldur (if he didn't bruise his leg, or if his leg has been healed) or Como to inform Elder Burebis that outsiders wish to see him. After briefly complaining, Kaldur spares a final, shy glance toward the players before scampering out the front door. (After departing, Diegia’s messenger makes their way to [[#R5f. The Shrine of the Rozana]], where they inform Elder Burebis of the players’ arrival. The messenger returns to Diegia’s longhouse shortly before [[#R5e. The Night of Clear Skies]].)
+Pokud hráči požádali Diegiu o informace o svatyních, nebo tak učiní nyní, požádá Kaldura (pokud si nepohmoždil nohu nebo pokud mu ji vyléčili) či Coma, aby stařešinovi Burebisovi oznámil, že se s ním chtějí setkat cizinci. Kaldur si krátce postěžuje, pak ještě naposledy plaše pohlédne na hráče a odcupitá předními dveřmi ven. (Po odchodu zamíří Diegiin posel do [[#R5f. Svatyně Rozany|R5f. Svatyně Rozany]], kde stařešinovi Burebisovi oznámí příchod hráčů. Posel se vrátí do Diegiina dlouhého domu krátce před [[#R5e. Noc jasného nebe|R5e. Noc jasného nebe]].)
 
-Diegia further informs the players that they have arrived "on a fortuitous occasion"—on the annual celebration of the Night of Clear Skies. Diegia declines to share further information about the holiday, but promises the players with a smile that they’ll receive a thorough education during the evening’s festivities.
+Diegia dále hráčům sdělí, že dorazili „v šťastnou chvíli“ – v den každoroční oslavy Noci jasného nebe. Diegia odmítne o svátku prozradit víc, ale s úsměvem hráčům slíbí, že se jim během večerních slavností dostane důkladného poučení.
 
-> [!lore]+ **The Night of Clear Skies**
-> The Night of Clear Skies is an annual feast-day celebrating the ancient victory of the Ladies Three over the Devourer—a living tide of shadowed, swirling fog that sought to swallow up the valley thousands of years ago, and of which the Whispering Wall by Yester Hill is the only remnant. 
+> [!lore]+ **Noc jasného nebe**
+> Noc jasného nebe je každoroční svátek oslavující prastaré vítězství Tří paní nad Požíračem – živoucím přívalem temné, vířící mlhy, který se před tisíci lety snažil pohltit údolí a jehož jediným pozůstatkem je Šeptající zeď u Yesterského vrchu. 
 >
-> None of the Mountain Folk know that the Devourer was, in truth, the Dreamer—the fourth sister of the Ladies of the Fanes, whose envy for her elder sisters’ worship drove her to seek power from Mother Night and transformed her into the Devourer—or that the vestige of the Devourer was subsequently sealed in an amber sarcophagus in the Amber Temple and, more recently, transplanted into the Heart of Sorrow at Castle Ravenloft by Strahd.
-## R5e. The Night of Clear Skies
-At nightfall, the Mountain Folk gather in Chief Diegia’s longhouse to celebrate the Night of Clear Skies. Read:
+> Nikdo z Horského lidu neví, že Požírač byl ve skutečnosti Snící – čtvrtá sestra Paní svatyní, kterou závist k uctívání jejích starších sester dohnala k tomu, aby hledala moc u Matky Noci, a která se tak proměnila v Požírače –, ani že pozůstatek Požírače byl poté zapečetěn v jantarovém sarkofágu v Jantarovém chrámu a nedávno ho Strahd přenesl do Srdce žalu na hradě Ravenloft.
+## R5e. Noc jasného nebe
+Za soumraku se Horský lid shromáždí v dlouhém domě náčelnice Diegie, aby oslavil Noc jasného nebe. Přečtěte:
 
 <div class="description">
-<p>As dusk descends, the longhouse begins to fill with the people of Soldav. Beneath Chief Diegia’s supervision, long wooden tables are carried in and set up near the central hearth, where the golden flames cast dancing shadows across the carved beams overhead. Villagers of all ages pour in, bringing baskets of preserved fruits, freshly smoked meats, and steaming loaves of dark bread.</p>
-<p>It’s not long before laughter and conversation fills the longhouse’s central hall, with well over a hundred Mountain Folk filling the tables around the hearth’s warm glow. The savory aroma of roasted meat mingles with the sweet scene of honeyed mead as villagers pass wooden platters piled high with food. Children dart between tables, their shrill laughter mingling with the melodies of panpipes, flutes, and pounding drums.</p>
-<p>Chief Diegia’s wooden throne is moved aside, making room for a long, low wooden table surrounded by a dozen woolen cushions. You find yourselves beckoned toward it, joining Diegia’s family as they take their places atop the dais overlooking the hall.</p>
+<p>Jak se snáší soumrak, začne se dlouhý dům plnit lidmi ze Soldavu. Pod dohledem náčelnice Diegie sem vnášejí dlouhé dřevěné stoly a rozestavují je u středového ohniště, kde zlaté plameny vrhají tančící stíny na vyřezávané trámy nahoře. Proudí sem vesničané všech věkových skupin a přinášejí koše nakládaného ovoce, čerstvě uzené maso a kouřící bochníky tmavého chleba.</p>
+<p>Nedlouho poté naplní hlavní síň dlouhého domu smích a hovor a stoly kolem teplé záře ohniště obsadí hodně přes sto lidí z Horského lidu. Pikantní vůně pečeného masa se mísí se sladkou vůní medoviny, jak si vesničané podávají dřevěné mísy vrchovatě naložené jídlem. Mezi stoly se prohánějí děti a jejich pronikavý smích se mísí s melodiemi pastýřských píšťal, fléten a dunících bubnů.</p>
+<p>Dřevěný trůn náčelnice Diegie odsunou stranou, aby udělali místo dlouhému, nízkému dřevěnému stolu obklopenému tuctem vlněných podušek. Zjistíte, že vás k němu kynou, a připojíte se k Diegiině rodině, jak usedá na svá místa na stupni s výhledem na síň.</p>
 </div>
 
-### The Keeper of Voices
-As the feast unfolds, Oroles stands from his seat at Diegia’s side, excuses himself, and vanishes past the heavy woolen curtain into the family’s private quarters. (If asked, Diegia or her family share only that Oroles—the tribe’s Keeper of Voices—is "preparing" for his part in the festivities.) A few minutes later, Oroles returns to the main hall. Read:
+### Strážce hlasů
+Jak hostina pokračuje, vstane Oroles ze svého místa po Diegiině boku, omluví se a zmizí za těžkým vlněným závěsem v soukromých komnatách rodiny. (Na dotaz Diegia či její rodina prozradí jen to, že se Oroles – kmenový Strážce hlasů – „připravuje“ na svou úlohu ve slavnosti.) O pár minut později se Oroles vrátí do hlavní síně. Přečtěte:
 
 <div class="description">
-<p>The curtain parts—and, as Oroles’ hulking figure steps forth once more into the room, a hush falls over the din of the feast.</p>
-<p>A long, rune-carved staff is clutched in his left hand, its polished wood etched with symbols that seem to shimmer faintly in the firelight. With each step forward, it strikes the floor with a deep, resonant <em>thunk</em>, sending echoes through the ancient hall.</p>
-<p>His broad shoulders are draped in a heavy mantle of black wolf fur, its glossy pelt draping heavily down his back as the wolf’s head rests upon his shoulder like a sentinel, its lifeless eyes seeming to glare protectively across the room. His face is painted with streaks of white and crimson, the white tracing lines across his brow and cheekbones, and the crimson running from the bridge of his nose down his jaw in jagged, vein-like patterns.</p>
-<p>Perched atop his head is a headdress fashioned from the bleached skull of a mighty elk, its jagged, sprawling antlers stretching high above him and casting long, jagged shadows across the walls of the longhouse. Strings of beads, feathers, and glinting obsidian adorn them, swaying gently as he comes to a stop beside the fire.</p>
+<p>Závěs se rozhrne – a jak Orolesova mohutná postava znovu vstoupí do místnosti, hluk hostiny utichne.</p>
+<p>V levé ruce svírá dlouhou hůl pokrytou vyřezanými runami; do jejího vyleštěného dřeva jsou vyryty symboly, které se ve světle ohně jako by slabě třpytí. S každým krokem vpřed udeří o podlahu s hlubokým, zvučným <em>bouchnutím</em>, které se rozléhá prastarou síní.</p>
+<p>Přes jeho široká ramena je přehozen těžký plášť z černé vlčí kožešiny, jejíž lesklá srst mu těžce splývá po zádech, zatímco vlčí hlava mu spočívá na rameni jako strážce a její mrtvé oči jako by ochranitelsky zíraly přes místnost. Jeho tvář je pomalovaná pruhy bílé a karmínové; bílá obtahuje linie přes čelo a lícní kosti a karmínová se mu táhne od kořene nosu dolů po čelisti v zubatých, žilkovitých vzorech.</p>
+<p>Na hlavě mu sedí čelenka vyrobená z vybělené lebky mohutného losa, jehož zubaté, rozložité paroží se tyčí vysoko nad ním a vrhá na stěny dlouhého domu dlouhé, rozeklané stíny. Zdobí ho šňůry korálků, pera a třpytivý obsidián, které se jemně pohupují, když se zastaví u ohně.</p>
 </div>
 
-Pause briefly to give the players a moment to speak amongst themselves or otherwise react to Oroles’ entrance. Once they’ve had an opportunity to do so, continue:
+Krátce se odmlčte a dopřejte hráčům chvíli, aby si mezi sebou promluvili nebo jinak zareagovali na Orolesův příchod. Jakmile k tomu mají příležitost, pokračujte:
 
 <div class="description">
-<p>For a moment, Oroles stands silently before the hearth, his massive form silhouetted against the flickering flames. He raises the staff high—then drives its end against the floor with a resonant thud, the sound reverberating through the structure like the echo of a distant drum. When Oroles next speaks, his deep, rich voice rings through the hall, piercing through the silence like an arrow.</p>
-<p>"Long ago, before the lord of Ravenloft cast his shadow over the land; before the sword of Dostron cleaved across the valley; before Kavan’s folly turned brother against brother, the Tauta wandered the world alone—lost, yet seeking. Our voices rose to the heavens in desperate prayer, scattered and weak like leaves blown by the wind."</p>
-<p>"One night, as the sun slumbered and the moon hid her face, three voices answered us from the wilds. Soft and strong, like the murmur of wind through the pines and the roar of the river’s depths, they called to us. They led us, unseen, but ever-present, through barren wastes and treacherous peaks, to a place of bounty and beauty: Girvisa, our wooded valley, where the rivers sang and the trees danced with the wind."</p>
-<p>Oroles pauses, his voice lowering with reverence. "It was here that we first came to know the Rozana—the Ladies Three who had led us here. They were not as we were, yet they walked among us: the Huntress, who taught us the ways of the spear and bow; the Weaver, who taught us to weave the loom and basket; and the Seeker, who taught us to divine the secrets of the wind and stars."</p>
-<p>He lifts his head, the painted antlers of his headdress catching the flickering firelight. "But the valley, we found, held more than beauty. From the farthest peaks, unseen even by the Rozana, a shadow began to stir—a darkness that crept from the heart of the mountains, rising like smoke but carrying a cold that chilled the bone and stilled the blood."</p>
-<p>Murmurs ripple through the crowd, children clinging to their parents’ sleeves. The fire itself seems to dim, its light shrinking as the shadows around the edges of the hall grow stronger. Oroles’ voice rasps through the air, his knuckles growing white as he clutches the staff to his chest. "And so the Devourer fell upon the valley: a great and terrible void that knew no hunger but to consume. Its darkness boiled the skies, veiling the sun and moon, as the trees withered, the beasts fell silent, and the land itself seemed to despair."</p>
-<p>He leans forward, and a new note of strength grips his voice. "But the Rozana, the Ladies Three, would not bow to the shadow. Their voices rang out across the valley, singing with defiance and memories of light. As three radiant stars, they soared to the heavens and met the Devourer in battle."</p>
-<p>His voice grows fierce, and he strikes the staff against the ground, a sharp <em>crack!</em> that resounds through the hall. "For three days and three nights, their battle shook the earth, the skies raging with lightning and fire. But the Ladies’ will did not falter—and with a final note, they pierced the Devourer’s heart, tearing the darkness asunder and revealing the clear skies beyond. The Devourer fell, its broken form cast down to the west, and light returned to the valley."</p>
-<p>Oroles lifts the staff, holding it high. "In thanks, the Tauta raised three fanes to honor the Rozana—holy places where their guidance might never fade. To the Huntress, the Fane of the Forest, where the wind sings her fury. To the Weaver, the Fane of the Swamp, where the waters whisper her name. And to the Seeker, the Fane of the Mountain, where wisdom awaits those bold enough to seek it."</p>
-<p>As he lowers the staff, Oroles’ voice softens, though it loses none of its power. "And so, every year, we gather on this night—the Night of Clear Skies. We honor their triumph. We honor their gift of light and life. And we remember that even in the darkest times, the voices of the Rozana guide us still."</p>
-<p>For a moment, the hall is silent, save for the crackle of the fire and this hissing and popping of its cherry-red embers. Then, Chief Diegia stands, hefts her mug high in a toast, and shouts, "Clear skies! Bright stars!" The hall answers in an echoing cry, mugs lifted toward the air: "<em>Clear skies! Bright stars!"</em></p>
+<p>Oroles chvíli mlčky stojí před ohništěm a jeho mohutná postava se rýsuje proti mihotavým plamenům. Zvedne hůl vysoko – a pak jejím koncem udeří do podlahy se zvučným duněním, které se rozlehne stavbou jako ozvěna vzdáleného bubnu. Když Oroles znovu promluví, jeho hluboký, sytý hlas se rozezní síní a probodne ticho jako šíp.</p>
+<p>„Dávno předtím, než pán Ravenloftu vrhl na zem svůj stín; než Dostronův meč rozťal údolí; než Kavanova pošetilost postavila bratra proti bratrovi, bloudili Tauta světem sami – ztracení, a přece hledající. Naše hlasy stoupaly k nebesům v zoufalé modlitbě, roztroušené a slabé jako listí hnané větrem.“</p>
+<p>„Jedné noci, kdy slunce dřímalo a měsíc skrýval svou tvář, nám z divočiny odpověděly tři hlasy. Tiché i silné, jako šumění větru v borovicích a hukot říčních hlubin, nás volaly. Vedly nás, neviditelné, a přece stále přítomné, pustinami a zrádnými štíty na místo hojnosti a krásy: do Girvisy, našeho lesnatého údolí, kde zpívaly řeky a stromy tančily s větrem.“</p>
+<p>Oroles se odmlčí a jeho hlas uctivě ztiší. „Právě zde jsme poprvé poznali Rozanu – Tři paní, které nás sem dovedly. Nebyly jako my, a přece kráčely mezi námi: Lovkyně, která nás naučila umění kopí a luku; Tkadlena, která nás naučila tkát na stavu a plést koše; a Hledačka, která nás naučila věštit tajemství větru a hvězd.“</p>
+<p>Zvedne hlavu a pomalované paroží jeho čelenky zachytí mihotavé světlo ohně. „Ale údolí, jak jsme zjistili, skrývalo víc než jen krásu. Z nejvzdálenějších štítů, neviděn ani Rozanou, se začal hýbat stín – temnota, která se plížila ze srdce hor, stoupala jako dým, ale nesla s sebou chlad, jenž mrazil kosti a zastavoval krev.“</p>
+<p>Davem proběhne šum a děti se tisknou k rukávům rodičů. Sám oheň jako by pohasl; jeho světlo se zmenšuje, jak stíny na okrajích síně sílí. Orolesův hlas chraptivě zní vzduchem a klouby mu zbělají, jak si tiskne hůl k hrudi. „A tak na údolí padl Požírač: veliká a strašlivá prázdnota, která neznala jiný hlad než hltat. Jeho temnota vařila nebesa a zahalila slunce i měsíc; stromy uvadaly, zvěř utichla a sama země jako by propadla zoufalství.“</p>
+<p>Nakloní se vpřed a jeho hlas sevře nový tón síly. „Ale Rozana, Tři paní, se stínu nesklonily. Jejich hlasy zazněly nad údolím, zpívaly vzdorem a vzpomínkami na světlo. Jako tři zářící hvězdy se vznesly k nebesům a střetly se s Požíračem v boji.“</p>
+<p>Jeho hlas zdivočí a udeří holí o zem; ostré <em>prásknutí!</em> se rozlehne síní. „Tři dny a tři noci otřásal jejich boj zemí a nebesa zuřila blesky a ohněm. Ale vůle Paní nezakolísala – a posledním tónem probodly Požíračovo srdce, roztrhaly temnotu vedví a odhalily jasné nebe za ní. Požírač padl, jeho zlomené tělo bylo svrženo na západ a do údolí se vrátilo světlo.“</p>
+<p>Oroles zvedne hůl a drží ji vysoko. „Na díkůvzdání vztyčili Tauta tři svatyně na počest Rozany – svatá místa, kde jejich vedení nikdy nevyprchá. Lovkyni Lesní svatyni, kde vítr zpívá její hněv. Tkadleně Bažinnou svatyni, kde vody šeptají její jméno. A Hledačce Horskou svatyni, kde moudrost čeká na ty, kdo jsou dost odvážní, aby ji hledali.“</p>
+<p>Když hůl spustí, Orolesův hlas změkne, ačkoli neztratí nic ze své síly. „A tak se každý rok o této noci scházíme – o Noci jasného nebe. Ctíme jejich vítězství. Ctíme jejich dar světla a života. A pamatujeme, že i v nejtemnějších časech nás hlasy Rozany stále vedou.“</p>
+<p>Na chvíli je v síni ticho, jen oheň praská a jeho třešňově rudé uhlíky syčí a lupají. Pak náčelnice Diegia vstane, zvedne korbel vysoko k přípitku a zvolá: „Jasné nebe! Jasné hvězdy!“ Síň odpoví rozléhavým výkřikem a korbely se zvednou do vzduchu: „<em>Jasné nebe! Jasné hvězdy!“</em></p>
 </div>
 
-Following the story, Oroles returns to Chief Diegia’s table, removing his headdress and pelt and setting his staff aside. As he returns, he shares his hope that the players enjoyed his story, adding: "I hope I did it justice, just as the Keepers of Voices have done so since the Night was first celebrated."
+Po skončení příběhu se Oroles vrátí ke stolu náčelnice Diegie, sundá si čelenku a kožešinu a odloží hůl. Když se vrátí, vyjádří naději, že se hráčům jeho příběh líbil, a dodá: „Doufám, že jsem mu dostál, tak jako mu dostáli Strážci hlasů od chvíle, kdy se Noc slavila poprvé.“
 
-Oroles and Diegia can share the following information about Oroles’ story if asked:
+Oroles a Diegia mohou o Orolesově příběhu na požádání prozradit následující:
 
-* Millenia ago, the Tauta were a group of nomadic tribes seeking sanctuary amidst a world torn by war and conflict. According to legend, the Ladies Three guided them to the valley—Girvisa, now called Barovia—where the Tauta found a home of peace and plenty.
-* According to the story, the valley held a hidden darkness: the Devourer , an entity of dark fog and endless hunger. Enraged by the arrival of the Tauta, the Devourer rose up and blotted out the skies, threatening to extinguish all light in the valley. Only the Ladies held the power to stop it; together, they rose up to destroy it, thereby returning life and light to the valley.
-* None among the Tauta fully know the Ladies’ true nature, be it fey, divine, primordial, or something else altogether. However, for as long as the Tauta have dwelled in the valley or amidst the surrounding mountains, they have placed their faith in the Ladies to guide them—"even now," Diegia says solemnly, "centuries after we have last heard their voices."
-* No one knows what the Devourer was, where it came from, or where its endless hunger came from. However, according to the legend, the Whispering Wall that has long towered above the west side of Yester Hill rose from—or is all that remains of—the Devourer’s corpse. (Oroles proceeds to ask, offhandedly, whether the players have seen Yester Hill and the Whispering Wall.)
+* Před tisíciletími byli Tauta skupinou kočovných kmenů, které hledaly útočiště ve světě zmítaném válkou a sváry. Podle legendy je Tři paní dovedly do údolí – Girvisy, nyní zvané Barovie –, kde Tauta našli domov míru a hojnosti.
+* Podle příběhu skrývalo údolí skrytou temnotu: Požírače, bytost z temné mlhy a nekonečného hladu. Požírač, rozzuřený příchodem Tauta, povstal a zastřel nebesa a hrozil, že v údolí uhasí všechno světlo. Jen Paní měly moc ho zastavit; společně povstaly, aby ho zničily, a tím vrátily údolí život a světlo.
+* Nikdo z Tauta plně nezná pravou podstatu Paní, ať jsou to víly, božstva, prvotní bytosti, nebo něco úplně jiného. Ale co Tauta přebývají v údolí či v okolních horách, vkládají svou víru v Paní, aby je vedly – „i nyní,“ řekne Diegia vážně, „staletí poté, co jsme naposledy slyšeli jejich hlasy.“
+* Nikdo neví, čím Požírač byl, odkud přišel ani odkud se vzal jeho nekonečný hlad. Podle legendy se však Šeptající zeď, která se odedávna tyčí nad západní stranou Yesterského vrchu, zvedla z Požíračovy mrtvoly – nebo je vším, co z ní zbylo. (Oroles se pak mimochodem zeptá, zda hráči Yesterský vrch a Šeptající zeď viděli.)
 
-As the conversation continues, and especially if the players mention their experiences at Yester Hill in [[Arc J - The Stolen Gem]], Diegia, Oroles, Como, and Kaldur take an active interest in the players’ prior encounters with the Forest Folk (who they regard with distaste and pity for their corruption at Strahd’s hands), Strahd (who they regard with muted loathing), and Strahd’s other servants (who they regard with disgust). 
+Jak rozhovor pokračuje, a zvláště pokud se hráči zmíní o svých zážitcích na Yesterském vrchu v [[Arc J - The Stolen Gem|Oblouk J – Ukradený drahokam]], začnou se Diegia, Oroles, Como a Kaldur živě zajímat o dřívější setkání hráčů s Lesním lidem (k němuž chovají odpor a lítost kvůli tomu, jak ho Strahd zkazil), se Strahdem (k němuž chovají tlumenou nenávist) a s dalšími Strahdovými služebníky (k nimž chovají odpor). 
 
-In particular, Kaldur is fascinated by any tales the players might share regarding their battles with and victories over Strahd and his servants. Diegia is similarly interested in the players’ reasons for journeying up Mount Ghakis, and their intentions regarding Strahd.
-### The Boasting Match
-At a suitable point during the conversation, immediately after the players state or reiterate their intent to kill Strahd or free Barovia from his rule, read:
+Kaldura zvláště fascinují všechny příběhy, které by hráči mohli vyprávět o svých bojích se Strahdem a jeho služebníky a o vítězstvích nad nimi. Diegiu podobně zajímají důvody, proč hráči stoupají na horu Ghakis, a jejich úmysly ohledně Strahda.
+### Chlubivý souboj
+Ve vhodnou chvíli během rozhovoru, ihned poté, co hráči vysloví či zopakují svůj úmysl zabít Strahda nebo osvobodit Barovii z jeho vlády, přečtěte:
 
 <div class="description">
-<p>Scorilo stands from his place beside the table. He takes a deep swig of his mead, then spits into the crimson flames of the stone brazier beside him, causing them to hiss and dance with sputtering pops.</p>
-<p>A murmur ripples through the nearby crowd, and Scorilo glowers darkly toward you. "The wind tells me your words are hollow," he booms, his voice dripping with distaste. Chief Diegia’s eyebrows crawl upward into her forehead, and looks of anticipation rise across the faces of the Mountain Folk watching.</p>
+<p>Scorilo vstane ze svého místa u stolu. Zhluboka si lokne medoviny a pak plivne do karmínových plamenů kamenné pánve vedle sebe, až zasyčí a roztančí se prskavým lupáním.</p>
+<p>Blízkým davem proběhne šum a Scorilo se na vás temně zamračí. „Vítr mi říká, že vaše slova jsou dutá,“ zahřmí hlasem, z něhož kape odpor. Obočí náčelnice Diegie vyleze až do čela a na tvářích přihlížejícího Horského lidu se objeví výraz napjatého očekávání.</p>
 </div>
 
-Provide the players a brief opportunity to respond. When they’ve had an opportunity to do so, Oroles leans toward them and murmurs: "The traditional response to a boasting challenge is: *The earth tells me your deeds are dust*—although a challenged warrior is always welcome to offer their own retort instead."
+Dopřejte hráčům krátkou příležitost odpovědět. Až k tomu dostanou příležitost, nakloní se k nim Oroles a zamumlá: „Tradiční odpověď na chlubivou výzvu zní: *Země mi říká, že tvé činy jsou prach* – ačkoli vyzvaný válečník může vždy nabídnout i vlastní odpověď.“
 
-Should the players accept Scorilo’s boasting challenge, continue:
+Pokud hráči Scorilovu chlubivou výzvu přijmou, pokračujte:
 
 <div class="description">
-<p>Scorilo bares his teeth in a feral grin, his sharp eyes narrowing as he steps toward you. "Come then, strangers," he sneers, "and let the Tauta see your boasts for the ash they are."</p>
+<p>Scorilo vycení zuby v divokém úsměvu a jeho ostré oči se zúží, jak k vám vykročí. „Tak pojďte, cizinci,“ ušklíbne se, „a ať Tauta vidí, že vaše chlouba je jen popel.“</p>
 </div>
 
-After the players have had an opportunity to banter with Scorilo, Diegia stands and announces the rules. Continue:
+Až hráči dostanou příležitost si se Scorilem slovně zašermovat, Diegia vstane a vyhlásí pravidla. Pokračujte:
 
 <div class="description">
-<p>Chief Diegia stands, retrieves her greataxe from its place against her throne, and pounds its haft against the wooden floor. "Tonight, we shall let the fire judge whose voice rings truest," she intones. "Three boasts: one for the deeds of yesterday, one for the strength of today, and one for the future yet to come. Prove yourselves with courage and wit—or falter, and bow to your better. The hearth is watching."</p>
-<p>She turns to Scorilo. "Scorilo, do you challenge these outsiders together?" At Scorilo’s answering nod, she turns to you. "Because you have all been challenged, you may choose one among you to answer each boast—but no more. Do you accept?"</p>
+<p>Náčelnice Diegia vstane, vezme svou obouruční sekeru z místa, kde se opírá o trůn, a udeří topůrkem o dřevěnou podlahu. „Dnes v noci necháme oheň posoudit, čí hlas zní nejpravdivěji,“ pronese. „Tři chlouby: jedna o činech včerejška, jedna o síle dneška a jedna o budoucnosti, která teprve přijde. Prokažte se odvahou a důvtipem – nebo zakolísejte a skloňte se před lepším. Ohniště hledí.“</p>
+<p>Obrátí se ke Scorilovi. „Scorilo, vyzýváš tyto cizince společně?“ Když Scorilo v odpověď kývne, obrátí se k vám. „Protože jste byli vyzváni všichni, můžete si mezi sebou zvolit jednoho, kdo odpoví na každou chloubu – ale ne víc. Přijímáte?“</p>
 </div>
 
-If the players accept, continue:
+Pokud hráči přijmou, pokračujte:
 
 <div class="description">
-<p>Diegia nods. "Then I call upon each side to place their wager upon the floor of this hall, so that all can see what the victor may win."</p>
+<p>Diegia kývne. „Pak vyzývám obě strany, aby položily svou sázku na podlahu této síně, aby všichni viděli, co může vítěz získat.“</p>
 </div>
 
-If asked, Como or Oroles can quietly explain that each side in a boasting match is expected to wager something of material or martial value, which shall be collected by the victor. Scorilo’s wager is a *horn of silent alarm*, crafted from the curved, polished horn of a mountain ram, its surface a deep, rich brown carved with intricate runes and bound in blackened steel engraved with the head of a howling wolf. At its widest curve, the horn reads, in Druidic runes: *May the winds heed my cry.*
+Na dotaz mohou Como či Oroles tiše vysvětlit, že se od každé strany chlubivého souboje očekává sázka něčeho hmotné či válečné hodnoty, kterou si vezme vítěz. Scorilovou sázkou je *horn of silent alarm*, vyrobený ze zahnutého, vyleštěného rohu horského berana, jehož povrch má hlubokou, sytě hnědou barvu, je pokrytý spletitými vyřezanými runami a okovaný začerněnou ocelí s vyrytou hlavou vyjícího vlka. Na jeho nejširším ohybu stojí druidskými runami: *Kéž větry vyslyší můj křik.*
 
-> [!info] **The Boasting Match**
-> The rules of the boasting match are as follows:
-> * The match consists of three rounds: (1) a boast about something the boaster has accomplished; (2) a boast about the boaster’s current skills, talents, or strength; and (3) a boast about what the boaster will achieve. 
-> * Each time a boast is made, the boaster must make a Charisma (Deception) check if their boast is a lie, a Charisma (Persuasion) check if their boast appeals to their audience in some way, a Charisma (Intimidation) check if their boast directly challenges their opponent, and a Charisma (Performance) check otherwise. A check is made with advantage if the boaster produces proof of their boast (e.g., a trophy or scar), and with disadvantage if the boast is too small or outlandish.
-> * Each time a boast is made, depending on the result of the boaster’s roll, the Mountain Folk cheer or jeer and the bonfire in the hearth crackles higher, with greater results causing the crowd to bellow louder and the bonfire to rise higher. A result of 10 or less barely stirs the fire, while a result of 20 or more causes the bonfire to swell so high its flames nearly touch the rafters.
-> * A boaster wins a round if the result of their check exceeds their opponent’s check for that round. (However, if a player makes a false boast and the result of their Charisma (Deception) check is 11 or below, Scorilo calls out their lie, and the players automatically lose that round.) Whichever side wins two out of three rounds wins the boasting match. 
+> [!info] **Chlubivý souboj**
+> Pravidla chlubivého souboje jsou následující:
+> * Souboj má tři kola: (1) chlouba něčím, čeho chlubící se dosáhl; (2) chlouba jeho současnými dovednostmi, nadáním či silou; a (3) chlouba tím, čeho dosáhne. 
+> * Pokaždé, když zazní chlouba, musí chlubící se provést ověření Charisma (Deception), pokud je jeho chlouba lež; ověření Charisma (Persuasion), pokud chlouba nějak oslovuje publikum; ověření Charisma (Intimidation), pokud chlouba přímo vyzývá soupeře; a jinak ověření Charisma (Performance). Ověření se provádí s výhodou (advantage), pokud chlubící se předloží důkaz své chlouby (např. trofej či jizvu), a s nevýhodou (disadvantage), pokud je chlouba příliš skromná nebo přehnaná.
+> * Pokaždé, když zazní chlouba, Horský lid v závislosti na výsledku hodu chlubícího se jásá či pokřikuje posměšky a oheň v ohništi vyšlehne výš; čím lepší výsledek, tím hlasitěji dav burácí a tím výš oheň vyšlehne. Výsledek 10 nebo nižší oheň sotva rozvíří, zatímco výsledek 20 nebo vyšší způsobí, že oheň vzplane tak vysoko, že se plameny téměř dotknou krokví.
+> * Chlubící se vyhrává kolo, pokud výsledek jeho ověření převýší soupeřovo ověření v tomto kole. (Pokud však hráč pronese lživou chloubu a výsledek jeho ověření Charisma (Deception) je 11 nebo nižší, Scorilo jeho lež odhalí a hráči kolo automaticky prohrávají.) Strana, která vyhraje dvě ze tří kol, vyhrává chlubivý souboj. 
 
-Scorilo’s boasts are, in order:
+Scorilovy chlouby jsou v tomto pořadí:
 
-* **First Round.** Scorilo brandishes the jagged, blackened, canine skull mounted on his shoulder. "This," he declares, "was a great hound of sulfur and brimstone. It came to the mountain’s slopes, bringing fire and ruin. Alone, I drove my axe through its maw and claimed its skull as my prize." (Because he bears proof of his boast, Scorilo makes his check this round with advantage.)
-* **Second Round.** Scorilo takes his spear from where it leans against the wall and slams its shaft into the floorboards. "No Tauta can rival my aim with the spear—when my hand guides it, its point strikes true." (A player who succeeds on a Charisma (Persuasion) check can convince Scorilo to prove his boast, such as by throwing the spear at a particular carving on the far wall. The DC of the Charisma (Persuasion) check and the AC of Scorilo’s target are, respectively: 5 (DC) and 10 (AC) for a Medium target; 10 (DC) and 15 (AC) for a Small target; and 15 (DC) and 20 (AC) for a Tiny target. If Scorilo successfully hits his target, he makes his check this round with advantage; if he misses, he makes his check with disadvantage.)
-* **Third Round.** Scorilo steps toward the hearth, plunges his right fist into it, and withdraws it bearing a burning, fiery coal, which he thrusts into the air above his head. "When my sister returns and ascends to the chiefdom," he snarls across the crowd, "I will be her strongest weapon—defending her, our people, and our home from all who would harm it." (Scorilo must then make a DC 15 Constitution saving throw. On a failure, a player with a passive Wisdom (Insight) score of 14 or greater notices him flinch from the heat, imposing disadvantage on his check this round if his pain is pointed out to the crowd. Otherwise, because he bears proof of his boast, Scorilo makes his check this round with advantage.)
+* **První kolo.** Scorilo zamává zubatou, zčernalou psí lebkou připevněnou na svém rameni. „Tohle,“ prohlásí, „byl veliký pes ze síry a pekelného ohně. Přišel na svahy hory a přinesl oheň a zkázu. Sám jsem mu vrazil sekeru do tlamy a vzal si jeho lebku jako trofej.“ (Protože má důkaz své chlouby, provádí Scorilo ověření v tomto kole s výhodou (advantage).)
+* **Druhé kolo.** Scorilo vezme své kopí z místa, kde se opírá o zeď, a udeří ratištěm do prken podlahy. „Žádný z Tauta se mi nevyrovná v míření kopím – když ho vede má ruka, jeho hrot zasáhne přesně.“ (Hráč, který uspěje v ověření Charisma (Persuasion), může Scorila přesvědčit, aby svou chloubu dokázal, například hodem kopí na určitou řezbu na protější stěně. DC ověření Charisma (Persuasion) a AC Scorilova cíle jsou: 5 (DC) a 10 (AC) pro cíl velikosti Medium; 10 (DC) a 15 (AC) pro cíl velikosti Small; a 15 (DC) a 20 (AC) pro cíl velikosti Tiny. Pokud Scorilo cíl zasáhne, provádí ověření v tomto kole s výhodou (advantage); pokud mine, provádí ho s nevýhodou (disadvantage).)
+* **Třetí kolo.** Scorilo přistoupí k ohništi, vrazí do něj pravou pěst a vytáhne ji s hořícím, žhnoucím uhlíkem, který vztyčí do vzduchu nad hlavu. „Až se má sestra vrátí a ujme se náčelnictví,“ zavrčí přes dav, „budu její nejsilnější zbraní – budu bránit ji, náš lid i náš domov před každým, kdo by mu chtěl ublížit.“ (Scorilo si pak musí hodit záchranu na Constitution se DC 15. Při neúspěchu si hráč s pasivní hodnotou Wisdom (Insight) 14 nebo vyšší všimne, že sebou před žárem škubl, což mu v tomto kole uvalí nevýhodu (disadvantage) při ověření, pokud na jeho bolest dav upozorní. Jinak, protože má důkaz své chlouby, provádí Scorilo ověření v tomto kole s výhodou (advantage).)
 
-> [!info]+ **Breaking a Tie**
-> In the event of a tie, Diegia invites each side to "back their words with deeds" through a wrestling match, allowing the players to choose a champion from amongst them who will represent them in single unarmed combat with Scorilo. (The players are allowed to empower their champion by magic and other means, such as with a mastermind rogue’s ***master of tactics*** feature, but may not attack or otherwise directly hinder Scorilo.) 
+> [!info]+ **Rozhodnutí remízy**
+> V případě remízy vyzve Diegia obě strany, aby „podložily svá slova činy“ zápasem, a dovolí hráčům zvolit si mezi sebou šampiona, který je bude zastupovat v souboji beze zbraně se Scorilem. (Hráči smějí svého šampiona posílit magií a jinými prostředky, například vlastností ***master of tactics*** mastermind rogua, ale nesmějí na Scorila útočit ani mu jinak přímo překážet.) 
 >
-> During the wrestling match, harming one’s opponent is strictly forbidden. Instead, to win, a combatant must keep their opponent grappled and prone for a full round (i.e., until the start of the grappler’s next turn). Each time a combatant attempts to grapple their opponent and misses, their opponent may immediately use their reaction to make a Shove attack with disadvantage.
+> Během zápasu je přísně zakázáno soupeři ublížit. Aby zápasník zvítězil, musí soupeře udržet sevřeného (grappled) a na zemi (prone) celé kolo (tj. do začátku svého příštího tahu). Pokaždé, když se zápasník pokusí soupeře sevřít a mine, může soupeř okamžitě použít svou reakci k útoku Shove s nevýhodou (disadvantage).
 >
-> While wrestling Scorilo, a player who makes a suitable taunt and succeeds on a DC 15 Charisma (Performance) check can impose disadvantage on all ability checks Scorilo makes during his next turn.
+> Hráč, který během zápasu se Scorilem pronese vhodný posměšek a uspěje v ověření Charisma (Performance) se DC 15, může Scorilovi uvalit nevýhodu (disadvantage) na všechna ověření vlastností, která provede během svého příštího tahu.
 
-When the match has concluded, Chief Diegia announces the victor. If the players lose, Scorilo smugly accepts their wager. If Scorilo loses, his hands curl into fists and he storms out of the longhouse into the cold night alone.
+Když souboj skončí, náčelnice Diegia vyhlásí vítěze. Pokud hráči prohrají, Scorilo si samolibě převezme jejich sázku. Pokud Scorilo prohraje, zatne ruce v pěst a sám vyrazí z dlouhého domu do chladné noci.
 
-> [!abstract]+ **Following Scorilo**
-> If undisturbed after losing the boasting match, Scorilo exits the longhouse, then stomps through the snow behind a group of huddled huts. He emerges amidst a small copse of pine trees, where he proceeds to punch a tall, thick tree’s rough, ragged trunk, snarling, until his knuckles split and blood runs down his arms. He then lets out a guttural bellow of frustration and collapses against the tree trunk. 
+> [!abstract]+ **Za Scorilem**
+> Pokud ho po prohraném chlubivém souboji nikdo neruší, Scorilo opustí dlouhý dům a dupe sněhem za hlouček schoulených chat. Vynoří se v malém borovém hájku, kde začne s vrčením tlouct do drsného, rozpraskaného kmene vysokého, mohutného stromu, dokud mu klouby nepopraskají a po pažích mu nestéká krev. Pak ze sebe vyrazí hrdelní řev frustrace a sesune se ke kmeni stromu. 
 >
-> After a few moments, he glances carefully at his surroundings, retrieves an *amber shard of Zrin-Hala* (see [[Amber Shards]]) from a small hole ten feet up the tree’s trunk, and considers it silently for several minutes. He then stows the shard back into its hiding place, uses the snow to wipe the blood from his knuckles, and returns to the longhouse, entering his family’s living quarters via a wooden side door.
+> Po chvíli se opatrně rozhlédne kolem sebe, vytáhne z malé díry deset stop vysoko v kmeni stromu *amber shard of Zrin-Hala* (viz [[Amber Shards|Jantarové střepy]]) a několik minut si ho mlčky prohlíží. Pak střep schová zpět do skrýše, sněhem si otře krev z kloubů a vrátí se do dlouhého domu, kam vejde do obytných komnat své rodiny postranními dřevěnými dveřmi.
 >
-> Players who follow Scorilo out of the longhouse can avoid his notice by succeeding on a DC 12 Dexterity (Stealth) check. If, at any point before he reveals the *amber shard*, the players interrupt Scorilo and attempt to converse with him, Scorilo halts and bitterly asks them what they want. Players who give him good reason to do so and succeed on a DC 20 Charisma (Persuasion) check can convince Scorilo to make peace with them.
+> Hráči, kteří Scorila sledují z dlouhého domu, mohou uniknout jeho pozornosti, pokud uspějí v ověření Dexterity (Stealth) se DC 12. Pokud hráči kdykoli předtím, než Scorilo vytáhne *jantarový střep*, Scorila vyruší a pokusí se s ním promluvit, Scorilo se zastaví a hořce se jich zeptá, co chtějí. Hráči, kteří mu k tomu dají dobrý důvod a uspějí v ověření Charisma (Persuasion) se DC 20, mohou Scorila přesvědčit, aby se s nimi usmířil.
 >
-> If the players convince Scorilo to allow them to stay, he is willing to share the following information with them:
-> * As a child, he was weaned on stories of strength and glory—of warriors who fought to defend their families and homes from those who sought to crush them.
-> * He and Como may be twins, but Scorilo was born moments earlier—twins or no, he has always viewed himself as the elder of the two of them, rendering it his responsibility to protect Como.
-> * When an amber-touched killed Scorilo’s aunt and uncle seven years ago—"right in front of me"—Scorilo realized that this responsibility included his neighbors and family, and decided that, had he simply been strong enough, Kaldur would still have a family today.
+> Pokud hráči Scorila přesvědčí, aby je nechal zůstat, je ochoten jim prozradit následující:
+> * Jako dítě vyrůstal na příbězích o síle a slávě – o válečnících, kteří bojovali, aby ochránili své rodiny a domovy před těmi, kdo je chtěli rozdrtit.
+> * On a Como jsou sice dvojčata, ale Scorilo se narodil o chvíli dřív – dvojčata nedvojčata, vždy se považoval za staršího z nich dvou, a proto je jeho povinností Coma chránit.
+> * Když před sedmi lety jantarem poznamenaný zabil Scorilovu tetu a strýce – „přímo přede mnou“ –, Scorilo si uvědomil, že tato povinnost zahrnuje i jeho sousedy a rodinu, a usoudil, že kdyby byl prostě dost silný, měl by Kaldur dnes stále rodinu.
 >
-> If the players fail to convince Scorilo to let them stay or speak, Scorilo demands that they leave him in peace; if the players belligerently refuse to do so, Scorilo attacks. (Because he lacks his spear or shield, Scorilo attacks with grapples, shoves, parries, and ***unarmed strikes*** (1d20 + 7 to hit, 5 bludgeoning damage, and the target must succeed on a DC 15 Strength saving throw or be knocked prone) only, and leaves unconscious any players he successfully reduces to 0 hit points.)
+> Pokud hráči Scorila nepřesvědčí, aby je nechal zůstat či mluvit, Scorilo žádá, aby ho nechali na pokoji; pokud to hráči útočně odmítnou, Scorilo zaútočí. (Protože nemá kopí ani štít, útočí Scorilo jen sevřeními, strkáním, krytím a ***unarmed strikes*** (1d20 + 7 to hit, 5 bludgeoning damage, a cíl musí uspět v záchraně na Strength se DC 15, jinak je sražen na zem (prone)) a hráče, jejichž HP úspěšně srazí na 0, nechá v bezvědomí.)
 >
-> If a player notices Scorilo’s amber shard and confronts him about it, he angrily denies possessing it. If the players press the issue, they can convince him to talk openly by treating him kindly and succeeding on a DC 15 Charisma (Persuasion) check; on a failure, Scorilo attempts to storm away, returning to his family’s living quarters in the longhouse. If the players attempt to restrain him, Scorilo attacks them, as described above.
+> Pokud si hráč Scorilova jantarového střepu všimne a konfrontuje ho s tím, Scorilo rozzlobeně popře, že by ho měl. Pokud hráči naléhají, mohou ho přimět k otevřenému rozhovoru, pokud s ním jednají laskavě a uspějí v ověření Charisma (Persuasion) se DC 15; při neúspěchu se Scorilo pokusí odkráčet a vrátí se do obytných komnat své rodiny v dlouhém domě. Pokud se ho hráči pokusí zadržet, Scorilo na ně zaútočí, jak je popsáno výše.
 >
-> If reassured about the amber shard, Scorilo shares honestly that he obtained the shard from the corpse of an amber-touched, but that he has no intention of using it. "I’m not a fool," he snarls—then adds, more quietly, as if reminding himself: "I’m not."
-### Burebis’s Summons
-At a suitable point, when the festivities of the Night of Clear Skies are winding down, the players receive a summons from Elder Burebis. Read:
+> Pokud ho hráči ohledně jantarového střepu uklidní, Scorilo upřímně prozradí, že střep získal z mrtvoly jantarem poznamenaného, ale že ho nemá v úmyslu použít. „Nejsem blázen,“ zavrčí – a pak tišeji dodá, jako by to připomínal sám sobě: „Nejsem.“
+### Burebisovo předvolání
+Ve vhodnou chvíli, když slavnosti Noci jasného nebe utichají, dostanou hráči předvolání od stařešiny Burebise. Přečtěte:
 
 <div class="description">
-<p>As the bonfire in the hearth settles into glowing embers, and the villagers’ laughter fades to quiet conversation, a sudden chill sweeps through the longhouse. The flames flicker and dim as a figure takes form amidst the smoke: a raven, its feathers shimmering beneath the firelight.</p>
-<p>The smoky raven flutters silently through the air, alighting upon the table beside Chief Diegia. Its head tilts, its eyes glinting like drops of obsidian as it regards her room—then, with a voice like the rumbling of distant thunder, speaks: "The hour is at hand. Bring them to me."</p>
-<p>Its message delivered, the raven dissolves into swirling embers.</p>
+<p>Jak oheň v ohništi uléhá do žhnoucích uhlíků a smích vesničanů slábne v tichý hovor, prožene se dlouhým domem náhlý chlad. Plameny zablikají a pohasnou, jak v kouři nabývá podoby postava: havran, jehož peří se ve světle ohně třpytí.</p>
+<p>Kouřový havran tiše přelétne vzduchem a usedne na stůl vedle náčelnice Diegie. Nakloní hlavu, oči se mu lesknou jako kapky obsidiánu, jak si ji prohlíží – a pak promluví hlasem jako dunění vzdáleného hromu: „Hodina nadešla. Přiveďte je ke mně.“</p>
+<p>Když doručí svůj vzkaz, havran se rozplyne ve vířící jiskry.</p>
 </div>
 
-Chief Diegia informs the players that the raven is a message from Elder Burebis—the keeper of the Shrine of the Rozana. She solemnly informs the players that Elder Burebis has summoned them, and instructs Como to escort them to [[#R5f. The Shrine of the Rozana]].
-## R5f. The Shrine of the Rozana
-### Entering the Shrine
-The Shrine of the Rozana is located at the western edge of the crater, in a large cavern accessible via a small entrance beyond a copse of pine trees. As Como leads the players there, read:
+Náčelnice Diegia hráčům oznámí, že havran je vzkaz od stařešiny Burebise – strážce Svatyně Rozany. Vážně hráčům sdělí, že je stařešina Burebis předvolal, a přikáže Comovi, aby je doprovodil do [[#R5f. Svatyně Rozany|R5f. Svatyně Rozany]].
+## R5f. Svatyně Rozany
+### Vstup do svatyně
+Svatyně Rozany leží na západním okraji kráteru, ve velké jeskyni přístupné malým vchodem za borovým hájkem. Když tam Como hráče vede, přečtěte:
 
 <div class="description">
-<p>Como guides you down the village’s central rocky boulevard, then takes a small, winding trail that travels toward the western edge of the crater. The path leads beneath a trio of tall, snow-dusted pine trees, then to a set of narrow, rugged stone steps cut directly into the mountain cliff. Twenty feet up, the steps turn and vanish into a small, dark cavern entrance.</p>
+<p>Como vás vede po skalnaté hlavní třídě vesnice a pak se dá malou, klikatou stezkou, která míří k západnímu okraji kráteru. Stezka vede pod trojicí vysokých, sněhem poprášených borovic a pak k úzkým, hrubým kamenným schodům vytesaným přímo do horského útesu. Dvacet stop nahoře se schody stáčejí a mizí v malém, temném vchodu do jeskyně.</p>
 </div>
 
-Upon reaching the steps, Como turns to the players and informs them that he can go no further. "The elder asked to speak with you, not me," he says, sheepishly. (He is glad, however, to wish the players luck, and to reassure them that Elder Burebis intends them no harm.)
+Když dorazí ke schodům, obrátí se Como k hráčům a oznámí jim, že dál jít nemůže. „Stařešina chtěl mluvit s vámi, ne se mnou,“ řekne rozpačitě. (Rád však hráčům popřeje štěstí a ujistí je, že jim stařešina Burebis nechce ublížit.)
 
-As the players climb the steps, continue:
+Když hráči vystoupají po schodech, pokračujte:
 
 <div class="description">
-<p>You ascend the steps into the darkness—and enter an enormous, cavernous space more than two hundred feet across.</p>
-<p>In contrast to the sharp chill of the mountain air, the atmosphere here is pleasantly warm—almost humid. A thick, dark-brown loam covers the floor, and thick vines climb the walls, which shimmer with countless deposits of glowing cerulean crystals.</p>
-<p>Honeybees flit from tall, sweet-smelling hives to dart across a field of verdant, flowering bushes, mosses, and small trees, itself crossed by a bubbling brook that echoes with the occasional croaking of frogs and the chirping of unseen crickets. Clumps of soft, white mist drift lazily through the air like small, puffy clouds, clustering most thickly near the base of a small, crystal-clear pool fed by a narrow waterfall.</p>
-<p>At the center of the pool rises a three-sided stone pillar, its front marked simply with a three-pointed star. Beyond and above it, a tangle of thick, grey-brown roots carpets the wall, which rises from the floor to the stalactite-dotted ceiling more than fifty feet overhead.</p>
-<p>Fifteen feet up the wall, the mass of roots seems to form an enormous face: bearded and wrinkled, with an ancient, wizened visage. It’s only when you see the roots just beneath it—rising and falling like a mighty chest—that you realize the face isn’t made of roots at all, but framed by them, its dark, gray-blue skin blending with the stone of the wall behind it.</p>
-<p>The face’s eyes open, revealing glittering emerald eyes, and an ancient, resonant voice spills forth from its bearded lips. "The Seeker spoke true, then," it rasps. "You have come at last."</p>
+<p>Vystoupáte po schodech do tmy – a vstoupíte do obrovského, jeskynního prostoru přes dvě stě stop širokého.</p>
+<p>Na rozdíl od ostrého chladu horského vzduchu je tu příjemně teplo – téměř vlhko. Podlahu pokrývá hustá, tmavě hnědá prsť a po stěnách, které se třpytí nesčetnými ložisky zářících blankytných krystalů, šplhají silné liány.</p>
+<p>Z vysokých, sladce vonících úlů poletují včely a míhají se nad loukou svěže zelených, kvetoucích keřů, mechů a malých stromků, kterou protíná bublající potůček, z něhož se tu a tam ozve kvákání žab a cvrkot neviditelných cvrčků. Vzduchem líně plují chomáče měkké, bílé mlhy jako malé, nadýchané obláčky a nejhustěji se shlukují u paty malého, křišťálově čistého jezírka, které napájí úzký vodopád.</p>
+<p>Uprostřed jezírka se zvedá trojboký kamenný sloup, na jehož přední straně je prostě vytesána trojcípá hvězda. Za ním a nad ním pokrývá stěnu, která se zvedá od podlahy až ke stropu posetému krápníky víc než padesát stop nad vámi, spleť silných, šedohnědých kořenů.</p>
+<p>Patnáct stop vysoko na stěně jako by masa kořenů tvořila obrovskou tvář: vousatou a vrásčitou, s prastarým, scvrklým obličejem. Teprve když spatříte kořeny těsně pod ní – které se zvedají a klesají jako mohutná hruď –, uvědomíte si, že tvář vůbec není z kořenů, ale že ji kořeny jen rámují a její tmavá, šedomodrá kůže splývá s kamenem stěny za ní.</p>
+<p>Oči tváře se otevřou a odhalí třpytivé smaragdové oči a z vousatých rtů se vylije prastarý, zvučný hlas. „Hledačka tedy mluvila pravdu,“ zachraptí. „Konečně jste přišli.“</p>
 </div>
 
-The face belongs to Elder Burebis, a **storm giant**. Players who inspect Elder Burebis’s form more closely observe that the roots extruding from the wall have, in many places, bound and pierced his flesh, preventing him from moving.
+Tvář patří stařešinovi Burebisovi, bouřnému obrovi (**storm giant**). Hráči, kteří si Burebisovo tělo prohlédnou blíže, zjistí, že kořeny vyrůstající ze stěny na mnoha místech spoutaly a probodly jeho maso a brání mu v pohybu.
 
 ![[Burebis_hi-res.jpg]]
-<span class="credit">"Elder Burebis" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+<span class="credit">„Stařešina Burebis“ – autor: Caleb Cleveland. Podpořte ho na <a href="https://patreon.com/calebisdrawing/">Patreonu!</a></span>
 
 ![[The_Shrine_of_the_Rozana.jpg]]
-<span class="credit">"Shrine of the Rozana" by DM Andy Maps. High resolution versions available <a href="https://www.patreon.com/DM_Andy/posts/cos-reloaded-of-166310502">here!</a></span>
+<span class="credit">„Svatyně Rozany“ – autor: DM Andy Maps. Verze ve vysokém rozlišení najdete <a href="https://www.patreon.com/DM_Andy/posts/cos-reloaded-of-166310502">zde!</a></span>
 
-> [!lore]+ **Elder Burebis**
-> One thousand years ago, the young and arrogant storm giant Burebis came to the valley of Barovia—then called Girvisa by the Tauta—seeking to prove his abilities in foresight against the being called "the Seeker." Although Burebis lost their competition—a series of predictions regarding an impending storm—the Seeker was impressed by his audacity and skill, and invited him to become her student in the ways of omen-finding and foresight.
+> [!lore]+ **Stařešina Burebis**
+> Před tisíci lety přišel mladý a arogantní bouřný obr Burebis do barovského údolí – kterému tehdy Tauta říkali Girvisa –, aby změřil své věštecké schopnosti s bytostí zvanou „Hledačka“. Přestože Burebis jejich soutěž – sérii předpovědí o blížící se bouři – prohrál, Hledačku jeho odvaha a dovednost ohromily a nabídla mu, aby se stal jejím žákem v umění hledání znamení a předvídání.
 >
-> For centuries, Burebis dwelled in comfortable solitude amongst the peaks of Mt. Ghakis, away and apart from the squabbles of the Tauta. While Kavan conquered his neighboring tribes, Burebis enjoyed a decade-long dalliance with a nomadic storm giant, Preida, and fathered a daughter, Gira, named for the valley above which he had made his home.
+> Po staletí žil Burebis v pohodlné samotě mezi vrcholy hory Ghakis, daleko od sporů Tauta. Zatímco Kavan dobýval sousední kmeny, užíval si Burebis desetiletí trvající románek s kočovnou bouřnou obryní Preidou a zplodil dceru Giru, pojmenovanou po údolí, nad nímž si zřídil domov.
 >
-> Burebis was disturbed when Kavan’s conquest and King Dostron’s subsequent invasion laid waste to many of the Ladies’ holy places, greatly diminishing the Seeker’s power and presence. A prophetic vision, however, reassured him that, one day, his patron and mentor would return to her rightful power—when a group of mortals bearing the secrets of blood and the sun’s sigil would come to him seeking to restore the Ladies’ glory. (Although Burebis saw visions of the items these mortals would bear, he knows not their true natures: the *Tome of Strahd* and the *Holy Symbol of Ravenkind*).
+> Burebise znepokojilo, když Kavanovo dobývání a následný vpád krále Dostrona zpustošily mnohá svatá místa Paní a výrazně oslabily moc a přítomnost Hledačky. Prorocké vidění ho však ujistilo, že se jeho patronka a učitelka jednoho dne vrátí ke své právoplatné moci – až k němu přijde skupina smrtelníků nesoucích tajemství krve a pečeť slunce a bude se snažit obnovit slávu Paní. (Přestože Burebis viděl vidění předmětů, které tito smrtelníci ponesou, nezná jejich pravou podstatu: *Strahdův foliant* a *Svatý symbol Havraního rodu*.)
 >
-> Disquieted, but trusting in the vision he had seen, Burebis observed from afar as the Order of the Silver Dragon settled in Barovia, soon thereafter joined by the residents of the Abbey of St. Markovia. He saw the armies of Strahd von Zarovich sweep through the valley, and watched with horrified fascination as the Mists spirited the land beyond the Material Plane.
+> Znepokojený, ale důvěřující vidění, které spatřil, sledoval Burebis zdálky, jak se v Barovii usadil Řád stříbrného draka, k němuž se brzy nato přidali obyvatelé Opatství svaté Markovie. Viděl, jak se údolím přehnala vojska Strahda von Zaroviche, a s hrůzou a fascinací sledoval, jak Mlhy odnesly zemi mimo Hmotnou rovinu.
 >
-> By the time Strahd first met Marina Ulrich, Tatyana’s first reincarnation, Burebis’s daughter, Gira, was nearly two centuries old. Far more temperamental than her father, Gira grew enraged when Strahd drowned the village of Berez beneath the banks of the Luna River—and even moreso when the witch Baba Lysaga began to befoul the new swamp with black magic. After observing an omen that foretold Strahd’s death would swiftly follow Lysaga’s, Gira descended the slopes of Mt. Ghakis to the valley below to assault Lysaga’s cottage. Lysaga, however, easily emerged the victor—and enchanted Gira’s skull to create the giant flying skull described in <span class="citation">Giant Skull (p. 163)</span>.
+> V době, kdy se Strahd poprvé setkal s Marinou Ulrich, první reinkarnací Tatyany, bylo Burebisově dceři Giře téměř dvě století. Gira, mnohem prchlivější než její otec, se rozzuřila, když Strahd utopil vesnici Berez pod břehy řeky Luny – a ještě víc, když čarodějnice Baba Lysaga začala nový močál poskvrňovat černou magií. Když spatřila znamení, které předpovídalo, že Strahdova smrt rychle následuje Lysažinu, sestoupila Gira ze svahů hory Ghakis do údolí, aby napadla Lysažinu chalupu. Lysaga však snadno zvítězila – a očarovala Giřinu lebku, z níž vytvořila obří létající lebku popsanou v <span class="citation">Giant Skull (p. 163)</span>.
 >
-> Enraged by his daughter’s death and the desecration of her remains, Burebis descended to Berez with all the fury of a maelstrom. Old age, however, had robbed him of his strength, and he barely escaped the encounter with his life. Dying of his wounds, but guided by the Roc of Mt. Ghakis—the Seeker’s familiar—Burebis found his way to Soldav, and the Shrine of the Rozana, where the primal roots therein pierced his flesh and sustained him with lifegiving sap. There he has remained ever since, a spiritual center of the Mountain Folks’ village and a living reminder of the world that their ancestors lost.
+> Burebis, rozzuřený smrtí své dcery a znesvěcením jejích ostatků, sestoupil do Berezu se vší zuřivostí víru. Stáří ho však připravilo o sílu a ze střetnutí sotva vyvázl živý. Umírající na svá zranění, ale vedený rokem z hory Ghakis – Hledaččiným familiárem –, našel Burebis cestu do Soldavu a do Svatyně Rozany, kde mu prvotní kořeny probodly maso a živí ho životodárnou mízou. Tam zůstává od té doby jako duchovní střed vesnice Horského lidu a živoucí připomínka světa, který jejich předkové ztratili.
 
-Before proceeding, Burebis asks the players if they have brought the "signs": the "secrets of blood" and the "sun’s sigil." (Burebis is referring to, and can roughly describe, the *Tome of Strahd* and the *Holy Symbol of Ravenkind*. If asked, he insists that he is sworn never to share the omens he has seen until those signs are revealed to him.) 
-### What Burebis Knows
-If the *Tome of Strahd* and *Holy Symbol of Ravenkind* are presented to him, Burebis breathes a sigh of reverence and relief, and is willing to share the following information:
+Než budou pokračovat, zeptá se Burebis hráčů, zda přinesli „znamení“: „tajemství krve“ a „pečeť slunce“. (Burebis má na mysli *Strahdův foliant* a *Svatý symbol Havraního rodu* a dokáže je zhruba popsat. Na dotaz trvá na tom, že přísahal, že nikdy neprozradí znamení, která spatřil, dokud mu tato znamení nebudou odhalena.) 
+### Co Burebis ví
+Pokud mu hráči předloží *Strahdův foliant* a *Svatý symbol Havraního rodu*, Burebis uctivě a s úlevou vydechne a je ochoten prozradit následující:
 
-* He is a **storm giant**—one of a race dedicated to the seeking and interpretation of omens—who first came to Barovia nearly a thousand years ago. "Young and arrogant," Burebis hoped to prove his skills against the being called "the Seeker"—one of the Ladies Three, "beings of fey divinity" who dwelled amidst the valley.
-* He challenged the Seeker to a competition of foresight—and, when he lost, was surprised when the Seeker offered to teach him to see the threads of Fate as she did. ("Although I never approached her mastery," Burebis muses, "her tutelage unlocked an awareness that I and my people had never thought possible.")
-* Burebis settled in the Balinok Mountains, upon Mt. Ghakis. Although he was disturbed when Kavan’s conquest and King Dostron’s subsequent invasion laid waste to many of the Ladies’ holy places, a prophetic vision reassured him that, one day, his patron and mentor would return to her rightful power—when a group of mortals bearing the secrets of blood and the sun’s sigil would come to him seeking to restore the Ladies’ glory.
+* Je bouřným obrem (**storm giant**) – příslušníkem rasy zasvěcené hledání a výkladu znamení –, který poprvé přišel do Barovie téměř před tisíci lety. „Mladý a arogantní“ Burebis doufal, že změří své dovednosti s bytostí zvanou „Hledačka“ – jednou z Tří paní, „bytostí vílího božství“, které přebývaly v údolí.
+* Vyzval Hledačku k soutěži v předvídání – a když prohrál, byl překvapen, když mu Hledačka nabídla, že ho naučí vidět vlákna Osudu tak jako ona. („Přestože jsem se jejímu mistrovství nikdy ani nepřiblížil,“ zamyslí se Burebis, „její vedení mi otevřelo vnímání, o němž jsem já ani můj lid netušili, že je možné.“)
+* Burebis se usadil v Balinockých horách, na hoře Ghakis. Přestože ho znepokojilo, když Kavanovo dobývání a následný vpád krále Dostrona zpustošily mnohá svatá místa Paní, prorocké vidění ho ujistilo, že se jeho patronka a učitelka jednoho dne vrátí ke své právoplatné moci – až k němu přijde skupina smrtelníků nesoucích tajemství krve a pečeť slunce a bude se snažit obnovit slávu Paní.
 
-If asked regarding his place in the Shrine of the Rozana, Burebis can further add:
+Na dotaz ohledně svého místa ve Svatyni Rozany může Burebis dále dodat:
 
-* For centuries after arriving in the valley, Burebis dwelled in comfortable solitude amongst the peaks of Mt. Ghakis, away and apart from the squabbles of the Tauta. While Kavan conquered his neighboring tribes, Burebis enjoyed a decade-long dalliance with a nomadic storm giant, Preida, and fathered a daughter, Gira, named for the valley above which he had made his home.
-* Less than a century after the Mists fell, when Gira was nearly two hundred years old, Strahd used the power of the Fanes to cause the Luna River to swell above its banks, drowning the village of Berez and turning the surrounding area to a marsh. Far more temperamental than her father, Gira grew enraged at Strahd’s wanton cruelty—and even moreso when the witch Baba Lysaga began to befoul the new swamp with black magic.
-* Gira soon became convinced that the omens foretold that Strahd’s death would swiftly follow Lysaga’s. Against Burebis’s warnings, Gira descended the slopes of Mt. Ghakis to the valley below to assault Lysaga’s cottage—and died at Lysaga’s hand. "Rather than bury her remains," Burebis whispers, his body trembling with old sorrow and rage, "the witch called upon fell magic to slough the flesh from my daughter’s bones, then placed an enchantment of flight upon Gira’s skull, so that she might ride through the skies upon it."
-* Enraged by Gira’s death and the desecration of her remains, Burebis descended to Berez with all the fury of a maelstrom. Old age, however, had robbed him of his strength, and he barely escaped the encounter with his life. Dying of his wounds, but guided by the the Seeker’s familiar—an ancient raven named Turul—Burebis found his way to Soldav and the Shrine of the Rozana, where the primal roots therein pierced his flesh and sustained him with lifegiving sap. "I have remained here ever since," he concludes somberly.
+* Po staletí od svého příchodu do údolí žil Burebis v pohodlné samotě mezi vrcholy hory Ghakis, daleko od sporů Tauta. Zatímco Kavan dobýval sousední kmeny, užíval si Burebis desetiletí trvající románek s kočovnou bouřnou obryní Preidou a zplodil dceru Giru, pojmenovanou po údolí, nad nímž si zřídil domov.
+* Necelé století poté, co padly Mlhy, když bylo Giře téměř dvě stě let, použil Strahd moc svatyní, aby se řeka Luna vylila z břehů, utopila vesnici Berez a proměnila okolí v močál. Gira, mnohem prchlivější než její otec, se nad Strahdovou bezohlednou krutostí rozzuřila – a ještě víc, když čarodějnice Baba Lysaga začala nový močál poskvrňovat černou magií.
+* Gira brzy nabyla přesvědčení, že znamení předpovídají, že Strahdova smrt rychle následuje Lysažinu. Navzdory Burebisovým varováním sestoupila Gira ze svahů hory Ghakis do údolí, aby napadla Lysažinu chalupu – a zemřela Lysažinou rukou. „Místo aby její ostatky pohřbila,“ zašeptá Burebis a jeho tělo se chvěje starým žalem a vztekem, „povolala čarodějnice zlou magii, aby z kostí mé dcery sloupla maso, a pak na Giřinu lebku vložila kouzlo letu, aby na ní mohla jezdit po nebesích.“
+* Burebis, rozzuřený Giřinou smrtí a znesvěcením jejích ostatků, sestoupil do Berezu se vší zuřivostí víru. Stáří ho však připravilo o sílu a ze střetnutí sotva vyvázl živý. Umírající na svá zranění, ale vedený Hledaččiným familiárem – prastarým havranem jménem Turul –, našel Burebis cestu do Soldavu a do Svatyně Rozany, kde mu prvotní kořeny probodly maso a živí ho životodárnou mízou. „Od té doby jsem zůstal tady,“ zakončí ponuře.
 
-Burebis can also share the following information regarding the Ladies of the Fanes:
+Burebis může také prozradit o Paních svatyní následující:
 
-* With their holy places desecrated by Kavan, King Dostron, and Strahd, and their worshippers weakened and divided, the Ladies of the Fanes have been reduced to little more than spirit, unable to take action or exercise the power they once wielded. 
-* The Weaver’s holy place was the Swamp Fane, which stands near the ruined town on the shores of the Luna River; the Huntress's, the Forest Fane, atop Yester Hill; and the Seeker’s, the Mountain Fane, in a western clearing in the valley's woodland basin. Today, all three are desecrated—corrupted by Strahd’s profane magic, their power perverted and channeled toward the vampire’s use. "Through them," Burebis says, an undercurrent of anger to his voice, "the vampire commands the beasts, earth, and sky of the valley—and through them, he has tethered his soul to the land itself." (Though Burebis isn’t certain of this, he can confirm, if asked, his suspicions that, while Strahd remains bonded to the Fanes, his soul remains anchored to the valley, and he therefore cannot be truly killed.)
-* Burebis regretfully doesn’t know how the Fanes can be reconsecrated and Strahd’s power over them severed. "Only the Ladies themselves may bear such knowledge," he rumbles, "and though their spirits still dwell in Barovia, they are not as they once were"; having been reduced to bare vestiges of divinity, Burebis fears that the Ladies lack the means to communicate with mortals any further. "I myself have not heard the Seeker’s whisper on the wind since the Mists fell," he shares, mournfully.
-* Although he is loath to seek knowledge from such a profane and darkened place, Burebis believes the long-dead mages of the Amber Temple may have crafted or documented rituals capable of contacting the Ladies’ remnants. "The vestiges of ancient beings dwell within the temple’s walls," he notes, "and countless secrets lay buried within the temple’s depths. Should you delve its hidden tomes, you may well find the means to gather the Ladies’ spirits and commune with them, as I once did long ago."
-### Burebis’s Request
-Should the players accept his mission to seek knowledge from the Amber Temple, Burebis asks them to return to him should they do so successfully. "I have lingered long past my time," he rasps, "but I believe these roots have sustained my existence for a reason. I am old and bound, but I possess knowledge and strength that may well be of use to you." 
+* Protože jejich svatá místa znesvětili Kavan, král Dostron a Strahd a jejich uctívači jsou oslabení a rozdělení, byly Paní svatyní zredukovány na sotva víc než ducha, neschopné jednat či uplatňovat moc, kterou kdysi vládly. 
+* Svatým místem Tkadleny byla Bažinná svatyně, která stojí nedaleko zničeného města na březích řeky Luny; Lovkyně Lesní svatyně na vrcholu Yesterského vrchu; a Hledačky Horská svatyně na západní mýtině v lesnaté kotlině údolí. Dnes jsou všechny tři znesvěcené – zkažené Strahdovou bezbožnou magií, jejich moc zvrácená a usměrněná k upírovu užitku. „Skrze ně,“ řekne Burebis s podtónem hněvu v hlase, „vládne upír zvěři, zemi i nebi údolí – a skrze ně připoutal svou duši k zemi samotné.“ (Přestože si tím Burebis není jistý, může na dotaz potvrdit své podezření, že dokud zůstává Strahd se svatyněmi spojen, zůstává jeho duše ukotvena v údolí, a nelze ho proto doopravdy zabít.)
+* Burebis s lítostí neví, jak lze svatyně znovu vysvětit a přetnout Strahdovu moc nad nimi. „Jen samy Paní mohou mít takové vědění,“ zaduní, „a přestože jejich duchové stále přebývají v Barovii, nejsou tím, čím bývali“; protože byly zredukovány na pouhé pozůstatky božství, obává se Burebis, že Paní už nemají prostředky, jak se smrtelníky komunikovat. „Já sám jsem Hledaččin šepot ve větru neslyšel od chvíle, kdy padly Mlhy,“ prozradí truchlivě.
+* Přestože se mu příčí hledat vědění na tak bezbožném a temném místě, věří Burebis, že dávno mrtví mágové Jantarového chrámu mohli vytvořit či zaznamenat rituály schopné navázat spojení s pozůstatky Paní. „Ve zdech chrámu přebývají pozůstatky prastarých bytostí,“ poznamená, „a v hlubinách chrámu leží pohřbena nesčetná tajemství. Pokud prozkoumáte jeho skryté svazky, možná najdete prostředky, jak shromáždit duchy Paní a promlouvat s nimi, jako jsem to kdysi dávno činil já.“
+### Burebisova prosba
+Pokud hráči přijmou jeho úkol hledat vědění v Jantarovém chrámu, požádá je Burebis, aby se k němu vrátili, pokud v něm uspějí. „Zdržel jsem se dávno za svůj čas,“ zachraptí, „ale věřím, že mě tyto kořeny udržují při životě z nějakého důvodu. Jsem starý a spoutaný, ale mám vědění a sílu, které by vám mohly být k užitku.“ 
 
-If the players agree to return to him after exploring the Amber Temple, Burebis sags in gratitude and relief. As thanks, he offers the players a boon to aid them in their travels to and from the Temple. Read the following text, replacing the blank with the name of the character who bears the *whistle of the Keepers*:
+Pokud hráči souhlasí, že se k němu po prozkoumání Jantarového chrámu vrátí, Burebis se vděčně a s úlevou sesune. Na poděkování nabídne hráčům požehnání, které jim pomůže na cestě do chrámu a zpět. Přečtěte následující text a prázdné místo nahraďte jménem postavy, která nese *píšťalku Strážců*:
 
 <div class="description">
-<p>Burebis’s old eyes trace across your forms, eventually coming to rest upon &#x5f;&#x5f;&#x5f;&#x5f;&#x5f;&#x5f;&#x5f;&#x5f;&#x5f;&#x5f;. "I sense the feel of the Seeker’s magic upon you," he says. "You carry a boon of the ravens, do you not?"</p>
+<p>Burebisovy staré oči přejedou po vašich postavách a nakonec spočinou na &#x5f;&#x5f;&#x5f;&#x5f;&#x5f;&#x5f;&#x5f;&#x5f;&#x5f;&#x5f;. „Cítím na tobě dotek Hledaččiny magie,“ řekne. „Neseš havraní dar, že?“</p>
 </div>
 
-If the *whistle* is revealed, Burebis asks that it be placed upon the stone pillar at the center of the pool, so that he may inspect it. If the players do so, continue:
+Pokud je *píšťalka* odhalena, požádá Burebis, aby ji položili na kamenný sloup uprostřed jezírka, aby si ji mohl prohlédnout. Pokud tak hráči učiní, pokračujte:
 
 <div class="description">
-<p>Burebis’s eyes close, and the white clouds of mist that rise from the pool begin to swirl through the air toward the pillar’s surface. A pale, cerulean glow surrounds the whistle and, for a moment, a great and terrible winged shadow crosses the clouds’ depths, its fierce cry seeming to echo from a far distance. Then—the shadow is gone, the glow fades, and the mists drift lazily down toward the earth once more.</p>
+<p>Burebisovy oči se zavřou a bílé oblaky mlhy, které stoupají z jezírka, začnou vířit vzduchem k povrchu sloupu. Píšťalku obklopí bledá, blankytná záře a na okamžik přejde hlubinami oblaků veliký a strašlivý okřídlený stín, jehož divoký křik jako by se ozýval z velké dálky. Pak – je stín pryč, záře pohasne a mlhy se opět líně snášejí k zemi.</p>
 </div>
 
-The *whistle* then gains the *Charm of the Seeker’s Familiar* (see below). "Should you find yourselves in harm’s way upon this mountain," Burebis shares, "blow this whistle. If you do so beneath the open skies, my teacher’s familiar shall come to defend you—though this magic shall only work once." (If asked, Burebis shares only that this "familiar" is an ancient raven named Turul, which the Seeker invested with great magic and power—potentially sufficient magic to rival Strahd himself while within Turul’s domain of Mt. Ghakis. "He never quite enjoyed my presence," Burebis muses nostalgically, "but I do not doubt that he would come if I called to him.")
+*Píšťalka* pak získá *Charm of the Seeker’s Familiar* (viz níže). „Pokud se na této hoře ocitnete v nebezpečí,“ prozradí Burebis, „zapískejte na tuto píšťalku. Pokud tak učiníte pod širým nebem, přijde vás bránit familiár mé učitelky – ačkoli tato magie zapůsobí jen jednou.“ (Na dotaz Burebis prozradí jen to, že tento „familiár“ je prastarý havran jménem Turul, kterého Hledačka obdařila velikou magií a mocí – možná dostatečnou magií, aby se na hoře Ghakis, Turulově panství, vyrovnal samotnému Strahdovi. „Mou přítomnost nikdy zrovna nemiloval,“ zamyslí se Burebis nostalgicky, „ale nepochybuji, že by přišel, kdybych ho zavolal.“)
 
-> [!item]+ **Charm of the Seeker’s Familiar**
-> While the *whistle of the Keepers* bears this charm, a player standing on Mt. Ghakis can blow it to summon the **Roc of Mt. Ghakis** to come to their aid, which arrives in 1d4 minutes. This charm can’t be used if the player is within a structure, below ground, or otherwise lacks a view of the sky. Once used, this charm vanishes.
+> [!item]+ **Kouzlo Hledaččina familiára (Charm of the Seeker’s Familiar)**
+> Dokud *píšťalka Strážců* nese toto kouzlo, může na ni hráč stojící na hoře Ghakis zapískat a přivolat si na pomoc roka z hory Ghakis (**Roc of Mt. Ghakis**), který dorazí za 1d4 minuty. Toto kouzlo nelze použít, pokud je hráč uvnitř stavby, pod zemí nebo jinak nevidí na oblohu. Po použití toto kouzlo zmizí.
 
-> [!warning]+ **Keep a Secret**
-> To ensure Turul’s true nature as the Roc of Mt. Ghakis remains unconfirmed until the whistle is used, avoid showing the players the true text of the *Charm of the Seeker’s Familiar*, replacing the reference to the roc with a reference to "the Seeker’s familiar."
+> [!warning]+ **Uchovejte tajemství**
+> Aby zůstala Turulova pravá podstata roka z hory Ghakis nepotvrzená, dokud není píšťalka použita, neukazujte hráčům pravý text *Charm of the Seeker’s Familiar* a zmínku o rokovi nahraďte zmínkou o „Hledaččině familiárovi“.
 
-When he has finished empowering the *whistle of the Keepers*, Burebis’s eyes sag, and his voice lowers to a croak. "I fear our conversation, and this investiture, have exhausted me," he says apologetically. "I must rest, and reserve my strength for my role yet to come."
+Když dokončí posílení *píšťalky Strážců*, Burebisovy oči poklesnou a jeho hlas se ztiší do zachrčení. „Obávám se, že náš rozhovor a toto obdarování mě vyčerpaly,“ řekne omluvně. „Musím odpočívat a šetřit síly pro svou úlohu, která teprve přijde.“
 
-Before the players depart, or at another suitable point in the conversation, Burebis warns the players that the evil within the Amber Temple "is not to be trifled with." "Many mortals have believed they could control the power it hides," he croaks, "and have lost themselves amidst the darkness. An abyss lurks within the temple’s heart—but peer into it no longer than you must, lest it find a foothold in your soul and drag you down into amber shadows." (Burebis doesn’t know the true nature or history of the Amber Temple, or any other information than that he shares with the players.)
+Než hráči odejdou, nebo v jinou vhodnou chvíli rozhovoru, varuje je Burebis, že zlo v Jantarovém chrámu „není radno podceňovat“. „Mnozí smrtelníci věřili, že dokážou ovládnout moc, kterou skrývá,“ zachrčí, „a ztratili se v temnotě. V srdci chrámu číhá propast – ale nehleďte do ní déle, než musíte, aby nenašla oporu ve vaší duši a nestáhla vás dolů do jantarových stínů.“ (Burebis nezná pravou podstatu ani dějiny Jantarového chrámu, ani žádné jiné informace kromě těch, které hráčům prozradí.)
 
-If asked, Burebis has sufficient energy to answer one final question; otherwise, or once he has done so, Burebis dismisses them, adding: "Go well, and may the Ladies guide you through the trials that await." He then falls asleep, and cannot be woken until the players return.
+Na požádání má Burebis dost sil odpovědět na jednu poslední otázku; jinak, nebo jakmile tak učiní, hráče propustí a dodá: „Jděte v míru a kéž vás Paní provedou zkouškami, které vás čekají.“ Pak usne a nelze ho probudit, dokud se hráči nevrátí.
 
-***Milestone.*** Receiving Burebis’s mission achieves a story milestone. When the players depart the Shrine of the Rozana, award each player 5,000 XP.
-## R5g. Morning in Soldav
-Upon their return to Chief Diegia's longhouse, the players find that Como, Kaldur, and (if the players have made peace with him) Scorilo have cleared away the tables, benches, and refuse left by the holiday feast, allowing the players to place their bedrolls around the hearth. (Due to Burebis’s protective clouds, which shroud Soldav’s crater from view and protect it from divination, Strahd and his spies can’t find the players while they remain in Soldav, and their long rest is uninterrupted.)
+***Milník.*** Získání Burebisova úkolu představuje příběhový milník. Když hráči opustí Svatyni Rozany, udělte každému hráči 5 000 XP.
+## R5g. Ráno v Soldavu
+Když se hráči vrátí do dlouhého domu náčelnice Diegie, zjistí, že Como, Kaldur a (pokud se s ním hráči usmířili) Scorilo uklidili stoly, lavice a zbytky po sváteční hostině, aby si hráči mohli rozložit lůžka kolem ohniště. (Kvůli Burebisovým ochranným oblakům, které skrývají kráter Soldavu před zraky a chrání ho před věštěním, nemohou Strahd a jeho špehové hráče najít, dokud zůstávají v Soldavu, a jejich dlouhý odpočinek proběhne nerušeně.)
 
-When the players awaken the next morning, Oroles greets them with a breakfast of warm flatbreads with honey, dried berries, and soft cheese. If the players previously asked Diegia about the Amber Temple, or if they request such information now, she joins Oroles and can share the following information:
+Když se hráči druhého rána probudí, přivítá je Oroles snídaní z teplých placek s medem, sušeného bobulového ovoce a měkkého sýra. Pokud se hráči již dříve ptali Diegii na Jantarový chrám, nebo pokud o takové informace požádají nyní, připojí se k Orolesovi a může prozradit následující:
 
-* The temple is an ancient, cursed place, and has stood upon Mt. Ghakis almost as long as the Tauta have dwelled in the valley. It was built by strange mages long ago, who sought to contain dark, twisted things in amber crypts.
-* Many have sought to obtain power or knowledge from the temple; most all have fallen prey to the temple’s corruption, or else fallen victim to the danger that lies within. Though its builders died long ago, the temple remains well-defended by unnatural forces, with strange constructs and undead patrolling its darkened corridors. In addition, an evil miasma fills the temple’s chambers, consuming the vitality of any who seek to rest there.
-* The temple is well-hidden, mounted high in the frozen reaches of Mt. Ghakis and surrounded by deadly cliffs. Although an ancient road once led directly to its front facade, it collapsed long ago, leaving only treacherous paths and narrow ledges to approach it. "The easiest path begins on the southwestern edge of the plateau outside Soldav," Diegia says. "If you follow it, it will guide you to the temple’s doors."
-* The **giant goat** Sangzor guards the only pass that now leads toward the temple. Rumored to have dwelled upon Mt. Ghakis for centuries, if not millenia, Sangzor has sent many pilgrims to the Temple plummeting to their deaths down the mountainside. "It is said that Sangzor senses the evil that lurks in men’s hearts," Diegia says solemnly. "Only if it judges you worthy will it allow you to pass."
-* Heirs to the chiefdom of Soldav, each joined by three trusted companions, have traveled to the Amber Temple for centuries, seeking to test their resilience and will against the corruption it contains. "From time immemorial, it has dwelled upon our sister peak," Diegia says grimly, "its whispers gently caressing the dreams of those it seeks to tempt. Each time a chief has accepted its invitations, calamity has befallen the tribe not long after. Now, we test our chiefs before they take the wooden chair—so that if weakness lurks in their heart, it shall be drawn out and be destroyed with its bearer." 
-* Currently, Diegia’s eldest child and only daughter, Diona, is undergoing such a trial, meditating in the temple with her three chosen companions for six days and six nights before she may return to Soldav. Should the players encounter her, Diegia asks them to convey her regards, and her hope that Diona may complete her rite of passage successfully and return home to her family.
+* Chrám je prastaré, prokleté místo a stojí na hoře Ghakis téměř tak dlouho, jak Tauta přebývají v údolí. Postavili ho kdysi dávno podivní mágové, kteří se snažili uzavřít temné, zvrácené věci do jantarových krypt.
+* Mnozí se snažili získat z chrámu moc či vědění; téměř všichni padli za oběť zkaženosti chrámu nebo nebezpečí, které v něm číhá. Přestože jeho stavitelé dávno zemřeli, chrám je stále dobře bráněn nepřirozenými silami a jeho temnými chodbami hlídkují podivné konstrukty a nemrtví. Komnaty chrámu navíc naplňuje zlé miasma, které stravuje životní sílu každého, kdo se tam snaží odpočinout.
+* Chrám je dobře skrytý, posazený vysoko v zamrzlých končinách hory Ghakis a obklopený smrtícími útesy. Přestože k jeho průčelí kdysi vedla přímo prastará cesta, ta se dávno zřítila a zbyly jen zrádné stezky a úzké římsy, po nichž se k němu lze přiblížit. „Nejsnazší cesta začíná na jihozápadním okraji plošiny za Soldavem,“ řekne Diegia. „Pokud po ní půjdete, dovede vás ke dveřím chrámu.“
+* Jediný průsmyk, který dnes vede k chrámu, střeží obří kozel (**giant goat**) Sangzor. Říká se, že na hoře Ghakis žije po staletí, ne-li tisíciletí, a mnoho poutníků do chrámu poslal střemhlav do smrti po úbočí hory. „Říká se, že Sangzor cítí zlo, které číhá v lidských srdcích,“ řekne Diegia vážně. „Jen pokud vás uzná za hodné, nechá vás projít.“
+* Dědicové náčelnictví Soldavu putují do Jantarového chrámu, každý ve společnosti tří důvěryhodných společníků, už po staletí, aby vyzkoušeli svou odolnost a vůli proti zkaženosti, kterou chrám skrývá. „Od nepaměti sídlí na našem sesterském vrcholu,“ řekne Diegia zachmuřeně, „a jeho šepot jemně hladí sny těch, které chce pokoušet. Pokaždé, když náčelník přijal jeho pozvání, stihla kmen nedlouho nato pohroma. Nyní své náčelníky zkoušíme, než usednou na dřevěné křeslo – aby, pokud v jejich srdci číhá slabost, byla vytažena na světlo a zničena i se svým nositelem.“ 
+* V současnosti podstupuje takovou zkoušku Diegiino nejstarší dítě a jediná dcera, Diona, která v chrámu se svými třemi vybranými společníky rozjímá šest dní a šest nocí, než se smí vrátit do Soldavu. Pokud ji hráči potkají, požádá je Diegia, aby jí vyřídili její pozdrav a naději, že Diona svůj obřad přechodu úspěšně dokončí a vrátí se domů ke své rodině.
 
-When the players are ready to depart, Diegia and her family wish them farewell. Como then guides them to the exit tunnel and bids them luck in their journey. (If asked, Como declines to join the players on their journey. "My place is here, with my family and people," he says, apologetically.)
-# R6. Mt. Ghakis
-## R6a. Sangzor's Test
-Upon departing Soldav, Kasimir can guide the players to the hidden trail that leads from the plateau to the Amber Temple.
+Když jsou hráči připraveni odejít, Diegia a její rodina se s nimi rozloučí. Como je pak dovede k východnímu tunelu a popřeje jim na cestě štěstí. (Na dotaz Como odmítne hráče na jejich cestě doprovodit. „Mé místo je tady, s mou rodinou a mým lidem,“ řekne omluvně.)
+# R6. Hora Ghakis
+## R6a. Sangzorova zkouška
+Po odchodu ze Soldavu může Kasimir hráče dovést ke skryté stezce, která vede z plošiny k Jantarovému chrámu.
 
-This hidden path is largely as described in <span class="citation">Bloodhorn's Charge (p. 160)</span>. However, three miles down the path, the players automatically notice Sangzor on a crag above them. 
+Tato skrytá stezka do značné míry odpovídá popisu v <span class="citation">Bloodhorn's Charge (p. 160)</span>. Tři míle po stezce však hráči automaticky zahlédnou Sangzora na skalisku nad sebou. 
 
-Modify Sangzor's stats as follows:
+Upravte Sangzorovy statistiky takto:
 
-* It has an Intelligence of 10 (+0) modifier, a Wisdom of 18 (+4), and is true neutral.
-* It has an AC of 13 (natural armor).
-* It has 136 hit points.
-* Its ***ram*** attack has +6 to hit and deals 19 (3d10 + 3) bludgeoning damage on a hit.  If Sangzor moved at least 20 feet straight toward the target immediately before the  attack, the attack is made with advantage and deals an extra 11 (2d10) bludgeoning damage on a hit, rather than 5 (2d4).
+* Má Intelligence 10 (+0), Wisdom 18 (+4) a přesvědčení true neutral.
+* Má AC 13 (natural armor).
+* Má 136 hit pointů.
+* Jeho útok ***ram*** má +6 to hit a při zásahu způsobí 19 (3d10 + 3) bludgeoning damage. Pokud se Sangzor bezprostředně před útokem pohnul alespoň 20 stop přímo k cíli, provádí útok s výhodou (advantage) a při zásahu způsobí navíc 11 (2d10) bludgeoning damage místo 5 (2d4).
 
-Remove the second sentence from Sangzor's description. After the players have had an opportunity to react to it, read:
+Z popisu Sangzora odstraňte druhou větu. Až hráči dostanou příležitost na něj zareagovat, přečtěte:
 
 <div class="description">
-<p>The goat regards you with dark, piercing eyes. One by one, it turns its gaze to each of you, carefully evaluating each subject in turn.</p>
+<p>Kozel si vás měří temnýma, pronikavýma očima. Jednoho po druhém vás upřeně pozoruje a pečlivě posuzuje každého z vás.</p>
 </div>
 
-As it gazes upon each member of the party, Sangzor attempts to probe deeply into that character's mind and heart, as if using the *detect thoughts* spell (DC 15). If a player fails their saving throw against this magic, Sangzor discerns whether the target intends to seek the power of the vestiges of the Amber Temple.
+Jak Sangzor hledí na každého člena družiny, pokouší se hluboko proniknout do mysli a srdce dané postavy, jako by použil kouzlo *detect thoughts* (DC 15). Pokud hráč v záchraně proti této magii selže, Sangzor rozpozná, zda cíl hodlá usilovat o moc pozůstatků Jantarového chrámu.
 
-If Sangzor determines that a player intends to seek the power of the vestiges of the Amber Temple, or if the players attack it, Sangzor charges at that player as described in <span class="citation">Bloodhorn's Charge (p. 160)</span>. Sangzor flees if bloodied.
+Pokud Sangzor usoudí, že hráč hodlá usilovat o moc pozůstatků Jantarového chrámu, nebo pokud na něj hráči zaútočí, vyrazí Sangzor na tohoto hráče, jak je popsáno v <span class="citation">Bloodhorn's Charge (p. 160)</span>. Pokud je Sangzor zkrvavený (bloodied), uprchne.
 
-If Sangzor does not detect any intent to seek the vestiges' power in the players' hearts, it bows its head as a show of respect, then turns to depart, soon vanishing into the snow and mist.
-## R6b. The Amber Temple
-Past Sangzor's crag, the narrow road continues another half-mile before passing between two tall, looming cliffs. As the players pass between the cliffs, they arrive at the Amber Temple, whose exterior is as described in <span class="citation">X1. Temple Facade (p. 183)</span>. The players then begin [[Arc S - A Sword of Sunlight]].
+Pokud Sangzor v srdcích hráčů neodhalí žádný úmysl usilovat o moc pozůstatků, skloní hlavu na znamení úcty, pak se otočí k odchodu a brzy zmizí ve sněhu a mlze.
+## R6b. Jantarový chrám
+Za Sangzorovým skaliskem pokračuje úzká cesta další půl míli a pak prochází mezi dvěma vysokými, hrozivě se tyčícími útesy. Když hráči projdou mezi útesy, dorazí k Jantarovému chrámu, jehož exteriér odpovídá popisu v <span class="citation">X1. Temple Facade (p. 183)</span>. Hráči pak začínají [[Arc S - A Sword of Sunlight|Oblouk S – Meč slunečního světla]].
 
-***Milestone.*** Reaching the Amber Temple achieves a story milestone. When the players arrive outside the Amber Temple, award each player 5,000 XP.
+***Milník.*** Příchod k Jantarovému chrámu představuje příběhový milník. Když hráči dorazí před Jantarový chrám, udělte každému hráči 5 000 XP.

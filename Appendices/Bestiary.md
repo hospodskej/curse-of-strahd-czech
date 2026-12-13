@@ -646,7 +646,7 @@
 <p><strong><em>Crushing Grip.</em></strong> The werewolf forces a creature it's grappling to succeed on a DC 14 Constitution saving throw. The creature takes 10 (3d6) bludgeoning damage on a failure, and half as much damage on a success. A creature that fails the saving throw by 5 or more is also dazed until the end of its next turn. (The creature can move or take one action on its turn, not both. It also can't take a bonus action or a reaction.)
 </div>
 
-### Velitel wightů (Wight Commander)
+### Velitel mátoh (Wight Commander)
 
 <div style="clear: both; padding-top: 0.8rem;"></div>
 

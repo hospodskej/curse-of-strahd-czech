@@ -406,7 +406,7 @@ When the players emerge from [[#U3e. Descent of the Mists]], read:
 <p>One of them—a woman—breaks from the group, only to be caught by an older man beside her. “No!" she screams. “Zia is still out there! My Zia, my girl—" She collapses to her knees, sobbing.</p>
 </div>
 
-Any player who has previously visited Soldav recognizes the cliff as [[Arc R - Trials of the Mountain#R5a. The Twin Falls|R5a. The Twin Falls]], and the figures as a group of Mountain Folk.
+Any player who has previously visited Soldav recognizes the cliff as [[Arc R - Trials of the Mountain#R5a. Dvojité vodopády|R5a. The Twin Falls]], and the figures as a group of Mountain Folk.
 
 The Mountain Folk, who call themselves the Tauta and don’t recognize the term “Mountain Folk," can share the following information:
 
