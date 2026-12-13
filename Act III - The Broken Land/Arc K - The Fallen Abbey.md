@@ -7,7 +7,7 @@ Po jejich příchodu je může Opat krátce provést opatstvím, seznámit je s 
 Pokud hráči dorazili před druhou nocí po úplňku, Opat jim oznámí, že Ezmerelda je pryč a brzy se vrátí. Pokud dorazili druhou noc po úplňku nebo později, Opat je dovede k Ezmereldě, která se k jejich úsilí ráda připojí – pod podmínkou, že jí pomohou zachránit Krezk před Opatovým šílenstvím.
 
 > [!warning]+ **Plánované změny**
-> Níže uvedený oblouk je plně slučitelný se stávajícími verzemi předchozích oblouků. Oblouky [[Arc C - Into the Valley|Oblouk C – Do údolí]], [[Arc E - The Missing Vistana|Oblouk E – Pohřešovaná Vistanka]], [[Arc K - The Fallen Abbey|Oblouk K – Padlé opatství]], [[Arc L - The Den of Wolves|Oblouk L – Vlčí doupě]] a kapitola [[Arc T - The Three Fanes#T4. The Monster Hunter|Lovec nestvůr v [[Arc T - The Three Fanes]] však mají po dokončení hlavního průvodce projít **výraznou** revizí s následujícími změnami:
+> Níže uvedený oblouk je plně slučitelný se stávajícími verzemi předchozích oblouků. Oblouky [[Arc C - Into the Valley|Oblouk C – Do údolí]], [[Arc E - The Missing Vistana|Oblouk E – Pohřešovaná Vistanka]], [[Arc K - The Fallen Abbey|Oblouk K – Padlé opatství]], [[Arc L - The Den of Wolves|Oblouk L – Vlčí doupě]] a kapitola [[Arc T - The Three Fanes#T4. Lovec nestvůr|Lovec nestvůr v [[Arc T - The Three Fanes]] však mají po dokončení hlavního průvodce projít **výraznou** revizí s následujícími změnami:
 >
 > * Arturi Radanavich bude z kampaně odstraněn.
 > * Ezmerelda d’Avenir se narodila jako Ezmerelda Radanavich a změnila si jméno poté, co byl klan Radanavichů vyvražděn.

@@ -14,7 +14,8 @@ z materiálů Wizards of the Coast; nešiřte ho dál.
 | Shrnutí dějství IV | přeloženo |
 | Oblouk R – Zkoušky hory (Dějství IV) | přeloženo |
 | Oblouk S – Sluneční meč (Dějství IV) | přeloženo |
-| Oblouky T, U (Dějství IV) | rozpracováno (části v `.preklad/`) |
+| Oblouk T – Tři svatyně (Dějství IV) | přeloženo |
+| Oblouk U (Dějství IV) | rozpracováno (části v `.preklad/`) |
 | Přílohy (Jantarové střepy, Bestiář, Slovníček, Cizí postavy) | přeloženo |
 | Epilog | zatím v angličtině |
 | Úvod, kapitoly 1–3, Dějství I a II | zatím v angličtině (mimo rozsah) |

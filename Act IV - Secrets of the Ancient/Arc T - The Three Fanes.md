@@ -1,379 +1,379 @@
-*An adventure for five 9th-level characters.*
+*Dobrodružství pro pět postav 9. úrovně.*
 
-In this arc, upon claiming the broken hilt of the *Sunsword* from the depths of the Amber Temple, the players must return to the Shrine of the Rozana at Soldav to commune with the Ladies of the Fanes. To cleanse the Fanes of Strahd’s corruption, they learn, certain individuals must bury the Wizard of Wine’s enchanted gems at the center of each Fane: Urwin and Davian Martikov at the Swamp Fane; Dr. Rudolph van Richten and Arturi Radanavich at the Forest Fane; and Lady Fiona Wachter at the Mountain Fane. And when Exethanter decodes the *Tome of Strahd*, he delivers a terrible warning: that unless the players can cleanse the Fanes by the zenith of the Grand Conjunction, Strahd will finally escape the Mists—while killing every creature in Barovian in the process.
+V tomto oblouku se hráči poté, co z hlubin Jantarového chrámu získají zlomený jílec *Slunečního meče*, musí vrátit do Svatyně Rozany v Soldavu, aby navázali spojení s Paními svatyní. Dozvědí se, že aby mohly být svatyně očištěny od Strahdovy zkaženosti, musí určití jedinci zakopat očarované drahokamy z vinařství Čaroděj vín uprostřed každé ze svatyní: Urwin a Davian Martikovovi v Bažinné svatyni, dr. Rudolph van Richten a Arturi Radanavich v Lesní svatyni a lady Fiona Wachter v Horské svatyni. A když Exethanter rozluští *Strahdův foliant*, přinese strašlivé varování: pokud hráči svatyně neočistí do vrcholu Velké konjunkce, Strahd konečně unikne z mlh – a zahubí přitom každého tvora v Barovii.
 
-For the reconsecrations to work, however, the players must first help Urwin and Davian Martikov end their feud, help Dr. Rudolph van Richten and Arturi Radanavich lift their curses, and help Lady Fiona Wachter find the courage and hope to defy Strahd’s rule. To make matters worse, the swamp witch Baba Lysaga has captured the Martikovs of the winery and imprisoned them in Berez, Strahd’s forces are hunting for Arturi and Van Richten both, and an emissary from Castle Ravenloft has seized power in Vallaki by taking Lady Wachter’s children as hostages. Can the players reignite the *Sunsword*, rescue the Martikovs, free Vallaki from Strahd’s rule, and reconsecrate the Fanes before the zenith of the Grand Conjunction arrives?
+Aby však znovuvysvěcení zafungovalo, musí hráči nejprve pomoci Urwinovi a Davianovi Martikovovým ukončit jejich spor, pomoci dr. Rudolphu van Richtenovi a Arturimu Radanavichovi zbavit se jejich kleteb a pomoci lady Fioně Wachter najít odvahu a naději, aby se vzepřela Strahdově vládě. Aby toho nebylo málo, bažinná čarodějnice Baba Lysaga zajala Martikovovy z vinařství a uvěznila je v Berezu, Strahdovy síly pátrají po Arturim i po Van Richtenovi a vyslanec z hradu Ravenloft se zmocnil vlády ve Vallaki tím, že vzal děti lady Wachter jako rukojmí. Dokážou hráči znovu zažehnout *Sluneční meč*, zachránit Martikovovy, osvobodit Vallaki od Strahdovy vlády a znovu vysvětit svatyně dřív, než nastane vrchol Velké konjunkce?
 
-> [!warning]+ **Pending Changes**
-> The arc below is fully compatible with existing versions of prior arcs. However, Chapter [[#T4. The Monster Hunter]], as well as associated sections of the guide in [[Arc C - Into the Valley]], [[Arc E - The Missing Vistana]], [[Arc K - The Fallen Abbey]], and [[Arc L - The Den of Wolves]] are expected to undergo significant revision **after** the core guide is complete, with the following changes:
+> [!warning]+ **Plánované změny**
+> Níže uvedený oblouk je plně slučitelný se stávajícími verzemi předchozích oblouků. Kapitola [[#T4. Lovec nestvůr|T4. Lovec nestvůr]] a související části průvodce v [[Arc C - Into the Valley|Oblouk C – Do údolí]], [[Arc E - The Missing Vistana|Oblouk E – Pohřešovaná Vistanka]], [[Arc K - The Fallen Abbey|Oblouk K – Padlé opatství]] a [[Arc L - The Den of Wolves|Oblouk L – Vlčí doupě]] však mají **až po** dokončení hlavního průvodce projít výraznou revizí s následujícími změnami:
 >
-> * Arturi Radanavich will be removed from the campaign.
-> * Ezmerelda d’Avenir was born Ezmerelda Radanavich, changing her name after the Radanavich clan was slaughtered.
-> * Ezmerelda was not present when Van Richten killed the Radanaviches, and was therefore the sole survivor of the massacre. (Ezmerelda was subsequently found by the Vistani of <span class="citation">N9. Vistani Camp (p. 119)</span>, and was raised as a “younger sister" of Luvash and Arrigal until she left Barovia at age fifteen.)
-> * Ezmerelda believes that Strahd von Zarovich, or his servants, were responsible for the deaths of her extended family, and, when she departed Barovia, sought Van Richten’s mentorship to avenge them.
-> * Two years into her training, upon learning of Ezmerelda’s goals, Van Richten consulted with the seer Inarin Alstar, and learned of the curse that lay upon him. 
-> * Driven by fear for Ezmerelda’s safety, and guilt for his role in her family’s deaths, Van Richten scorned her goals and informed her that she would never be worth anything as a monster hunter.
-> * Van Richten’s ploy worked, and the two parted ways shortly thereafter. Van Richten then immediately began preparing to return to Barovia, intending to slay Strahd von Zarovich before Ezmerelda could do so—and die in penance if necessary.
-> * When the players first return to the Luna River Crossroads after completing [[Arc S - A Sword of Sunlight]], they are met by Alexei, who pleads with them to accompany him to the Vistani camp. 
-> * At the Vistani camp, the players encounter Escher, who is searching for Rudolph van Richten, and can help the Vistani drive Escher off.
-> * After dealing with Escher, the players learn that Arabelle was recently wounded when a pack of ghouls attacked; while Van Richten has done his best to stabilize her, she is slowly dying of the ghouls’ venom.
-> * Players who attempt to heal Arabelle hear Madam Radanavich’s curse (“Live you always among monsters, and see everyone you love die beneath their claws."), which prevents Arabelle from healing and worsens her wounds. Van Richten can also share that his curse is responsible for Arabelle’s condition—for, despite his best efforts, he allowed himself to feel affection toward her, and so hastened her demise.
-> * Van Richten shares the truth of the Radanavich massacre. Ezmerelda responds as she and Arturi respond below.
-> * Arabelle whispers the following prophecy: “When blood of two is blood of one / and broken wheels meet fiery tongues / the dead shall halt their endless war / and blight the living nevermore." (To lift Van Richten’s curse, Ezmerelda and Van Richten must complete the Vistani blood rite, rendering Van Richten a Radanavich, then burn the wreckage of the Radanavich caravan.)
-> * The remainder of the chapter otherwise proceeds largely as described below.
-# T1. Return to Soldav
-## T1a. The Narrow Road
-The players’ return to Soldav is three-and-a-half miles long and takes two hours and twenty minutes. The players face no obstacles during the return journey.
+> * Arturi Radanavich bude z kampaně odstraněn.
+> * Ezmerelda d’Avenir se narodila jako Ezmerelda Radanavich a změnila si jméno poté, co byl klan Radanavichů vyvražděn.
+> * Ezmerelda nebyla přítomna, když Van Richten Radanaviche zabil, a byla proto jedinou přeživší masakru. (Ezmereldu později našli Vistani z <span class="citation">N9. Vistani Camp (p. 119)</span> a vychovali ji jako „mladší sestru“ Luvashe a Arrigala, dokud v patnácti letech Barovii neopustila.)
+> * Ezmerelda věří, že za smrt jejích příbuzných může Strahd von Zarovich nebo jeho služebníci, a když Barovii opustila, vyhledala Van Richtena jako svého učitele, aby je pomstila.
+> * Po dvou letech výcviku, když se Van Richten dozvěděl o Ezmereldiných cílech, poradil se s věštcem Inarinem Alstarem a dozvěděl se o kletbě, která na něm spočívá. 
+> * Hnán strachem o Ezmereldino bezpečí a vinou za svůj podíl na smrti její rodiny, Van Richten jejími cíli pohrdl a řekl jí, že jako lovkyně nestvůr nikdy nebude za nic stát.
+> * Van Richtenova lest vyšla a oba se krátce nato rozešli. Van Richten se pak okamžitě začal připravovat na návrat do Barovie s úmyslem zabít Strahda von Zaroviche dřív, než to stihne Ezmerelda – a v případě nutnosti zemřít na pokání.
+> * Když se hráči po dokončení [[Arc S - A Sword of Sunlight|Oblouk S – Meč slunečního světla]] poprvé vrátí na rozcestí u řeky Luny, setká se s nimi Alexei, který je naléhavě prosí, aby ho doprovodili do tábora Vistani. 
+> * V táboře Vistani narazí hráči na Eschera, který pátrá po Rudolphu van Richtenovi, a mohou Vistani pomoci Eschera zahnat.
+> * Když se hráči s Escherem vypořádají, dozvědí se, že Arabelle byla nedávno zraněna při útoku smečky ghúlů; přestože se Van Richten ze všech sil snažil její stav ustálit, pomalu umírá na ghúlí jed.
+> * Hráči, kteří se pokusí Arabelle uzdravit, uslyší kletbu madam Radanavich („Ať žiješ navěky mezi nestvůrami a vidíš každého, koho miluješ, hynout pod jejich drápy.“), která Arabelle brání v uzdravení a zhoršuje její zranění. Van Richten může také prozradit, že za Arabellin stav může jeho kletba – neboť si navzdory veškerému úsilí dovolil pocítit k ní náklonnost, a tím uspíšil její zkázu.
+> * Van Richten prozradí pravdu o masakru Radanavichů. Ezmerelda reaguje tak, jak níže reagují ona a Arturi.
+> * Arabelle zašeptá následující proroctví: „Až krev dvou v krev jedinou splyne / a zlomená kola plamenný jazyk olízne, / mrtví svou věčnou válku ukončí / a živé víc už nezmučí.“ (Aby byla Van Richtenova kletba zrušena, musí Ezmerelda a Van Richten dokončit krevní obřad Vistani, čímž se Van Richten stane Radanavichem, a poté spálit trosky karavany Radanavichů.)
+> * Zbytek kapitoly jinak probíhá převážně tak, jak je popsáno níže.
+# T1. Návrat do Soldavu
+## T1a. Úzká cesta
+Cesta hráčů zpět do Soldavu je dlouhá tři a půl míle a trvá dvě hodiny a dvacet minut. Na zpáteční cestě hráči nenarazí na žádné překážky.
 
-> [!warning]+ **Distance Patch**
-> A prior version of [[Arc R - Trials of the Mountain]] stated that the journey from Soldav to the Amber Temple is one mile long. This distance has been updated for newer campaigns only.
+> [!warning]+ **Úprava vzdálenosti**
+> Předchozí verze [[Arc R - Trials of the Mountain|Oblouk R – Zkoušky hory]] uváděla, že cesta ze Soldavu k Jantarovému chrámu je dlouhá jednu míli. Tato vzdálenost byla upravena pouze pro nové kampaně.
 
-The players can gain access to Soldav as described in [[Arc R - Trials of the Mountain#R5a. Dvojité vodopády|R5a. The Twin Falls]]. Upon entering [[Arc R - Trials of the Mountain#R5b. Tunel|R5b. The Tunnel]], they are met by Como and two **scouts** guarding the secret door.
+Hráči se do Soldavu mohou dostat tak, jak je popsáno v [[Arc R - Trials of the Mountain#R5a. Dvojité vodopády|R5a. Dvojité vodopády]]. Když vstoupí do [[Arc R - Trials of the Mountain#R5b. Tunel|R5b. Tunel]], přivítá je Como a dva zvědové (**scouts**), kteří střeží tajné dveře.
 
-Como is glad to see the players, and anxiously asks for news of Diona and her companions. (Como, who had previously hoped to court Meda, is especially dismayed to hear of her fate.)
+Como je rád, že hráče vidí, a úzkostlivě se vyptává na zprávy o Dioně a jejích společnících. (Como, který dříve doufal, že se bude moci ucházet o Medu, je obzvlášť zdrcen, když se dozví o jejím osudu.)
 
-Como is glad to lead the players to [[#T1b. The Shrine of the Rozana]] to speak with Elder Burebis regarding the *rite of channelled divinity*, or to lead them to [[Arc R - Trials of the Mountain#R5d. Náčelnicin dlouhý dům|R5d. Chief’s Longhouse]] if they wish to rest after their time at the Amber Temple. (When the players arrive at the longhouse, Oroles is stacking firewood near the hearth while Diegia is out settling a minor dispute regarding the ownership of a baby goat. Oroles is glad to hear of Diona’s good health, but mourns the fates of Meda and Duras. “They knew the risks," he says, “but our people are worse for their loss.")
-## T1b. The Shrine of the Rozana
-When the players return to the Shrine of the Rozana, they find it largely as described in [[Arc R - Trials of the Mountain#R5f. Svatyně Rozany|R5f. The Shrine of the Rozana]]. However, when the players first greet or look for Elder Burebis, read:
+Como hráče rád zavede do [[#T1b. Svatyně Rozany|T1b. Svatyně Rozany]], aby si se stařešinou Burebisem promluvili o *rituálu vyvolaného božství* (*rite of conjured divinity*), nebo do [[Arc R - Trials of the Mountain#R5d. Náčelnicin dlouhý dům|R5d. Náčelnický dlouhý dům]], pokud si po pobytu v Jantarovém chrámu chtějí odpočinout. (Když hráči dorazí do dlouhého domu, Oroles právě skládá dříví u krbu, zatímco Diegia je pryč a urovnává drobný spor o to, komu patří jedno kůzle. Oroles je rád, když slyší, že je Diona v dobrém zdraví, ale truchlí nad osudem Medy a Durase. „Znali to riziko,“ řekne, „ale náš lid je bez nich chudší.“)
+## T1b. Svatyně Rozany
+Když se hráči vrátí do Svatyně Rozany, najdou ji převážně tak, jak je popsána v [[Arc R - Trials of the Mountain#R5f. Svatyně Rozany|R5f. Svatyně Rozany]]. Když však hráči poprvé pozdraví stařešinu Burebise nebo se po něm poohlédnou, přečtěte:
 
 <div class="description">
-<p>Several heartbeats pass before, with the sound of a rasping sigh, Elder Burebis’s face emerges from the mass of roots upon the wall. His eyes flicker weakly open, his gray-blue flesh now sunken and pale.</p>
-<p>"You have returned," he whispers, his voice trembling and desiccated. “Good."</p>
+<p>Uplyne několik úderů srdce, než se za zvuku chraptivého povzdechu vynoří z masy kořenů na stěně tvář stařešiny Burebise. Oči se mu slabě zachvějí a otevřou; jeho šedomodrá kůže je teď propadlá a bledá.</p>
+<p>„Vrátili jste se,“ zašeptá chvějícím se, vyprahlým hlasem. „Dobře.“</p>
 </div>
 
-Burebis can share the following information if asked:
+Burebis může na požádání prozradit následující:
 
-* Since the players last visited, his health has taken a turn for the worse. He expects that “his time" is coming soon, and has just enough strength to speak with the players now.
-* He believes that he has lingered “long past my due upon this plane." Coughing, he adds: “Even for a member of my race, as long-lived as we are."
-* He is grateful to have an opportunity to aid the players in their quest. “If the mountain sustained me for one reason," he rasps, “it was for this."
+* Od poslední návštěvy hráčů se jeho zdraví zhoršilo. Očekává, že „jeho čas“ brzy nadejde, a má právě tolik sil, aby teď s hráči promluvil.
+* Věří, že na tomto světě prodlel „dávno déle, než mi bylo souzeno“. Zakašle a dodá: „Dokonce i na příslušníka mého rodu, jakkoli dlouho žijeme.“
+* Je vděčný za příležitost pomoci hráčům v jejich výpravě. „Jestli mě hora při životě držela z nějakého důvodu,“ zachraptí, „pak kvůli tomuhle.“
 
-Burebis is eager to know what the players have learned and obtained from the Amber Temple, especially whether they have found a means to commune with the spirits of the Ladies Three. If the players tell him about the *rite of conjured divinity* and ask for “a location where the Ladies’ presence is strongest," read:
+Burebis dychtí vědět, co se hráči v Jantarovém chrámu dozvěděli a co tam získali – a zvláště zda našli způsob, jak navázat spojení s duchy Tří paní. Pokud mu hráči povědí o *rituálu vyvolaného božství* a požádají o „místo, kde je přítomnost Paní nejsilnější“, přečtěte:
 
 <div class="description">
-<p>Burebis’s ancient face slowly exhales. Along the wall beside him, the roots rustle, then pull away, revealing a hidden passage that cuts through the mountain.</p>
-<p>"It will take you to the Cavern of Lights—the place where the Tauta first communed with the Rozana," he rumbles. “If they can hear your call anywhere, they shall hear it there."</p>
+<p>Burebisova prastará tvář pomalu vydechne. Kořeny na stěně vedle něj zašustí, pak se stáhnou a odhalí skrytou chodbu, která se zařezává do nitra hory.</p>
+<p>„Zavede vás do Jeskyně světel – na místo, kde lid Tauta poprvé rozmlouval s Rozanou,“ zaduní. „Jestli vaše volání mohou uslyšet někde, uslyší ho tam.“</p>
 </div>
 
-## T1c. The Cavern of Lights
-If the players enter the tunnel to the Cavern of Lights, read:
+## T1c. Jeskyně světel
+Pokud hráči vstoupí do chodby vedoucí do Jeskyně světel, přečtěte:
 
 <div class="description">
-<p>The stone passage winds for twenty feet through the mountain, emerging into a circular stone chamber approximately forty feet across.</p>
-<p>Pale green crystals jut from the rock along the walls, floor, and ceiling, growing in crystalline formations that range from six inches to more than six feet in height. Four engraved carvings mark the walls between them, each more than three feet high: a spider, a wolf, a raven, and a butterfly.</p>
+<p>Kamenná chodba se dvacet stop vine horou a ústí do kruhové kamenné komnaty, asi čtyřicet stop široké.</p>
+<p>Ze skály na stěnách, podlaze i stropě vyrážejí bledě zelené krystaly, které rostou v krystalických útvarech vysokých od šesti palců po více než šest stop. Stěny mezi nimi zdobí čtyři vytesané reliéfy, každý přes tři stopy vysoký: pavouk, vlk, havran a motýl.</p>
 </div>
 
-> [!lore]+ **The Butterfly**
-> The butterfly carving represents the Dreamer, the fourth and youngest sister of the Rozana. However, no living soul in Soldav knows this—not even Burebis. (Some, including Oroles, speculate that it represents the Tauta, who were “reborn" upon their arrival in the valley, as a butterfly is reborn from its chrysalis.) 
+> [!lore]+ **Motýl**
+> Reliéf motýla představuje Snící, čtvrtou a nejmladší ze sester Rozany. To však v Soldavu neví žádná živá duše – dokonce ani Burebis. (Někteří, mezi nimi Oroles, se domnívají, že představuje lid Tauta, který se po příchodu do údolí „znovu zrodil“, tak jako se motýl znovu rodí z kukly.) 
 >
-> If the players later return to the Shrine of the Rozana and ask about the butterfly, Burebis shares only that he once asked his mentor, the Seeker, who the butterfly belonged to. However, the Seeker declined to tell him, noting only that it belonged to a story that had found its end. (“I had never known her to dwell in sorrow," Burebis rumbles thoughtfully, “but I’ve always thought I heard an echo of grief in her voice.")
+> Pokud se hráči později vrátí do Svatyně Rozany a zeptají se na motýla, Burebis prozradí jen to, že se kdysi své učitelky, Hledačky, zeptal, komu motýl patří. Hledačka mu to však odmítla prozradit a poznamenala jen, že patří k příběhu, který už došel svého konce. („Nikdy jsem ji neviděl utápět se v žalu,“ zaduní Burebis zamyšleně, „ale vždycky se mi zdálo, že v jejím hlase slyším ozvěnu smutku.“)
 
-If the players carry out the *rite of conjured divinity* within the Cavern of Lights, read:
+Pokud hráči v Jeskyni světel provedou *rituál vyvolaného božství*, přečtěte:
 
 <div class="description">
-<p>A faint shudder seems to run through the walls of the chamber, followed by a pulse of shimmering light that glints through the crystalline formations. A soft, sourceless breeze picks up in the air, a warm, gentle draft that sends small eddies of sediment swirling across the floor.</p>
-<p>Slowly, the crystals glow brighter, a burgeoning light growing deep within them. Radiant rays flash across the chamber, refracting and reflecting and refracting again until, from a central formation, they <em>burst</em> across the walls as brilliant, many-colored auroras that shimmer and dance across the stone.</p>
-<p>A soft, female sigh echoes through the room—followed by the unmistakeable sense of a new, unfamiliar presence.</p>
+<p>Stěnami komnaty jako by projelo slabé zachvění a po něm pulz třpytivého světla, který zajiskří v krystalických útvarech. Ve vzduchu se zvedne jemný vánek, jehož zdroj nelze určit – teplý, mírný průvan, který po podlaze rozvíří drobné víry usazeného prachu.</p>
+<p>Krystaly pomalu jasněji září a hluboko v nich sílí rodící se světlo. Komnatou se míhají zářivé paprsky, lámou se, odrážejí a znovu lámou, až z ústředního útvaru <em>vytrysknou</em> na stěny jako oslnivé, mnohobarevné polární záře, které se třpytí a tančí po kameni.</p>
+<p>Místností se rozlehne tichý ženský povzdech – a po něm nezaměnitelný pocit nové, neznámé přítomnosti.</p>
 </div>
 
-> [!info]+ **Communing with the Ladies**
-> The players can use the *rite of conjured divinity* to summon the spirit of the Huntress, the Weaver, or both. Any attempts to summon the spirits of the Seeker or Dreamer have no effect. (The Seeker cannot be summoned because she is physically incarnated as Madam Eva; the Dreamer cannot be summoned because she is sealed within the Heart of Sorrow at Castle Ravenloft.)
+> [!info]+ **Rozmluva s Paními**
+> Hráči mohou pomocí *rituálu vyvolaného božství* přivolat ducha Lovkyně, Tkadleny nebo obou. Pokusy přivolat ducha Hledačky nebo Snící nemají žádný účinek. (Hledačku nelze přivolat, protože je tělesně vtělena v madam Evu; Snící nelze přivolat, protože je zapečetěna v Srdci žalu na hradě Ravenloft.)
 >
-> Once summoned, the spirits of the Huntress and Weaver can communicate only through telepathic emotions and visual images, which are displayed as shifting auroras on the walls. The goddesses can also communicate using short messages of three words or less, but no more than three times each per day. (Due to their weakened, vestige-like state, the Huntress and Weaver currently struggle to convey complex thoughts through words.)
+> Jakmile jsou duchové Lovkyně a Tkadleny přivoláni, mohou se dorozumívat jen telepaticky sdílenými emocemi a obrazy, které se zjevují jako proměnlivé polární záře na stěnách. Bohyně se mohou dorozumívat i krátkými sděleními o nejvýše třech slovech, ale každá nejvýše třikrát denně. (Kvůli svému oslabenému stavu, podobnému pouhému pozůstatku, mají Lovkyně a Tkadlena v současnosti potíže vyjádřit slovy složité myšlenky.)
 
-> [!info]+ **The Ladies’ Messages**
-> The Huntress and Weaver might use the following short phrases to communicate when unable to answer player questions using their auroras:
+> [!info]+ **Poselství Paní**
+> Lovkyně a Tkadlena mohou použít následující krátké fráze, když nedokážou na otázky hráčů odpovědět pomocí svých polárních září:
 >
-> * “THE HUNTER": Referring to Dr. Rudolph van Richten
-> * “THE HUNTED": Referring to Arturi Radanavich
-> * “THE OLD RAVEN": Referring to Davian Martikov
-> * “THE WATER’S KEEPER": Referring to Urwin Martikov
-> * “THE WIDOW": Referring to Lady Fiona Wachter
+> * „LOVEC“: Odkazuje na dr. Rudolpha van Richtena
+> * „ŠTVANÝ“: Odkazuje na Arturiho Radanaviche
+> * „STARÝ HAVRAN“: Odkazuje na Daviana Martikova
+> * „STRÁŽCE VODY“: Odkazuje na Urwina Martikova
+> * „VDOVA“: Odkazuje na lady Fionu Wachter
 
-Once summoned, the Huntress and/or Weaver are glad to answer the players’ questions as described in **Communing with the Ladies**. As they do, they might provide the following responses to the players’ questions:
+Jakmile jsou Lovkyně a/nebo Tkadlena přivolány, rády odpovědí na otázky hráčů, jak je popsáno v části **Rozmluva s Paními**. Na otázky hráčů přitom mohou odpovědět například takto:
 
-* **Who are you?** An aurora illuminating the wolf carving on the wall (Huntress) / An aurora illuminating the spider carving on the wall (Weaver)
-* **Where is the Seeker?** A woman kneels before a raven, which becomes mist and flows into her chest; raven’s wings then sprout from the woman’s shoulders. (The image is joined by a sense of loneliness and longing.)
-* **What does the butterfly represent?** A grave marked by falling snow, joined by a sense of grief and loss. (The Ladies refuse to elaborate.)
-* **What are the Fanes?** A powerful, fast-flowing river that meets another, casting great sprays of water where they join. (*The rivers represent leylines. Their intersection represents an intersection of leylines, and the power they channel.*)
-* **What do the Fanes look like? / Where are the Fanes?** Three circles of standing stones: one amidst a bog (the Swamp Fane, overlaid on the spider carving); one atop a flat, terraced hill surrounded by trees (the Forest Fane, overlaid on the wolf carving); and one along a mountain spur, just beneath a grassy promontory (the Mountain Fane, overlaid on the raven carving). 
-* **What happened to the Fanes / How did the Fanes become corrupted?** A tall, gaunt shadow standing amidst a circle of standing stones, one hand clutching a dagger and the other bleeding onto the ground, with the blood rising to swallow the stones whole. (*The shadow is Strahd. The blood represents the ritual he used to desecrate the Fanes and “become the Land."*)
-* **How can we reconsecrate the Fanes?** Three pinecone-shaped gems: one that glows with viridian light (the Weaver’s gem, overlaid on the spider carving); one that glows with emerald light (the Huntress’s gem, overlaid on the wolf carving); one that glows with sage-green light (the Seeker’s gem, overlaid on the raven carving).
-* **What do we do with the gems?** Two dueling ravens cease their feud and bury the viridian gem at the center of a circle of standing stones amidst a bog (overlaid on the spider carving); an old, silver-furred fox drives away a horde of rats chasing a weary sparrow as a fire burns behind them, then becomes a sparrow itself, the two sparrows burying the emerald gem at the center of a circle of standing stones atop a flat, terraced hill (overlaid on the wolf carving); an old, proud she-cat with three kittens sleeping at her paws casts off the bat whose wings cover its eyes and turns her gaze into the sunrise, then buries the sage-green gem at the center of a circle of standing stones along a low mountain spur (overlaid on the raven carving).
-* **Where is the third gem?** A great crater atop a mountain peak. (*The players can recognize the peak as the peak of Mt. Ghakis.*)
+* **Kdo jste?** Polární záře, která osvětlí reliéf vlka na stěně (Lovkyně) / Polární záře, která osvětlí reliéf pavouka na stěně (Tkadlena)
+* **Kde je Hledačka?** Žena klečí před havranem, který se promění v mlhu a vplyne jí do hrudi; ženě pak z ramen vyraší havraní křídla. (Obraz provází pocit osamělosti a stesku.)
+* **Co představuje motýl?** Hrob, na který padá sníh, a s ním pocit žalu a ztráty. (Paní odmítnou cokoli dalšího vysvětlit.)
+* **Co jsou svatyně?** Mocná, prudce tekoucí řeka, která se slévá s jinou a v místě soutoku vrhá do výšky velké spršky vody. (*Řeky představují siločáry. Jejich soutok představuje průsečík siločar a moc, kterou usměrňují.*)
+* **Jak svatyně vypadají? / Kde jsou svatyně?** Tři kruhy vztyčených kamenů: jeden uprostřed močálu (Bažinná svatyně, promítnutá přes reliéf pavouka), jeden na vrcholu plochého, terasovitého kopce obklopeného stromy (Lesní svatyně, promítnutá přes reliéf vlka) a jeden na horském ostrohu, těsně pod travnatým výběžkem (Horská svatyně, promítnutá přes reliéf havrana). 
+* **Co se se svatyněmi stalo? / Jak byly svatyně zkaženy?** Vysoký, vychrtlý stín stojí uprostřed kruhu vztyčených kamenů, jednou rukou svírá dýku a z druhé mu na zem kane krev, která stoupá, až kameny celé pohltí. (*Stín je Strahd. Krev představuje rituál, jímž svatyně znesvětil a „stal se Zemí“.*)
+* **Jak můžeme svatyně znovu vysvětit?** Tři drahokamy ve tvaru šišky: jeden září viridiánovým světlem (drahokam Tkadleny, promítnutý přes reliéf pavouka), jeden smaragdovým světlem (drahokam Lovkyně, promítnutý přes reliéf vlka) a jeden šalvějově zeleným světlem (drahokam Hledačky, promítnutý přes reliéf havrana).
+* **Co máme s drahokamy udělat?** Dva znesváření havrani ukončí svůj spor a zakopou viridiánový drahokam uprostřed kruhu vztyčených kamenů v močálu (promítnuto přes reliéf pavouka); stará liška se stříbrnou srstí zažene hordu krys, které pronásledují unaveného vrabce, zatímco za nimi hoří oheň, pak se sama promění ve vrabce a oba vrabci zakopou smaragdový drahokam uprostřed kruhu vztyčených kamenů na vrcholu plochého, terasovitého kopce (promítnuto přes reliéf vlka); stará, hrdá kočka se třemi koťaty spícími u jejích tlap ze sebe setřese netopýra, jehož křídla jí zakrývají oči, obrátí zrak k vycházejícímu slunci a pak zakope šalvějový drahokam uprostřed kruhu vztyčených kamenů na nízkém horském ostrohu (promítnuto přes reliéf havrana).
+* **Kde je třetí drahokam?** Velký kráter na vrcholu horského štítu. (*Hráči mohou poznat, že jde o vrchol hory Ghakis.*)
 
-> [!abstract]+ **The Spear of the Huntress**
-> If the players summon the vestige of the Huntress while in possession of the *Spear of the Huntress*, the spear begins trembling in her presence. If a player presents the spear to the Huntress while her spirit remains, read:
+> [!abstract]+ **Kopí Lovkyně**
+> Pokud hráči přivolají pozůstatek Lovkyně, zatímco mají u sebe *Kopí Lovkyně*, kopí se v její přítomnosti začne chvět. Pokud hráč kopí Lovkyni předloží, dokud její duch setrvává, přečtěte:
 >
 > ---
 >
-> Green flames burst across the spear’s shaft and blade, though the wood and stone remain untouched. The crystals across the cavern hum in warm recognition, and the air fills with a sense of fierce, triumphant joy. Slowly, the flames recede, then eventually vanish—but the spear remains warm to the touch.
+> Ratiště i hrot kopí zachvátí zelené plameny, avšak dřevo a kámen zůstanou nedotčené. Krystaly v jeskyni vřele zabzučí, jako by kopí poznávaly, a vzduch naplní pocit divoké, vítězné radosti. Plameny pomalu ustoupí, až nakonec zmizí – kopí však zůstane na dotek teplé.
 >
 > ---
 >
-> The spear then loses the properties of a *blood spear* and becomes a +2 *spear of warning* with the following additional properties:
-> * If you throw this spear as a ranged attack, it flies back to your hand at the end of your turn. 
-> * You can use a bonus action to cause harmless emerald-green flames to wreathe the spear’s blade, or to extinguish those flames. While aflame, the spear sheds bright light in a 20-foot radius and dim light for an additional 20 feet.
-> * When you ignite the spear’s blade, or as a bonus action while the spear’s blade is aflame, you can cast *hunter’s mark*. When cast in this way, the spell doesn’t require your concentration. You can cast this spell a number of times equal to your Wisdom modifier, and the spear regains all expended uses at dawn.
+> Kopí pak ztratí vlastnosti *blood spear* a stane se +2 *spear of warning* s následujícími dodatečnými vlastnostmi:
+> * Pokud toto kopí hodíte jako útok na dálku, na konci vašeho tahu vám přiletí zpět do ruky. 
+> * Bonusovou akcí můžete hrot kopí ovinout neškodnými smaragdově zelenými plameny, nebo tyto plameny uhasit. Dokud kopí hoří, vydává jasné světlo v okruhu 20 stop a slabé světlo v dalších 20 stopách.
+> * Když hrot kopí zapálíte, nebo bonusovou akcí, dokud hrot kopí hoří, můžete seslat *hunter’s mark*. Takto seslané kouzlo nevyžaduje vaše soustředění. Toto kouzlo můžete seslat tolikrát, kolik činí váš modifikátor Wisdom, a kopí za úsvitu obnoví všechna vyčerpaná použití.
 
-> [!info]+ **Reconsecrating the Fanes**
-> For the players to reconsecrate the Fanes, the following events must come to pass
+> [!info]+ **Znovuvysvěcení svatyní**
+> Aby hráči mohli svatyně znovu vysvětit, musí nastat následující události:
 >
-> * Davian and Urwin Martikov must reconcile and bury the viridian gem at the center of the Swamp Fane, which lies across the Luna River from Berez.
-> * Arturi Radanavich and Rudolph van Richten must lift their curses and bury the emerald gem at the center of the Forest Fane, which stands around the Gulthias Tree at Yester Hill.
-> * Lady Fiona Wachter must deny Strahd’s authority, find hope for the future, and bury the sage-green gem at the center of the Mountain Fane, which lies at the base of Old Bonegrinder’s hill.
+> * Davian a Urwin Martikovovi se musí usmířit a zakopat viridiánový drahokam uprostřed Bažinné svatyně, která leží na protějším břehu řeky Luny naproti Berezu.
+> * Arturi Radanavich a Rudolph van Richten musí zrušit své kletby a zakopat smaragdový drahokam uprostřed Lesní svatyně, která obklopuje strom Gulthias na Yesterském vrchu.
+> * Lady Fiona Wachter musí odmítnout Strahdovu autoritu, najít naději do budoucna a zakopat šalvějový drahokam uprostřed Horské svatyně, která leží na úpatí kopce se Starým Kostimlýnem.
 
-> [!info]+ **The Fanes**
-> |Lady|Symbol|Fane|Fane Location|Gem|Gem Location|Quest|
+> [!info]+ **Svatyně**
+> |Paní|Symbol|Svatyně|Poloha svatyně|Drahokam|Poloha drahokamu|Úkol|
 > |---|---|---|---|---|---|---|
-> |Weaver|Spider|Swamp|Berez|Viridian|Baba Lysaga's Hut|Reconcile Davian and Urwin Martikov|
-> |Huntress|Wolf|Forest|Yester Hill|Emerald|Blue Water Inn (Claudiu Martikov)|Lift Van Richten's Curse|
-> |Seeker|Raven|Mountain|Old Bonegrinder|Sage|Roc's Nest|Convince Lady Wachter to Defy Strahd|
+> |Tkadlena|Pavouk|Bažinná|Berez|Viridiánový|Chýše Baby Lysagy|Usmířit Daviana a Urwina Martikovovy|
+> |Lovkyně|Vlk|Lesní|Yesterský vrch|Smaragdový|Hostinec U Modré vody (Claudiu Martikov)|Zrušit Van Richtenovu kletbu|
+> |Hledačka|Havran|Horská|Starý Kostimlýn|Šalvějový|Rokovo hnízdo|Přesvědčit lady Wachter, aby se vzepřela Strahdovi|
 
-> [!abstract]+ **Burebis’s Death**
-> As the players prepare to depart Soldav for [[#T1d. The Roc’s Nest]], Elder Burebis dies. When he does, the clouds over Soldav, as well as Burebis’s enchantments protecting Soldav’s location from its enemies, immediately dissipate. Although the Mountain Folk are disturbed by the clouds’ disappearance and mourn Burebis’s loss, Chief Diegia and Oroles insist (if the players ask) that Soldav is “more than capable of taking care of itself" in the players’ absence.
-## T1d. The Roc’s Nest
-If the players ask Chief Diegia’s family how to reach the peak of Mt. Ghakis, Como is happy to serve as their guide. (If the players previously befriended him in [[Arc R - Trials of the Mountain]], Scorilo gruffly insists on accompanying them as well, noting that “someone has to keep my brother from getting killed.") Como warns the players, however, that the roc of Mt. Ghakis is believed to nest atop the mountain, and asks, anxiously, whether they intend to anger or harm it.
+> [!abstract]+ **Burebisova smrt**
+> Když se hráči chystají opustit Soldav a vydat se k [[#T1d. Rokovo hnízdo|T1d. Rokovo hnízdo]], stařešina Burebis zemře. V tu chvíli se mraky nad Soldavem i Burebisova kouzla, která skrývala polohu Soldavu před jeho nepřáteli, okamžitě rozplynou. Přestože Horský lid zmizení mraků zneklidní a truchlí nad Burebisovou ztrátou, náčelnice Diegia a Oroles (pokud se hráči zeptají) trvají na tom, že Soldav je „víc než schopen se o sebe postarat“ i v nepřítomnosti hráčů.
+## T1d. Rokovo hnízdo
+Pokud se hráči zeptají rodiny náčelnice Diegie, jak se dostat na vrchol hory Ghakis, Como jim rád poslouží jako průvodce. (Pokud se s ním hráči v [[Arc R - Trials of the Mountain|Oblouk R – Zkoušky hory]] dříve spřátelili, Scorilo nevrle trvá na tom, že je doprovodí také, a poznamená, že „někdo musí dohlédnout, aby se můj bratr nenechal zabít“.) Como však hráče varuje, že na vrcholu hory podle všeho hnízdí rok z hory Ghakis, a úzkostlivě se ptá, zda ho hodlají rozzlobit nebo mu ublížit.
 
-The journey from Soldav to the peak of Mt. Ghakis is four-and-a-half miles long and takes approximately three hours. As the players make the journey, read:
+Cesta ze Soldavu na vrchol hory Ghakis je dlouhá čtyři a půl míle a trvá přibližně tři hodiny. Během cesty přečtěte:
 
 <div class="description">
-<p>For the first mile, the journey follows the same path that ends at the Amber Temple—until Como turns onto barely visible side trail that climbs higher amidst the cliffs. The trail becomes a switchback, zig-zagging and hugging the steepest slopes of the mountain as the valley falls away before you.</p>
-<p>After climbing three hundred feet, the trail evens out, then turns south, as it climbs the curved plateau just beneath the mountain’s highest peak. The air is thin here, as low-hanging clouds roll like ordinary fog across the frigid slopes. Ahead, a sharp cliff rises to the mountain’s snow-capped peak, forcing you to climb, hand-over-hand, on your final ascent to the top.</p>
-<p>As you climb the cliff’s final ridge, the crags fall away to reveal a bowl-shaped indentation the size of Vallaki’s town square. Great pine trees, thirty feet or taller, have been uprooted and laid around the bowl’s edges, with the basin’s floor covered with great boughs of frozen oak branches and leaves. The entire array has been pressed down, as if by a great weight, and enormous black feathers the height of a man litter the floor.</p>
-<p>At the basin’s center, a small, pale green light shimmers faintly from its place nestled amidst two oak boughs.</p>
+<p>První míli vede cesta po stejné stezce, která končí u Jantarového chrámu – dokud Como neodbočí na sotva viditelnou postranní stezku, jež šplhá výš mezi útesy. Stezka se mění v serpentinu, kličkuje a tiskne se k nejstrmějším svahům hory, zatímco údolí se pod vámi propadá do hloubky.</p>
+<p>Po výstupu o tři sta stop se stezka vyrovná a stočí se k jihu, kde stoupá po zakřivené plošině těsně pod nejvyšším štítem hory. Vzduch je tu řídký a nízko visící mraky se valí po mrazivých svazích jako obyčejná mlha. Před vámi se k zasněženému vrcholu hory zvedá příkrý útes, takže poslední úsek výstupu musíte zdolat šplháním, ruku za rukou.</p>
+<p>Když vylezete na poslední hřeben útesu, skaliska ustoupí a odhalí miskovitou prohlubeň velkou jako náměstí ve Vallaki. Kolem jejích okrajů leží vyvrácené obrovské borovice, třicet stop vysoké i vyšší, a dno kotliny pokrývají mohutné zmrzlé dubové větve a listí. Celé to uskupení je stlačené, jako by na něm spočívala nesmírná tíha, a po dně se válejí obří černá pera, vysoká jako dospělý muž.</p>
+<p>Uprostřed kotliny se mezi dvěma dubovými větvemi slabě třpytí malé bledě zelené světlo.</p>
 </div>
 
-The light is the third gem of the Wizard of Wines winery, stolen by the roc ten years ago at Madam Eva’s behest.
+Světlo je třetí drahokam z vinařství Čaroděj vín, který rok před deseti lety na příkaz madam Evy ukradl.
 
-If the players approach or attempt to retrieve the gem, the **roc** of Mt. Ghakis descends atop the gem to confront them. Read:
+Pokud se hráči k drahokamu přiblíží nebo se ho pokusí vzít, sestoupí na drahokam rok z hory Ghakis (**roc**), aby se jim postavil. Přečtěte:
 
 <div class="description">
-<p>The wind roars with a sudden gale, and the skies above boil beneath the weight of an immense, avian shadow. A pair of enormous claws breaks through the clouds, followed by a span of gargantuan black wings, and—finally—a ravenlike head whose beak could devour a horse whole.</p>
-<p>The mountain shudders as the roc of Mt. Ghakis slams onto the earth below, stones and branches crunching beneath its talons. Its throat feathers rustle as it lowers its great head in warning, a low, guttural croak emanating from its throat.</p>
+<p>Vítr zaburácí v náhlé vichřici a nebe nad vámi se zvaří pod tíhou obrovského ptačího stínu. Mraky prorazí pár obrovských pařátů, za nimi rozpětí gigantických černých křídel a nakonec havraní hlava se zobákem, který by dokázal spolknout celého koně.</p>
+<p>Hora se otřese, když rok z hory Ghakis dopadne na zem pod vámi a pod jeho drápy zapraskají kameny a větve. Pera na hrdle mu zašustí, když varovně sklání svou velkou hlavu, a z hrdla se mu vydere hluboké, hrdelní krákání.</p>
 </div>
 
 ![[The_Roc_of_Mt._Ghakis_no_Strahd_hires.jpg]]
-<span class="credit">"The Roc of Mount Ghakis" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+<span class="credit">„Rok z hory Ghakis“ – autor: Caleb Cleveland. Podpořte ho na <a href="https://patreon.com/calebisdrawing/">Patreonu!</a></span>
 
-The roc won’t let the players take the gem unless they prove themselves worthy of doing so. The players can prove themselves worthy using the following methods, or in any other reasonable way:
+Rok hráčům nedovolí drahokam vzít, dokud neprokážou, že jsou toho hodni. Hráči to mohou prokázat následujícími způsoby nebo jakýmkoli jiným rozumným způsobem:
 
-* The players can fight and bloody the roc (see statistics below).
-* The players can reveal the ignited blade of the *Sunsword*.
-* The players can reveal their knowledge of the roc’s role in stealing the gem, as well as its reason for doing so (i.e., to keep the gem safe from Strahd at Madam Eva’s instruction).
+* Hráči mohou s rokem bojovat a pustit mu krev (viz statistiky níže).
+* Hráči mohou ukázat zažehnutou čepel *Slunečního meče*.
+* Hráči mohou prozradit, že vědí o roli roka při krádeži drahokamu i o důvodu, proč ho ukradl (tedy aby drahokam na pokyn madam Evy uchránil před Strahdem).
 
-The roc attacks if the players attempt to steal the gem, or otherwise act dishonorably (e.g., attempting to cast *charm monster* on it).
+Rok zaútočí, pokud se hráči pokusí drahokam ukrást nebo se jinak zachovají nečestně (například se na něj pokusí seslat *charm monster*).
 
-> [!info]+ **Fighting the Roc**
-> The roc has the statistics of an ordinary **roc**, but with the following changes:
+> [!info]+ **Boj s rokem**
+> Rok má statistiky obyčejného roka (**roc**), ale s následujícími změnami:
 > 
-> * It can use a bonus action to shape-shift into a Tiny raven or return to its true form. Other than its size and actions, its game statistics are the same in each form.
-> * It regains 40 hit points at the start of each of its turns if it’s physically touching the stone of Mt. Ghakis. The roc dies only if it starts its turn with 0 hit points and doesn’t regenerate.
-> * It can take up to three reactions per round, but only one per turn. If an effect or condition would prevent it from taking reactions, it loses one reaction instead..
-> * It gains the following reaction: ***Indomitable.*** **Trigger:** A hostile creature ends its turn. **Effect:** The roc can repeat the saving throw against one effect or condition currently affecting it. (This reaction has no effect if the effect or condition didn’t originally require it to fail a saving throw.)
-> * It gains the following reaction: ***Raven’s Gale (1/round).*** *Trigger:* A hostile creature ends its turn within 10 feet of the roc. *Effect:* The roc flaps its mighty wings, forcing each creature in a 30-foot cone centered on the first creature to succeed on a DC 21 Strength saving throw or be thrown 20 feet away. A creature that fails the saving throw by 10 or more also falls prone.
+> * Bonusovou akcí se může proměnit v havrana velikosti Tiny nebo se vrátit do své skutečné podoby. Kromě velikosti a akcí jsou jeho herní statistiky v obou podobách stejné.
+> * Na začátku každého svého tahu získá zpět 40 HP, pokud se fyzicky dotýká kamene hory Ghakis. Rok zemře, jen pokud začne svůj tah s 0 HP a neregeneruje.
+> * Může provést až tři reakce za kolo, ale nejvýše jednu za tah. Pokud by mu nějaký účinek nebo stav zabránil provádět reakce, ztratí místo toho jen jednu reakci.
+> * Získává následující reakci: ***Indomitable.*** **Spouštěč:** Nepřátelský tvor ukončí svůj tah. **Účinek:** Rok může zopakovat záchranný hod proti jednomu účinku nebo stavu, který na něj právě působí. (Tato reakce nemá žádný účinek, pokud účinek nebo stav původně nevyžadoval, aby v záchranném hodu neuspěl.)
+> * Získává následující reakci: ***Raven’s Gale (1/round).*** *Spouštěč:* Nepřátelský tvor ukončí svůj tah do 10 stop od roka. *Účinek:* Rok mávne svými mocnými křídly a každý tvor ve 30stopém kuželu namířeném na prvního tvora musí uspět v záchranném hodu na Strength se DC 21, jinak je odhozen o 20 stop. Tvor, který v záchranném hodu neuspěje o 10 či více, je navíc sražen k zemi (prone).
 
-If the players prove themselves worthy, read:
+Pokud hráči prokážou, že jsou hodni, přečtěte:
 
 <div class="description">
-<p>A great shudder rolls through the roc’s frame, followed by a deep, rumbling trill that echoes from its beak. It steps back, then slowly lowers its head in an unmistakeable bow.</p>
+<p>Tělem roka projede mohutné zachvění a z jeho zobáku se rozlehne hluboký, dunivý trylek. Ustoupí o krok a pak pomalu skloní hlavu v nezaměnitelné úkloně.</p>
 </div>
 
-Once the players prove themselves, the roc is glad to confirm the following information through nods and shakes of its head (though it won’t volunteer information the players don’t already know or suspect):
+Jakmile se hráči prokážou, rok jim rád kýváním a vrtěním hlavy potvrdí následující informace (sám od sebe však neprozradí nic, co hráči ještě nevědí nebo netuší):
 
-* Its true name is Turul, and it was once the familiar of the Seeker, who is now Madam Eva.
-* Its nest lies upon the peak of Mt. Ghakis.
-* It is no friend of Strahd’s.
-* If the players previously encountered it as a raven by the Luna River in [[Arc M - The Dragon's Manor]], it was the raven they encountered.
-* It stole the third enchanted gem from the Wizard of Wines winery at Madam Eva’s behest—to keep it safe from Strahd, and to await the day when the saviors the Seeker foretold would come to find it.
-* It can’t (and won’t) follow the players to the valley below to aid them in their fight against Strahd. (Its place is Mt. Ghakis.) However, it can transport them down from the mountain to a destination of their choice.
+* Jeho pravé jméno je Turul a kdysi býval familiárem Hledačky, z níž je nyní madam Eva.
+* Jeho hnízdo leží na vrcholu hory Ghakis.
+* Strahdovým přítelem není.
+* Pokud ho hráči dříve potkali v podobě havrana u řeky Luny v [[Arc M - The Dragon's Manor|Oblouk M – Dračí sídlo]], byl to on, koho tehdy potkali.
+* Na příkaz madam Evy ukradl třetí očarovaný drahokam z vinařství Čaroděj vín – aby ho uchránil před Strahdem a vyčkal dne, kdy si pro něj přijdou zachránci, jejichž příchod Hledačka předpověděla.
+* Nemůže (a nebude) hráče následovat dolů do údolí, aby jim pomohl v boji proti Strahdovi. (Jeho místo je na hoře Ghakis.) Může je však z hory snést na místo podle jejich volby.
 
-If the players don’t ask the roc for a ride, it bows its head and lowers a wing to the ground toward them, then tilts its head inquisitively, as if inviting them to climb it. 
+Pokud hráči roka o svezení nepožádají, skloní k nim hlavu, spustí křídlo až k zemi a pak tázavě nakloní hlavu, jako by je zval, aby na něj vylezli. 
 
-The roc is willing to fly the players to any single location in Barovia except Castle Ravenloft. Due to its great size and speed, no journey takes more than twenty minutes. Upon delivering the players, it lingers for no more than one minute, then returns to Mt. Ghakis.
-# T2. Descending the Mount
-> [!info]+ **Travel Times**
-> ***Wizard of Wines to Vallaki.*** The journey from the Wizard of Wines to and from Vallaki is six and one-quarter miles long and takes just over two hours.
+Rok je ochoten hráče donést na kterékoli jedno místo v Barovii kromě hradu Ravenloft. Díky jeho obrovské velikosti a rychlosti netrvá žádná cesta déle než dvacet minut. Jakmile hráče vysadí, nezdrží se déle než minutu a pak se vrátí na horu Ghakis.
+# T2. Sestup z hory
+> [!info]+ **Doba cestování**
+> ***Z Čaroděje vín do Vallaki.*** Cesta mezi vinařstvím Čaroděj vín a Vallaki (oběma směry) je dlouhá šest a čtvrt míle a trvá něco málo přes dvě hodiny.
 >
-> ***Wizard of Wines to Berez.*** The journey from the Wizard of Wines to and from Berez is nine and one-quarter miles long and takes just over three hours.
+> ***Z Čaroděje vín do Berezu.*** Cesta mezi vinařstvím Čaroděj vín a Berezem (oběma směry) je dlouhá devět a čtvrt míle a trvá něco málo přes tři hodiny.
 >
-> ***Vallaki to Berez.*** The journey from Vallaki to Berez is four and one-half miles long and takes one and one-half hours.
+> ***Z Vallaki do Berezu.*** Cesta z Vallaki do Berezu je dlouhá čtyři a půl míle a trvá hodinu a půl.
 
-> [!abstract]+ **Kasimir’s Departure**
-> When the players descend the mountain, Kasimir shares that he must return to the dusk elf encampment at <span class="citation">N9. Vistani Camp (p. 119)</span> to see that his people are protected. “When Patrina first appeared in my dreams, I never believed myself the one who would wield the weapon of sunlight against Zarovich," he says. “I knew that I would uncover it—guard it, if needed, until it found its rightful hand. But my place is with my people, and it is time I returned to them."
+> [!abstract]+ **Kasimirův odchod**
+> Když hráči sestoupí z hory, Kasimir jim oznámí, že se musí vrátit do tábora soumračných elfů v <span class="citation">N9. Vistani Camp (p. 119)</span>, aby dohlédl na ochranu svého lidu. „Když se mi Patrina poprvé zjevila ve snech, nikdy jsem nevěřil, že já budu ten, kdo proti Zarovichovi pozvedne zbraň slunečního světla,“ řekne. „Věděl jsem, že ji objevím – a bude-li třeba, budu ji střežit, dokud nenajde svou právoplatnou ruku. Mé místo je však u mého lidu a je čas, abych se k němu vrátil.“
 > 
-> Before Kasimir departs, he asks, thoughtfully: “The Vistani have a tradition—the blood rite, they call it—by which a man may become Vistani himself, though he was not born amongst their wagons. When we came to the valley, I shared the blood rite with the man who brought us here; I let Kasimir of Othrondil die, and was reborn as Kasimir Velikov, blood-brother of the Vistani." He pauses, then continues: “But Patrina could never let go of the past. While I sought to move forward, she could only ever look back. I can’t help but wonder, though—if she had completed the blood rite as I did, and so became Vistani, would she have fallen down the dark path she did?"
+> Než Kasimir odejde, zamyšleně se zeptá: „Vistani mají tradici – říkají jí krevní obřad –, díky níž se muž může sám stát Vistanou, přestože se nenarodil mezi jejich vozy. Když jsme přišli do údolí, podstoupil jsem krevní obřad s mužem, který nás sem přivedl; nechal jsem Kasimira z Othrondilu zemřít a znovu jsem se narodil jako Kasimir Velikov, pokrevní bratr Vistani.“ Odmlčí se a pak pokračuje: „Patrina se však nikdy nedokázala odpoutat od minulosti. Zatímco já jsem se snažil jít vpřed, ona se dokázala jen ohlížet zpět. Přesto se nemohu ubránit otázce – kdyby podstoupila krevní obřad jako já a stala se tak Vistankou, vydala by se na tu temnou cestu, na kterou se vydala?“
 > 
-> Kasimir is grateful for any thoughts and insights the players might share.
+> Kasimir je vděčný za jakékoli myšlenky a postřehy, o které se s ním hráči podělí.
 
-> [!abstract]+ **Urwin’s Plea**
-> Following his family’s kidnapping at Baba Lysaga’s hands in [[#T3. The Witch of Berez]], Urwin Martikov sent raven messengers to the following locations to await the players’ return: the woods near <span class="citation">Chapter 12: The Wizard of Wines (p. 173)</span>; the woods near <span class="citation">I. Black Carriage (p. 37)</span>; <span class="citation">P. Luna River Crossroads (p. 40)</span>; and <span class="citation">R. Raven River Crossroads (p. 40)</span>. Each messenger bears the following letter, which is tied to its leg in the form of a small parchment scroll:
+> [!abstract]+ **Urwinova prosba**
+> Po únosu své rodiny Babou Lysagou v [[#T3. Čarodějnice z Berezu|T3. Čarodějnice z Berezu]] vyslal Urwin Martikov havraní posly na následující místa, aby tam vyčkali návratu hráčů: do lesů u <span class="citation">Chapter 12: The Wizard of Wines (p. 173)</span>; do lesů u <span class="citation">I. Black Carriage (p. 37)</span>; na <span class="citation">P. Luna River Crossroads (p. 40)</span>; a na <span class="citation">R. Raven River Crossroads (p. 40)</span>. Každý posel nese následující dopis, přivázaný k noze v podobě malého pergamenového svitku:
 >
 > ---
 >
-> Emergency—please come to Blue Water Inn. —Urwin
+> Naléhavé – přijďte prosím do hostince U Modré vody. —Urwin
 >
 > ---
 >
-> Once the players have received its message, a raven flies away to alert the other ravens, as well as Urwin, that its message has been delivered.
+> Jakmile hráči zprávu převezmou, havran odletí, aby ostatním havranům i Urwinovi oznámil, že jeho zpráva byla doručena.
 > 
-> If spoken to using a *speak with animals* spell, a raven shares that the winery was attacked by a “great evil," and that its flock speaks of a lone survivor who fled to the “home of blue water." (The raven, which didn’t witness the attack personally, is referring to Baba Lysaga and the Blue Water Inn, respectively.)
+> Pokud s havranem hráči promluví pomocí kouzla *speak with animals*, havran prozradí, že vinařství napadlo „velké zlo“ a že jeho hejno mluví o jediném přeživším, který uprchl do „domova modré vody“. (Havran, který útok sám neviděl, mluví o Babě Lysaze, respektive o hostinci U Modré vody.)
 
-> [!info]+ **Victor’s Plea**
-> Shortly after the players descend the mountain (e.g., as they conclude their investigation of the Wizard of Wines), if the players befriended or assisted him in [[Arc H - The Lost Soul]], one of them receives the following *sending* from Victor Vallakovich: *I need your help. Lady Wachter has betrayed us, the town has gone mad, and I can’t reach Stella. When will you return?*
+> [!info]+ **Victorova prosba**
+> Krátce poté, co hráči sestoupí z hory (například když dokončí průzkum vinařství Čaroděj vín), obdrží jeden z nich – pokud se s Victorem Vallakovichem v [[Arc H - The Lost Soul|Oblouk H – Ztracená duše]] spřátelili nebo mu pomohli – od Victora následující *sending*: *Potřebuji vaši pomoc. Lady Wachter nás zradila, město zešílelo a nemůžu se spojit se Stellou. Kdy se vrátíte?*
 >
-> If the players ask for further information, Victor replies with the following additional *sending*: *Too much to share like this. Come to my family’s home. Don’t let the gate guards see you.*
-## T2a. The Wizard of Wines
-If the players return to <span class="citation">Chapter 12: The Wizard of Wines (p. 173)</span>, read the following as they approach the winery:
+> Pokud hráči požádají o další informace, Victor odpoví dalším *sending*: *Příliš mnoho, než abych to sdělil takhle. Přijďte do domu mé rodiny. Nenechte se vidět strážemi u brány.*
+## T2a. Čaroděj vín
+Pokud se hráči vrátí do <span class="citation">Chapter 12: The Wizard of Wines (p. 173)</span>, přečtěte následující text, když se budou k vinařství blížit:
 
 <div class="description">
-<p>Great holes mar the winery’s northern second-story wall, showing splintered, rubble-strewn rooms beyond. Below, several unfamiliar scarecrows stand silently amidst the vineyard, their painted gazes leering through the mist.</p>
+<p>Severní stěnu druhého patra vinařství hyzdí velké díry, jimiž prosvítají roztříštěné místnosti poseté sutí. Dole na vinici mlčky stojí několik neznámých strašáků a jejich namalované oči zlovolně civí skrze mlhu.</p>
 </div>
 
-> [!lore]+ **Baba Lysaga’s Revenge**
-> After learning of the players’ victory in [[Arc J - The Stolen Gem]], the swamp witch Baba Lysaga resolved to punish them for their defiance, and began crafting more **scarecrows** and **strix** to aid in her endeavor. After hearing of the players’ exploits in [[Arc P - Ravenloft Heist]] and observing Argynvost’s beacon following the events of [[Arc Q - A Shining Beacon]], Lysaga put her foul plan into motion.
+> [!lore]+ **Pomsta Baby Lysagy**
+> Poté, co se bažinná čarodějnice Baba Lysaga dozvěděla o vítězství hráčů v [[Arc J - The Stolen Gem|Oblouk J – Ukradený drahokam]], rozhodla se je za jejich vzdor potrestat a začala vyrábět další strašáky (**scarecrows**) a strigy (**strix**), kteří jí v tom měli pomoci. Když se doslechla o kouscích hráčů v [[Arc P - Ravenloft Heist|Oblouk P – Loupež v Ravenloftu]] a spatřila Argynvostův maják po událostech v [[Arc Q - A Shining Beacon|Oblouk Q – Zářící maják]], uvedla Lysaga svůj odporný plán do pohybu.
 >
-> While the players lingered upon Mt. Ghakis, Baba Lysaga rode her creeping hut down the Luna River, to Luna Lake, then rampaged through the Svalich Woods until she reached the Wizard of Wines vineyard. She, along with her freshly crafted scarecrows and strix, assaulted the winery in the dead of night, first plucking Martin and Viggo from their beds, then imprisoning the other Martikovs in silver cages as they fought in vain to rescue the children. Only the teenage Claudiu escaped, carrying the Winery’s sole remaining enchanted gem and fleeing alone through the night sky to Vallaki, where he sought refuge at the Blue Water Inn.
+> Zatímco hráči prodlévali na hoře Ghakis, vydala se Baba Lysaga ve své plíživé chýši podél řeky Luny až k jezeru Luna a pak se zběsile prohnala Svalichským lesem, až dorazila k vinici Čaroděje vín. Spolu se svými čerstvě vyrobenými strašáky a strigami přepadla vinařství v hluboké noci; nejprve vytrhla Martina a Vigga z postelí a pak uvěznila ostatní Martikovovy ve stříbrných klecích, zatímco se marně snažili děti zachránit. Unikl jen dospívající Claudiu, který s posledním zbývajícím očarovaným drahokamem vinařství uprchl sám nočním nebem do Vallaki, kde našel útočiště v hostinci U Modré vody.
 >
-> Now, Baba Lysaga lurks in the depths of Berez, waiting for the players to come rescue their beloved feathered friends—and finally die at her hands.
+> Nyní Baba Lysaga číhá v hlubinách Berezu a čeká, až si hráči přijdou zachránit své milované opeřené přátele – a konečně zemřou jejíma rukama.
 
-> [!abstract]+ **Investigating the Trail**
-> A player who succeeds on a DC 13 Wisdom (Survival) check identifies enormous gouges and trenches pockmarking the wet earth in a rough “trail." The trail, which was left by Baba Lysaga’s creeping hut, leads south through the Svalich Woods to Luna Lake, then north beneath Tsolenka Pass along the Luna River, until ending in <span class="citation">Chapter 10: The Ruins of Berez (p. 161)</span>. If the players follow the trail, their journey to Berez is eight and one-half miles long and takes five and one-third hours.
+> [!abstract]+ **Zkoumání stopy**
+> Hráč, který uspěje v ověření Wisdom (Survival) se DC 13, rozpozná obrovské rýhy a brázdy, které rozrývají mokrou zem v hrubé „stopě“. Stopa, kterou zanechala plíživá chýše Baby Lysagy, vede na jih Svalichským lesem k jezeru Luna, pak na sever pod průsmykem Tsolenka podél řeky Luny, až končí v <span class="citation">Chapter 10: The Ruins of Berez (p. 161)</span>. Pokud hráči stopu sledují, jejich cesta do Berezu je dlouhá osm a půl míle a trvá pět hodin a dvacet minut.
 
-A total of seven **scarecrows** stands silently still around the winery. They attack any creature that attempts to enter the winery.
+Kolem vinařství mlčky a nehybně stojí celkem sedm strašáků (**scarecrows**). Zaútočí na každého tvora, který se pokusí do vinařství vstoupit.
 
-> [!combat]- **Combat - The Wizard of Wines**  
-> **Combat Level**: Mild
-> **Expected Character Level**: 9
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
-> **Expected HP Consumption:** 18%
+> [!combat]- **Boj – Čaroděj vín**  
+> **Úroveň boje**: Mírný
+> **Očekávaná úroveň postav**: 9
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Očekávaná ztráta HP:** 18 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Scarecrow | 5 | 6 | 7 | 8 |
 
 
-If the players enter the winery, they find it empty. If they ascend to the second floor, they find that the wall between the two <span class="citation">W19. Sleeping Quarters (p. 179)</span> has been reduced to splinters and rubbles, and that the rooms’ shared southern wall has been marked with the following message, engraved in scorched, blackened wood: “*A Mother Never Forgets.*"
-## T2b. The Town of Vallaki
-### Town Gates
-If the players return to Vallaki, they find each gate guarded by two **guards**, two **cultists** loyal to Lady Wachter, and one **cult fanatic**. Players who previously met the cult fanatics Andrej, Boris, and Miruna in [[Arc H - The Lost Soul]] recognize them at the western Sunset Gate, the Northern Zarovich Gate, and the Eastern Morning Gate, respectively.
+Pokud hráči vstoupí do vinařství, najdou ho prázdné. Pokud vystoupají do druhého patra, zjistí, že stěna mezi oběma místnostmi <span class="citation">W19. Sleeping Quarters (p. 179)</span> byla rozmetána na třísky a suť a že na společné jižní stěně místností je do ohořelého, zčernalého dřeva vypálen následující vzkaz: „*Matka nikdy nezapomíná.*“
+## T2b. Město Vallaki
+### Městské brány
+Pokud se hráči vrátí do Vallaki, najdou každou bránu střeženou dvěma strážemi (**guards**), dvěma kultisty (**cultists**) věrnými lady Wachter a jedním kultistickým fanatikem (**cult fanatic**). Hráči, kteří se s kultistickými fanatiky Andrejem, Borisem a Mirunou dříve setkali v [[Arc H - The Lost Soul|Oblouk H – Ztracená duše]], je poznají u západní brány Západu slunce, severní Zarovichovy brány a východní Ranní brány (v tomto pořadí).
 
-If the players attempt to enter through the gates, the guards solemnly inform them that they are under strict orders to forbid the players from entering Vallaki. The cult fanatics can further share that these orders have been issued by Burgomistress Lady Fiona Wachter, for unknown reasons. A player who succeeds on a DC 15 Charisma (Intimidation) check can convince the guards to allow them to pass. Otherwise, the guards and cultists attack if the players defy their command and attempt to enter Vallaki anyway. 
+Pokud se hráči pokusí projít branami, stráže jim vážně oznámí, že mají přísný rozkaz hráčům vstup do Vallaki zakázat. Kultističtí fanatici mohou dodat, že tyto rozkazy vydala z neznámých důvodů purkmistrová lady Fiona Wachter. Hráč, který uspěje v ověření Charisma (Intimidation) se DC 15, může stráže přesvědčit, aby ho nechaly projít. Jinak stráže a kultisté zaútočí, pokud hráči jejich rozkaz poruší a pokusí se do Vallaki přesto vstoupit. 
 
-If the players kill any guards or cultists, the guards and cultists fight to the death, attempting to kill the players in return. Otherwise, the guards and cultists use nonlethal tactics, surrendering if three or more guards and/or cultists are knocked unconscious.
+Pokud hráči zabijí některou stráž či kultistu, stráže a kultisté bojují na život a na smrt a snaží se hráče zabít na oplátku. Jinak stráže a kultisté používají nesmrtící taktiku a vzdají se, jakmile tři či více stráží a/nebo kultistů upadne do bezvědomí.
 
-> [!abstract]+ **Breaking Into Vallaki**
-> Vallaki’s guard patrols are largely as described in <span class="citation">Town Gates (p. 95)</span>. However, an additional six **cultists** loyal to Lady Wachter patrol the walls alongside the **guards**.
+> [!abstract]+ **Vloupání do Vallaki**
+> Hlídky vallacké stráže odpovídají do značné míry popisu v <span class="citation">Town Gates (p. 95)</span>. Spolu se strážemi (**guards**) však po hradbách hlídkuje dalších šest kultistů (**cultists**) věrných lady Wachter.
 
-> [!lore]+ **The Long Arm of Castle Ravenloft**
-> Following the players’ exploits in [[Arc Q - A Shining Beacon]], and upon learning of the players’ close relationship to Lady Fiona Wachter following [[Arc F - Lady Wachter's Wish]] and [[Arc H - The Lost Soul]], Strahd sent an emissary from Castle Ravenloft to bring Lady Wachter—and Vallaki—to heel. Hoping to spread fear and despair in advance of the Grand Conjunction, Strahd commanded his emissary to “break the town’s spirit"—by any means necessary. (If Volenta Popofsky, Ludmilla Vilisevic, or Anastrasya Karelova are still alive, Strahd designated one of them as his emissary. Otherwise, he turned his fanatical Vistani **spy** Eliza into a **vampire spawn** and designated her as his emissary instead. If neither Volenta, Ludmilla, Anastrasya, nor Eliza survive, Strahd instead chose the **vampire spawn** Helga, who is as described in <span class="citation">K32. Maid in Hell (p. 64)</span>.
+> [!lore]+ **Dlouhá paže hradu Ravenloft**
+> Po činech hráčů v [[Arc Q - A Shining Beacon|Oblouk Q – Zářící maják]] a poté, co se dozvěděl o blízkém vztahu hráčů k lady Fioně Wachter po [[Arc F - Lady Wachter's Wish|Oblouk F – Přání lady Wachter]] a [[Arc H - The Lost Soul|Oblouk H – Ztracená duše]], vyslal Strahd z hradu Ravenloft vyslance, aby lady Wachter – i Vallaki – zkrotil. Strahd, který doufal, že před Velkou konjunkcí rozšíří strach a zoufalství, svému vyslanci přikázal „zlomit ducha města“ – jakýmikoli prostředky. (Pokud jsou Volenta Popofsky, Ludmilla Vilisevic nebo Anastrasya Karelova stále naživu, určil Strahd za svého vyslance jednu z nich. Jinak proměnil svou fanatickou vistanskou zvědku (**spy**) Elizu v upířího zplozence (**vampire spawn**) a za vyslance určil ji. Pokud nepřežila ani Volenta, Ludmilla, Anastrasya, ani Eliza, zvolil Strahd místo toho upířího zplozence (**vampire spawn**) Helgu, která odpovídá popisu v <span class="citation">K32. Maid in Hell (p. 64)</span>.
 >
-> Upon arriving at Wachterhaus, Strahd’s emissary presented Lady Wachter with a signed and sealed proclamation from Castle Ravenloft designating the emissary as Strahd’s official “voice" in Vallaki. A reluctant Lady Wachter invited the emissary into her home and allowed the emissary to place a coffin in <span class="citation">N4q. Storage Room (p. 114)</span>. 
+> Po příjezdu do Wachterhausu předal Strahdův vyslanec lady Wachter podepsanou a zapečetěnou proklamaci z hradu Ravenloft, která vyslance ustanovovala oficiálním Strahdovým „hlasem“ ve Vallaki. Lady Wachter vyslance neochotně pozvala do svého domu a dovolila mu umístit rakev do <span class="citation">N4q. Storage Room (p. 114)</span>. 
 >
-> That night, the emissary used a *potion of waking slumber*, brewed by the coven of **Barovian witches** in Castle Ravenloft, to place Stella, Nikolai, and Karl Wachter within an unconscious trance. The emissary’s accomplices, two loyal **vampire spawn**, then secretly guided Lady Wachter’s three children out of Wachterhaus to <span class="citation">N5. Arasek Stockyard (p. 115)</span>, killed Gunther and Yelena Arasek, and locked the Wachter children in a warehouse adjoining <span class="citation">N6. Coffin Maker’s Shop (p. 116)</span>.
+> Té noci vyslanec pomocí *lektvaru bdělého spánku* (*potion of waking slumber*), který uvařil covin barovských čarodějnic (**Barovian witches**) na hradě Ravenloft, uvrhl Stellu, Nikolaje a Karla Wachterovy do bezvědomého transu. Vyslancovi pomocníci, dva věrní upíří zplozenci (**vampire spawn**), pak tři děti lady Wachter tajně vyvedli z Wachterhausu do <span class="citation">N5. Arasek Stockyard (p. 115)</span>, zabili Gunthera a Jelenu Arasekovy a zamkli děti Wachterových ve skladišti sousedícím s <span class="citation">N6. Coffin Maker’s Shop (p. 116)</span>.
 >
-> The following morning, the emissary presented Lady Wachter with a list of edicts to issue—and warned her that, although her children were “in a safe place," they would remain so only during Lady Wachter’s “good behavior." Recognizing that the emissary intended her children to serve as hostages, Lady Wachter has obediently followed the emissary’s commands ever since. 
+> Následujícího rána předložil vyslanec lady Wachter seznam výnosů k vyhlášení – a varoval ji, že ačkoli jsou její děti „na bezpečném místě“, zůstanou tam jen po dobu jejího „dobrého chování“. Lady Wachter pochopila, že jí vyslanec chce děti držet jako rukojmí, a od té doby jeho příkazy poslušně plní. 
 >
-> Thus far, Lady Wachter has ordered that the players be barred from Vallaki and that posters be placed across town naming them enemies of Vallaki. She has also restricted Vallakians from leaving town, ordered that Father Lucian Petrovich be arrested for “treason," and commanded that the Blue Water Inn be closed for “harboring enemies of Vallaki." If the players befriended him, when the toymaker Gadof Blinsky began selling dolls shaped like the players, Lady Wachter also had Blinsky thrown in the stocks.
+> Lady Wachter zatím nařídila, že hráči mají zakázán vstup do Vallaki a že po celém městě mají být vyvěšeny plakáty, které je označují za nepřátele Vallaki. Dále zakázala Vallačanům opouštět město, nařídila zatknout otce Luciana Petroviche pro „velezradu“ a přikázala zavřít hostinec U Modré vody za „ukrývání nepřátel Vallaki“. Pokud se s ním hráči spřátelili, dala lady Wachter, když hračkář Gadof Blinsky začal prodávat panenky podobné hráčům, Blinského také posadit do klády.
 >
-> Rumors speak of a group of Vallakian guards who visited Wachterhaus to speak out against Lady Wachter’s new edicts—and who vanished, presumed to be dead or spirited away to Castle Ravenloft. It’s also common knowledge that swarms of bats now sleep somewhere in Vallaki, flying out into the streets to spy for the Burgomistress each night. As such, although some Vallakians chafe under the new regime, none dare stand up to it.
+> Šeptá se o skupině vallackých strážných, kteří navštívili Wachterhaus, aby se ohradili proti novým výnosům lady Wachter – a kteří zmizeli; má se za to, že jsou mrtví nebo byli odvlečeni na hrad Ravenloft. Všeobecně se také ví, že někde ve Vallaki teď spí roje netopýrů, kteří každou noc vylétají do ulic a špehují pro purkmistrovou. Ačkoli tedy někteří Vallačané pod novým režimem reptají, nikdo se mu neodváží postavit.
 
-> [!item]+ **Potion of Waking Slumber**
-> A creature that drinks this potion must succeed on a DC 17 Wisdom saving throw or fall asleep for one hour. While asleep in this way, it hears and obeys any commands provided to it in a language that it understands.
+> [!item]+ **Lektvar bdělého spánku (Potion of Waking Slumber)**
+> Tvor, který vypije tento lektvar, musí uspět v záchranném hodu na Wisdom se DC 17, jinak na jednu hodinu usne. Dokud takto spí, slyší a plní veškeré příkazy, které dostane v jazyce, jemuž rozumí.
 
-> [!info]+ **Securing the Hostages**
-> The hostages’ location is concealed by a *beacon of private sanctum* (see below), which Strahd’s emissary obtained from Baba Lysaga and deployed in Arasek Stockyard. (This is why Victor has been unable to reach Stella using his *sending* spell.)
+> [!info]+ **Střežení rukojmích**
+> Místo, kde jsou rukojmí drženi, skrývá *maják soukromé svatyně* (*beacon of private sanctum*) (viz níže), který Strahdův vyslanec získal od Baby Lysagy a umístil v Arasekově dvoře. (Proto se Victorovi nedaří Stellu zastihnout kouzlem *sending*.)
 
-> [!item]+ **Beacon of Private Sanctum**
-> *Wondrous item, rare*
+> [!item]+ **Maják soukromé svatyně (Beacon of Private Sanctum)**
+> *Divuplný předmět, vzácný*
 >
-> Once per day (resetting at dawn), the bearer of this six-inch iron cage may speak its command word to cast *private sanctum* with no material components. When cast indoors in this way, the *private sanctum* extends no further than the walls of the structure that contains it.
+> Jednou denně (obnovuje se za úsvitu) může nositel této šestipalcové železné klece vyslovit její povelové slovo a seslat *private sanctum* bez hmotných komponent. Pokud je takto sesláno uvnitř budovy, nesahá *private sanctum* dál než ke zdem stavby, která ho obsahuje.
 
-### St. Andral’s Church
-If the players pass <span class="citation">N1. St. Andral’s Church (p. 97)</span> during the daytime, read:
+### Kostel svatého Andrala
+Pokud hráči projdou kolem <span class="citation">N1. St. Andral’s Church (p. 97)</span> za dne, přečtěte:
 
 <div class="description">
-<p>A dark-haired woman wearing a gray robe stands on the church steps, a small crowd encircling her from below. An unfamiliar poster has been posted on the church doors behind her.</p>
-<p>"The silver light is a message from Ezra, She Who Dwells in the Mists," the woman proclaims. “We must not surrender to darkness, nor lose ourselves to fantasies of a golden dawn. We must bend with the wind and seek solace in the mist, for only there may we endure what must be endured."</p>
+<p>Na kostelních schodech stojí tmavovlasá žena v šedé róbě a dole ji obklopuje hlouček lidí. Na kostelních dveřích za ní visí neznámý plakát.</p>
+<p>„To stříbrné světlo je poselstvím od Ezry, Té, jež přebývá v Mlhách,“ hlásá žena. „Nesmíme se poddat temnotě ani se ztratit ve snech o zlatém úsvitu. Musíme se sklonit před větrem a hledat útěchu v mlze, neboť jen tam dokážeme snést, co snést musíme.“</p>
 </div>
 
-If the players previously encountered her in [[Arc H - The Lost Soul]], they recognize her as the **cult fanatic** Ruxandra, a loyal follower of Lady Wachter. (The “silver light" Ruxandra refers to is the lit beacon of Argynvostholt.) If inspected, the poster reads: “BEWARE: ARMED AND DANGEROUS. REPORT ANY SIGHTINGS TO THE BURGOMISTRESS," and features a rough sketch and description of the players.
+Pokud se s ní hráči dříve setkali v [[Arc H - The Lost Soul|Oblouk H – Ztracená duše]], poznají v ní kultistickou fanatičku (**cult fanatic**) Ruxandru, věrnou stoupenkyni lady Wachter. („Stříbrné světlo“, o němž Ruxandra mluví, je zažehnutý maják Argynvostholtu.) Pokud si hráči plakát prohlédnou, stojí na něm: „POZOR: OZBROJENI A NEBEZPEČNÍ. KAŽDÉ SPATŘENÍ HLASTE PURKMISTROVÉ“ a je na něm hrubá kresba a popis hráčů.
 
-> [!abstract]+ **Ruxandra’s Sermon**
-> If the players continue to listen to her sermon, Ruxandra preaches to the crowd that, “as Ezra teaches us, to want is to wound ourselves. When we struggle, we harm only ourselves and those we love. To find peace, we must surrender, opening ourselves to what *is*, rather than what *cannot be*. In dreams, we shall find only bitterness; only through acceptance may we find solace and comfort."
+> [!abstract]+ **Ruxandřino kázání**
+> Pokud hráči poslouchají její kázání dál, Ruxandra davu káže, že „jak nás učí Ezra, toužit znamená zraňovat sám sebe. Když zápasíme, ubližujeme jen sobě a těm, které milujeme. Chceme-li najít mír, musíme se odevzdat a otevřít se tomu, co *je*, nikoli tomu, co *být nemůže*. Ve snech nalezneme jen hořkost; jen skrze přijetí můžeme najít útěchu a úlevu.“
 
-If Milivoj is alive and in Vallaki, add:
+Pokud je Milivoj naživu a ve Vallaki, doplňte:
 
 <div class="description">
-<p>A dozen yards away, Milivoj kneels amidst the churchyard, a small pile of weeds beneath his muddy gloves and a brown cloak draped across his shoulders. He glares silently at the woman from afar.</p>
+<p>O tucet sáhů dál klečí uprostřed hřbitova Milivoj, pod zablácenými rukavicemi hromádku plevele a přes ramena přehozený hnědý plášť. Mlčky se na ženu z dálky mračí.</p>
 </div>
 
-If the players make themselves known to him, Milivoj greets them with anxious gratitude. He can share the following information:
+Pokud se mu hráči dají poznat, Milivoj je pozdraví s úzkostnou vděčností. Může jim sdělit následující:
 
-* Three days ago, Lady Wachter began issuing new edicts, which she claims “bear the authority of Castle Ravenloft."
-* Her first edict was to imprison Father Lucian for “treason" against Vallaki and Castle Ravenloft. (Milivoj doesn’t know where Lucian is being imprisoned.)
-* With Father Lucian imprisoned, the church has closed down, though Milivoj has done his best to maintain the grounds and interior. He’s also invited Yeska to live with his family.
-* Since the church’s closure, a small group of Vallakians have begun using the church’s front steps to preach the religion of Ezra, the Goddess of the Mists. (Milivoj’s mouth twists in distaste at the name. “Father Lucian’s sermons always encouraged us to dream of a brighter future," he spits. “But this ‘Ezra’ seems to just want everyone to sit down and shut up.")
-* Lady Wachter has also issued other edicts. She’s shut down the Blue Water Inn, forbidden most Vallakians from leaving the walls, and (if the players have previously befriended Gadof Blinsky) thrown the local toymaker into the stocks. (Milivoj, who has always found Blinsky Toys to be fairly creepy, isn’t sure how he feels about the latter.) Lady Wachter has also put up posters warning of the players and asking that any sightings be reported to Wachterhaus.
-* Rumor has it that a group of Vallakian guards went to Wachterhaus to protest Lady Wachter’s edicts, and that all of them were either killed or sent to Castle Ravenloft. 
-* Every night, bats fill the streets of Vallaki, with many hanging from roofs or eavesdropping through windows. Nobody knows where they sleep during the day.
+* Před třemi dny začala lady Wachter vydávat nové výnosy, o nichž tvrdí, že „nesou autoritu hradu Ravenloft“.
+* Jejím prvním výnosem bylo uvěznit otce Luciana pro „velezradu“ proti Vallaki a hradu Ravenloft. (Milivoj neví, kde je Lucian vězněn.)
+* Jelikož je otec Lucian ve vězení, kostel byl zavřen, ačkoli Milivoj dělá, co může, aby udržoval pozemek i interiér. Také pozval Jesku, aby bydlel s jeho rodinou.
+* Od zavření kostela začala malá skupina Vallačanů z kostelních schodů kázat náboženství Ezry, bohyně Mlh. (Milivoj při tom jméně znechuceně zkřiví ústa. „Kázání otce Luciana nás vždycky povzbuzovala, abychom snili o lepší budoucnosti,“ odplivne si. „Ale tahle ‚Ezra‘ jako by jen chtěla, aby si všichni sedli a sklapli.“)
+* Lady Wachter vydala i další výnosy. Zavřela hostinec U Modré vody, většině Vallačanů zakázala opouštět hradby a (pokud se hráči dříve spřátelili s Gadofem Blinským) posadila místního hračkáře do klády. (Milivoj, kterému Blinského hračky vždycky připadaly dost strašidelné, si není jistý, co si o tom posledním myslet.) Lady Wachter také dala vyvěsit plakáty, které před hráči varují a žádají, aby každé jejich spatření bylo hlášeno ve Wachterhausu.
+* Říká se, že skupina vallackých strážných šla do Wachterhausu protestovat proti výnosům lady Wachter a že všichni byli buď zabiti, nebo posláni na hrad Ravenloft. 
+* Každou noc zaplní ulice Vallaki netopýři; mnozí visí ze střech nebo naslouchají u oken. Nikdo neví, kde přes den spí.
 
-Milivoj asks the players to convince Lady Wachter to free Father Lucian from imprisonment—and, he adds darkly, to free him themselves if she refuses. He is grateful for any aid the players are able to promise or offer.
-### The Blue Water Inn
-If the players pass or approach <span class="citation">N2. Blue Water Inn (p. 98)</span>, they find the tavern evidently deserted. A large sign has been hammered into the front door, and reads: “CLOSED BY ORDER OF THE BURGOMISTRESS." (The door is unlocked.)
+Milivoj hráče požádá, aby lady Wachter přesvědčili, ať otce Luciana propustí z vězení – a pokud odmítne, dodá temně, ať ho osvobodí sami. Je vděčný za jakoukoli pomoc, kterou mu hráči dokážou slíbit či nabídnout.
+### Hostinec U Modré vody
+Pokud hráči projdou kolem <span class="citation">N2. Blue Water Inn (p. 98)</span> nebo se k němu přiblíží, najdou hostinec zjevně opuštěný. Na předních dveřích je přibitá velká cedule s nápisem: „ZAVŘENO Z NAŘÍZENÍ PURKMISTROVÉ.“ (Dveře nejsou zamčené.)
 
-If the players enter the inn during the day, they find <span class="citation">N2c. Taproom (p. 100)</span> and <span class="citation">N2e. Kitchen (p. 101)</span> empty, but hear Danika’s voice drifting across <span class="citation">N2j. Great Balcony (p. 102)</span>, originating from <span class="citation">N2o. Boys’ Bedroom (p. 102)</span>.
+Pokud hráči vstoupí do hostince za dne, najdou <span class="citation">N2c. Taproom (p. 100)</span> a <span class="citation">N2e. Kitchen (p. 101)</span> prázdné, ale přes <span class="citation">N2j. Great Balcony (p. 102)</span> k nim dolehne Daničin hlas, který vychází z <span class="citation">N2o. Boys’ Bedroom (p. 102)</span>.
 
-A player who succeeds on a DC 10 Wisdom (Perception) check overhears Danika saying: “—know you want to go outside, but I need you to stay out of trouble right now, and that means staying inside. Okay?" A moment later, Brom and Bray’s voices murmur something unintelligible, and Danika replies: “I knew I could count on you to understand. Now play quietly, okay?" She then exits <span class="citation">N2o. Boys’ Bedroom (p. 102)</span>.
+Hráč, který uspěje v ověření Wisdom (Perception) se DC 10, zaslechne, jak Danika říká: „–vím, že chcete ven, ale teď potřebuju, abyste se drželi z dosahu potíží, a to znamená zůstat uvnitř. Ano?“ O chvíli později zamumlají Brom a Bray něco nesrozumitelného a Danika odpoví: „Věděla jsem, že se na vás můžu spolehnout, že to pochopíte. Tak si hrajte potichu, ano?“ Pak opustí <span class="citation">N2o. Boys’ Bedroom (p. 102)</span>.
 
-> [!info]+ **Yeska’s Second Home**
-> If Milivoj is dead or imprisoned in Castle Ravenloft, Yeska is a guest at the Blue Water Inn, and has received a cot in <span class="citation">N2o. Boys’ Bedroom (p. 102)</span> while he waits and hopes for Father Lucian to be set free. If the players speak with him, he asks that they “bring Father Lucian back" while fighting back tears.
+> [!info]+ **Jeskův druhý domov**
+> Pokud je Milivoj mrtvý nebo vězněný na hradě Ravenloft, je Jeska hostem v hostinci U Modré vody a dostal lůžko v <span class="citation">N2o. Boys’ Bedroom (p. 102)</span>, kde čeká a doufá, že otec Lucian bude propuštěn. Pokud s ním hráči promluví, se slzami na krajíčku je poprosí, ať „otce Luciana přivedou zpátky“.
 
-***Speaking to Danika.*** Danika is grateful to see the players, and insists on preparing them hot tea and reheated potato soup in the kitchen. Though she hopes to learn of the players’ recent exploits, she can also share the following information if asked:
+***Rozhovor s Danikou.*** Danika je ráda, že hráče vidí, a trvá na tom, že jim v kuchyni připraví horký čaj a ohřátou bramborovou polévku. Ačkoli doufá, že se dozví o nedávných činech hráčů, na požádání jim může sdělit i následující:
 
-* Urwin is currently away from the inn, gathering information from a flock of ravens passing through the eastern woods. He should return within the hour. 
-* The Blue Water Inn is currently closed, by order of Lady Wachter for “harboring traitors against Vallaki and Castle Ravenloft." It hasn’t had any customers for two days.
-* Three days ago, Lady Wachter began issuing new edicts, which she claims “bear the authority of Castle Ravenloft." In addition to closing the inn, she’s imprisoned the priest of St. Andral’s Church, forbidden most Vallakians from leaving the walls, and (if the players have previously befriended Blinsky) thrown the local toymaker, Gadof Blinsky into the stocks.
-* Two nights ago, a group of Vallakian guards went to Wachterhaus to protest Lady Wachter’s edicts. None returned.
-* Dozens of swarms of bats have taken up residence in Arasek Stockyard, swarming out every night to fill the streets of Vallaki, with many hanging from roofs or eavesdropping through windows. The bats are hostile to ravens, forcing Urwin’s raven spies to skirt the town’s walls instead of passing through.
+* Urwin je momentálně mimo hostinec a sbírá informace od hejna havranů, které prolétá východními lesy. Měl by se vrátit do hodiny. 
+* Hostinec U Modré vody je momentálně zavřený z nařízení lady Wachter za „ukrývání zrádců Vallaki a hradu Ravenloft“. Už dva dny tu nebyl žádný host.
+* Před třemi dny začala lady Wachter vydávat nové výnosy, o nichž tvrdí, že „nesou autoritu hradu Ravenloft“. Kromě zavření hostince uvěznila kněze kostela svatého Andrala, většině Vallačanů zakázala opouštět hradby a (pokud se hráči dříve spřátelili s Blinským) posadila místního hračkáře Gadofa Blinského do klády.
+* Před dvěma nocemi šla skupina vallackých strážných do Wachterhausu protestovat proti výnosům lady Wachter. Nikdo se nevrátil.
+* V Arasekově dvoře se usadily desítky rojů netopýrů, které každou noc vylétají a zaplňují ulice Vallaki; mnozí visí ze střech nebo naslouchají u oken. Netopýři jsou vůči havranům nepřátelští, takže Urwinovi havraní špehové musí obletovat hradby města, místo aby jím prolétali.
 
-Danika can also share concerning news regarding the Wizard of Wines winery:
+Danika může také sdělit znepokojivé zprávy o vinařství Čaroděj vín:
 
-* Two nights ago, the witch of Berez, Baba Lysaga, attacked the Wizard of Wines atop a living hut, which shattered the winery’s upper walls in the dead of night.
-* Claudiu, Stefenia and Dag’s eldest teenage son, escaped alone, and is staying in <span class="citation">N2n. Private Guest Room (p. 102)</span>. The rest of the Martikov clan was captured and spirited away—presumably to Berez.
-* Claudiu brought with him the Winery’s final enchanted gem, which Urwin and Danika took for safekeeping. (The gem is hidden in the locked chest in <span class="citation">N2h. Ravens’ Loft (p. 101)</span>. If Izek Strazni previously found the chest in [[Arc G - The Strazni Siblings]], the Martikovs have relocated it to <span class="citation">N2q. Secret Attic (p. 103)</span>.)
-* Urwin’s raven spies have been working to track the Martikovs into Berez. Urwin hopes to have more information when he returns in an hour.
-* Last night, Claudiu tried to sneak out of the Blue Water Inn to fly to Berez. Urwin stopped him, and brought him back to the inn. (Danika and Urwin agree that fifteen-year-old Claudiu is too young and inexperienced to be allowed to take field missions for the Keepers of the Feather, and that Baba Lysaga would surely capture or slaughter him if she found him there.)
+* Před dvěma nocemi napadla Čaroděje vín čarodějnice z Berezu, Baba Lysaga, na živé chýši, která uprostřed noci rozmetala horní zdi vinařství.
+* Claudiu, nejstarší dospívající syn Stefanie a Daga, unikl sám a bydlí v <span class="citation">N2n. Private Guest Room (p. 102)</span>. Zbytek klanu Martikovů byl zajat a odvlečen – nejspíš do Berezu.
+* Claudiu s sebou přinesl poslední očarovaný drahokam vinařství, který si Urwin s Danikou vzali do úschovy. (Drahokam je ukrytý v zamčené truhle v <span class="citation">N2h. Ravens’ Loft (p. 101)</span>. Pokud Izek Strazni truhlu dříve našel v [[Arc G - The Strazni Siblings|Oblouk G – Sourozenci Strazniovi]], Martikovovi ji přemístili do <span class="citation">N2q. Secret Attic (p. 103)</span>.)
+* Urwinovi havraní špehové se snaží vystopovat Martikovy do Berezu. Urwin doufá, že až se za hodinu vrátí, bude mít víc informací.
+* Minulou noc se Claudiu pokusil vyklouznout z hostince U Modré vody a odletět do Berezu. Urwin ho zastavil a přivedl zpět do hostince. (Danika i Urwin se shodují, že patnáctiletý Claudiu je příliš mladý a nezkušený na to, aby směl plnit terénní úkoly pro Strážce pera, a že Baba Lysaga by ho tam jistě zajala nebo zabila, kdyby ho našla.)
 
-> [!abstract]+ **Where’s Muriel?**
-> If the players ask for the location of Muriel Vinshaw, Danika can share that Muriel has been dispatched to the eastern Svalich Wood on an assignment to recruit flocks of ravens to aid the Keepers of the Feather. “Urwin thinks a storm is coming," Danika says softly. “I don’t doubt that he’s right."
+> [!abstract]+ **Kde je Muriel?**
+> Pokud se hráči zeptají, kde je Muriel Vinshaw, Danika jim může sdělit, že Muriel byla vyslána do východního Svalichského lesa s úkolem získat hejna havranů na pomoc Strážcům pera. „Urwin si myslí, že se blíží bouře,“ řekne Danika tiše. „Nepochybuju, že má pravdu.“
 
-***Speaking with Claudiu.*** If the players seek to speak with Claudiu, they can find him sitting on the bed in <span class="citation">N2n. Private Guest Room (p. 102)</span> and staring silently out the southern window. Claudiu, who is shocked and despondent following Baba Lysaga’s attack, can share the following information if asked:
+***Rozhovor s Claudiem.*** Pokud chtějí hráči mluvit s Claudiem, najdou ho, jak sedí na posteli v <span class="citation">N2n. Private Guest Room (p. 102)</span> a mlčky hledí z jižního okna. Claudiu, otřesený a sklíčený po útoku Baby Lysagy, jim na požádání může sdělit následující:
 
-* Two nights ago, he and his brothers, Martin and Viggo, were asleep in their beds in <span class="citation">W19. Sleeping Quarters (p. 179)</span> at the Wizard of Wines winery, when a pair of enormous living tree roots broke through the wall and grabbed Martin and Viggo.
-* When “Uncle Adrian," “Uncle Elvir," “Mom" (Stefania), “Dad" (Dag), and “Grandpa Davian" joined the fight, a pair of giant scarecrow-like birds—**strix**—filled them with silver needles, preventing them from transforming, while a marching platoon of **scarecrows** used their leering glares to paralyze them from below.
-* The roots belonged to an enormous living tree stump, upon which sat a run-down hut. The hut, the birds, and the scarecrows were commanded by a cackling old woman—the witch Baba Lysaga—who oversaw the fight from a flying giant’s skull that she rode through the air.
-* During the attack, Claudiu saw a familiar green light seeping from the hut’s doorway—a light he recognized as belonging to one of the Winery’s stolen enchanted gems. (If asked, Claudiu shares his belief that the stolen gem is hidden somewhere within the hut.)
-* Claudiu escaped with the Winery’s final enchanted gem in the chaos, but all of his family members were captured. “I ran away," he growls, stifling a hiccuping sob as his hands curl into trembling fists. “They were in trouble, and all I could think of was *running away*." (Claudiu doesn’t know where his family was taken, but believes them to be in Berez.)
-* Claudiu has begged Danika and Urwin to allow him to travel to Berez to rescue his family. However, when he attempted to leave in secret last night, Urwin and a **swarm of ravens** met him in the southern Svalich Wood and ordered him to return to the Blue Water Inn. (Frustrated, and loathing himself for his cowardice and passivity, Claudiu obeyed.)
+* Před dvěma nocemi spali on a jeho bratři Martin a Viggo ve svých postelích v <span class="citation">W19. Sleeping Quarters (p. 179)</span> ve vinařství Čaroděj vín, když zdí prorazila dvojice obrovských živých kořenů a Martina s Viggem popadla.
+* Když se do boje zapojili „strýček Adrian“, „strýček Elvir“, „máma“ (Stefania), „táta“ (Dag) a „děda Davian“, dvojice obřích ptáků podobných strašákům – strig (**strix**) – je prošpikovala stříbrnými jehlami, takže se nemohli proměnit, zatímco pochodující četa strašáků (**scarecrows**) je zespodu ochromila svými zlověstnými pohledy.
+* Kořeny patřily obrovskému živému pařezu, na němž stála zchátralá chýše. Chýši, ptákům i strašákům velela chechtající se stará žena – čarodějnice Baba Lysaga –, která na boj dohlížela z létající obří lebky, na níž se vznášela vzduchem.
+* Během útoku viděl Claudiu, jak ze dveří chýše prosakuje povědomé zelené světlo – světlo, které poznal jako světlo jednoho z ukradených očarovaných drahokamů vinařství. (Na požádání Claudiu sdělí, že podle něj je ukradený drahokam ukrytý někde v chýši.)
+* Claudiu v tom zmatku unikl s posledním očarovaným drahokamem vinařství, ale všichni jeho příbuzní byli zajati. „Utekl jsem,“ zavrčí, potlačuje škytavý vzlyk a ruce se mu svírají v třesoucí se pěsti. „Byli v nesnázích a já jsem dokázal myslet jen na to, jak *utéct*.“ (Claudiu neví, kam byla jeho rodina odvlečena, ale věří, že je v Berezu.)
+* Claudiu prosil Daniku a Urwina, aby ho pustili do Berezu zachránit rodinu. Když se však minulou noc pokusil tajně odejít, Urwin a roj havranů (**swarm of ravens**) ho zastihli v jižním Svalichském lese a nařídili mu vrátit se do hostince U Modré vody. (Claudiu, frustrovaný a nenávidící se za svou zbabělost a nečinnost, poslechl.)
 
-Claudiu demands that the players rescue his family—and, more quietly, asks that they take him with them when they do. “I ran away once," he says fiercely. “I can’t run away again." (If pressed, Claudiu reluctantly admits that he hasn’t been officially inducted into the Keepers of the Feather, that he’s only fifteen years old, and that although his father Dag has been training him in the use of a shortsword and crossbow, he’s yet to master either.)
+Claudiu žádá, aby hráči jeho rodinu zachránili – a tišeji je prosí, aby ho při tom vzali s sebou. „Jednou jsem utekl,“ řekne zarputile. „Znovu utéct nemůžu.“ (Pokud na něj hráči naléhají, Claudiu neochotně přizná, že nebyl oficiálně přijat mezi Strážce pera, že je mu teprve patnáct let a že ačkoli ho otec Dag cvičí v boji s krátkým mečem a kuší, ještě nezvládl ani jedno.)
 
-***Urwin’s Return.*** Urwin returns within an hour of the players’ arrival, entering through the small southern window in <span class="citation">N2q. Secret Attic (p. 103)</span> in raven form, then assuming human form and descending through <span class="citation">N2p. Master Bedroom (p. 103)</span> to <span class="citation">N2c. Taproom (p. 100)</span>.
+***Urwinův návrat.*** Urwin se vrátí do hodiny od příchodu hráčů; v havraní podobě vletí malým jižním oknem v <span class="citation">N2q. Secret Attic (p. 103)</span>, pak přijme lidskou podobu a sestoupí přes <span class="citation">N2p. Master Bedroom (p. 103)</span> do <span class="citation">N2c. Taproom (p. 100)</span>.
 
-Urwin is grimly pleased to see the players, but clearly frustrated. He can share the following information if asked:
+Urwin je ponuře rád, že hráče vidí, ale je zjevně frustrovaný. Na požádání jim může sdělit následující:
 
-* None of his ravens have been able to catch a glimpse of Berez, which has been swallowed up by an enormous hedge-like structure of vines and thorns hundreds of feet in height.
-* Dozens of swarms of bats have taken up residence in Arasek Stockyard, swarming out every night to fill the streets of Vallaki, with many hanging from roofs or eavesdropping through windows. The bats, which often visit Wachterhaus, are hostile to ravens, forcing Urwin’s raven spies to skirt the town’s walls instead of passing through. (If asked, Urwin can share that the bats appear to sleep in the warehouse to the immediate left of <span class="citation">N6. Coffin Maker’s Shop (p. 116)</span>.)
-* However, last night, one of Urwin’s flocks caught a glimpse of a strange, cloaked individual exiting Wachterhaus from the rear entrance, then vanishing into the town’s alleyways. This individual didn’t match any known descriptions of the Wachter family or its servants, and Urwin isn’t certain who it could be. (Due to the bats’ presence, the ravens weren’t able to see whether the cloaked figure ever returned.)
+* Žádnému z jeho havranů se nepodařilo zahlédnout Berez, který pohltila obrovská stavba připomínající živý plot z úponků a trní, vysoká stovky stop.
+* V Arasekově dvoře se usadily desítky rojů netopýrů, které každou noc vylétají a zaplňují ulice Vallaki; mnozí visí ze střech nebo naslouchají u oken. Netopýři, kteří často navštěvují Wachterhaus, jsou vůči havranům nepřátelští, takže Urwinovi havraní špehové musí obletovat hradby města, místo aby jím prolétali. (Na požádání Urwin sdělí, že netopýři zřejmě spí ve skladišti hned vlevo od <span class="citation">N6. Coffin Maker’s Shop (p. 116)</span>.)
+* Minulou noc však jedno z Urwinových hejn zahlédlo podivnou postavu v plášti, jak vychází zadním vchodem z Wachterhausu a mizí v městských uličkách. Tato postava neodpovídala popisu nikoho z rodiny Wachterových ani jejich služebnictva a Urwin si není jistý, kdo by to mohl být. (Kvůli přítomnosti netopýrů havrani neviděli, zda se postava v plášti vůbec vrátila.)
 
-Urwin is upset at his family’s capture by Baba Lysaga, and frustrated with himself for his inability to help them from Vallaki. “A spymaster with no spies," he growls quietly. “I’m useless to them here—but what more can I do?"
+Urwin je rozrušený zajetím své rodiny Babou Lysagou a sám na sebe rozladěný, že jí z Vallaki nedokáže pomoci. „Mistr špehů bez špehů,“ zavrčí tiše. „Tady jsem jim k ničemu – ale co víc můžu dělat?“
 
-Urwin apologizes for asking the players to aid his family once again, but asks them to rescue them from Baba Lysaga’s clutches. If the players depart for Berez, proceed to [[#T3. The Witch of Berez]].
+Urwin se omluví, že hráče znovu žádá o pomoc pro svou rodinu, ale prosí je, aby ji ze spárů Baby Lysagy zachránili. Pokud se hráči vydají do Berezu, pokračujte k [[#T3. Čarodějnice z Berezu|T3. Čarodějnice z Berezu]].
 
-> [!abstract]+ **Urwin Joins the Party**
-Urwin is surprised if the players invite him to travel to Berez with them, and asks to confer with Danika before doing so. Following a brief, private conversation, he agrees to join the players to rescue his family, then retrieves a shortsword, a heavy crossbow and bolts, and a set of studded leather armor from a chest beneath the bed in <span class="citation">N2p. Master Bedroom (p. 103)</span>.
+> [!abstract]+ **Urwin se přidává k družině**
+Urwin je překvapen, pokud ho hráči pozvou, aby s nimi cestoval do Berezu, a požádá, aby se nejprve mohl poradit s Danikou. Po krátkém soukromém rozhovoru souhlasí, že se k hráčům přidá a zachrání svou rodinu, a pak z truhly pod postelí v <span class="citation">N2p. Master Bedroom (p. 103)</span> vytáhne krátký meč, těžkou kuši se šipkami a koženou zbroj s cvočky.
 
 
 <div class="statblock">
@@ -426,160 +426,160 @@ Urwin is surprised if the players invite him to travel to Berez with them, and a
     <p><strong><em>Shapechange.</em></strong> Urwin polymorphs into a raven-humanoid hybrid or into a raven, or back into his human form. His statistics, other than his size, are the same in each form. Any equipment he is wearing or carrying isn't transformed. He reverts back to his human form if he dies.</p>
 </div>
 
-> [!abstract]+ **The Third Gem**
-> If the players show Urwin the gem they obtained from [[#T1d. The Roc’s Nest]], he assumes that the players recovered it from Berez and asks, awed, how they managed to do so. If the players inform him that this is the third enchanted gem, which was stolen from the winery ten years ago, Urwin is struck speechless and asks, raggedly, to hold and see it. (“Ten years since I left," he mumbles, turning it over in his hands. “Did you know that my sons have never met their grandfather? All for *this*.")
+> [!abstract]+ **Třetí drahokam**
+> Pokud hráči Urwinovi ukážou drahokam, který získali v [[#T1d. Rokovo hnízdo|T1d. Rokovo hnízdo]], předpokládá, že ho hráči získali z Berezu, a ohromeně se zeptá, jak se jim to podařilo. Pokud mu hráči řeknou, že je to třetí očarovaný drahokam, který byl z vinařství ukraden před deseti lety, Urwin oněmí a chraplavě požádá, zda ho může podržet a prohlédnout si ho. („Deset let od chvíle, kdy jsem odešel,“ zamumlá a obrací ho v rukou. „Víte, že moji synové nikdy nepoznali svého dědu? A to všechno kvůli *tomuhle*.“)
 >
-> Urwin pleads with the players to share the gem’s location—and thief, if they know its identity. He is shocked to learn that the gem was hidden at the peak of Mt. Ghakis—but begins laughing with a deep, disbelieving chuckle upon learning that it was taken by the roc of Mt. Ghakis. “Madness," he croaks in bewildered delight, wiping a tear from his eye. “Everything else in the world has gone insane. Why not this?"
-### Vallakovich Manor
-If the players visit <span class="citation">N3. Burgomaster’s Mansion (p. 103)</span>, Victor Vallakovich greets them at the door and ushers them to <span class="citation">N3t. Victor’s Workroom (p. 109)</span> to “talk in private," hissing that “*her* spies could be listening" (referring to Lady Wachter). (If Vargas Vallakovich died in [[Arc R - Trials of the Mountain]], Victor leads the players to <span class="citation">N3l. Library (p. 107)</span>, which he has adopted as his own study since his father’s death.)
+> Urwin hráče úpěnlivě prosí, aby mu prozradili, kde drahokam byl – a kdo je zloděj, pokud to vědí. Je šokován, když se dozví, že drahokam byl ukrytý na vrcholu hory Ghakis – ale když zjistí, že ho vzal rok z hory Ghakis, začne se hluboce a nevěřícně smát. „Šílenství,“ zachraptí v užaslé radosti a utírá si slzu z oka. „Všechno ostatní na světě se zbláznilo. Proč ne tohle?“
+### Vallakovichovo sídlo
+Pokud hráči navštíví <span class="citation">N3. Burgomaster’s Mansion (p. 103)</span>, Victor Vallakovich je přivítá u dveří a odvede je do <span class="citation">N3t. Victor’s Workroom (p. 109)</span>, aby si „promluvili v soukromí“, a sykne, že „*její* špehové by mohli poslouchat“ (myslí tím lady Wachter). (Pokud Vargas Vallakovich zemřel v [[Arc R - Trials of the Mountain|Oblouk R – Zkoušky hory]], odvede Victor hráče do <span class="citation">N3l. Library (p. 107)</span>, kterou si od otcovy smrti zařídil jako vlastní pracovnu.)
 
-> [!abstract]+ **Vargas’s Death**
-> If Vargas Vallakovich died in [[Arc R - Trials of the Mountain]], both Victor and Vargas’s wife, Lydia Petrovna, have struggled to adapt to his death. Although Victor stands to inherit Vargas’s lands and titles when he comes of age—thereby preserving the family’s wealth and status—both Victor and his mother have found it difficult to accustom themselves to a world without Vargas in it. 
+> [!abstract]+ **Vargasova smrt**
+> Pokud Vargas Vallakovich zemřel v [[Arc R - Trials of the Mountain|Oblouk R – Zkoušky hory]], Victor i Vargasova žena Lydia Petrovna se s jeho smrtí jen těžko vyrovnávají. Ačkoli Victor po dosažení dospělosti zdědí Vargasovy pozemky i tituly – a uchová tak bohatství a postavení rodiny –, on i jeho matka si jen obtížně zvykají na svět, v němž Vargas není. 
 >
-> Though Victor bore no great love for his father, and despised him in many respects, Vargas was a constant in his life; “without Father," he can share quietly, “this place feels . . . empty." Meanwhile, Lydia—who once loved Vargas, and did her best to love him as he grew ever-more despotic and permissive of Izek’s cruelty—has largely withdrawn to <span class="citation">N3p. Bridal Gown (p. 108)</span>, reflecting upon the man she married and the monster he became.
+> Ačkoli Victor ke svému otci nechoval velkou lásku a v mnoha ohledech jím pohrdal, byl Vargas v jeho životě stálicí; „bez otce,“ může tiše sdělit, „mi tohle místo připadá… prázdné.“ Lydia – která Vargase kdysi milovala a snažila se ho milovat, i když byl čím dál despotičtější a čím dál víc přehlížel Izekovu krutost – se mezitím z velké části stáhla do <span class="citation">N3p. Bridal Gown (p. 108)</span>, kde přemítá o muži, za kterého se vdala, a o nestvůře, kterou se stal.
 
-Victor can share the following information with the players:
+Victor může hráčům sdělit následující:
 
-* He hasn’t seen Stella in several days. 
-* When he tried to visit Wachterhaus to see her, Lady Wachter’s manservant turned him away.
-* He’s deeply concerned for Stella’s safety, and fears Lady Wachter may have sold her children to Strahd—or worse. (“My father always said she was in league with the Devil," he says darkly. “It looks like he was right.")
+* Stellu neviděl už několik dní. 
+* Když se ji pokusil navštívit ve Wachterhausu, sluha lady Wachter ho odbyl.
+* Hluboce se o Stellu bojí a obává se, že lady Wachter mohla své děti prodat Strahdovi – nebo hůř. („Otec vždycky říkal, že se spolčila s ďáblem,“ řekne temně. „Vypadá to, že měl pravdu.“)
 
-Victor is glad to join the players in their efforts to confront Lady Wachter and find Stella if invited.
-### The Town Square
-If the players visit <span class="citation">N8. Town Square (p. 119)</span>, read:
+Pokud ho hráči pozvou, Victor se k nim rád přidá, aby se postavili lady Wachter a našli Stellu.
+### Náměstí
+Pokud hráči navštíví <span class="citation">N8. Town Square (p. 119)</span>, přečtěte:
 
 <div class="description">
-<p>Proclamations are posted all around the town square. At the north end of the square, the row of stocks holds a reedy, balding man wearing a fisherman’s vest. Two guards holding spears stand beside the stocks.</p>
+<p>Po celém náměstí visí vyhlášky. Na severním konci náměstí drží řada klád hubeného, plešatějícího muže v rybářské vestě. Vedle klád stojí dva strážní s kopími.</p>
 </div>
 
-If the players previously befriended the toymaker Gadof Blinsky, instead read:
+Pokud se hráči dříve spřátelili s hračkářem Gadofem Blinským, přečtěte místo toho:
 
 <div class="description">
-<p>Proclamations are posted all around the town square. At the north end of the square, the row of stocks hold two figures: a reedy, balding man wearing a fisherman’s vest, and a stocky, miserable-looking man wearing a jester’s cap and costume. Two guards holding spears stand beside the stocks.</p>
+<p>Po celém náměstí visí vyhlášky. Na severním konci náměstí drží řada klád dvě postavy: hubeného, plešatějícího muže v rybářské vestě a podsaditého, nešťastně vyhlížejícího muže v šaškovské čapce a kostýmu. Vedle klád stojí dva strážní s kopími.</p>
 </div>
 
-The balding man is the fisherman Bluto Krogarov. The stocky man is Gadof Blinsky.
+Plešatějící muž je rybář Bluto Krogarov. Podsaditý muž je Gadof Blinsky.
 
-> [!lore]+ **The Prisoners in the Stocks**
-> If the players previously befriended him, Gadof Blinsky—who has few other acquaintances—regards them as treasured friends. When Lady Wachter first issued her proclamations warning of the players two days ago, a horrified Blinsky marched to Wachterhaus and pleaded for her to remove them. When Lady Wachter solemnly shared that the players had been banned from Vallaki, Blinsky grew agitated, and was subsequently arrested and placed in the stocks for “trespassing and contempt." (Lady Wachter, who would have preferred to let Blinsky go free, felt the punishment was necessary to prevent Strahd’s emissary from making a meal of him instead.)
+> [!lore]+ **Vězni v kládách**
+> Pokud se s ním hráči dříve spřátelili, považuje je Gadof Blinsky – který má jen málo jiných známých – za drahé přátele. Když lady Wachter před dvěma dny poprvé vydala vyhlášky varující před hráči, zděšený Blinsky napochodoval do Wachterhausu a prosil ji, aby je dala strhnout. Když mu lady Wachter vážně sdělila, že hráči mají do Vallaki zakázaný vstup, Blinsky se rozrušil, a byl proto zatčen a posazen do klády za „neoprávněný vstup a pohrdání“. (Lady Wachter, která by Blinského raději nechala jít, považovala trest za nezbytný, aby si z něj místo toho Strahdův vyslanec neudělal večeři.)
 >
-> When Lady Wachter issued her edict forbidding most Vallakians from venturing outside of the town walls, Bluto marched to the North Gate and demanded that he be allowed to pass in order to continue his livelihood at Lake Zarovich. A brief struggle ensued, after which Bluto was locked in the stocks for “insubordination and disorderly conduct."
+> Když lady Wachter vydala výnos zakazující většině Vallačanů vycházet za městské hradby, Bluto napochodoval k Severní bráně a požadoval, aby ho pustili, aby mohl dál vydělávat na živobytí na jezeře Zarovich. Následovala krátká potyčka, po níž byl Bluto zamčen do klády za „neposlušnost a výtržnictví“.
 
-Each proclamation reads “BEWARE: ARMED AND DANGEROUS. REPORT ANY SIGHTINGS TO THE BURGOMISTRESS," and features a rough sketch and description of the players.
+Na každé vyhlášce stojí „POZOR: OZBROJENI A NEBEZPEČNÍ. KAŽDÉ SPATŘENÍ HLASTE PURKMISTROVÉ“ a je na ní hrubá kresba a popis hráčů.
 
-The two **guards** watching the stocks have no personal enmity toward Blinsky and Bluto, and no great loyalty to Lady Wachter. However, both are reluctant to be disciplined or removed from the guard. More significantly, both fear the rumors they’ve heard of Lady Wachter’s newest guest, who is said amongst the town guard to be an emissary sent from Castle Ravenloft itself.
+Dva strážní (**guards**), kteří hlídají klády, nechovají k Blinskému a Blutovi žádné osobní nepřátelství ani velkou věrnost k lady Wachter. Oba se však zdráhají být potrestáni nebo vyloučeni ze stráže. A co je důležitější, oba se bojí zvěstí, které slyšeli o nejnovějším hostu lady Wachter, o němž se mezi městskou stráží říká, že je to vyslanec poslaný přímo z hradu Ravenloft.
 
-If the players attempt to openly free Blinsky or Bluto from the stocks, the guards protest and ready their arms. The players can convince the guards to stand down on a successful DC 15 Charisma (Persuasion) check or a DC 10 Charisma (Intimidation) check, made with advantage if the players reference Lady Wachter’s proclamations that they are “ARMED AND DANGEROUS." 
+Pokud se hráči pokusí Blinského nebo Bluta z klád otevřeně osvobodit, strážní protestují a připraví zbraně. Hráči mohou strážné přimět, aby ustoupili, pokud uspějí v ověření Charisma (Persuasion) se DC 15 nebo v ověření Charisma (Intimidation) se DC 10, které se provádí s výhodou (advantage), pokud se hráči odvolají na vyhlášky lady Wachter, podle nichž jsou „OZBROJENI A NEBEZPEČNÍ“. 
 
-Otherwise, if the players disregard their orders to stand down, the guards attack any character who attempts to free either man from the stocks, seeking to knock them unconscious and bring them to Wachterhaus for questioning. If one guard is knocked unconscious or killed, the surviving guard surrenders or flees, respectively.
+Jinak, pokud hráči jejich rozkazy, aby ustoupili, nerespektují, strážní zaútočí na každou postavu, která se pokusí kteréhokoli z mužů z klád osvobodit, a snaží se ji omráčit a odvést k výslechu do Wachterhausu. Pokud jeden strážný upadne do bezvědomí, druhý se vzdá; pokud je jeden zabit, druhý uprchne.
 ### Wachterhaus
-If the players visit Wachterhaus, proceed to [[#T5. A Light in the Dark]].
-## T2c. The Tyrant’s Final Trial
-> [!warning]+ **Modified Scene**
-> This scene has been modified since its original publication. It now occurs only if the players have not yet ignited the *Sunsword* by their first night away from Mt. Ghakis after completing [[Arc S - A Sword of Sunlight]]. (Strahd won't willingly leave Castle Ravenloft while the players have an ignited *Sunsword*.)
+Pokud hráči navštíví Wachterhaus, pokračujte k [[#T5. Světlo ve tmě|T5. Světlo ve tmě]].
+## T2c. Tyranova poslední zkouška
+> [!warning]+ **Upravená scéna**
+> Tato scéna byla od původního vydání upravena. Nyní nastane jen tehdy, pokud hráči nezažehli *Sluneční meč* do první noci, kterou stráví mimo horu Ghakis po dokončení [[Arc S - A Sword of Sunlight|Oblouk S – Meč slunečního světla]]. (Strahd dobrovolně neopustí hrad Ravenloft, dokud mají hráči zažehnutý *Sluneční meč*.)
 
-The first night the players spend away from Mt. Ghakis after completing [[Arc S - A Sword of Sunlight]], Strahd scries or tracks them as described in [[Arc R - Trials of the Mountain#R3b. Tyranova první zkouška|Arc R - Trials of the Mountain]]. 
+První noc, kterou hráči stráví mimo horu Ghakis po dokončení [[Arc S - A Sword of Sunlight|Oblouk S – Meč slunečního světla]], je Strahd vyhledá kouzlem nebo vystopuje, jak je popsáno v [[Arc R - Trials of the Mountain#R3b. Tyranova první zkouška|Oblouk R – Zkoušky hory]]. 
 
-Upon locating them, he dismisses Beucephalus into the Ethereal Plane, then attempts to drive the players into the open or obtain an invitation into their resting place, as described in [[Arc R - Trials of the Mountain#Strahdův pozdrav|The Tyrant’s First Trial]]. If he successfully does so, Strahd congratulates the players for avoiding him during their stay on Mt. Ghakis (e.g., due to Soldav’s protective enchantments and the roc’s protection). “Nevertheless," he says coldly, “such cowardice violated the rules of our game—and so I have come to collect your penalty."
+Jakmile je najde, pošle Beucefala do Éterické roviny a pak se pokusí hráče vyhnat do otevřeného prostoru nebo získat pozvání do místa, kde odpočívají, jak je popsáno v [[Arc R - Trials of the Mountain#Strahdův pozdrav|Tyranova první zkouška]]. Pokud se mu to podaří, Strahd hráčům pogratuluje, že se mu během pobytu na hoře Ghakis vyhnuli (např. díky ochranným kouzlům Soldavu a ochraně roka). „Nicméně,“ řekne chladně, „taková zbabělost porušila pravidla naší hry – a tak jsem si přišel vybrat vaši pokutu.“
 
-Strahd informs the players that, for each night they escaped his “game," he will claim one of them as a vampire spawn—tonight. (For example, if the players spent two nights in Soldav and were protected by the roc of Mt. Ghakis for an additional night, Strahd intends to claim three players as vampire spawn tonight.)
+Strahd hráčům oznámí, že za každou noc, kdy unikli jeho „hře“, si jednoho z nich vezme jako upířího zplozence – ještě dnes v noci. (Pokud například hráči strávili dvě noci v Soldavu a další noc je chránil rok z hory Ghakis, hodlá si Strahd dnes v noci vzít tři hráče jako upíří zplozence.)
 
-Strahd then attempts to repeat the voting game described in [[Arc R - Trials of the Mountain#Strahdova hra|Arc R - Trials of the Mountain]], with one change: Each player must vote for a number of victims equal to those Strahd will claim. (For example, if Strahd intends to claim three players as vampire spawn, Strahd commands the players to “pick three among you to join my court this night.")
+Strahd se pak pokusí zopakovat hlasovací hru popsanou v [[Arc R - Trials of the Mountain#Strahdova hra|Oblouk R – Zkoušky hory]] s jednou změnou: každý hráč musí hlasovat pro tolik obětí, kolik si jich Strahd vezme. (Pokud si například Strahd hodlá vzít tři hráče jako upíří zplozence, přikáže hráčům: „Vyberte mezi sebou tři, kteří se k mému dvoru připojí ještě této noci.“)
 
-If the players attack, refuse to play his game, or refuse to allow Strahd to drink from the chosen targets, Strahd attacks, intending to knock the entire party unconscious, then take his chosen targets back to Ravenloft to be turned into vampire spawn.
+Pokud hráči zaútočí, odmítnou hrát jeho hru nebo odmítnou Strahdovi dovolit napít se z vybraných obětí, Strahd zaútočí s úmyslem uvést celou družinu do bezvědomí a pak své vybrané oběti odnést zpět do Ravenloftu, kde z nich udělá upíří zplozence.
 
-In combat, Strahd begins in his **Vampire** phase, rather than his Mage phase, but assumes his Mage phase automatically if his **Vampire** phase is reduced to 155 hit points or less.
+V boji začíná Strahd ve fázi **Upíra** (**Vampire**), nikoli ve fázi Mága, ale automaticky přejde do fáze Mága, jakmile jeho fáze **Upíra** klesne na 155 hit pointů nebo méně.
 
-If the players reveal the *Sunsword*’s hilt to Strahd, he bares his teeth in a cold, mirthless smile. “I see you’ve found half of my brother’s old sword," he says. “I had thought it destroyed long ago, but no matter. Do you mean to enchant me with nostalgia for the past, or do you truly believe that this trinket poses some threat to me?"
+Pokud hráči Strahdovi ukážou jílec *Slunečního meče*, vycení zuby v chladném, bezradostném úsměvu. „Vidím, že jste našli polovinu starého meče mého bratra,“ řekne. „Myslel jsem, že byl dávno zničen, ale na tom nesejde. Chcete mě okouzlit nostalgií po minulosti, nebo opravdu věříte, že mi tahle cetka představuje nějakou hrozbu?“
 
-If the players reduce Strahd's second form to 155 hit points or fewer, he snarls with pain and fury. He then uses his movement and reactions to retreat. Read:
-
-<div class="description">
-<p>Strahd’s body trembles with rage. His batlike nostrils flare, his crimson eyes flashing as wounds across his body start to knit back together.</p>
-<p>"You may think your misguided courage will save you," he hisses. “But as you sleep tonight, do not forget: Your souls are <em>mine</em>—and I shall claim them when I choose.".</p>
-</div>
-
-On his next turn, Strahd uses his ***shapechange*** feature to assume the form of a **bat**. He then retreats into the sky, returning to Castle Ravenloft. 
-
-# T3. The Witch of Berez
-## T3a. Berez Outskirts
-The players’ approach to Berez is largely as described in <span class="citation">Approaching the Ruins (p. 161)</span>. However, revise this area’s description as follows:
+Pokud hráči sníží Strahdovu druhou podobu na 155 hit pointů nebo méně, zavrčí bolestí a zuřivostí. Pak použije svůj pohyb a reakce k ústupu. Přečtěte:
 
 <div class="description">
-<p>The trail hugs the river for several miles. The dirt and grass soon turn to marsh as the trail dissolves into spongy earth pockmarked with stands of tall reeds and pools of stagnant water. A thick shroud of fog covers all.</p>
-<p>Past the trail’s end, an enormous shadow rises within the fog: a mass of vines, thorns, and branches more than two hundred feet in height. The structure sprawls a half-mile wide and a half-mile deep, its southeastern edge hugging the river as it flows sluggishly through the basin. A tall, gaping hole thirty feet wide and thirty feet tall stands at its northeastern corner, the trail vanishing into its darkened depths.</p>
+<p>Strahdovo tělo se chvěje vztekem. Jeho netopýří chřípí se rozšíří a karmínové oči zablýsknou, zatímco se mu rány po celém těle začínají znovu zacelovat.</p>
+<p>„Možná si myslíte, že vás vaše pomýlená odvaha zachrání,“ zasyčí. „Ale až dnes v noci budete spát, nezapomeňte: vaše duše jsou <em>moje</em> – a já si je vezmu, kdy se mi zachce.“</p>
 </div>
 
-The structure is a giant hedge maze created by Baba Lysaga’s _mirage arcane_. To prepare for the players’ arrival, Baba Lysaga has overlaid the swamp with six identical _mirage arcane_ spells. (A player must successfully cast _dispel magic_ six consecutive times to dispel all six _mirage arcane_ spells.)
+Ve svém dalším tahu použije Strahd svou schopnost ***shapechange***, aby přijal podobu netopýra (**bat**). Pak ustoupí do nebe a vrátí se na hrad Ravenloft. 
 
-Baba Lysaga has also placed a _programmed illusion_ spell covering the thirty-foot hole that serves as the maze’s entrance. The first time the players enter the maze, the _programmed illusion_ activates, echoing across all of Berez. Read:
+# T3. Čarodějnice z Berezu
+## T3a. Okraj Berezu
+Přiblížení hráčů k Berezu do značné míry odpovídá popisu v <span class="citation">Approaching the Ruins (p. 161)</span>. Popis této oblasti však upravte takto:
 
 <div class="description">
-<p>A bright flash of sickly green light fills the air, casting harsh shadows across the thorny walls. As it does, a woman’s deep cackle rings through the air, echoing like thunder through the fog.</p>
-<p>"Welcome, brave heroes!" the woman’s voice jeers, her voice ringing across the swamp. “I’m so glad that you’ve decided to play my little game. The rules are simple: You have one hour to find me. Each time an hour passes, I’ll rip the wings off of one of your feathered friends. Don’t worry, though; to ensure the little dears don’t bleed out, I’ll make sure to cauterize their wounds—with <em>molten silver</em>."</p>
-<p>Another cackle rings through the air, seeming to come from every direction at once. “Your time begins—<em>now</em>.
+<p>Stezka se několik mil drží řeky. Hlína a tráva se brzy mění v močál a stezka se rozplývá v houbovitou půdu posetou trsy vysokého rákosí a tůněmi stojaté vody. Vše halí hustý příkrov mlhy.</p>
+<p>Za koncem stezky se v mlze tyčí obrovský stín: masa úponků, trní a větví, vysoká přes dvě stě stop. Stavba se rozkládá půl míle do šířky i do hloubky a její jihovýchodní okraj se tiskne k řece, která se líně vleče kotlinou. V jejím severovýchodním rohu zeje vysoký otvor, třicet stop široký a třicet stop vysoký, a stezka mizí v jeho temných hlubinách.</p>
 </div>
 
-Beyond the entrance, the hedge maze splits into two corridors: one that runs westward, and one that runs southward.
+Stavba je obří živý labyrint, který vytvořilo kouzlo _mirage arcane_ Baby Lysagy. Na příchod hráčů se Baba Lysaga připravila tak, že bažinu překryla šesti totožnými kouzly _mirage arcane_. (Aby hráč rozptýlil všech šest kouzel _mirage arcane_, musí úspěšně seslat _dispel magic_ šestkrát po sobě.)
 
-* The westward passage leads to [[#T3b. Northern Cottages]]
-* The southward passage leads to [[#T3c. Southern Cottages]].)
+Baba Lysaga také umístila kouzlo _programmed illusion_, které zakrývá třicetistopý otvor sloužící jako vchod do labyrintu. Když hráči do labyrintu poprvé vstoupí, _programmed illusion_ se spustí a ozvěna se nese celým Berezem. Přečtěte:
+
+<div class="description">
+<p>Vzduch zaplní jasný záblesk chorobně zeleného světla a vrhne ostré stíny na trnité stěny. Vzápětí se vzduchem rozlehne hluboký ženský chechot a duní mlhou jako hrom.</p>
+<p>„Vítejte, stateční hrdinové!“ posmívá se ženský hlas, který se rozléhá bažinou. „Jsem tak ráda, že jste se rozhodli hrát mou malou hru. Pravidla jsou prostá: máte jednu hodinu, abyste mě našli. Pokaždé, když uplyne hodina, vyrvu křídla jednomu z vašich opeřených přátel. Ale nebojte se; aby ti drobečkové nevykrváceli, postarám se, abych jim rány vypálila – <em>roztaveným stříbrem</em>.“</p>
+<p>Vzduchem se rozlehne další chechot, jako by přicházel ze všech stran najednou. „Váš čas začíná – <em>teď</em>.“
+</div>
+
+Za vchodem se živý labyrint dělí na dvě chodby: jednu, která vede na západ, a druhou, která vede na jih.
+
+* Západní chodba vede k [[#T3b. Severní chalupy|T3b. Severní chalupy]]
+* Jižní chodba vede k [[#T3c. Jižní chalupy|T3c. Jižní chalupy]].)
 
 ![[Berez_Dungeon.png]]
 
-> [!info]+ **The Hedge Maze**
-> The hedge maze has ten “rooms," as shown on the map above: 
+> [!info]+ **Živý labyrint**
+> Živý labyrint má deset „místností“, jak ukazuje mapa výše: 
 >
-> * [[#T3d. Town Green]], comprising the town green between <span class="citation">U1. Abandoned Cottages (p. 162)</span> (north cottages) and <span class="citation">U1. Abandoned Cottages (p. 162)</span> (south cottages))
-> * [[#T3b. Northern Cottages]], comprising <span class="citation">U1. Abandoned Cottages (p. 162)</span> (north cottages) 
-> * [[#T3c. Southern Cottages]], comprising <span class="citation">U1. Abandoned Cottages (p. 162)</span> (south cottages) 
-> * [[#T3e. Churchyard]], comprising <span class="citation">U4. Churchyard (p. 164)</span>
-> * [[#T3f. Marina’s Monument]], comprising <span class="citation">U5. Marina’s Monument (p. 164)</span>
-> * [[#T3h. Goat Pen]], comprising <span class="citation">U2. Ulrich Mansion (p. 162)</span> (goat pen only)
-> * [[#T3g. Manor Cellar]], comprising <span class="citation">U2. Ulrich Mansion (p. 162)</span> (cellar only)
-> * [[#T3i. Garden]], comprising <span class="citation">U2. Ulrich Mansion (p. 162)</span> (garden only)
-> * [[#T3j. Ulrich Manor]], comprising <span class="citation">U2. Ulrich Mansion (p. 162)</span> (mansion only)
-> * [[#T3k. Baba Lysaga’s Hut]], comprising <span class="citation">U3. Baba Lysaga’s Hut (p. 163)</span>
+> * [[#T3d. Obecní louka|T3d. Obecní louka]], zahrnující obecní louku mezi <span class="citation">U1. Abandoned Cottages (p. 162)</span> (severní chalupy) a <span class="citation">U1. Abandoned Cottages (p. 162)</span> (jižní chalupy))
+> * [[#T3b. Severní chalupy|T3b. Severní chalupy]], zahrnující <span class="citation">U1. Abandoned Cottages (p. 162)</span> (severní chalupy) 
+> * [[#T3c. Jižní chalupy|T3c. Jižní chalupy]], zahrnující <span class="citation">U1. Abandoned Cottages (p. 162)</span> (jižní chalupy) 
+> * [[#T3e. Hřbitov|T3e. Hřbitov]], zahrnující <span class="citation">U4. Churchyard (p. 164)</span>
+> * [[#T3f. Marinin památník|T3f. Marinin památník]], zahrnující <span class="citation">U5. Marina’s Monument (p. 164)</span>
+> * [[#T3h. Kozí ohrada|T3h. Kozí ohrada]], zahrnující <span class="citation">U2. Ulrich Mansion (p. 162)</span> (jen kozí ohradu)
+> * [[#T3g. Sklep sídla|T3g. Sklep sídla]], zahrnující <span class="citation">U2. Ulrich Mansion (p. 162)</span> (jen sklep)
+> * [[#T3i. Zahrada|T3i. Zahrada]], zahrnující <span class="citation">U2. Ulrich Mansion (p. 162)</span> (jen zahradu)
+> * [[#T3j. Ulrichovo sídlo|T3j. Ulrichovo sídlo]], zahrnující <span class="citation">U2. Ulrich Mansion (p. 162)</span> (jen sídlo)
+> * [[#T3k. Chýše Baby Lysagy|T3k. Chýše Baby Lysagy]], zahrnující <span class="citation">U3. Baba Lysaga’s Hut (p. 163)</span>
 >
-> The hedge maze’s walls and ceilings are each one hundred feet thick, and each room is one hundred feet high. Each five-foot-square segment of a wall or ceiling has AC 15, 20 hit points, and immunity to poison and psychic damage.
+> Stěny i stropy živého labyrintu jsou silné sto stop a každá místnost je sto stop vysoká. Každý pětistopý čtvercový úsek stěny či stropu má AC 15, 20 hit pointů a imunitu vůči poison a psychic damage.
 >
-> All corridors through the maze are ten feet wide, winding their way through the walls to break lines of sight.
+> Všechny chodby labyrintem jsou deset stop široké a vinou se stěnami tak, aby přerušovaly přímou viditelnost.
 
-> [!info]+ **Light in the Maze**
-> Except in [[#T3k. Baba Lysaga’s Hut]], no natural or artificial light illuminates the interior of the hedge maze, leaving all rooms in darkness unless illuminated by the players.
-## T3b. Northern Cottages
-This area is largely as described in <span class="citation">U1. Abandoned Cottages (p. 162)</span> (north cottages). However, two **greater strix** hang from the ceiling above the cottages. When the players enter, the strix descend upon the players and attack, releasing a pair of shrill, piercing shrieks.
+> [!info]+ **Světlo v labyrintu**
+> Kromě [[#T3k. Chýše Baby Lysagy|T3k. Chýše Baby Lysagy]] neosvětluje vnitřek živého labyrintu žádné přirozené ani umělé světlo, takže všechny místnosti jsou ve tmě, pokud je hráči neosvětlí.
+## T3b. Severní chalupy
+Tato oblast do značné míry odpovídá popisu v <span class="citation">U1. Abandoned Cottages (p. 162)</span> (severní chalupy). Ze stropu nad chalupami však visí dvě velké strigy (**greater strix**). Když hráči vstoupí, strigy se na ně snesou a zaútočí za doprovodu dvojice pronikavých, uši rvoucích skřeků.
 
-> [!combat]- **Combat - The Northern Cottages**  
-> **Combat Level**: Mild
-> **Expected Character Level**: 9
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
-> **Expected HP Consumption:** 4%
+> [!combat]- **Boj – Severní chalupy**  
+> **Úroveň boje**: Mírný
+> **Očekávaná úroveň postav**: 9
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Očekávaná ztráta HP:** 4 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Greater Strix | 1 | 2 | 2 | 2 |
 
 
-Three ten-foot-wide passages lead from this chamber:
+Z této komnaty vedou tři deset stop široké chodby:
 
-* One to the northeast, which leads to [[#T3a. Berez Outskirts]]
-* One along the southeast wall, which leads to [[#T3d. Town Green]]
-* One to the southwest, which leads to [[#T3e. Churchyard]]
-## T3c. Southern Cottages
-This area is largely as described in <span class="citation">U1. Abandoned Cottages (p. 162)</span> (south cottages). However, if they weren’t killed in [[Arc Q - A Shining Beacon]], two **Barovian hexwitches** and two **Barovian bogwitches**, as described in [[Arc P - Ravenloft Heist#P9c. Komnata kotle|Arc P - Ravenloft Heist]], lurk in four cottages flanking the road. If she’s still alive, Wensencia and her undead **dire wolf**, as described in [[Arc M - The Dragon's Manor#Čarodějnice na sklizni|The Witch's Harvest]], lurk in a fifth cottage. The witches emerge and attack any players who pass between or enter the cottages.
+* Jedna na severovýchod, která vede k [[#T3a. Okraj Berezu|T3a. Okraj Berezu]]
+* Jedna podél jihovýchodní stěny, která vede k [[#T3d. Obecní louka|T3d. Obecní louka]]
+* Jedna na jihozápad, která vede k [[#T3e. Hřbitov|T3e. Hřbitov]]
+## T3c. Jižní chalupy
+Tato oblast do značné míry odpovídá popisu v <span class="citation">U1. Abandoned Cottages (p. 162)</span> (jižní chalupy). Pokud však nebyly zabity v [[Arc Q - A Shining Beacon|Oblouk Q – Zářící maják]], číhají ve čtyřech chalupách lemujících cestu dvě barovské kletbářky (**Barovian hexwitches**) a dvě močálové čarodějnice (**Barovian bogwitches**), jak jsou popsány v [[Arc P - Ravenloft Heist#P9c. Komnata kotle|Oblouk P – Loupež v Ravenloftu]]. Pokud je stále naživu, číhá v páté chalupě Wensencia se svým nemrtvým obřím vlkem (**dire wolf**), jak jsou popsáni v [[Arc M - The Dragon's Manor#Čarodějnice na sklizni|Čarodějnická sklizeň]]. Čarodějnice vyrazí ven a zaútočí na všechny hráče, kteří projdou mezi chalupami nebo do nich vstoupí.
 
-> [!combat]- **Combat - The Southern Cottages**  
-> **Combat Level**: Mild
-> **Expected Character Level**: 9
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
-> **Expected HP Consumption:** 8%
+> [!combat]- **Boj – Jižní chalupy**  
+> **Úroveň boje**: Mírný
+> **Očekávaná úroveň postav**: 9
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Očekávaná ztráta HP:** 8 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Barovian Bogwitch | 2 | 2 | 2 | 3 |
 > | Barovian Hexwitch | 0 | 1 | 2 | 2 |
@@ -587,440 +587,440 @@ This area is largely as described in <span class="citation">U1. Abandoned Cottag
 > | Wensencia | 1 | 1 | 1 | 1 |
 
 
-Three ten-foot-wide passages lead from this chamber:
+Z této komnaty vedou tři deset stop široké chodby:
 
-* One to the northwest, which leads to [[#T3d. Town Green]]
-* One to the north, which leads to [[#T3a. Berez Outskirts]]
-* One to the southwest, which leads to [[#T3h. Goat Pen]]
+* Jedna na severozápad, která vede k [[#T3d. Obecní louka|T3d. Obecní louka]]
+* Jedna na sever, která vede k [[#T3a. Okraj Berezu|T3a. Okraj Berezu]]
+* Jedna na jihozápad, která vede k [[#T3h. Kozí ohrada|T3h. Kozí ohrada]]
 
-## T3d. Town Green
-When the players enter this area, read:
-
-<div class="description">
-<p>A dark, gloomy fen stretches hundreds of feet into the darkness.</p>
-</div>
-
-This room is filled by a marsh of stagnant water two feet deep. The water is difficult terrain.
-
-Seven bloated, distended human corpses float in the darkened mire, with six spread in a circle around the edges of the room and a seventh placed in the room’s center. One corpse lies fifty feet from the corridor leading to [[#T3b. Northern Cottages]], while another lies fifty feet from the corridor leading to [[#T3c. Southern Cottages]]. If the players’ light source or darkvision illuminates one of these corpses, read:
+## T3d. Obecní louka
+Když hráči vstoupí do této oblasti, přečtěte:
 
 <div class="description">
-<p>Fifty feet away, something floats in the fetid water.</p>
+<p>Do tmy se na stovky stop táhne temné, ponuré slatiniště.</p>
 </div>
 
-If the players approach any of the corpses, read:
+Tuto místnost vyplňuje močál stojaté vody, dvě stopy hluboký. Voda je obtížný terén (difficult terrain).
+
+V potemnělé bažině se vznáší sedm nafouklých, zduřelých lidských mrtvol; šest z nich je rozmístěno v kruhu po okrajích místnosti a sedmá uprostřed. Jedna mrtvola leží padesát stop od chodby vedoucí k [[#T3b. Severní chalupy|T3b. Severní chalupy]] a další padesát stop od chodby vedoucí k [[#T3c. Jižní chalupy|T3c. Jižní chalupy]]. Pokud zdroj světla hráčů nebo jejich darkvision některou z těchto mrtvol osvětlí, přečtěte:
 
 <div class="description">
-<p>Just beneath the water’s surface floats a human corpse, its stomach bloated and gray flesh distended. Its glassy eyes stare unblinkingly through the still water.</p>
+<p>Padesát stop od vás se v páchnoucí vodě něco vznáší.</p>
 </div>
 
-Each **walking corpse** is largely as described in <span class="citation">U5. Marina’s Monument, Fortunes of Ravenloft (p. 165)</span>. However, rather than a **commoner**’s ***club*** action, each corpse gains the following action:
+Pokud se hráči k některé z mrtvol přiblíží, přečtěte:
+
+<div class="description">
+<p>Těsně pod hladinou se vznáší lidská mrtvola s nafouklým břichem a zduřelým šedým masem. Její skelné oči nemrkavě zírají stojatou vodou.</p>
+</div>
+
+Každá chodící mrtvola (**walking corpse**) do značné míry odpovídá popisu v <span class="citation">U5. Marina’s Monument, Fortunes of Ravenloft (p. 165)</span>. Místo akce ***club*** prostého občana (**commoner**) však každá mrtvola získá následující akci:
 
 * ***Slam.*** *Melee Attack Roll:* +2, reach 5 ft. *Hit:* 1 bludgeoning damage, and the target is grappled.
 
-A walking corpse rises from the mire and attacks if touched, or if the players attempt to move past it. In combat, a walking corpse first attempts to grapple a target using its ***slam***, then attempts to drown the grappled target by shoving it prone beneath the swamp’s waters.
+Chodící mrtvola se z bažiny zvedne a zaútočí, pokud se jí někdo dotkne nebo pokud se kolem ní hráči pokusí projít. V boji se chodící mrtvola nejprve pokusí cíl uchvátit svým ***slam*** a pak se uchvácený cíl pokusí utopit tím, že ho srazí k zemi (prone) pod hladinu bažiny.
 
-The sounds of combat awaken any other walking corpses within the room. Once awakened, each walking corpse arises and lurches toward the players, converging on the players’ location by sound five rounds later. When they do, read the text described in <span class="citation">U5. Marina’s Monument, Fortunes of Ravenloft (p. 165)</span>.
+Zvuky boje probudí všechny ostatní chodící mrtvoly v místnosti. Jakmile se probudí, každá chodící mrtvola vstane a vrávorá k hráčům; po zvuku se k místu, kde jsou hráči, sbíhají a dorazí o pět kol později. Až se tak stane, přečtěte text popsaný v <span class="citation">U5. Marina’s Monument, Fortunes of Ravenloft (p. 165)</span>.
 
-> [!combat]- **Combat - The Town Green**  
-> **Combat Level**: Mild (first phase), Bruising (second phase)
-> **Expected Character Level**: 9
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
-> **Expected HP Consumption:** 30%
+> [!combat]- **Boj – Obecní louka**  
+> **Úroveň boje**: Mírný (první fáze), Bolestivý (druhá fáze)
+> **Očekávaná úroveň postav**: 9
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Očekávaná ztráta HP:** 30 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Walking Corpses | 5 | 6 | 7 | 8 |
 
-Two ten-foot-wide passages lead from this chamber:
+Z této komnaty vedou dvě deset stop široké chodby:
 
-* One to the northwest, which leads to [[#T3b. Northern Cottages]]
-* One to the southeast, which leads to [[#T3c. Southern Cottages]]
-## T3e. Churchyard
-This area is largely as described in <span class="citation">U4. Churchyard</span>. However, add the following to the end of this area’s description:
+* Jedna na severozápad, která vede k [[#T3b. Severní chalupy|T3b. Severní chalupy]]
+* Jedna na jihovýchod, která vede k [[#T3c. Jižní chalupy|T3c. Jižní chalupy]]
+## T3e. Hřbitov
+Tato oblast do značné míry odpovídá popisu v <span class="citation">U4. Churchyard</span>. Na konec popisu této oblasti však doplňte:
 
 <div class="description">
-<p>Three flickering lights bob between the graves.</p>
+<p>Mezi hroby poskakují tři mihotavá světla.</p>
 </div>
 
-The three lights are **will-o’-wisps**. A player who scrutinizes the lights from a distance and succeeds on a DC 10 Wisdom (Perception) check discerns that the lights aren’t being carried, but are hovering in the air.
+Ta tři světla jsou bludičky (**will-o’-wisps**). Hráč, který si světla zdálky pozorně prohlédne a uspěje v ověření Wisdom (Perception) se DC 10, rozezná, že světla nikdo nenese, ale vznášejí se ve vzduchu.
 
-If the wisps detect the players, they turn invisible using their ***invisibility*** feature, take the Hide action, and attack when the players seem most vulnerable (but before the players depart this area). The players can attempt to sneak past the wisps, succeeding with a successful group DC 13 Dexterity (Stealth) check.
+Pokud bludičky hráče odhalí, zneviditelní se svou vlastností ***invisibility***, provedou akci Hide a zaútočí, když se hráči zdají nejzranitelnější (ale dřív, než hráči tuto oblast opustí). Hráči se mohou pokusit kolem bludiček proplížit; uspějí, pokud uspějí ve skupinovém ověření Dexterity (Stealth) se DC 13.
 
-> [!combat]- **Combat - The Churchyard**  
-> **Combat Level**: Mild
-> **Expected Character Level**: 9
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
-> **Expected HP Consumption:** 6%
+> [!combat]- **Boj – Hřbitov**  
+> **Úroveň boje**: Mírný
+> **Očekávaná úroveň postav**: 9
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Očekávaná ztráta HP:** 6 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Will-o'-Wisp | 2 | 3 | 3 | 4 |
 
-Three ten-foot-wide passages lead from this chamber:
+Z této komnaty vedou tři deset stop široké chodby:
 
-* One to the north, which leads to [[#T3b. Northern Cottages]]
-* One to the south, which leads to [[#T3g. Manor Cellar]]
-* One to the southwest, which leads to [[#T3f. Marina’s Monument]]. (A faint golden glow emanates from this passage.)
-## T3f. Marina’s Monument
-This area is largely as described in <span class="citation">U5. Marina’s Monument (p. 164)</span>. However, modify this area’s description as follows:
+* Jedna na sever, která vede k [[#T3b. Severní chalupy|T3b. Severní chalupy]]
+* Jedna na jih, která vede k [[#T3g. Sklep sídla|T3g. Sklep sídla]]
+* Jedna na jihozápad, která vede k [[#T3f. Marinin památník|T3f. Marinin památník]]. (Z této chodby vychází slabá zlatá záře.)
+## T3f. Marinin památník
+Tato oblast do značné míry odpovídá popisu v <span class="citation">U5. Marina’s Monument (p. 164)</span>. Popis této oblasti však upravte takto:
 
 <div class="description">
-<p>Hidden by the fog and elevated a few feet above the surrounding marsh is a raised plot of land, barely ten feet on a side, enclosed by a disintegrating iron fence. In the center of the plot is a stone monument.</p>
-<p>An ethereal, golden figure kneels before the monument.</p>
+<p>Skrytý v mlze a vyvýšený o několik stop nad okolní močál leží vyvýšený kousek půdy, sotva deset stop na každou stranu, obehnaný rozpadajícím se železným plotem. Uprostřed pozemku stojí kamenný památník.</p>
+<p>Před památníkem klečí éterická zlatá postava.</p>
 </div>
 
 ![[Marina's Monument.png]]
-<span class="credit">"Marina's Monument" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+<span class="credit">„Marinin památník“ – autor: Caleb Cleveland. Podpořte ho na <a href="https://patreon.com/calebisdrawing/">Patreonu!</a></span>
 
-The golden figure is the spirit of Sergei von Zarovich (use the statistics of a **phantom warrior**). 
+Zlatá postava je duch Sergeie von Zarovich (použijte statistiky přízračného válečníka (**phantom warrior**)). 
 
 
-> [!lore]+ **Sergei’s Spirit**
-> When Strahd killed him at his wedding nearly four centuries ago, Sergei’s ghost awoke to find itself entrapped within the Mists, unable to pass on to the afterlife. As the Mists’ first ghost, Sergei has learned how to avoid the cycles of reincarnation that return Barovia’s souls to their next lives. Although Strahd has long searched for his soul, Sergei has also learned how to hide himself away from his brother’s eyes, too fearful—and ashamed—to allow Strahd to find him.
+> [!lore]+ **Sergeiův duch**
+> Když ho Strahd téměř před čtyřmi stoletími zabil na jeho svatbě, Sergeiův duch se probudil a zjistil, že je uvězněn v Mlhách a nemůže odejít na onen svět. Jako první duch Mlh se Sergei naučil vyhýbat se kolům převtělování, která vracejí duše Barovie do jejich dalších životů. Ačkoli Strahd jeho duši dlouho hledal, Sergei se také naučil skrývat se před bratrovýma očima, příliš vyděšený – a zahanbený –, než aby Strahdovi dovolil, aby ho našel.
 >
-> Sergei fears what Strahd has become—but, more importantly, loathes himself for his failure to see the darkness growing in Strahd’s heart, as well as his own failure to protect Tatyana from Strahd’s assault. He blames himself for Strahd’s fall from grace and for Tatyana’s death at Strahd’s hands; had he not taunted Strahd with their romance, or even departed his position as Moste High Priest of the Morninglord’s Church, Sergei believes, all this tragedy may have been avoided.
+> Sergei se bojí toho, čím se Strahd stal – ale ještě víc se nenávidí za to, že neviděl temnotu, která rostla ve Strahdově srdci, a že nedokázal ochránit Tatyanu před Strahdovým útokem. Viní sám sebe ze Strahdova pádu i z Tatyaniny smrti Strahdovou rukou; kdyby Strahda nedráždil svou romancí, nebo kdyby se dokonce nevzdal postavení Nejvyššího velekněze církve Jitřního pána, věří Sergei, mohlo se celé této tragédii předejít.
 >
-> When Tatyana first reincarnated as Marina in the village of Berez, Sergei believed that she offered him a chance at redemption. It was Sergei, unknowingly guided by the Dark Powers’ whispers, who visited Burgomaster Lazlo Ulrich and Brother Grigor in their dreams to warn them of Strahd’s nightly visits. Unfortunately for Sergei, Lazlo and Grigo slew Marina as described in <span class="citation">Chapter 10: The Ruins of Berez (p. 161)</span>, rather than spiriting her away as Sergei had hoped.
+> Když se Tatyana poprvé převtělila jako Marina ve vesnici Berez, Sergei věřil, že mu nabízí šanci na vykoupení. Byl to Sergei, nevědomky vedený šepotem Temných mocností, kdo navštívil purkmistra Lazla Ulricha a bratra Grigora v jejich snech, aby je varoval před Strahdovými nočními návštěvami. Bohužel pro Sergeie Lazlo a Grigor Marinu zabili, jak je popsáno v <span class="citation">Chapter 10: The Ruins of Berez (p. 161)</span>, místo aby ji odvedli do bezpečí, jak Sergei doufal.
 >
-> Today, Sergei generally conceals himself near the border of the Deep Ethereal, so as to avoid the watchful eyes of Strahd’s **nightmare** and ghostly servants. However, he occasionally dares to visit Marina’s Monument, where he pays his respects to the woman he failed to save, and the woman his actions condemned. Sergei dreads the day that he might encounter Tatyana’s soul again—and hopes fervently that day will never come.
+> Dnes se Sergei obvykle skrývá u hranice Deep Ethereal, aby se vyhnul bdělým očím Strahdovy můry (**nightmare**) a jeho přízračných služebníků. Občas se však odváží navštívit Marinin památník, kde vzdává úctu ženě, kterou nedokázal zachránit, a ženě, kterou jeho činy odsoudily. Sergei se děsí dne, kdy by mohl znovu narazit na Tatyaninu duši – a vroucně doufá, že ten den nikdy nenastane.
 
 
 ![[Sergei.png]]
-<span class="credit">"Sergei von Zarovich" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+<span class="credit">„Sergei von Zarovich“ – autor: Caleb Cleveland. Podpořte ho na <a href="https://patreon.com/calebisdrawing/">Patreonu!</a></span>
 
-### Sergei’s Surprise
-If the players draw Sergei’s attention, or otherwise fail to conceal their entry to this area, read:
-
-<div class="description">
-<p>The golden figure turns, revealing the familiar face of Strahd von Zarovich—but softer, younger, and worn with grief.</p>
-</div>
-
-If Ireena is present, add:
+### Sergeiovo překvapení
+Pokud hráči upoutají Sergeiovu pozornost nebo jinak nedokážou svůj vstup do této oblasti utajit, přečtěte:
 
 <div class="description">
-<p>The figure’s eyes fall upon Ireena’s face, and his eyes widen. With a quiet, terrified gasp, he whirls away—and vanishes from sight.</p>
+<p>Zlatá postava se otočí a odhalí povědomou tvář Strahda von Zarovich – ale jemnější, mladší a poznamenanou žalem.</p>
 </div>
 
-If Ireena is not present, instead add:
+Pokud je přítomna Ireena, doplňte:
 
 <div class="description">
-<p>The figure rocks to his feet, his face paling. With a startled gasp, he steps back—and vanishes from sight.</p>
+<p>Oči postavy padnou na Ireeninu tvář a rozšíří se. S tichým, vyděšeným zalapáním po dechu se postava prudce odvrátí – a zmizí z dohledu.</p>
 </div>
 
-Sergei, who has used his ***etherealness*** feature to escape into the Ethereal Plane, lingers in the Border Ethereal to watch the players. The players can convince Sergei to return to the Material Plane by succeeding on a DC 15 Charisma (Persuasion) check, made with advantage if the players call him by name. The check succeeds automatically if Ireena calls for Sergei, or if the players show Sergei the hilt of the *Sunsword*.
+Pokud Ireena přítomna není, doplňte místo toho:
 
-> [!abstract]+ **Sergei’s Aid**
-> If he sees Ireena depart this area, Sergei follows her in the Ethereal Plane while she remains in Berez, yearning to hear her voice but terrified of revealing himself to her. (Sergei doesn’t follow Ireena if she leaves Berez.)
+<div class="description">
+<p>Postava se zvedne na nohy a zbledne. S polekaným zalapáním po dechu ustoupí – a zmizí z dohledu.</p>
+</div>
+
+Sergei, který svou vlastností ***etherealness*** unikl do Éterické roviny, setrvává v Border Ethereal a hráče pozoruje. Hráči mohou Sergeie přesvědčit, aby se vrátil na Materiální rovinu, pokud uspějí v ověření Charisma (Persuasion) se DC 15, které se provádí s výhodou (advantage), pokud ho hráči oslovují jménem. Ověření uspěje automaticky, pokud Sergeie zavolá Ireena nebo pokud hráči Sergeiovi ukážou jílec *Slunečního meče*.
+
+> [!abstract]+ **Sergeiova pomoc**
+> Pokud Sergei uvidí, že Ireena tuto oblast opouští, následuje ji v Éterické rovině, dokud zůstává v Berezu; touží slyšet její hlas, ale děsí se, že by se jí odhalil. (Sergei Ireenu nenásleduje, pokud Berez opustí.)
 >
-> If Sergei believes Ireena to be in danger while she remains in Berez, he uses his ***etherealness*** feature to enter the Material Plane and aid her. Once Ireena is safe, he moves to return to the Ethereal Plane unless the players convince him to stay, as described above.
+> Pokud Sergei věří, že je Ireena v nebezpečí, dokud zůstává v Berezu, použije svou vlastnost ***etherealness***, aby vstoupil na Materiální rovinu a pomohl jí. Jakmile je Ireena v bezpečí, chystá se vrátit do Éterické roviny, pokud ho hráči nepřesvědčí, aby zůstal, jak je popsáno výše.
 
-If the players approach Marina’s Monument, read:
-
-<div class="description">
-<p>The stone monument is carved in the likeness of a kneeling peasant girl clutching a rose. Although her features are gray and weatherworn, she bears a striking resemblance to Ireena Kolyana.</p>
-<p>Carved into the monument's base is an epitaph: <em>Marina, Taken by the Mists</em>.</p>
-</div>
-
-### Speaking with Sergei
-If the players successfully convince Sergei to return to the Material Plane, read:
+Pokud se hráči přiblíží k Marinině památníku, přečtěte:
 
 <div class="description">
-<p>Motes of golden light glimmer in the air—then resolve once more into the figure’s form.</p>
-<p>When he speaks, his voice is soft and gentle, though choked with quiet grief. “Hello," he says.</p>
+<p>Kamenný památník je vytesán v podobě klečící selské dívky, která svírá růži. Ačkoli jsou její rysy šedé a ohlodané počasím, nápadně se podobá Ireeně Kolyaně.</p>
+<p>Do podstavce památníku je vytesán epitaf: <em>Marina, odňatá Mlhami</em>.</p>
 </div>
 
-> [!info]+ **Sergei’s Grief**
-> While Ireena is present, Sergei does his best to avoid meeting her eyes, cringing away every time he does so. A player who succeeds on a DC 12 Wisdom (Insight) check discerns that Sergei feels a deep sense of shame toward her—one bordering on terror.
+### Rozhovor se Sergeiem
+Pokud hráči Sergeie úspěšně přesvědčí, aby se vrátil na Materiální rovinu, přečtěte:
 
-Upon returning to the Material Plane, Sergei is willing to share the following information with the players:
+<div class="description">
+<p>Ve vzduchu se zatřpytí zrnka zlatého světla – a pak se znovu spojí v postavu.</p>
+<p>Když promluví, jeho hlas je tichý a laskavý, přestože ho dusí tichý žal. „Zdravím vás,“ řekne.</p>
+</div>
 
-* He is Sergei von Zarovich, the younger brother of Strahd von Zarovich.
-* The monument, which is called Marina’s Monument, was erected by Strahd three-and-a-half centuries ago, shortly after the destruction of Berez in a terrible flood. 
-* Strahd raised the monument to honor the memory of a woman named Marina Ulrich, the daughter of the local burgomaster. 
-* Marina was slain by her father, Burgomaster Lazlo Ulrich, and a priest of the Morninglord called Brother Grigor, as described in <span class="citation">Chapter 10: The Ruins of Berez (p. 161)</span>. (A player with a passive Wisdom (Insight) score of 13 or more notices that Sergei’s spirit seems to bite his tongue before speaking further, and that he seems ashamed to speak further on the matter.)
+> [!info]+ **Sergeiův žal**
+> Dokud je Ireena přítomna, Sergei se ze všech sil vyhýbá jejímu pohledu a pokaždé, když se jejich oči setkají, ucukne. Hráč, který uspěje v ověření Wisdom (Insight) se DC 12, rozpozná, že Sergei k ní cítí hluboký stud – hraničící s hrůzou.
 
-The players can convince Sergei to elaborate on his role in Marina’s death by succeeding on a DC 15 Charisma (Persuasion) check, made with advantage if the players point out that he clearly feels guilty for her death. The check succeeds automatically if Ireena assists the players in doing so. On a success, a miserable Sergei can share the following additional information:
+Po návratu na Materiální rovinu je Sergei ochoten hráčům sdělit následující:
 
-* When Strahd paid his first nocturnal visit to Marina, Sergei immediately feared for her life. When Strahd departed, Sergei visited the dreams of Burgomaster Ulrich and Brother Grigor, whispering to them that Marina had been preyed upon by the lord of the land, and that her life was in grave danger. (“I had hoped," Sergei says, swallowing, “that they would do what I could not, and take her away to safety.")
-* The following morning, Burgomaster Ulrich and Brother Grigor inspected Marina’s neck and found the marks of Strahd’s fangs upon her neck. Rather than spirit her away, as Sergei had hoped, a mournful Ulrich and stoic Grigor killed her instead, intent on keeping Strahd from claiming her soul as a vampire. (“I had meant to save her," Sergei says bitterly. “But instead, I had killed her once again.")
+* Je Sergei von Zarovich, mladší bratr Strahda von Zarovich.
+* Památník, který se nazývá Marinin památník, nechal Strahd postavit před třemi a půl stoletím, krátce po zničení Berezu strašlivou povodní. 
+* Strahd památník vztyčil na počest památky ženy jménem Marina Ulrich, dcery místního purkmistra. 
+* Marinu zabil její otec, purkmistr Lazlo Ulrich, a kněz Jitřního pána jménem bratr Grigor, jak je popsáno v <span class="citation">Chapter 10: The Ruins of Berez (p. 161)</span>. (Hráč s pasivní hodnotou Wisdom (Insight) 13 či vyšší si všimne, že se Sergeiův duch zřejmě kousne do jazyka, než by řekl víc, a že se zdá, že se stydí o věci dál mluvit.)
 
-If the players ask Sergei how he could have killed Marina “again," mention Tatyana, or ask how he died, Sergei winces and begs the players not to “open old wounds." If the players persist, Sergei sighs, and can share the following additional information if asked:
+Hráči mohou Sergeie přesvědčit, aby podrobněji popsal svou roli v Marinině smrti, pokud uspějí v ověření Charisma (Persuasion) se DC 15, které se provádí s výhodou (advantage), pokud hráči poukážou na to, že se za její smrt zjevně cítí vinen. Ověření uspěje automaticky, pokud hráčům při tom pomáhá Ireena. Při úspěchu může zdrcený Sergei sdělit následující doplňující informace:
 
-* His father, King Barov von Zarovich II, was determined to resurrect the old Zarovich dynasty, and the legacy of Old Zarovia. To this end, he waged endless wars against their family’s enemies—and trained Strahd to follow in his footsteps, raising him to be a soldier, a general, and a king.
-* King Barov was already approaching his elder years when Sergei was born. Nearly thirty years Strahd’s younger, and not expected to claim the throne, Sergei was spared the bloodshed of his father and brother’s wars. Instead, his mother, Queen Ravenovia, joined by Prefect Ciril Romulich of the Church of the Morninglord, raised him to be a priest of the Morninglord’s church. (“Not once did I meet the man I called brother," Sergei says mournfully. “My studies kept me at home, while his duties kept him at the war front.")
-* When Sergei was twenty-two, King Barov died of illness. Strahd inherited his father’s throne—and his wars—while Sergei, still kept at home, inherited his father’s *Brightblade*: a radiant sword whose crystal blade shone like the sun. (“I never learned why Strahd had the *Brightblade* sent to me," Sergei says softly. “Perhaps he wanted to carve his own path. Or perhaps a small part of him feared its light, even then.")
-* Not long after King Barov’s death, St. Andral’s successor—Moste High Priest Kir of the Morninglord’s church—raised Sergei to be a High Priest of the church. Four years later, Strahd summoned Sergei and Queen Ravenovia to the seat of his empire: a valley he had named “Barovia," in their father’s honor.
-* Queen Ravenovia, Sergei’s mother, fell gravely ill and died on the journey—and Sergei arrived at Castle Ravenloft alone. There, he met his elder brother, Strahd—who was now well-into middle age himself—for the first time in both of their lives. (“It was strange," Sergei recalls. “Neither of us knew how to speak with the other—me, who had never known war, and he, who had never known peace. We circled each other like cats: fearful of making a wrong move, yet too curious to step away.")
-* Sergei, joined by Ciril Romulich, informed Strahd that Kir had died before Castle Ravenloft was finished, leaving the position of Moste High Priest vacant—a position that the council of high priests had chosen Sergei to fill. (“Kir had withdrawn from daily life in the year before his death," Sergei recalls, if prompted. “When I and Ciril entered his chambers to speak with him, we found him slumped over on his desk, unmoving—and with a platinum sunburst lying in his hands, its center set with a ruby that shone like the sun. His notes called it the *Sigil of the Sun*, and claimed that it would be needed one day when the Morninglord’s faithful did battle with a great enemy." Sergei recognizes the *Holy Symbol of Ravenkind* as the *Sigil of the Sun* if shown, and expresses great interest in its recent history.)
-* Shortly after Sergei’s arrival in Barovia, an army of undead began to wage war against Strahd and his armies, ravaging the valley’s defenses and stockpiles. When Strahd departed from the castle to lead the fight, Sergei took over his brother’s ministerial duties, visiting the settlements of the valley to oversee their development.
-* It was on one such visit to the village of Barovia that Sergei first met Tatyana Federovna—a peasant girl working as a barmaid at the *Blood of the Vine Tavern*. Sergei was instantly smitten, and visited her daily to pursue her affections. (“She was the most beautiful woman I had ever seen," Sergei reminisces, “both inside and out. She was kind and gentle, but brilliant and *fierce*." He chuckles sadly, lost in memories. “She was also the most stubborn woman I had ever known—but I was determined to be even moreso. It was the happiest day of my life when she accepted my request to court her.")
-* When their courtship began, Tatyana visited Sergei in Castle Ravenloft near-daily, often spending nights—if not weeks—in the castle’s bright halls. Each time she did, Strahd welcomed her fondly, and Tatyana came to greet him warmly as well. (“Each time he saw her, I recognized the lust in his eyes," Sergei confesses, “yet I denied it to myself, unwilling to accept the darkness I saw in his heart. My denial only grew, even as that lust grew to envy, nurturing the monster that stirred in his chest.")
-* Sergei’s dalliances with Tatyana soon began to impede his duties as Moste High Priest to the Morninglord’s church. Not long after, Strahd gave him an ultimatum: end his relationship with Tatyana, or abdicate his position as Moste High Priest. (“I imagine he expected me to choose the former," Sergei muses. “He had never known anything but duty, and the Morninglord’s church had always been mine. But I chose Tatyana—when she agreed to marry me, I forswore my vows, for no light of the Morninglord could shine brighter than hers.")
-* Preparations for the royal wedding proceeded furiously over the next several months—until, finally, on his wedding day, Sergei stood in his castle chambers and prepared himself to become a married man. When a knock came at the door, Sergei went to answer it—and Strahd fell upon him with a dagger, slitting Sergei’s throat and drinking his blood as he died. (“He whispered three words to me as I died," Sergei recalls: “*She. Is. Mine.*")
-* Sergei’s spirit, terrified for Tatyana’s safety, rose as a ghost soon thereafter—but arrived too late to stop Strahd from chasing her to <span class="citation">K6. Overlook (p. 54)</span>. There, Sergei watched with horror as Tatyana leapt from the balcony to escape Strahd’s bloody clutches—falling to her death in the mists far below. (“At each step," Sergei says hollowly, “I failed to save her. I failed to see the darkness growing in my brother’s soul. I failed to choose duty over love. I failed to stop my own death. And when she needed me most, I failed to save my beloved from hers.")
+* Když Strahd poprvé v noci navštívil Marinu, Sergei se okamžitě začal bát o její život. Když Strahd odešel, Sergei navštívil sny purkmistra Ulricha a bratra Grigora a šeptal jim, že se Mariny zmocnil pán této země a že její život je ve vážném nebezpečí. („Doufal jsem,“ řekne Sergei a polkne, „že udělají to, co já nemohl, a odvedou ji do bezpečí.“)
+* Následujícího rána si purkmistr Ulrich a bratr Grigor prohlédli Marinin krk a našli na něm stopy Strahdových tesáků. Místo aby ji odvedli pryč, jak Sergei doufal, ji truchlící Ulrich a stoický Grigor zabili, odhodláni zabránit Strahdovi, aby si její duši vzal jako upír. („Chtěl jsem ji zachránit,“ řekne Sergei hořce. „Ale místo toho jsem ji znovu zabil.“)
 
-If prompted to continue, Sergei can also share the following information:
+Pokud se hráči Sergeie zeptají, jak mohl Marinu „znovu“ zabít, zmíní Tatyanu nebo se zeptají, jak zemřel, Sergei sebou trhne a prosí hráče, aby „neotvírali staré rány“. Pokud hráči nepřestanou, Sergei si povzdechne a na požádání může sdělit následující doplňující informace:
 
-* After Tatyana’s death, Sergei withdrew to the realm of spirits, too fearful of what his brother had become, and too ashamed of his own failures, to return to the Material Plane. “I searched long for Tatyana’s spirit in the Ethereal Plane," Sergei mourns. “Eventually, I gave up the search—but perhaps I gave up too soon.")
-* Forty years after Tatyana’s death, Sergei learned that Strahd had discovered a new woman to prey upon: Marina Ulrich, the daughter of Berez’s burgomaster. “She was like Tatyana come to life again," Sergei recalls wistfully. “Her face, her voice—even her eyes matched Tatyana’s perfectly."
-* Both Strahd and Sergei came to believe that Marina *was* Tatyana born anew—but where Strahd sought to conquer what he had once lost, Sergei wanted only to rescue the woman he had once failed to save. (“These Mists entrap our souls," Sergei shares. “Bereft of any place to receive us, and without any place to draw new souls from, I have seen many old spirits drawn into newborn infants, reincarnated through the centuries to live again through fresh eyes.")
+* Jeho otec, král Barov von Zarovich II., byl odhodlán vzkřísit starou dynastii Zarovichů a odkaz Staré Zarovie. Za tím účelem vedl nekonečné války proti nepřátelům jejich rodu – a cvičil Strahda, aby kráčel v jeho šlépějích, a vychoval ho jako vojáka, generála a krále.
+* Když se Sergei narodil, král Barov se již blížil stáří. Sergei, téměř o třicet let mladší než Strahd a bez vyhlídky na trůn, byl ušetřen krveprolití válek svého otce a bratra. Místo toho ho jeho matka, královna Ravenovia, spolu s prefektem Cirilem Romulichem z církve Jitřního pána vychovala jako kněze církve Jitřního pána. („Ani jednou jsem nepotkal muže, kterého jsem nazýval bratrem,“ řekne Sergei smutně. „Mé studium mě drželo doma, zatímco jeho povinnosti ho držely na frontě.“)
+* Když bylo Sergeiovi dvaadvacet, král Barov zemřel na nemoc. Strahd zdědil otcův trůn – a jeho války –, zatímco Sergei, stále držený doma, zdědil otcovu *Zářivou čepel* (*Brightblade*): zářící meč, jehož křišťálová čepel svítila jako slunce. („Nikdy jsem se nedozvěděl, proč mi Strahd *Zářivou čepel* poslal,“ řekne Sergei tiše. „Možná si chtěl razit vlastní cestu. Nebo se možná malá část jeho já už tehdy bála jejího světla.“)
+* Nedlouho po smrti krále Barova povýšil nástupce svatého Andrala – Nejvyšší velekněz Kir z církve Jitřního pána – Sergeie na velekněze církve. O čtyři roky později povolal Strahd Sergeie a královnu Ravenovii do sídla své říše: do údolí, které na počest jejich otce pojmenoval „Barovie“.
+* Královna Ravenovia, Sergeiova matka, cestou těžce onemocněla a zemřela – a Sergei dorazil na hrad Ravenloft sám. Tam se poprvé v životě setkal se svým starším bratrem Strahdem – který už sám byl ve středních letech. („Bylo to zvláštní,“ vzpomíná Sergei. „Ani jeden z nás nevěděl, jak s tím druhým mluvit – já, který jsem nikdy nepoznal válku, a on, který nikdy nepoznal mír. Kroužili jsme kolem sebe jako kočky: báli jsme se udělat chybný krok, a přece jsme byli příliš zvědaví, než abychom ustoupili.“)
+* Sergei spolu s Cirilem Romulichem Strahdovi oznámil, že Kir zemřel dřív, než byl hrad Ravenloft dostavěn, a místo Nejvyššího velekněze zůstalo neobsazené – místo, které rada velekněží určila Sergeiovi. („Kir se v posledním roce před smrtí stáhl z každodenního života,“ vzpomíná Sergei, pokud ho hráči pobídnou. „Když jsme s Cirilem vstoupili do jeho komnat, abychom s ním promluvili, našli jsme ho shrbeného nad stolem, nehybného – a v rukou mu ležel platinový sluneční paprsek, uprostřed osazený rubínem, který zářil jako slunce. Jeho poznámky ho nazývaly *Pečetí slunce* a tvrdily, že jednoho dne bude zapotřebí, až budou věrní Jitřního pána bojovat s velikým nepřítelem.“ Pokud mu hráči *Svatý symbol Havraního rodu* ukážou, Sergei v něm pozná *Pečeť slunce* a projeví velký zájem o jeho nedávnou historii.)
+* Krátce po Sergeiově příchodu do Barovie začala armáda nemrtvých vést válku proti Strahdovi a jeho vojskům a pustošila obranu i zásoby údolí. Když Strahd opustil hrad, aby vedl boj, převzal Sergei bratrovy správní povinnosti a navštěvoval osady v údolí, aby dohlížel na jejich rozvoj.
+* Právě při jedné takové návštěvě vesnice Barovie se Sergei poprvé setkal s Tatyanou Federovnou – selskou dívkou, která pracovala jako šenkýřka v krčmě *U Krve révy*. Sergei byl okamžitě okouzlen a navštěvoval ji denně, aby si získal její náklonnost. („Byla to nejkrásnější žena, jakou jsem kdy viděl,“ vzpomíná Sergei, „uvnitř i navenek. Byla laskavá a jemná, ale bystrá a *divoká*.“ Smutně se uchechtne, ztracen ve vzpomínkách. „Byla také tou nejtvrdohlavější ženou, jakou jsem kdy poznal – ale já byl odhodlán být ještě tvrdohlavější. Byl to nejšťastnější den mého života, když svolila, abych se jí dvořil.“)
+* Když jejich námluvy začaly, navštěvovala Tatyana Sergeie na hradě Ravenloft téměř denně a často trávila noci – ne-li týdny – v jasných síních hradu. Pokaždé ji Strahd vlídně uvítal a Tatyana ho začala také srdečně zdravit. („Pokaždé, když ji viděl, poznal jsem v jeho očích chtíč,“ přizná Sergei, „a přece jsem si to zapíral, neochoten přijmout temnotu, kterou jsem viděl v jeho srdci. Mé zapírání jen rostlo, i když se ten chtíč měnil v závist a živil nestvůru, která se mu hnula v hrudi.“)
+* Sergeiovy schůzky s Tatyanou brzy začaly překážet jeho povinnostem Nejvyššího velekněze církve Jitřního pána. Nedlouho poté mu Strahd dal ultimátum: ukončit vztah s Tatyanou, nebo se vzdát postavení Nejvyššího velekněze. („Myslím, že čekal, že zvolím to první,“ uvažuje Sergei. „Nikdy nepoznal nic než povinnost a církev Jitřního pána vždycky byla mým životem. Ale já si zvolil Tatyanu – když svolila, že si mě vezme, zřekl jsem se svých slibů, neboť žádné světlo Jitřního pána nemohlo zářit jasněji než to její.“)
+* Přípravy na královskou svatbu probíhaly během několika dalších měsíců horečně – až konečně v den své svatby stál Sergei ve svých komnatách na hradě a připravoval se stát se ženatým mužem. Když se ozvalo zaklepání na dveře, šel Sergei otevřít – a Strahd se na něj vrhl s dýkou, podřízl mu hrdlo a pil jeho krev, zatímco umíral. („Když jsem umíral, zašeptal mi tři slova,“ vzpomíná Sergei: „*Ona. Je. Moje.*“)
+* Sergeiův duch, vyděšený o Tatyaninu bezpečnost, brzy nato povstal jako přízrak – ale přišel příliš pozdě, aby zabránil Strahdovi pronásledovat ji až do <span class="citation">K6. Overlook (p. 54)</span>. Tam Sergei s hrůzou přihlížel, jak Tatyana skočila z balkonu, aby unikla Strahdovým krvavým spárům – a padla vstříc smrti do mlh hluboko pod sebou. („Na každém kroku,“ řekne Sergei dutě, „jsem ji nedokázal zachránit. Nedokázal jsem vidět temnotu, která rostla v duši mého bratra. Nedokázal jsem zvolit povinnost před láskou. Nedokázal jsem zabránit vlastní smrti. A když mě nejvíc potřebovala, nedokázal jsem svou milovanou zachránit před tou její.“)
 
-If confronted or pressed, Sergei can reluctantly share the following additional information:
+Pokud ho hráči pobídnou, aby pokračoval, může Sergei sdělit i následující:
 
-* He feels that he failed to prevent Tatyana’s death, and feels personally responsible for Marina’s death. He feels deep shame and self-loathing for both, and believes his spirit is beyond redemption.
-* If he has previously met Ireena Kolyana, he believes her to be the third incarnation of Tatyana’s spirit. (Sergei won’t admit this willingly, and will, at most, admit it by muted silence if the players suggest it, his eyes downcast).
+* Po Tatyanině smrti se Sergei stáhl do říše duchů, příliš vyděšený z toho, čím se jeho bratr stal, a příliš zahanbený vlastními selháními, než aby se vrátil na Materiální rovinu. („Dlouho jsem hledal Tatyanina ducha v Éterické rovině,“ truchlí Sergei. „Nakonec jsem hledání vzdal – ale možná jsem ho vzdal příliš brzy.“)
+* Čtyřicet let po Tatyanině smrti se Sergei dozvěděl, že Strahd objevil novou ženu, na niž si zasedl: Marinu Ulrich, dceru berezského purkmistra. „Byla jako Tatyana, která znovu ožila,“ vzpomíná Sergei teskně. „Její tvář, její hlas – i její oči se dokonale shodovaly s Tatyaninými.“
+* Strahd i Sergei uvěřili, že Marina *je* znovuzrozená Tatyana – ale zatímco Strahd chtěl dobýt to, co kdysi ztratil, Sergei chtěl jen zachránit ženu, kterou kdysi zachránit nedokázal. („Tyto Mlhy vězní naše duše,“ sdělí Sergei. „Bez místa, které by nás přijalo, a bez místa, odkud by čerpaly nové duše, jsem viděl mnoho starých duchů vtažených do novorozených nemluvňat, převtělovaných napříč staletími, aby znovu žili očima nových lidí.“)
 
-> [!info]+ **Ireena’s Response**
-> If informed that Sergei believes her to be Tatyana’s reincarnation, Ireena pales, her face growing stony. She then steps away from the party to wrestle with Sergei’s words. (If she still possesses it, she retrieves [[Arc B - Welcome to Barovia#B5j. Lugdana's Knoll|Tatyana’s bracelet]] from her belongings and turns it over in her hands, staring silently at the inscription engraved inside it.)
+Pokud se mu hráči postaví nebo na něj naléhají, Sergei může neochotně sdělit následující doplňující informace:
+
+* Má pocit, že nedokázal zabránit Tatyanině smrti, a cítí se osobně odpovědný za Marininu smrt. Za obojí cítí hluboký stud a sebeopovržení a věří, že jeho duše je mimo dosah vykoupení.
+* Pokud se dříve setkal s Ireenou Kolyanou, věří, že je třetím vtělením Tatyanina ducha. (Sergei to dobrovolně nepřizná a nanejvýš to potvrdí tichým mlčením se sklopenýma očima, pokud to hráči naznačí.)
+
+> [!info]+ **Ireenina reakce**
+> Pokud se Ireena dozví, že ji Sergei považuje za Tatyanino převtělení, zbledne a její tvář ztvrdne. Pak od družiny poodejde, aby se se Sergeiovými slovy vyrovnala. (Pokud ho stále má, vytáhne ze svých věcí [[Arc B - Welcome to Barovia#B5j. Lugdana's Knoll|Tatyanin náramek]], obrací ho v rukou a mlčky hledí na nápis vyrytý na jeho vnitřní straně.)
 >
-> If approached, Ireena, who is grateful for any insights, reassurance, and guidance the players can provide, can share that she is struggling with the implications of Sergei’s tale. “If my soul is Tatyana’s," she whispers, fists clenched, “am I even *me*? Has my life just been a cosmic play—some paler imitation of a woman who came before me, who *meant* more than me? Has anything I’ve ever done even *meant* anything?"
+> Pokud ji někdo osloví, Ireena, vděčná za jakýkoli vhled, ujištění a radu, které jí hráči mohou poskytnout, může sdělit, že zápasí s tím, co Sergeiův příběh znamená. „Pokud je má duše Tatyanina,“ zašeptá se zaťatými pěstmi, „jsem vůbec *já*? Byl můj život jen kosmickou hrou – nějakou bledší napodobeninou ženy, která tu byla přede mnou a která *znamenala* víc než já? *Znamenalo* vůbec něco z toho, co jsem kdy udělala?“
 >
-> As the conversation unfolds, Ireena laughs bitterly. “Strahd and Sergei think me Tatyana," she says. “Izek thought me Ireena Strazni. I’ve only ever wanted to be *me*—Ireena Kolyana—but it seems I’m the only one who thinks I *am*."
+> Jak rozhovor pokračuje, Ireena se hořce zasměje. „Strahd a Sergei si myslí, že jsem Tatyana,“ řekne. „Izek si myslel, že jsem Ireena Strazni. Vždycky jsem chtěla být jen *sama sebou* – Ireenou Kolyanou –, ale zdá se, že jsem jediná, kdo si myslí, že jí *jsem*.“
 >
-> Ireena ultimately shares that she is grateful to “finally know the truth"—as bitter as it might taste. “At least now I know," she concludes.
-### Seeking Sergei’s Aid
-If the players ask Sergei to empower the hilt of the *Sunsword*, or otherwise ask him to aid them in their battle against Strahd, read:
+> Ireena nakonec sdělí, že je vděčná, že „konečně zná pravdu“ – ať chutná sebehořčeji. „Aspoň už to vím,“ uzavře.
+### Žádost o Sergeiovu pomoc
+Pokud hráči Sergeie požádají, aby zmocnil jílec *Slunečního meče*, nebo ho jinak požádají, aby jim pomohl v boji proti Strahdovi, přečtěte:
 
 <div class="description">
-<p>Sergei’s eyes widen, and he takes a step backward. As he does, a tendril of mist drifts lazily past his ear—and he tilts his head unconsciously, as if listening.</p>
-<p>A beat later, his gaze meets yours again. “I can’t," he says apologetically. “I’ve failed everyone else I’ve tried to aid. My soul is damned—you should leave me to my fate, and spare me no further thoughts.</p>
+<p>Sergeiovi se rozšíří oči a o krok ustoupí. Přitom mu kolem ucha líně proplyne pramínek mlhy – a on bezděčně nakloní hlavu, jako by naslouchal.</p>
+<p>O okamžik později se jeho pohled znovu setká s vaším. „Nemohu,“ řekne omluvně. „Selhal jsem u všech ostatních, kterým jsem se snažil pomoci. Má duše je zatracená – měli byste mě nechat mému osudu a už na mě nemyslet.</p>
 </div>
 
-If the players attempt to counter Sergei’s argument, his eyes flash, and he asks “what they hope to accomplish" by “tormenting the remnants of a soul that has lingered long past its time." As he rebuts the players’ argument, if any player has a passive Wisdom (Perception) score of 13 or greater, add:
+Pokud se hráči pokusí Sergeiův argument vyvrátit, oči se mu zablesknou a zeptá se, „čeho chtějí dosáhnout“ tím, že „trýzní zbytky duše, která tu prodlévá dávno po svém čase“. Zatímco vyvrací argumenty hráčů, doplňte, pokud má některý hráč pasivní hodnotu Wisdom (Perception) 13 či vyšší:
 
 <div class="description">
-<p>As Sergei speaks, faint shadows twist within the tendrils of mist that drift behind him. For an instant, within the mist, you glimpse an assembly of countless amorphous, indistinct silhouettes, their cold, hollow voices whispering into his ears.</p>
+<p>Zatímco Sergei mluví, v pramíncích mlhy, které se vznášejí za ním, se svíjejí slabé stíny. Na okamžik v mlze zahlédnete shromáždění nesčetných beztvarých, neurčitých siluet, jejichž chladné, duté hlasy mu šeptají do uší.</p>
 </div>
 
-A player who asks Sergei or succeeds on a DC 13 Wisdom (Insight) check learns that Sergei neither perceives the silhouettes nor realizes that they’re there. A player who approaches Sergei or succeeds on a DC 15 Wisdom (Perception) check can make out a few words and phrases from the cacophony of whispers:
+Hráč, který se Sergeie zeptá nebo uspěje v ověření Wisdom (Insight) se DC 13, zjistí, že Sergei siluety nevnímá ani si neuvědomuje, že tam jsou. Hráč, který se k Sergeiovi přiblíží nebo uspěje v ověření Wisdom (Perception) se DC 15, dokáže z kakofonie šepotů rozeznat několik slov a vět:
 
-* “You’ve killed her twice before. You’ll kill her again."
-* “They don’t know what you are—how weak, soft, and naive you are."
-* “This is your penance. You can never return to the light."
+* „Už jsi ji dvakrát zabil. Zabiješ ji znovu.“
+* „Nevědí, co jsi zač – jak jsi slabý, měkký a naivní.“
+* „Toto je tvé pokání. Ke světlu se už nikdy nemůžeš vrátit.“
 
-> [!lore]+ **Dark Whispers**
-> The whispering shadows are a manifestation of the Dark Powers. Eager to keep Ireena Kolyana isolated, and hoping to deprive the players of Sergei’s aid, they have reached out to embrace Sergei’s spirit in order to prevent him from helping them.
+> [!lore]+ **Temné šepoty**
+> Šeptající stíny jsou projevem Temných mocností. Ve snaze udržet Ireenu Kolyanu v osamění a v naději, že hráče připraví o Sergeiovu pomoc, se natáhly, aby Sergeiova ducha objaly a zabránily mu jim pomoci.
 
-The players can again attempt to persuade Sergei to aid them by making any reasonable argument and succeeding on a DC 15 Charisma (Persuasion) check. The players make the check with advantage if their arguments directly rebut the Dark Powers’ whispers, and succeed automatically if they help Ireena reconcile her identity and recruit her aid in convincing Sergei.
+Hráči se mohou znovu pokusit Sergeie přesvědčit, aby jim pomohl, pokud předloží jakýkoli rozumný argument a uspějí v ověření Charisma (Persuasion) se DC 15. Ověření se provádí s výhodou (advantage), pokud jejich argumenty přímo vyvracejí šepoty Temných mocností, a uspěje automaticky, pokud pomohou Ireeně smířit se s vlastní identitou a získají její pomoc při přesvědčování Sergeie.
 
-On a success, if the players previously asked Sergei to empower the *Sunsword*, he solemnly agrees to do so. If the players otherwise successfully convince Sergei to aid in the battle against Strahd, he agrees to join them in their fight against Baba Lysaga. (“Afterward," he muses, “we shall see.")
+Při úspěchu, pokud hráči Sergeie dříve požádali, aby zmocnil *Sluneční meč*, vážně souhlasí, že to udělá. Pokud hráči Sergeie jinak úspěšně přesvědčí, aby pomohl v boji proti Strahdovi, souhlasí, že se k nim přidá v boji proti Babě Lysaze. („Potom,“ přemítá, „uvidíme.“)
 
-> [!abstract]+ **Sergei’s Gift**
-> If the players persuade Sergei to aid them in any capacity, he invites each player to approach him and gain “the blessing of the Morninglord" before departing this area. (“Much time has passed since I invoked His name," Sergei says wryly, “but perhaps he favors me still, despite how far as I have fallen.")
+> [!abstract]+ **Sergeiův dar**
+> Pokud hráči Sergeie přesvědčí, aby jim jakkoli pomohl, vyzve každého hráče, aby k němu přistoupil a před odchodem z této oblasti přijal „požehnání Jitřního pána“. („Je to dlouho, co jsem vzýval Jeho jméno,“ řekne Sergei ironicky, „ale možná mi stále přeje, navzdory tomu, jak hluboko jsem klesl.“)
 >
-> If the players accept, Sergei lays his hands upon each of them in turn. Each time he does so, that player immediately gains the benefits of a short rest. (Sergei can do this once per character.)
+> Pokud hráči přijmou, Sergei na každého z nich postupně vloží ruce. Pokaždé, když to udělá, daný hráč okamžitě získá výhody krátkého odpočinku. (Sergei to může udělat jednou pro každou postavu.)
 
-> [!abstract]+ **Sergei’s Choice**
-> Even if the players convince him to join the fight against Strahd, Sergei won’t accompany the players beyond the ruins of Berez. “Strange things are stirring in the Ethereal Plane," he shares, “and the borders of the Deep Ethereal are growing thin. It may be that the people of this valley—*my* people—need my help more than you. If that is so, I won’t fail them again." (If asked about Ireena’s safety, Sergei shares that Ireena has grown strong in the players’ company, and that he doesn’t believe Ireena needs his protection anymore. “Perhaps she never did," he reflects softly.)
-## T3g. Manor Cellar
-When the players first enter this area, read:
-
-<div class="description">
-<p>This small chamber is fifteen feet across. Along the eastern wall, a set of rotted cellar doors hangs askew above a debris-strewn stone staircase, which descends into darkness below.</p>
-<p>"Hello?" a child’s voice—strained and weak—calls from the darkness. “Is someone there? Please, help us!</p>
-</div>
-
-Two rounds later, add:
+> [!abstract]+ **Sergeiova volba**
+> I když ho hráči přesvědčí, aby se přidal k boji proti Strahdovi, Sergei hráče nedoprovodí dál než za trosky Berezu. „V Éterické rovině se dějí podivné věci,“ sdělí, „a hranice Deep Ethereal se ztenčují. Je možné, že lid tohoto údolí – *můj* lid – potřebuje mou pomoc víc než vy. Pokud je tomu tak, znovu ho nezklamu.“ (Pokud se hráči zeptají na Ireeninu bezpečnost, Sergei sdělí, že Ireena ve společnosti hráčů zesílila a že nevěří, že by Ireena ještě potřebovala jeho ochranu. „Možná ji nikdy nepotřebovala,“ zamyslí se tiše.)
+## T3g. Sklep sídla
+Když hráči poprvé vstoupí do této oblasti, přečtěte:
 
 <div class="description">
-<p>"We—"</p>
-<p>The child’s voice cuts off, then shrieks in terror.</p>
+<p>Tato malá komnata má patnáct stop v průměru. U východní stěny visí nakřivo nad sutí posetým kamenným schodištěm, které sestupuje do temnoty, shnilé sklepní dveře.</p>
+<p>„Haló?“ volá z temnoty dětský hlas – napjatý a slabý. „Je tu někdo? Prosím, pomozte nám!</p>
 </div>
 
-A player who has previously met Viggo Martikov in [[Arc J - The Stolen Gem]] recognizes the child’s voice as Viggo’s.
-
-> [!info]+ **The Child**
-> The child’s voice is a *programmed illusion* prepared by Baba Lysaga. It activates the first time any of the players enter this chamber.
-
-> [!info]+ **Thin Walls**
-> The eastern hedge wall separating this chamber from [[#T3j. Ulrich Manor]] are only five feet thick. A player who inspects the eastern wall and succeeds on a DC 15 Wisdom (Perception) check observes the faint outline of a fog-filled chamber on the far side of the thorny hedge.
-
-Two ten-foot-wide passages lead from this chamber:
-
-* One to the south, which leads to [[#T3i. Garden]].
-* One to the north, which leads to [[#T3e. Churchyard]].
-### Descending the Stairs
-If the players descend the stairs, read:
+O dvě kola později doplňte:
 
 <div class="description">
-<p>The stairs descend to a ruined, fog-filled wine cellar. Rotted, hollow casks stand silently against the walls, a trio of forgotten dolls lying scattered beneath them. On the far side of the room, part of the ceiling has collapsed, burying the chamber beneath rubble and debris.</p>
+<p>„My–“</p>
+<p>Dětský hlas se přeruší a pak vykřikne hrůzou.</p>
 </div>
 
-The three dolls, which were crafted and left here by Baba Lysaga, have the statistics of <span class="citation">carrionettes (<em>Van Richten’s Guide to Ravenloft</em>, p. 231)</span>, but with the following changes:
+Hráč, který se dříve setkal s Viggem Martikovem v [[Arc J - The Stolen Gem|Oblouk J – Ukradený drahokam]], v dětském hlase pozná Vigga.
 
-* Each carrionette has vulnerability to fire damage.
-* Each carrionette has +6 to Deception rolls.
-* A creature that fails its saving throw against a carrionette's ***silver needle*** attack isn’t cursed. Instead, that creature automatically suffers the effects of the carrionette’s ***soul swap*** action without making an additional saving throw.
-* A creature affected by a carrionette's ***soul swap*** action doesn’t fall unconscious. Instead, both the carrionette and its target fall unconscious until the start of the carrionette's next turn. (While unconscious, a carrionette appears to be dead.) The carrionette then gains control of the target’s body, and the target gains control of the carrionette's body. (While in this state, the target can’t speak.)
-* If the carrionette's body is destroyed, both the carrionette and the target die.
+> [!info]+ **Dítě**
+> Dětský hlas je *programmed illusion*, kterou připravila Baba Lysaga. Spustí se, když do této komnaty poprvé vstoupí kterýkoli z hráčů.
 
-The dolls attack if the players approach them or otherwise pass the midpoint of the cellar.
+> [!info]+ **Tenké stěny**
+> Východní stěna živého plotu, která tuto komnatu odděluje od [[#T3j. Ulrichovo sídlo|T3j. Ulrichovo sídlo]], je silná jen pět stop. Hráč, který východní stěnu prozkoumá a uspěje v ověření Wisdom (Perception) se DC 15, zahlédne na druhé straně trnitého plotu slabý obrys komnaty plné mlhy.
 
-> [!combat]- **Combat - The Manor's Cellar**  
-> **Combat Level**: Mild
-> **Expected Character Level**: 9
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
-> **Expected HP Consumption:** 3%
+Z této komnaty vedou dvě deset stop široké chodby:
+
+* Jedna na jih, která vede k [[#T3i. Zahrada|T3i. Zahrada]].
+* Jedna na sever, která vede k [[#T3e. Hřbitov|T3e. Hřbitov]].
+### Sestup po schodech
+Pokud hráči sestoupí po schodech, přečtěte:
+
+<div class="description">
+<p>Schody vedou do zpustlého vinného sklepa plného mlhy. U stěn mlčky stojí shnilé, duté sudy a pod nimi leží rozházená trojice zapomenutých panenek. Na druhé straně místnosti se část stropu zřítila a zasypala komnatu sutí a troskami.</p>
+</div>
+
+Tři panenky, které vyrobila a zanechala zde Baba Lysaga, mají statistiky mrchoušků <span class="citation">carrionettes (<em>Van Richten’s Guide to Ravenloft</em>, p. 231)</span>, ale s následujícími změnami:
+
+* Každý mrchoušek má zranitelnost (vulnerability) vůči fire damage.
+* Každý mrchoušek má +6 k hodům na Deception.
+* Tvor, který neuspěje v záchranném hodu proti útoku mrchouška ***silver needle***, není proklet. Místo toho automaticky utrpí účinky akce mrchouška ***soul swap***, aniž by házel další záchranný hod.
+* Tvor zasažený akcí mrchouška ***soul swap*** neupadne do bezvědomí. Místo toho upadnou do bezvědomí mrchoušek i jeho cíl až do začátku příštího tahu mrchouška. (V bezvědomí vypadá mrchoušek jako mrtvý.) Mrchoušek pak získá kontrolu nad tělem cíle a cíl získá kontrolu nad tělem mrchouška. (V tomto stavu nemůže cíl mluvit.)
+* Pokud je tělo mrchouška zničeno, zemře mrchoušek i cíl.
+
+Panenky zaútočí, pokud se k nim hráči přiblíží nebo jinak překročí polovinu sklepa.
+
+> [!combat]- **Boj – Sklep sídla**  
+> **Úroveň boje**: Mírný
+> **Očekávaná úroveň postav**: 9
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Očekávaná ztráta HP:** 3 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Carrionette | 2 | 2 | 3 | 3 |
 
-> [!info]+ **Roleplaying a Carrionette**
-> If a carrionette successfully gains control of a player’s body, provide that player the following information:
+> [!info]+ **Hraní mrchouška**
+> Pokud mrchoušek úspěšně získá kontrolu nad tělem hráče, poskytněte tomuto hráči následující informace:
 >
 > ---
 >
-> You have swapped souls with a carrionette. Your soul now resides in the carrionette’s body, and the carrionette’s soul resides in yours.
+> Vyměnil sis duši s mrchouškem. Tvá duše nyní přebývá v těle mrchouška a duše mrchouška přebývá v tvém.
 >
-> While your body is possessed, you should roleplay the carrionette’s soul as follows:
+> Dokud je tvé tělo posednuté, hraj duši mrchouška takto:
 >
-> * You want to deceive your companions into believing that your soul hasn’t been swapped. 
-> * You want to protect the dolls from harm.
-> * You can’t easily control your childlike behavior, such as giggles at inopportune moments, a deep fascination with interesting objects, and a simple, black-and-white “morality."
-> * If your deception fails, you attempt to flee. 
-> * If captured and interrogated, you claim that your ***soul swap*** is irreversible, and that no act or magic can restore the target’s soul to its body. (While doing so, you then glance nervously toward the carrionette’s physical body—and, if present, its silver needle.
+> * Chceš své společníky oklamat, aby věřili, že tvá duše vyměněna nebyla. 
+> * Chceš panenky chránit před ublížením.
+> * Nedokážeš snadno ovládat své dětinské chování, jako je chichotání v nevhodných chvílích, hluboká fascinace zajímavými předměty a prostá, černobílá „morálka“.
+> * Pokud tvůj klam selže, pokusíš se uprchnout. 
+> * Pokud tě zajmou a vyslýchají, tvrdíš, že tvůj ***soul swap*** je nevratný a že žádný čin ani magie nemůže duši cíle vrátit do jeho těla. (Přitom však nervózně pohlédneš k fyzickému tělu mrchouška – a pokud je přítomna, k jeho stříbrné jehle.
 
-A player who inspects the collapsed ceiling and succeeds on a DC 8 Intelligence (Investigation) check discerns that the ceiling collapsed long ago—likely centuries before the players arrived.
-## T3h. Goat Pen
-This area is largely as described in <span class="citation">U2. Ulrich Mansion (p. 162)</span>. However, Baba Lysaga has transformed the nine **goats** here into hulking carnivorous beasts (use the statistics of a **giant hyena** with the additional ***gore*** attack of a **rhinoceros**). The goats attack any player who enters their pen.
+Hráč, který prozkoumá zřícený strop a uspěje v ověření Intelligence (Investigation) se DC 8, rozezná, že se strop zřítil už dávno – nejspíš celá staletí před příchodem hráčů.
+## T3h. Kozí ohrada
+Tato oblast do značné míry odpovídá popisu v <span class="citation">U2. Ulrich Mansion (p. 162)</span>. Baba Lysaga však devět koz (**goats**) proměnila v mohutné masožravé bestie (použijte statistiky obří hyeny (**giant hyena**) s dodatečným útokem ***gore*** nosorožce (**rhinoceros**)). Kozy zaútočí na každého hráče, který vstoupí do jejich ohrady.
 
-> [!combat]- **Combat - The Goat Pen**  
-> **Combat Level**: Bruising
-> **Expected Character Level**: 9
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
-> **Expected HP Consumption:** 29%
+> [!combat]- **Boj – Kozí ohrada**  
+> **Úroveň boje**: Bolestivý
+> **Očekávaná úroveň postav**: 9
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Očekávaná ztráta HP:** 29 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Goat | 6 | 7 | 9 | 10 |
 
-Two ten-foot-wide passages lead from this chamber, whose walls are flush with the edges of the goat pen:
+Z této komnaty, jejíž stěny lícují s okraji kozí ohrady, vedou dvě deset stop široké chodby:
 
-* One to the east, which leads to [[#T3c. Southern Cottages]]
-* One to the southwest, which leads to [[#T3i. Garden]]
-## T3i. Garden
-This area is largely as described in <span class="citation">U2. Ulrich Mansion (p. 162)</span>. However, six **scarecrows** are interspersed among the stone sculptures throughout the garden. The scarecrows and **giant poisonous snakes** attack characters who venture more than 20 feet inside the garden.
+* Jedna na východ, která vede k [[#T3c. Jižní chalupy|T3c. Jižní chalupy]]
+* Jedna na jihozápad, která vede k [[#T3i. Zahrada|T3i. Zahrada]]
+## T3i. Zahrada
+Tato oblast do značné míry odpovídá popisu v <span class="citation">U2. Ulrich Mansion (p. 162)</span>. Mezi kamennými sochami v zahradě je však rozmístěno šest strašáků (**scarecrows**). Strašáci a obří jedovatí hadi (**giant poisonous snakes**) zaútočí na postavy, které se do zahrady odváží dál než 20 stop.
 
-> [!combat]- **Combat - The Garden**  
-> **Combat Level**: Bruising
-> **Expected Character Level**: 9
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
-> **Expected HP Consumption:** 22%
+> [!combat]- **Boj – Zahrada**  
+> **Úroveň boje**: Bolestivý
+> **Očekávaná úroveň postav**: 9
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Očekávaná ztráta HP:** 22 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Giant Poisonous Snake | 3 | 3 | 4 | 4 |
 > | Scarecrow | 4 | 5 | 6 | 7 |
 
-Three ten-foot-wide passages lead from this chamber:
+Z této komnaty vedou tři deset stop široké chodby:
 
-* One to the southwest, which leads to [[#T3g. Manor Cellar]]
-* One to the northwest, which leads to [[#T3j. Ulrich Manor]]
-* One to the northeast, which leads to [[#T3h. Goat Pen]]
-## T3j. Ulrich Manor
-When the players first enter this area, read:
-
-<div class="description">
-<p>A ruined mansion stands here, reduced to piles of stone and rotting timber. Empty, arched windows stare at you, and the rotted remains of furniture and decor lie against the broken walls and floor. Thick coils of fog roll through the mansion’s husk, drifting lazily through the air.</p>
-</div>
-
-Two ten-foot-wide passages lead from this chamber, whose walls are flush with the edges of the ruins:
-
-* One to the south, which leads to [[#T3i. Garden]].
-* One to the north, which leads to [[#T3k. Baba Lysaga’s Hut]].
-
-In addition, when the players first move across the mansion, the **ghost** of Burgomaster Lazlo Ulrich appears before them. When he does so, read:
+* Jedna na jihozápad, která vede k [[#T3g. Sklep sídla|T3g. Sklep sídla]]
+* Jedna na severozápad, která vede k [[#T3j. Ulrichovo sídlo|T3j. Ulrichovo sídlo]]
+* Jedna na severovýchod, která vede k [[#T3h. Kozí ohrada|T3h. Kozí ohrada]]
+## T3j. Ulrichovo sídlo
+Když hráči poprvé vstoupí do této oblasti, přečtěte:
 
 <div class="description">
-<p>The fog stirs—then forms into a silhouette: a giant of a man with a thick, drooping mustache, his shadow dark against the mist. As his form resolves, so too do his features: his face and torso are mutilated, with his entrails hanging out like frayed rope.</p>
-<p>"So you are the ones who have her," he rasps. “You are the ones who have my daughter."</p>
+<p>Stojí tu zpustlé sídlo, z něhož zbyly jen hromady kamení a hnijících trámů. Prázdná klenutá okna na vás zírají a u rozbitých stěn a podlahy leží shnilé zbytky nábytku a výzdoby. Schránkou sídla se valí husté prameny mlhy a líně se vznášejí vzduchem.</p>
 </div>
 
-> [!lore]+ **Lazlo’s Fall**
-> When Burgomaster Lazlo Ulrich saw the marks on Marina’s neck and confirmed what his dreams had told him—that Strahd had visited his daughter, Marina, in the night—Lazlo felt fear strike deep in his heart. For an instant, he considered fleeing with Marina from the village—to Vallaki’s high walls, or to Krezk to the west—or even confronting the Devil himself, suicide that he knew it to be. 
->
-> Yet the Dark Powers’ voices came to him, whispering sweetly that further struggle would be pointless. Marina was already dead, they told him, for there was nowhere in Barovia that Strahd could not pursue her. If he did, they murmured, she would be lost forever, for she would become a vampire, and her soul would surely be damned. Although Lazlo did not recognize the voices for what they were, he knew in his heart that there was only one way to save her: to carry out the deed himself, so that she could flee where Strahd could not follow.
->
-> To kill Marina, Lazlo first recruited Brother Grigor’s aid to drug her, using the poison _essence of ether_. Lazlo then slit Marina’s throat, draining the blood from her neck so that Strahd could no longer feed upon her. He disposed of her blood in the Luna River—the very river that drowned his village mere hours later.
->
-> When Lazlo died as described in <span class="citation">Chapter 10: The Ruins of Berez (p. 161)</span>, he did so with a single twisted regret: that he would never know whether Marina appreciated what he had done for her. Since then, his ghost has haunted the ruins of Ulrich Manor, hoping that her spirit will one day return and forgive him his crimes against her—for, as Lazlo fervently believes, his actions were for Marina’s own good. 
+Z této komnaty, jejíž stěny lícují s okraji trosek, vedou dvě deset stop široké chodby:
 
-> [!info]+ **What Lazlo Wants**
-> Lazlo wants most to resolve his unfinished business: to reunite with Marina and obtain her forgiveness. Baba Lysaga, hoping to use him as a weapon against the players, has told him that Marina’s soul dwells within Ireena Kolyana—and that only through Ireena’s death can Marina be reunited with him. 
->
-> Blinded by his own desperation, Lazlo believes that Ireena is either a hollow shell for Marina’s soul or Marina herself bereft of her memories, and that Ireena’s death will return his beloved daughter to him once again.
+* Jedna na jih, která vede k [[#T3i. Zahrada|T3i. Zahrada]].
+* Jedna na sever, která vede k [[#T3k. Chýše Baby Lysagy|T3k. Chýše Baby Lysagy]].
 
-> [!abstract]+ **Lazlo Meets Ireena**
-> If Lazlo sees Ireena, read:
+Když hráči poprvé procházejí sídlem, objeví se před nimi navíc duch (**ghost**) purkmistra Lazla Ulricha. Když se tak stane, přečtěte:
+
+<div class="description">
+<p>Mlha se pohne – a pak se zformuje v siluetu: obra muže s hustým, svěšeným knírem, jehož stín se temně rýsuje proti mlze. Jak se jeho podoba zhmotňuje, vystupují i jeho rysy: tvář a trup má zohavené a vnitřnosti mu visí ven jako roztřepené lano.</p>
+<p>„Tak to vy ji máte,“ zachraptí. „Vy máte mou dceru.“</p>
+</div>
+
+> [!lore]+ **Lazlův pád**
+> Když purkmistr Lazlo Ulrich uviděl stopy na Marinině krku a potvrdil si, co mu řekly jeho sny – že Strahd jeho dceru Marinu v noci navštívil –, sevřel mu srdce hluboký strach. Na okamžik zvažoval, že s Marinou z vesnice uprchne – k vysokým hradbám Vallaki nebo na západ do Krezku –, nebo se dokonce postaví samotnému ďáblovi, ačkoli věděl, že by to byla sebevražda. 
+>
+> Avšak přišly k němu hlasy Temných mocností a sladce šeptaly, že další boj by byl marný. Marina je už mrtvá, říkaly mu, neboť v Barovii není místo, kam by ji Strahd nemohl pronásledovat. Pokud se o to pokusí, šeptaly, bude navždy ztracena, neboť se stane upírkou a její duše bude jistě zatracena. Ačkoli Lazlo hlasy nepoznal jako to, čím byly, věděl v srdci, že ji lze zachránit jediným způsobem: vykonat ten čin sám, aby mohla uprchnout tam, kam ji Strahd následovat nemůže.
+>
+> Aby Marinu zabil, získal Lazlo nejprve pomoc bratra Grigora, aby ji omámil jedem _essence of ether_. Pak Marině podřízl hrdlo a vypustil krev z jejího krku, aby se z ní Strahd už nemohl živit. Její krev vylil do řeky Luny – téže řeky, která jeho vesnici o pouhých několik hodin později utopila.
+>
+> Když Lazlo zemřel, jak je popsáno v <span class="citation">Chapter 10: The Ruins of Berez (p. 161)</span>, zemřel s jedinou zvrácenou lítostí: že se nikdy nedozví, zda Marina ocenila, co pro ni udělal. Od té doby jeho duch straší v troskách Ulrichova sídla a doufá, že se její duch jednoho dne vrátí a odpustí mu jeho zločiny proti ní – neboť, jak Lazlo vroucně věří, jeho činy byly pro Marinino vlastní dobro. 
+
+> [!info]+ **Co Lazlo chce**
+> Lazlo nejvíc ze všeho chce dokončit své nedokončené záležitosti: znovu se shledat s Marinou a získat její odpuštění. Baba Lysaga, která ho doufá použít jako zbraň proti hráčům, mu řekla, že Marinina duše přebývá v Ireeně Kolyaně – a že jen skrze Ireeninu smrt se s ním Marina může znovu shledat. 
+>
+> Lazlo, zaslepený vlastním zoufalstvím, věří, že Ireena je buď prázdnou schránkou pro Marininu duši, nebo samotnou Marinou zbavenou vzpomínek, a že Ireenina smrt mu jeho milovanou dceru znovu vrátí.
+
+> [!abstract]+ **Lazlo se setkává s Ireenou**
+> Pokud Lazlo uvidí Ireenu, přečtěte:
 >
 > ---
-> *The ghost’s eyes widen, and shimmering tears gather at the corners of his eyes.*
+> *Duchovi se rozšíří oči a v jejich koutcích se mu shromáždí třpytivé slzy.*
 >
-> *“Marina—my little girl," he chokes out. He holds his arms out, as if expecting an embrace. “Your Papa has waited so long for you to come home."*
+> *„Marino – má holčičko,“ vyrazí ze sebe přidušeně. Rozpřáhne paže, jako by čekal objetí. „Tvůj tatínek tak dlouho čekal, až se vrátíš domů.“*
 > 
 > ---
 >
-> If the players intervene first, Lazlo angrily commands them to be silent, then swiftly turns his attention to Ireena again, whom he pleadingly asks: “Don’t you recognize me?"
+> Pokud hráči zasáhnou první, Lazlo jim rozzlobeně přikáže, aby mlčeli, a rychle obrátí pozornost zpět k Ireeně, které se prosebně zeptá: „Nepoznáváš mě?“
 >
-> Ireena is highly disturbed by Lazlo’s reaction to her, and heatedly denies being “Marina." (If she previously learned of Marina’s history from Sergei von Zarovich at [[#T3f. Marina’s Monument]], Ireena’s denial is somber, not heated.)
+> Ireenu Lazlova reakce velmi znepokojí a vzrušeně popírá, že by byla „Marina“. (Pokud se dříve dozvěděla o Marinině historii od Sergeie von Zarovich v [[#T3f. Marinin památník|T3f. Marinin památník]], je Ireenino popření vážné, nikoli vzrušené.)
 >
-> If Ireena denies being Marina, read:
+> Pokud Ireena popře, že je Marina, přečtěte:
 >
 > ---
-> *The ghost reels back through the air, then settles, his face despondent.*
+> *Duch se ve vzduchu zapotácí dozadu, pak se ustálí a tvář mu poklesne.*
 >
-> *"The witch spoke true, then," he says mournfully. “You do not remember me."*
+> *„Čarodějnice tedy mluvila pravdu,“ řekne žalostně. „Nepamatuješ si mě.“*
 
-Lazlo can share the following information with the players if asked:
+Lazlo může hráčům na požádání sdělit následující:
 
-* In life, he was Lazlo Ulrich, last Burgomaster of Berez.
-* He knows that the players travel with “the one that calls herself Ireena Kolyana." (If Ireena is present, Lazlo addresses her as “Marina," then greets her as described above.)
-* He believes that Ireena contains the soul of his daughter, Marina, who died long ago. He wishes to reunite with Marina’s spirit, so that her soul may finally “come home"—and so be at rest. (A player who succeeds on a DC 12 Wisdom (Insight) check identifies a cringing light in Lazlo’s eyes, and discerns that Lazlo has ulterior motives in wanting to return Marina’s spirit “home.")
+* Za života byl Lazlo Ulrich, poslední purkmistr Berezu.
+* Ví, že hráči cestují s „tou, která si říká Ireena Kolyana“. (Pokud je Ireena přítomna, Lazlo ji oslovuje „Marino“ a pak ji pozdraví, jak je popsáno výše.)
+* Věří, že Ireena v sobě nese duši jeho dcery Mariny, která zemřela dávno. Přeje si znovu se shledat s Marininým duchem, aby se její duše mohla konečně „vrátit domů“ – a tak nalézt klid. (Hráč, který uspěje v ověření Wisdom (Insight) se DC 12, rozpozná v Lazlových očích ucukávající světlo a pochopí, že Lazlo má postranní úmysly, když chce Marinina ducha vrátit „domů“.)
 
-> [!abstract]+ **Lazlo’s Confession**
-> Lazlo won’t admit how Marina died if asked, insisting only that “the Count of Castle Ravenloft" visited her in the night and drank her blood. 
+> [!abstract]+ **Lazlova zpověď**
+> Lazlo na požádání nepřizná, jak Marina zemřela, a trvá jen na tom, že ji „hrabě z hradu Ravenloft“ v noci navštívil a pil její krev. 
 >
-> If the players suggest Lazlo’s role in Marina’s death (such as by deducing that Strahd could *not* have killed her, or else she would have become a vampire spawn), Lazlo angrily retorts that he did not kill her, but *saved* her. “I saw it in the mists," he rasps. “She was already dead in the Devil’s hands. If not for my actions, her soul would have followed."
+> Pokud hráči naznačí Lazlovu roli v Marinině smrti (například tím, že odvodí, že ji Strahd zabít *nemohl*, jinak by se stala upířím zplozencem), Lazlo rozzlobeně odsekne, že ji nezabil, ale *zachránil*. „Viděl jsem to v mlhách,“ zachraptí. „V ďáblových rukou už byla mrtvá. Nebýt mých činů, její duše by ji následovala.“
 >
-> Once he has confessed, Lazlo can share the following additional information:
-> * In his dreams, a man resembling Strahd von Zarovich visited him and warned him that the Count had preyed upon Marina in the night and drank her blood.
-> * The following day, after seeing the marks upon Marina’s neck with his own eyes, Lazlo considered taking her away from Berez—but when he saw Strahd and Marina’s images in a cloud of fog, he knew it to be a sign that wherever she might go, the Count would follow.
-> * Lazlo resolved to take Marina’s life himself, so that she would neither suffer nor lose her soul to damnation as Strahd’s vampiric thrall. He recruited the aid of Brother Grigor, a monk of the Morninglord, who brewed him a dose of _essence of ether_ and slipped it into Marina’s tea. (“When she fell asleep," Lazlo says, his hands curling into fists, “I did what had to be done.")
-> * That night, Strahd returned to Berez—then responded to Marina’s death as described in <span class="citation">Chapter 10: The Ruins of Berez (p. 161)</span>. (“I do not know how he commanded the river’s banks to rise," Lazlo rumbles. “But if he held such power over the land, I do not doubt that he could have done far worse to Marina, had I allowed him to.")
+> Jakmile se přizná, může Lazlo sdělit následující doplňující informace:
+> * V jeho snech ho navštívil muž podobný Strahdovi von Zarovich a varoval ho, že hrabě se v noci zmocnil Mariny a pil její krev.
+> * Následujícího dne, když na Marinině krku spatřil stopy na vlastní oči, Lazlo zvažoval, že ji z Berezu odvede – ale když v oblaku mlhy uviděl obrazy Strahda a Mariny, poznal v tom znamení, že kamkoli by šla, hrabě ji bude následovat.
+> * Lazlo se rozhodl vzít Marině život sám, aby netrpěla ani nepropadla zatracení jako Strahdova upíří otrokyně. Získal pomoc bratra Grigora, mnicha Jitřního pána, který mu uvařil dávku _essence of ether_ a vlil ji Marině do čaje. („Když usnula,“ řekne Lazlo a ruce se mu svírají v pěst, „udělal jsem, co se udělat muselo.“)
+> * Té noci se Strahd vrátil do Berezu – a na Marininu smrt odpověděl, jak je popsáno v <span class="citation">Chapter 10: The Ruins of Berez (p. 161)</span>. („Nevím, jak přikázal břehům řeky, aby se zvedly,“ zahučí Lazlo. „Ale pokud měl nad zemí takovou moc, nepochybuji, že by mohl Marině udělat něco mnohem horšího, kdybych mu to dovolil.“)
 
-Lazlo will not allow the players to pass through the mansion unless they agree to leave Ireena with him, so that he may help her “escape her shell" and reunite with him. (If confronted, Lazlo freely admits that he intends to kill Ireena, who he insists is “only a vessel" for his daughter’s soul. “Do you not see?" he asks sadly, his eyes haunted and mad. “She withers and suffers within this false flesh. I freed her once—must I not free her again?")
+Lazlo hráče nepustí přes sídlo, pokud nesouhlasí, že u něj nechají Ireenu, aby jí mohl pomoci „uniknout z její schránky“ a znovu se s ním shledat. (Pokud ho hráči konfrontují, Lazlo otevřeně přizná, že hodlá Ireenu zabít; trvá na tom, že je „jen nádobou“ pro duši jeho dcery. „Copak to nevidíte?“ zeptá se smutně a oči má štvané a šílené. „Chřadne a trpí v tomto falešném těle. Jednou jsem ji osvobodil – nemám ji osvobodit znovu?“)
 
-The players can convince Lazlo that Ireena is more than merely the container for Marina’s soul by succeeding on a DC 20 Charisma (Persuasion) check, made with advantage if they share that Marina herself was the reincarnation of Tatyana Federovna. In addition:
+Hráči mohou Lazla přesvědčit, že Ireena je víc než jen schránka pro Marininu duši, pokud uspějí v ověření Charisma (Persuasion) se DC 20, které se provádí s výhodou (advantage), pokud sdělí, že samotná Marina byla převtělením Tatyany Federovny. Navíc:
 
-* If the players previously spoke with Sergei in [[#T3f. Marina’s Monument]] and share the full tales of Tatyana’s tragedy and Sergei’s role in Marina’s death, reduce the DC by 5.
-* If the players solved Meda’s riddle in [[Arc S - A Sword of Sunlight]] and tell Lazlo that the Dark Powers created the apparition Lazlo saw in the Mists, reduce the DC by 5.
+* Pokud hráči dříve mluvili se Sergeiem v [[#T3f. Marinin památník|T3f. Marinin památník]] a vypoví celý příběh Tatyaniny tragédie a Sergeiovy role v Marinině smrti, snižte DC o 5.
+* Pokud hráči vyřešili Medinu hádanku v [[Arc S - A Sword of Sunlight|Oblouk S – Meč slunečního světla]] a řeknou Lazlovi, že zjevení, které Lazlo spatřil v Mlhách, vytvořily Temné mocnosti, snižte DC o 5.
 
-> [!info]+ **Putting Lazlo to Rest**
-> The players can put Lazlo’s ghost to rest in one of two ways:
+> [!info]+ **Uložení Lazla k odpočinku**
+> Hráči mohou Lazlova ducha uložit k odpočinku jedním ze dvou způsobů:
 >
-> * Deceiving him into believing that Ireena is Marina, and that “Marina" understands and forgives him for his crimes against her; or
-> * Convincing him that Ireena is not Marina, that Ireena is her own person, and that Marina’s spirit is lost forever in the cycle of reincarnation, as described above.
+> * oklamat ho, aby uvěřil, že Ireena je Marina a že mu „Marina“ rozumí a odpouští mu jeho zločiny proti ní; nebo
+> * přesvědčit ho, že Ireena není Marina, že Ireena je samostatnou osobou a že Marinin duch je navždy ztracen v koloběhu převtělování, jak je popsáno výše.
 
-If the players anger Lazlo or attempt to bypass him, read:
+Pokud hráči Lazla rozzlobí nebo se ho pokusí obejít, přečtěte:
 
 <div class="description">
-<p>Several objects—a candelabra, a wrought-iron bookstand, a cracked stone bust, and the shards of a broken pewter mirror—rise into the air, shimmering with silver light. The ghost’s eyes glint madly, and two rusted sabers rise to join them from the wreckage of a ruined mantel.</p>
-<p>"I would not recommend that," he rumbles.</p>
+<p>Několik předmětů – svícen, stojan na knihy z kovaného železa, prasklá kamenná busta a střepy rozbitého cínového zrcadla – se zvedne do vzduchu a zatřpytí se stříbrným světlem. Duchovy oči šíleně zablesknou a z trosek zničené krbové římsy se k nim přidají dvě zrezivělé šavle.</p>
+<p>„To bych vám nedoporučoval,“ zahučí.</p>
 </div>
 
-The candelabra, bookstand, and stone bust each have the statistics of an **animated minor object**. The shards have the statistics of a **swarm of insects** (fly speed), but deal slashing damage rather than piercing damage, can use their actions to attack twice rather than once. The swords each have the statistics of a **flying sword**, but can use their actions to attack twice, rather than once.
+Svícen, stojan na knihy a kamenná busta mají každý statistiky malého oživlého předmětu (**animated minor object**). Střepy mají statistiky roje hmyzu (**swarm of insects**) (rychlost létání), ale způsobují slashing damage místo piercing damage a mohou svou akcí zaútočit dvakrát místo jednou. Šavle mají každá statistiky létajícího meče (**flying sword**), ale mohou svou akcí zaútočit dvakrát místo jednou.
 
 <div class="statblock">
 <h2>Animated Minor Object</h2>
@@ -1066,95 +1066,95 @@ The candelabra, bookstand, and stone bust each have the statistics of an **anima
 </div>
 <br>
 
-> [!combat]- **Combat - The Ulrich Manor**  
-> **Combat Level**: Bruising
-> **Expected Character Level**: 9
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
-> **Expected HP Consumption:** 31%
+> [!combat]- **Boj – Ulrichovo sídlo**  
+> **Úroveň boje**: Bolestivý
+> **Očekávaná úroveň postav**: 9
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Očekávaná ztráta HP:** 31 %
 > 
-> ### **Enemies:**
+> ### **Nepřátelé:**
 > 
-> | |3 Players | 4 Players | 5 Players | 6 Players |
+> | |3 hráči | 4 hráči | 5 hráčů | 6 hráčů |
 > |-|-|-|-|-|
 > | Animated Minor Object | 1 | 2 | 3 | 4 |
 > | Flying Sword | 2 | 2 | 2 | 2 |
 > | Ghost | 1 | 1 | 1 | 1 |
 > | Swarm of Insects | 1 | 1 | 1 | 1 |
 
-If the players continue to defy Lazlo, or attack him, he and the animated objects attack.
-## T3k. Baba Lysaga’s Hut
-This area is largely as described in <span class="citation">U3. Baba Lysaga’s Hut (p. 163)</span>. However, if more than 10 minutes have passed since Baba Lysaga’s _programmed illusion_ activated in [[#T3a. Berez Outskirts]], revise this area’s description as follows:
+Pokud hráči Lazlovi dál vzdorují nebo na něj zaútočí, zaútočí on i oživlé předměty.
+## T3k. Chýše Baby Lysagy
+Tato oblast do značné míry odpovídá popisu v <span class="citation">U3. Baba Lysaga’s Hut (p. 163)</span>. Pokud však od spuštění _programmed illusion_ Baby Lysagy v [[#T3a. Okraj Berezu|T3a. Okraj Berezu]] uplynulo víc než 10 minut, upravte popis této oblasti takto:
 
 <div class="description">
-<p>A small, grassy hill rises from the mire here. A ramshackle wooden hut rests on a stump atop the hill. The stump’s rotting roots thrust down toward the mire, like the legs of a gigantic spider.</p>
-<p>An open doorway is visible on one side of the hut, the interior concealed behind a curtain of beaded strings. Flanking the hut’s doorway are two empty iron cages that dangle like hideous ornaments from the eaves.</p>
+<p>Z bažiny se tu zvedá malý travnatý pahorek. Na jeho vrcholu stojí na pařezu rozvrzaná dřevěná chýše. Hnijící kořeny pařezu se noří dolů do bažiny jako nohy obrovského pavouka.</p>
+<p>Na jedné straně chýše je vidět otevřený vchod, jehož vnitřek zakrývá závěs z navlečených korálků. Po stranách vchodu visí z okapu jako ohavné ozdoby dvě prázdné železné klece.</p>
 </div>
 
-> [!info]+ **Lysaga’s Final Trick**
-> Upon hearing her _programmed illusion_ echo from [[#T3a. Berez Outskirts]], Baba Lysaga spent 10 minutes casting _mirage arcane_ an additional time. The spell made a single change: It concealed her, her flying skull, and her **creeping hut** beneath a false “hill" and “hut." (The “hill" is hollow, and the “hut" is empty.)
+> [!info]+ **Lysagin poslední trik**
+> Když Baba Lysaga uslyšela ozvěnu své _programmed illusion_ z [[#T3a. Okraj Berezu|T3a. Okraj Berezu]], strávila 10 minut tím, že ještě jednou seslala _mirage arcane_. Kouzlo provedlo jedinou změnu: skrylo ji, její létající lebku i její plíživou chýši (**creeping hut**) pod falešný „pahorek“ a „chýši“. („Pahorek“ je dutý a „chýše“ je prázdná.)
 
-If the players enter the false hut, read:
+Pokud hráči vstoupí do falešné chýše, přečtěte:
 
 <div class="description">
-<p>The hut’s interior is fifteen feet on a side. No furniture stands here, save for a single iron cage that hangs from the far wall. Before it, green light seeps up through cracks beneath the rotting floorboards.</p>
-<p>A lone raven lies in the cage. Some of its feathers are missing, leaving bare patches of raw flesh beneath. Those feathers that remain are bent, broken, or matted with blood. Its wings drag along the bottom of its cage, and a bloody, crusted gash cuts beneath one eye.</p>
-<p>As you enter, the raven flutters to its feet and coos excitedly, flapping its wings against the cage’s iron bars.</p>
+<p>Vnitřek chýše má patnáct stop na každou stranu. Nestojí tu žádný nábytek kromě jediné železné klece, která visí na protější stěně. Před ní prosakuje škvírami pod hnijícími prkny podlahy zelené světlo.</p>
+<p>V kleci leží osamělý havran. Část peří mu chybí a pod ním zůstala holá místa syrového masa. Zbylá pera jsou ohnutá, polámaná nebo slepená krví. Křídla se mu vlečou po dně klece a pod jedním okem se mu táhne krvavá, zaschlá rána.</p>
+<p>Když vstoupíte, havran se s třepetáním postaví na nohy, vzrušeně vrká a mává křídly o železné mříže klece.</p>
 </div>
 
-An iron padlock locks the cage. 
+Klec zamyká železný visací zámek. 
 
-> [!info]+ **The Green Light**
-The green light and raven are the products of a _programmed illusion_ cast by Baba Lysaga. The illusion activates each time a creature enters the hut. Once activated, it lasts for 5 minutes, then vanishes.
+> [!info]+ **Zelené světlo**
+Zelené světlo i havran jsou výtvory _programmed illusion_, kterou seslala Baba Lysaga. Iluze se spustí pokaždé, když do chýše vstoupí nějaký tvor. Jakmile se spustí, trvá 5 minut a pak zmizí.
 
-Due to its illusory nature, the raven doesn’t respond to the players’ attempts to interact with it, instead continuing its “performance." Similarly, the cavity beneath the floorboards is empty, and doesn’t contain a magic gem. 
+Kvůli své iluzorní povaze havran nereaguje na pokusy hráčů s ním komunikovat a místo toho pokračuje ve svém „představení“. Podobně je dutina pod prkny podlahy prázdná a žádný magický drahokam neobsahuje. 
 
-If the players, after investigating the hut, learn that the raven is an illusion, learn that the cavity beneath the floorboards is empty, or otherwise decide that the hut is a trap, Baba Lysaga reveals herself. Read:
+Pokud hráči po prozkoumání chýše zjistí, že havran je iluze, zjistí, že dutina pod prkny je prázdná, nebo jinak usoudí, že chýše je past, Baba Lysaga se odhalí. Přečtěte:
 
 <div class="description">
-<p>The hut pitches and shifts, its walls and floorboards splintering and bursting. Below it, the earth groans, sending geysers of soil into the air as the very hill begins to tear itself apart.</p>
-<p>Mighty, black roots, like a spider’s swollen legs, pierce the hillside from within, then rip it away like a fragile shell.</p>
+<p>Chýše se zakymácí a pohne, její stěny i prkna podlahy praskají a tříští se. Pod ní zasténá země a vymrští do vzduchu gejzíry hlíny, jak se samotný pahorek začne rozdírat.</p>
+<p>Mohutné černé kořeny, podobné nateklým pavoučím nohám, proniknou zevnitř úbočím pahorku a pak ho strhnou jako křehkou skořápku.</p>
 </div>
 
-Each creature within the hut must immediately succeed on a DC 20 Dexterity saving throw or be grappled by Baba Lysaga’s **creeping hut**. Continue:
+Každý tvor uvnitř chýše musí okamžitě uspět v záchranném hodu na Dexterity se DC 20, jinak ho uchvátí plíživá chýše (**creeping hut**) Baby Lysagy. Pokračujte:
 
 <div class="description">
-<p>The shreds of the hill and ruined hut fall away—revealing, beneath them, a thatched roof, a ramshackle wooden hut, and an enormous tree stump whose roots thrust into the air and mire. Twin iron cages hang from its eaves, filled with scores of shrieking, screaming ravens entrapped within.</p>
-<p>Standing in an upside-down, hollowed-out giant’s skull that floats beside the hut, is an old, gnarled woman. Her white hair stands like twin horns upon her head, then falls down into multiple iron-tipped braids that dangle like daggers across her chest. Her dark eyes burn from the depths of her wrinkled, sunken face, her long, yellowed nails curling like claws before her chest.</p>
-<p>"You’ve had your fun, my dears," Baba Lysaga rasps. “Now, I believe it is time for <em>mine.</em>."
+<p>Cáry pahorku a rozbité chýše odpadnou – a pod nimi se odhalí doškovou střechu, rozvrzanou dřevěnou chýši a obrovský pařez, jehož kořeny se vzpínají do vzduchu a noří do bažiny. Z jejích okapů visí dvě železné klece plné desítek ječících, křičících uvězněných havranů.</p>
+<p>V obrácené, vydlabané obří lebce, která se vznáší vedle chýše, stojí stará, pokroucená žena. Bílé vlasy jí na hlavě trčí jako dva rohy a pak spadají do několika copů s železnými hroty, které se jí jako dýky houpou přes hruď. Její tmavé oči plají z hlubin vrásčité, propadlé tváře a dlouhé zažloutlé nehty se jí před hrudí kroutí jako drápy.</p>
+<p>„Už jste se vyřádili, drahouškové,“ zachraptí Baba Lysaga. „Teď myslím přišla řada na <em>mě</em>.“
 </div>
-Baba Lysaga then attacks.
+Baba Lysaga pak zaútočí.
 
-> [!info]+ **The Ravens**
-> Each cage is locked as described in <span class="citation">U3. Baba Lysaga’s Hut (p. 163)</span>, with the password: “Death to Ravenovia." In addition to the **swarms of ravens**, each cage contains the following prisoners:
+> [!info]+ **Havrani**
+> Každá klec je zamčena, jak je popsáno v <span class="citation">U3. Baba Lysaga’s Hut (p. 163)</span>, s heslem: „Smrt Ravenovii.“ Kromě rojů havranů (**swarms of ravens**) obsahuje každá klec následující vězně:
 >
-> * Left Cage: Adrian, Dag, Stefania, Davian, and Elvir Martikov (in raven form)
-> * Right Cage: Martin and Viggo Martikov (in raven form); Yolanda Martikov (polymorphed into a **raven**).
+> * Levá klec: Adrian, Dag, Stefania, Davian a Elvir Martikovovi (v havraní podobě)
+> * Pravá klec: Martin a Viggo Martikovovi (v havraní podobě); Yolanda Martikov (proměněná kouzlem polymorph v havrana (**raven**)).
 >
-> Each wereraven has 1 hit point and 2 levels of exhaustion.
+> Každý havranodlak má 1 hit point a 2 úrovně vyčerpání (exhaustion).
 >
-> A single loop of *silverthorn chain* (see below) lashes the wereravens in the left cage to the bars of the cage, its thorned links impaling each raven’s torso. (Baba Lysaga healed the wounds to ensure the wereravens wouldn’t bleed out and die.)
+> Havranodlaky v levé kleci poutá k mřížím klece jediná smyčka *řetězu stříbrného trní* (*silverthorn chain*) (viz níže), jejíž trnitá očka probodávají trup každého havrana. (Baba Lysaga rány vyhojila, aby havranodlaci nevykrváceli a nezemřeli.)
 >
-> A player attempting to remove the chain from a wereravens’ chest without first severing it must succeed on a DC 20 Dexterity (Medicine) check. On a success, the chain is pulled free, and the wereraven can regenerate again. On a failure, the chain is pulled free, but a silver thorn breaks off and is embedded in the wereraven’s flesh, reducing the wereraven to 0 hit points and disabling its regeneration. When reduced to 0 hit points in this way, a wereraven begins dying until it receives magical healing or a player succeeds on a DC 10 Dexterity (Medicine) check to remove the thorn, restoring its regeneration.
+> Hráč, který se pokusí sejmout řetěz z hrudi havranodlaka, aniž by ho nejprve přeťal, musí uspět v ověření Dexterity (Medicine) se DC 20. Při úspěchu je řetěz vytažen a havranodlak se může znovu regenerovat. Při neúspěchu je řetěz vytažen, ale stříbrný trn se ulomí a zůstane zaseknutý v mase havranodlaka; ten klesne na 0 hit pointů a jeho regenerace je vyřazena. Když takto klesne na 0 hit pointů, havranodlak začne umírat, dokud nedostane magické léčení nebo dokud hráč neuspěje v ověření Dexterity (Medicine) se DC 10, aby trn vyňal, čímž mu obnoví regeneraci.
 
-> [!info]+ **Silverthorn Chain**
-> A length of *silverthorn chain* is lined with tiny silver thorns. A lycanthrope touching *silverthorn chain* can’t regenerate or transform.
+> [!info]+ **Řetěz stříbrného trní (Silverthorn Chain)**
+> Úsek *řetězu stříbrného trní* je posázený drobnými stříbrnými trny. Lykantrop, který se *řetězu stříbrného trní* dotýká, se nemůže regenerovat ani proměnit.
 >
-> A single *silverthorn chain* link has AC 20, 20 hit points, vulnerability to radiant damage, and immunity to poison and psychic damage. In addition, on initiative count 0 of each round, a length of *silverthorn chain* takes 5 radiant damage if it’s in sunlight.
+> Jedno očko *řetězu stříbrného trní* má AC 20, 20 hit pointů, zranitelnost (vulnerability) vůči radiant damage a imunitu vůči poison a psychic damage. Navíc na iniciativě 0 každého kola utrpí úsek *řetězu stříbrného trní* 5 radiant damage, pokud je na slunečním světle.
 
-> [!combat]- **Combat - The Witch**  
-> **Combat Level**: Bruising (phase one), Mild (phase two)
-> **Expected Character Level**: 9
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
-> **Expected HP Consumption:** 72% (phase one), 11% (phase two), for a total of 83%
+> [!combat]- **Boj – Čarodějnice**  
+> **Úroveň boje**: Bolestivý (první fáze), Mírný (druhá fáze)
+> **Očekávaná úroveň postav**: 9
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Očekávaná ztráta HP:** 72 % (první fáze), 11 % (druhá fáze), celkem 83 %
 > 
-> ### **Balancing:**
-> If you have fewer or more than 5 players, modify the encounter in the following ways:
+> ### **Vyvážení:**
+> Pokud máte méně nebo více než 5 hráčů, upravte střetnutí následovně:
 >
-> | Number of Players | Modification |
+> | Počet hráčů | Úprava |
 > |-|-|
-> | 3 | Reduce **Baba Lysaga's** hit points to 102 in each phase. Reduce her number of reactions in each phase to 3. Decrease the **Creeping Hut's** hit points to 199. Reduce its number of reactions to 2. |
-> | 4 | Reduce **Baba Lysaga's** hit points to 119 in each phase. Reduce her number of reactions in each phase to 4. Decrease the **Creeping Hut's** hit points to 231. Limit its ***root*** reaction to 2/round. |
-> | 6 | Increase **Baba Lysaga's** hit points to 151 in each phase. Increase her number of reactions in each phase to 6. Increase the **Creeping Hut's** hit points to 295. Increase its number of reactions to 4, but limit its ***root*** reaction to 3/round. |
+> | 3 | Snižte hit pointy **Baby Lysagy** v každé fázi na 102. Snižte počet jejích reakcí v každé fázi na 3. Snižte hit pointy **plíživé chýše** (**Creeping Hut**) na 199. Snižte počet jejích reakcí na 2. |
+> | 4 | Snižte hit pointy **Baby Lysagy** v každé fázi na 119. Snižte počet jejích reakcí v každé fázi na 4. Snižte hit pointy **plíživé chýše** (**Creeping Hut**) na 231. Omezte její reakci ***root*** na 2/kolo. |
+> | 6 | Zvyšte hit pointy **Baby Lysagy** v každé fázi na 151. Zvyšte počet jejích reakcí v každé fázi na 6. Zvyšte hit pointy **plíživé chýše** (**Creeping Hut**) na 295. Zvyšte počet jejích reakcí na 4, ale omezte její reakci ***root*** na 3/kolo. |
 
 <div class="statblock">
 <h2>Baba Lysaga, Witch Mother</h2>
@@ -1274,7 +1274,7 @@ Baba Lysaga then attacks.
 </div>
 
 > [!info]+ **Grasping Vine**
-> Baba Lysaga’s *grasping vine* spell uses the base statistics provided in the 2024 Player’s Handbook, rather than those provided in the 2014 *Player’s Handbook*.
+> Kouzlo *grasping vine* Baby Lysagy používá základní statistiky uvedené v Player’s Handbook z roku 2024, nikoli ty uvedené v *Player’s Handbook* z roku 2014.
 
 <div class="statblock">
 <h2>Creeping Hut</h2>
@@ -1331,409 +1331,409 @@ Baba Lysaga then attacks.
 <p><strong><em>Bite.</em></strong> <strong>Trigger:</strong> A creature attempts to retrieve the gem from the hut’s stump. <strong>Effect:</strong> The hut attempts to bite the creature’s arm or body with its floorboards, forcing that creature to succeed on a DC 20 Dexterity saving throw or take 9 (2d8) piercing damage and be grappled (escape DC 20). While grappled in this way, a creature has disadvantage on checks made to retrieve the gem.</p>
 </div>
 
-## T3l. The Feuding Ravens
-If rescued, the captured Martikovs, though traumatized and shaken by their imprisonment, are deeply grateful to the players for saving them. (Immediately after being freed, Stefania and Dag rush to find and comfort Martin, Viggo, and Yolanda. Although permanently polymorphed into a raven by Baba Lysaga’s magic, Yolanda uses her ***shapechange*** feature—for the first time in her life—and resumes her human form shortly after being rescued.)
+## T3l. Znesváření havrani
+Pokud jsou zajatí Martikovovi zachráněni, jsou sice svým uvězněním traumatizovaní a otřesení, ale hráčům za záchranu hluboce vděční. (Hned po osvobození spěchají Stefania a Dag najít a utěšit Martina, Vigga a Yolandu. Ačkoli byla magií Baby Lysagy natrvalo proměněna v havrana, Yolanda krátce po záchraně použije svou vlastnost ***shapechange*** – poprvé v životě – a vrátí se do lidské podoby.)
 
-> [!abstract]+ **Davian & Urwin**
-> If Urwin Martikov is present when the Martikovs are freed, Davian Martikov regards him with distaste and asks the players why they brought his “wastrel of a son" along to Berez, adding his “sincere apologies" if Urwin “slowed them down." (Urwin is irritated by Davian’s insults, but urges the players to ignore the “old bird’s ramblings.")
+> [!abstract]+ **Davian a Urwin**
+> Pokud je Urwin Martikov přítomen, když jsou Martikovovi osvobozeni, Davian Martikov na něj pohlédne s nechutí a zeptá se hráčů, proč s sebou do Berezu brali jeho „syna marnotratníka“, a dodá své „upřímné omluvy“, pokud je Urwin „zdržoval“. (Urwina Davianovy urážky dráždí, ale naléhá na hráče, aby „blábolení starého ptáka“ nevěnovali pozornost.)
 
-If told of the players’ visions in [[#T1c. The Cavern of Lights]], or if the players otherwise share that the three gems must be buried to reconsecrate the Fanes, Davian solemnly shares that the Martikovs’ ancestors—servants of one of the valley’s “old gods"—hid the gems away to “keep them safe." “We knew that one day, we’d be called upon to return them," he adds gruffly. “Didn’t expect it to happen in my lifetime, but a man doesn’t choose when the gods call his name." (Davian knows that, without the gems, the Wizard of Wines can’t keep growing grapes like it currently does. “Still," he adds, if the subject is mentioned, “we always knew this day might come—and we’re more than capable of working the land ourselves, with or without magic.")
+Pokud se Davian dozví o vizích hráčů v [[#T1c. Jeskyně světel|T1c. Jeskyně světel]] nebo pokud mu hráči jinak sdělí, že tři drahokamy musí být zakopány, aby byly svatyně znovu vysvěceny, Davian vážně sdělí, že předkové Martikovových – služebníci jednoho ze „starých bohů“ údolí – drahokamy ukryli, aby „byly v bezpečí“. „Věděli jsme, že jednoho dne budeme povoláni, abychom je vrátili,“ dodá nevrle. „Nečekal jsem, že se to stane za mého života, ale člověk si nevybírá, kdy ho bohové zavolají jménem.“ (Davian ví, že bez drahokamů nemůže Čaroděj vín dál pěstovat hrozny tak jako teď. „Přesto,“ dodá, pokud se o tom mluví, „vždycky jsme věděli, že ten den může přijít – a jsme víc než schopní obdělávat půdu sami, s magií nebo bez ní.“)
 
-Davian and Urwin (if present, or if summoned from or met at the Blue Water Inn) are individually honored to help the players reconsecrate the Swamp Fane by burying the Weaver’s viridian gem at its center. However, both men grow unhappy if told that they must bury the gem together. (If the players share their visions from [[#T1c. The Cavern of Lights]], Davian and Urwin insist that they must have misinterpreted what they saw.)
+Davian i Urwin (pokud je přítomen, nebo pokud je zavolán či zastižen v hostinci U Modré vody) jsou každý zvlášť poctěni, že mohou hráčům pomoci znovu vysvětit Bažinnou svatyni tím, že v jejím středu zakopou Tkadlenin viridiánový drahokam. Oba muži se však zatváří nevrle, pokud se dozvědí, že musí drahokam zakopat společně. (Pokud jim hráči sdělí své vize z [[#T1c. Jeskyně světel|T1c. Jeskyně světel]], Davian a Urwin trvají na tom, že hráči to, co viděli, museli špatně vyložit.)
 
-> [!abstract]+ **The Bitter Feud**
-Even if the players haven’t yet helped them reconcile, Davian and Urwin won’t refuse to bury the gem at the Swamp Fane if pressed. However, both men continue to snark, grump, and insult each other as they do, and burying the gem has no real or apparent impact while their feud remains. In such a case, once the gem is buried, Davian snorts at the players, loudly and obnoxiously insisting that they misinterpreted the prophecy. (Although Urwin tries to avoid offending the players, he also shares that, “to his irritation," he agrees with his father.)
+> [!abstract]+ **Hořký spor**
+I když jim hráči zatím nepomohli se usmířit, Davian a Urwin neodmítnou drahokam v Bažinné svatyni zakopat, pokud na ně hráči naléhají. Oba muži se však přitom dál pošťuchují, bručí a urážejí se a zakopání drahokamu nemá, dokud jejich spor trvá, žádný skutečný ani zjevný účinek. V takovém případě si Davian, jakmile je drahokam zakopán, nad hráči odfrkne a hlasitě a protivně trvá na tom, že proroctví špatně vyložili. (Ačkoli se Urwin snaží hráče neurazit, také sdělí, že „ke své nelibosti“ s otcem souhlasí.)
 
-To reconsecrate the Swamp Fane, the players must help Davian and Urwin resolve their feud and reconcile, then help the two men bury the Weaver’s viridian gem at the center of the Swamp Fane. If asked, Davian and Urwin can explain their feud as follows:
+Aby hráči Bažinnou svatyni znovu vysvětili, musí pomoci Davianovi a Urwinovi urovnat jejich spor a usmířit se a pak oběma mužům pomoci zakopat Tkadlenin viridiánový drahokam ve středu Bažinné svatyně. Na požádání mohou Davian a Urwin svůj spor vysvětlit takto:
 
-* Ten years ago, shortly before Urwin and Danika’s wedding, the Wizard of Wines’ third gem vanished as described in <span class="citation">Chapter 12: Wizard of Wines (p. 173)</span>.
-* According to Urwin, when the gem was stolen, he saw a silhouette in the fog and a raven carrying the gem away into the night. Although Urwin gave chase, the raven vanished into the mists, and he never saw it or the gem again.
-* According to Davian, Urwin shirked his watch to spend time with Danika. (Davian doesn’t believe Urwin’s “raven" story because he’s convinced that the Keepers of the Feather know and direct every raven in the valley, and the Keepers have never been able to confirm Urwin’s story.)
+* Před deseti lety, krátce před Urwinovou a Daničinou svatbou, zmizel třetí drahokam Čaroděje vín, jak je popsáno v <span class="citation">Chapter 12: Wizard of Wines (p. 173)</span>.
+* Podle Urwina, když byl drahokam ukraden, viděl v mlze siluetu a havrana, který drahokam odnášel do noci. Ačkoli ho Urwin pronásledoval, havran zmizel v mlhách a Urwin už ho ani drahokam nikdy nespatřil.
+* Podle Daviana se Urwin vyhnul své hlídce, aby mohl trávit čas s Danikou. (Davian Urwinovu historku o „havranovi“ nevěří, protože je přesvědčen, že Strážci pera znají a řídí každého havrana v údolí, a Strážcům se nikdy nepodařilo Urwinův příběh potvrdit.)
 
-The players can convince Davian and Urwin to reconcile as follows.
+Hráči mohou Daviana a Urwina přimět k usmíření takto.
 
-* **Davian.** To convince Davian, the players must make a reasonable argument that (a) Urwin wasn’t to blame for the gem’s theft, or (b) their feud has hurt them and their family more than the gem’s theft itself. The players can automatically convince Davian that Urwin wasn’t to blame for the gem’s theft by showing him the Seeker’s ash-green gem from [[#T1d. The Roc’s Nest]], and explaining the Roc and Seeker’s roles in stealing it.
-* **Urwin.** To convince Urwin, the players must either (a) convince Davian to apologize to him for blaming him for the gem’s theft, or (b) make a reasonable argument that Davian is worth reconciling with.
-## T3m. The Swamp Fane
-As the players approach <span class="citation">U6. Standing Stones (p. 165)</span>, read:
-
-<div class="description">
-<p>A circle of stout, smooth megaliths stands amidst thick mud at the center of a copse of gnarled trees not far from the river's edge. The trees and standing stones are choked with a thick shroud of bluish-white webs, whose thick cords seem to shimmer with an ethereal quality.</p>
-</div>
-
-The area within the stones is obscured by the cover provided by the webs, which are described in <span class="citation">Webs (Dungeon Master's Guide, p. 105)</span>.
-
-If the players begin cutting or moving through the webs, their presence draws the attention of one **phase spider**, which uses its ***ethereal jaunt*** to briefly flicker into (then out of) the Material Plane. The following round, the first phase spider repeats the process, now joined by five additional **phase spiders**, before all return to the Ethereal Plane. If the players remain within the webs, all of the spiders attack the following round. 
-
-> [!info]+ **Fear of Sunlight**
-> The **phase spiders** that haunt the Swamp Fane fear sunlight, and flee permanently into the Ethereal Plane if they fall into the *Sunsword*’s light.
-
-If Urwin and Davian bury the Weaver’s viridian gem within the circle after reconciling, read:
+* **Davian.** Aby hráči Daviana přesvědčili, musí předložit rozumný argument, že (a) Urwin za krádež drahokamu nemohl, nebo (b) jejich spor ublížil jim a jejich rodině víc než samotná krádež drahokamu. Hráči mohou Daviana automaticky přesvědčit, že Urwin za krádež drahokamu nemohl, tím, že mu ukážou Hledaččin šalvějově zelený drahokam z [[#T1d. Rokovo hnízdo|T1d. Rokovo hnízdo]] a vysvětlí roli roka a Hledačky při jeho krádeži.
+* **Urwin.** Aby hráči Urwina přesvědčili, musí buď (a) přesvědčit Daviana, aby se mu omluvil za to, že ho z krádeže drahokamu vinil, nebo (b) předložit rozumný argument, že stojí za to se s Davianem usmířit.
+## T3m. Bažinná svatyně
+Když se hráči přiblíží k <span class="citation">U6. Standing Stones (p. 165)</span>, přečtěte:
 
 <div class="description">
-<p>Threads of viridian light flicker weakly between the trees, running down into the dark, loamy circle at the center of the circle. There, a bloated, crimson vein of darkness as wide as a tree’s trunk thrusts into the gray sky above, arcing to the east before vanishing out of sight. As it pulses with malevolent intent, you feel the unmistakable presence of a cruel and ancient consciousness. For an instant, you perceive the burning scarlet eyes of Count Strahd von Zarovich, their hatred and rage boring into your very soul.</p>
-<p>The viridian threads shine ever-brighter, until their intensity consumes your vision. They begin to extend into the air, wrapping across the crimson vein’s surface. There, they spiral like snakes, constricting and binding it—until, with a thunderous snap, they sever it completely.</p>
-<p>For a moment, the clouded skies roil far above. Then, as the red vein dissipates into shreds of darkness, the wind with a deep and peaceful warmth. As you watch, a shimmering green liquid begins to condense around the strands of pulsing light, flowing forth to the swampy soil below. Wherever the liquid touches the earth, it devours the gray mirk. In its place, the grass grows lush and green, red and brown-speckled toadstools sprouting in small, well-rooted colonies across the spongy, moss-covered soil.</p>
-<p>When the liquid reaches the outer menhirs, it flows not out, but up, covering each standing stone until the circle glimmers with ethereal fey light. As the shimmering liquid slowly evaporates, each menhir is left covered in lush, green vines that stretch from stone to stone, covering the air above the circle with a canopy of life. Dozens of small, beautiful spiders begin to emerge from the spaces between the vines, spinning silvery-gray threads until the circle glistens with dew that clings to the newborn webs. And at its center, a small sapling rises from the earth.</p>
-<p>A woman’s soft voice echoes through your minds: <em>What once was stolen, I now give freely. Accept my boon, champions of the Swamp Fane.</em>.</p>
-<p>Several spheres of glittering viridian light rise from the earth, then hang patiently in the air before you—as if waiting to be claimed.</p>
+<p>Uprostřed hájku pokroucených stromů nedaleko od břehu řeky stojí v hustém bahně kruh mohutných, hladkých megalitů. Stromy i vztyčené kameny dusí hustý příkrov modrobílých pavučin, jejichž silná vlákna jako by se třpytila éterickým leskem.</p>
 </div>
 
-Each sphere of light is a *boon of the Weaver.* There are enough boons for each character that helped defeat Baba Lysaga, including the players and their companions.
+Prostor uvnitř kamenů zakrývá krytí, které poskytují pavučiny popsané v <span class="citation">Webs (Dungeon Master's Guide, p. 105)</span>.
 
-A player can claim their *boon of the Weaver* by grasping or touching it. If they do, read:
+Pokud hráči začnou pavučiny přetínat nebo jimi procházet, jejich přítomnost upoutá pozornost jednoho fázového pavouka (**phase spider**), který svým ***ethereal jaunt*** na okamžik problikne na Materiální rovinu (a zase zpět). V následujícím kole první fázový pavouk tento postup zopakuje, nyní spolu s dalšími pěti fázovými pavouky (**phase spiders**), a pak se všichni vrátí do Éterické roviny. Pokud hráči v pavučinách zůstanou, všichni pavouci v následujícím kole zaútočí. 
+
+> [!info]+ **Strach ze slunečního světla**
+> Fázoví pavouci (**phase spiders**), kteří obývají Bažinnou svatyni, se bojí slunečního světla a natrvalo uprchnou do Éterické roviny, pokud se ocitnou ve světle *Slunečního meče*.
+
+Pokud Urwin a Davian po usmíření zakopou Tkadlenin viridiánový drahokam uvnitř kruhu, přečtěte:
 
 <div class="description">
-<p>A small, black tattoo in the shape of a spider appears in the palm of your hand.</p>
+<p>Mezi stromy slabě zablikají vlákna viridiánového světla a stékají dolů do temného, kyprého kruhu uprostřed kamenného kruhu. Tam se do šedého nebe vzpíná nateklá karmínová žíla temnoty, široká jako kmen stromu, a obloukem se stáčí na východ, než zmizí z dohledu. Jak pulzuje zlovolným záměrem, cítíte nezaměnitelnou přítomnost krutého a prastarého vědomí. Na okamžik vnímáte planoucí šarlatové oči hraběte Strahda von Zarovich, jejichž nenávist a zuřivost se vám vrtá až do duše.</p>
+<p>Viridiánová vlákna září čím dál jasněji, až vám jejich síla pohltí zrak. Začnou se natahovat do vzduchu a ovíjet se po povrchu karmínové žíly. Tam se točí jako hadi, svírají ji a poutají – až ji s hromovým prasknutím docela přetnou.</p>
+<p>Na okamžik se zatažené nebe vysoko nad vámi zavlní. Pak, jak se rudá žíla rozplývá v cáry temnoty, naplní se vítr hlubokým a pokojným teplem. Zatímco přihlížíte, kolem pramenů pulzujícího světla začne kondenzovat třpytivá zelená tekutina a stéká dolů do bažinaté půdy. Kamkoli se tekutina dotkne země, pohltí šedou mlhovinu. Na jejím místě vyrůstá svěží zelená tráva a po houbovité, mechem porostlé půdě raší v malých, pevně zakořeněných koloniích červené a hnědě kropenaté muchomůrky.</p>
+<p>Když tekutina dosáhne vnějších menhirů, neteče ven, ale vzhůru, a pokryje každý vztyčený kámen, až se kruh třpytí éterickým vílím světlem. Jak se třpytivá tekutina pomalu odpařuje, zůstane každý menhir pokrytý svěžími zelenými úponky, které se táhnou od kamene ke kameni a zakrývají prostor nad kruhem baldachýnem života. Z mezer mezi úponky začnou vylézat desítky malých, krásných pavouků a předou stříbrošedá vlákna, až se kruh třpytí rosou, která ulpívá na novorozených pavučinách. A uprostřed kruhu vyráží ze země malý stromek.</p>
+<p>Myslí vám zazní tichý ženský hlas: <em>Co kdysi bylo ukradeno, nyní dávám dobrovolně. Přijměte můj dar, šampioni Bažinné svatyně.</em></p>
+<p>Ze země se vznese několik koulí třpytivého viridiánového světla a trpělivě se vznášejí ve vzduchu před vámi – jako by čekaly, až si je někdo vezme.</p>
 </div>
 
-> [!item]+ **Boon of the Weaver**
-> A character who claims the *boon of the Weaver* immediately regains all of their hit points and maximum hit points. In addition, while in Barovia, a character who possesses the *boon of the Weaver* can use their reaction to grant another creature within 30 feet advantage on a saving throw.
+Každá koule světla je *požehnání Tkadleny* (*boon of the Weaver*). Požehnání je dost pro každou postavu, která pomohla porazit Babu Lysagu, včetně hráčů a jejich společníků.
 
-> [!info]+ **The Sapling**
-> A player who succeeds on a DC 10 Intelligence (Nature) check identifies the sapling as a rowan tree.
-
-***Milestone.*** Reconsecrating the Swamp Fane completes a story milestone. When the players claim the *boon of the Weaver*, award each player 5,500 XP.
-# T4. The Monster Hunter
-## T4a. The Luna River Crossroads
-When the players first return to <span class="citation">P. Luna River Crossroads (p. 40)</span> after completing [[Arc S - A Sword of Sunlight]], read:
+Hráč si může své *požehnání Tkadleny* vzít tím, že ho uchopí nebo se ho dotkne. Pokud tak učiní, přečtěte:
 
 <div class="description">
-<p>The southwestern bushes rustle, and a cloaked and hooded figure steps forth from the underbrush. They raise a hand, gesturing for you to approach.</p>
+<p>Na dlani se vám objeví malé černé tetování v podobě pavouka.</p>
 </div>
 
-The cloaked figure is the Vistani **bandit** Alexei, sent by Luvash to bring the players a secret message. If the players call out to him, he shakes his head urgently and gestures more frantically for them to approach. If the players ignore him, he hisses, “Please. I have a message for you" while nervously checking his surroundings for any eavesdroppers.
+> [!item]+ **Požehnání Tkadleny (Boon of the Weaver)**
+> Postava, která si vezme *požehnání Tkadleny*, okamžitě obnoví všechny své hit pointy a maximum hit pointů. Navíc, dokud je v Barovii, může postava, která má *požehnání Tkadleny*, použít svou reakci, aby jinému tvoru do 30 stop poskytla výhodu (advantage) k záchrannému hodu.
 
-If the players follow him into the trees, they can discern his features: a young man with close-cropped, chestnut-brown hair and the barest beginnings of a beard growing across his cheeks. Players who previously encountered him in [[Arc E - The Missing Vistana]] recognize him as Alexei.
+> [!info]+ **Stromek**
+> Hráč, který uspěje v ověření Intelligence (Nature) se DC 10, pozná, že stromek je jeřáb.
 
-> [!lore]+ **The Vistani Guest**
-> Two days ago, Strahd von Zarovich learned from a Vistani spy of the connection between Arturi Radanavich and Dr. Rudolph van Richten. Reasoning that Arturi’s unique curse may be connected to Van Richten—who Strahd hopes to use as a sacrifice in the Grand Conjunction’s ritual—Strahd “invited" Arturi to Castle Ravenloft, where he delivered him into the care of a platoon of surviving castle **wights**. Arturi was made a mandatory guest in <span class="citation">K32. Maid in Hell (p. 64)</span>, imprisoned so that Strahd could study his curse in greater detail.
+***Milník.*** Znovuvysvěcení Bažinné svatyně završuje milník příběhu. Když si hráči vezmou *požehnání Tkadleny*, udělte každému hráči 5 500 XP.
+# T4. Lovec nestvůr
+## T4a. Rozcestí u řeky Luny
+Když se hráči po dokončení [[Arc S - A Sword of Sunlight|Oblouk S – Meč slunečního světla]] poprvé vrátí na <span class="citation">P. Luna River Crossroads (p. 40)</span>, přečtěte:
+
+<div class="description">
+<p>Jihozápadní křoví zašustí a z podrostu vystoupí postava zahalená v plášti s kápí. Zvedne ruku a pokyne vám, abyste přistoupili blíž.</p>
+</div>
+
+Postava v plášti je vistanský bandita (**bandit**) Alexei, kterého Luvash poslal, aby hráčům doručil tajnou zprávu. Pokud na něj hráči zavolají, naléhavě zavrtí hlavou a ještě horečněji jim kyne, aby přišli blíž. Pokud ho hráči ignorují, sykne: „Prosím. Mám pro vás zprávu,“ a přitom se nervózně rozhlíží, zda je někdo neposlouchá.
+
+Pokud ho hráči následují mezi stromy, rozeznají jeho rysy: je to mladý muž s nakrátko střiženými kaštanově hnědými vlasy, kterému na tvářích sotva začínají rašit vousy. Hráči, kteří se s ním dříve setkali v [[Arc E - The Missing Vistana|Oblouk E – Pohřešovaná Vistanka]], poznají, že je to Alexei.
+
+> [!lore]+ **Host Vistani**
+> Před dvěma dny se Strahd von Zarovich od jednoho vistanského špeha dozvěděl o spojení mezi Arturim Radanavichem a dr. Rudolphem van Richtenem. Strahd usoudil, že Arturiho jedinečná kletba může souviset s Van Richtenem – jehož Strahd zamýšlí obětovat při rituálu Velké konjunkce –, a proto Arturiho „pozval“ na hrad Ravenloft, kde ho svěřil do péče oddílu přeživších hradních mátoh (**wights**). Z Arturiho se stal nedobrovolný host v <span class="citation">K32. Maid in Hell (p. 64)</span>, uvězněný, aby mohl Strahd jeho kletbu podrobněji prozkoumat.
 >
-> Last night, Arturi staged a daring escape, barely escaping with his life through the teleportation brazier in <span class="citation">K78. Brazier Room (p. 82)</span>. Upon his arrival at <span class="citation">Chapter 11: Van Richten’s Tower (p. 167)</span>, Arturi swiftly made his way to <span class="citation">N9. Vistani Camp (p. 119)</span>, where he sought refuge with the Vallakian Vistani. Since then, Luvash and Arrigal have concealed Arturi within <span class="citation">N9i. Vistani Treasure Wagon (p. 123)</span>, tended to his wounds, and sent covert messengers to <span class="citation">P. Luna River Crossroads (p. 40)</span> in the hopes of securing the players’ aid.
+> Minulou noc Arturi podnikl odvážný útěk a jen o vlásek vyvázl životem skrze teleportační pánev v <span class="citation">K78. Brazier Room (p. 82)</span>. Po svém příchodu do <span class="citation">Chapter 11: Van Richten’s Tower (p. 167)</span> rychle zamířil do <span class="citation">N9. Vistani Camp (p. 119)</span>, kde hledal útočiště u vallackých Vistani. Od té doby Luvash a Arrigal Arturiho ukrývají v <span class="citation">N9i. Vistani Treasure Wagon (p. 123)</span>, ošetřují mu zranění a vyslali tajné posly na <span class="citation">P. Luna River Crossroads (p. 40)</span> v naději, že si zajistí pomoc hráčů.
 >
-> Arturi knows he can’t stay at the Vistani encampment past nightfall, knowing that his curse will inevitably lure a horde of undead to kill the innocents that dwell there. Arturi, however, fears that Strahd will soon use his *scrying* materials to track him down—and, using Arturi’s cursed connection to Van Richten, track down and capture the doctor as well. With Van Richten dead or turned, Arturi fears that there may be no way to lift his curse, leaving him hunted by undead for the remainder of his life.
+> Arturi ví, že v táboře Vistani nemůže zůstat po setmění, neboť jeho kletba nevyhnutelně přiláká hordu nemrtvých, která pobije nevinné, kteří tam žijí. Arturi se však obává, že Strahd brzy použije své pomůcky ke kouzlu *scrying*, aby ho vystopoval – a že s pomocí Arturiho prokletého pouta k Van Richtenovi vystopuje a zajme i doktora. Bude-li Van Richten mrtev nebo proměněn, obává se Arturi, že možná nebude žádný způsob, jak jeho kletbu zrušit, a nemrtví ho budou štvát po zbytek života.
 
-> [!abstract]+ **The Players Delay**
-> If the players fail to visit Arturi by nightfall on the day they receive Alexei’s message, he flees into the Svalich Woods, hoping to spare the other Vistani the dangers of his curse. Arrigal can subsequently escort the players to Arturi’s hiding place: a small cavern beneath the roots of an oak tree.
+> [!abstract]+ **Hráči otálejí**
+> Pokud hráči Arturiho nenavštíví do setmění dne, kdy obdrželi Alexeiovu zprávu, Arturi uprchne do Svalichského lesa v naději, že ostatní Vistani ušetří nebezpečí své kletby. Arrigal pak může hráče doprovodit do Arturiho úkrytu: malé jeskyňky pod kořeny dubu.
 
-Alexei, who refuses to lower his hood and constantly glances at his surroundings for eavesdroppers, greets the players with a trembling voice, and asks for them by name. If they identify themselves or ask Alexei the reason for his visit, he swallows and informs them that a “guest" at the Vallakian Vistani camp wishes to speak with them about an urgent matter. “Please," he adds, his eyes fearful. (Alexei doesn’t know the guest’s identity—only that this individual is a guest of Luvash’s.)
+Alexei, který si odmítá sundat kápi a neustále se rozhlíží, zda ho někdo neposlouchá, pozdraví hráče roztřeseným hlasem a ptá se po nich jménem. Pokud se představí nebo se ho zeptají na důvod jeho návštěvy, polkne a oznámí jim, že „host“ v táboře vallackých Vistani s nimi chce mluvit o naléhavé záležitosti. „Prosím,“ dodá se strachem v očích. (Alexei nezná hostovu totožnost – ví jen, že jde o Luvashova hosta.)
 
-If the players ask Alexei the reason for his fear, he laughs nervously, then mumbles that he’s heard the “Lord of Castle Ravenloft" is hunting them, and that any who provide them shelter will suffer alongside them. (Alexei can confirm that this is why Luvash ordered him to deliver this message covertly.)
+Pokud se hráči Alexeie zeptají, proč se bojí, nervózně se zasměje a pak zamumlá, že slyšel, že je „pán hradu Ravenloft“ štve a že každý, kdo jim poskytne přístřeší, bude trpět spolu s nimi. (Alexei může potvrdit, že právě proto mu Luvash nařídil doručit tuto zprávu tajně.)
 
-If the players express an interest in meeting Luvash’s “guest," Alexei directs the players to speak with Luvash in <span class="citation">N9c. Vistani Tent (p. 121)</span>. 
+Pokud hráči projeví zájem setkat se s Luvashovým „hostem“, Alexei je pošle za Luvashem do <span class="citation">N9c. Vistani Tent (p. 121)</span>. 
 
-Before departing, Alexei warns the players not to approach the Vistani camp openly, and to conceal their presence from any watchful spies. “I cannot return with you," he says, his voice trembling. “If our people are seen with you, it could mean calamity for us—or worse." Alexei then turns and vanishes into the Svalich Wood, making his way back to the Vistani camp by another way.
-## T4b. The Vistani Encampment
-<span class="citation">N9. Vistani Camp (p. 199)</span> is largely as described in [[Arc E - The Missing Vistana]]. However, if the players approach openly or are otherwise recognized, read:
+Před odchodem Alexei hráče varuje, aby se k táboru Vistani nepřibližovali otevřeně a skryli svou přítomnost před všemi bdělými špehy. „Nemohu se vrátit s vámi,“ řekne roztřeseným hlasem. „Kdyby naše lidi s vámi někdo viděl, mohlo by to pro nás znamenat neštěstí – nebo ještě něco horšího.“ Pak se Alexei otočí a zmizí ve Svalichském lese; do tábora Vistani se vrátí jinou cestou.
+## T4b. Tábor Vistani
+<span class="citation">N9. Vistani Camp (p. 199)</span> do značné míry odpovídá popisu v [[Arc E - The Missing Vistana|Oblouk E – Pohřešovaná Vistanka]]. Pokud se však hráči přiblíží otevřeně nebo je někdo jinak pozná, přečtěte:
 
 <div class="description">
-<p>Each Vistani that sees your face flinches. Several faces watch fearfully from wagon windows, while parents usher their children away at your approach.</p>
+<p>Každý Vistana, který spatří vaši tvář, ucukne. Z oken vozů vás ustrašeně sleduje několik tváří a rodiče při vašem příchodu odvádějí děti pryč.</p>
 </div>
 
-### Escher’s Inquiry
-When the players enter <span class="citation">N9c. Vistani Tent (p. 121)</span>, read:
+### Escherovo vyšetřování
+Když hráči vstoupí do <span class="citation">N9c. Vistani Tent (p. 121)</span>, přečtěte:
 
 <div class="description">
-<p>A familiar broad-shouldered man with a thick beard and sideburns sits atop a tall wooden crate on the far side of the tent. His chin rests upon his fist, his thick brow furrowed, with a dark frown across his face. A slender man with a pointed goatee stands beside him, his face stony.</p>
+<p>Na vysoké dřevěné bedně na druhé straně stanu sedí povědomý širokoplecí muž s hustým plnovousem a licousy. Bradu má opřenou o pěst, husté obočí svraštělé a tvář temně zachmuřenou. Vedle něj stojí štíhlý muž se špičatou bradkou a kamennou tváří.</p>
 </div>
 
-The sitting man is Luvash. The slender man beside him is Arrigal. The tent contains no other Vistani.
+Sedící muž je Luvash. Štíhlý muž vedle něj je Arrigal. Ve stanu nejsou žádní další Vistani.
 
-If he still lives, the vampire spawn Escher is present. Add:
+Pokud je ještě naživu, je přítomen i upíří zplozenec Escher. Doplňte:
 
 <div class="description">
-<p>A pale, blond-faced man wearing aristocratic finery stands before Luvash, his long-tipped claws twitching. Two pale figures stand beside him.</p>
+<p>Před Luvashem stojí bledý plavovlasý muž v aristokratickém šatu a jeho dlouhé, špičaté drápy sebou neklidně škubou. Po jeho boku stojí dvě bledé postavy.</p>
 </div>
 
-The two pale figures are **vampire spawn**. Escher is a **vampire spawn** with the following additional bonus action:
+Dvě bledé postavy jsou upíří zplozenci (**vampire spawn**). Escher je upíří zplozenec (**vampire spawn**) s následující dodatečnou bonusovou akcí:
 
-* ***Shapechange.*** If Escher isn’t in sunlight or running water, he shape-shifts into a Tiny bat or returns to his vampire form. Anything he’s wearing transforms with him. While in bat form, Escher can’t speak. His game statistics, other than his Strength, Constitution, size, speed, and actions, are unchanged.
+* ***Shapechange.*** Pokud Escher není na slunečním světle ani v tekoucí vodě, promění se v drobného (Tiny) netopýra nebo se vrátí do své upíří podoby. Cokoli má na sobě, se promění spolu s ním. V netopýří podobě Escher nemůže mluvit. Jeho herní statistiky kromě Strength, Constitution, velikosti, rychlosti a akcí zůstávají nezměněny.
 
-If the players don’t intervene or call attention to themselves, the conversation continues as follows:
+Pokud hráči nezasáhnou ani na sebe neupozorní, rozhovor pokračuje takto:
 
-* Escher continues, speaking to Luvash: “As I’m sure you are aware, his Grace can be a powerful friend—and an even more dangerous enemy. Should you hear word of him, Ravenloft would be in your debt. The activities of such a traitor can be dangerous, and my Lord wishes to see this man swiftly returned to custody, lest his dark nature endanger more of Barovia. I am sure you understand."
-* Luvash considers Escher’s words, then nods. “We are grateful for Count von Zarovich’s trust in our people. I assure you that I will look into this matter."
-* Escher smiles thinly. “You may be able to look into it sooner than you might think?" (Luvash raises an eyebrow, and Escher continues.) “We have a report," Escher says softly, “that a cloaked individual was recently seen entering one of your wagons." He pauses. “It is, unfortunately, all too common for our friends to undertake dangerous activities under our noses. Should you cooperate fully in this investigation, I assure you that you will be rewarded, and no harm will come to you or your community." 
+* Escher pokračuje a obrací se k Luvashovi: „Jak jistě víte, Jeho Milost umí být mocným přítelem – a ještě nebezpečnějším nepřítelem. Pokud byste o něm zaslechl, Ravenloft by vám byl zavázán. Počínání takového zrádce může být nebezpečné a můj pán si přeje, aby byl ten muž co nejdříve vrácen do vazby, dřív než jeho temná podstata ohrozí další část Barovie. Jistě chápete.“
+* Luvash Escherova slova zváží a pak přikývne. „Jsme vděčni za důvěru, kterou hrabě von Zarovich chová k našemu lidu. Ujišťuji vás, že tu záležitost prověřím.“
+* Escher se tence usměje. „Možná ji budete moci prověřit dřív, než si myslíte?“ (Luvash zvedne obočí a Escher pokračuje.) „Máme hlášení,“ řekne Escher tiše, „že nedávno kdosi v plášti vstoupil do jednoho z vašich vozů.“ Odmlčí se. „Bohužel se až příliš často stává, že se naši přátelé pouštějí do nebezpečných věcí přímo pod naším nosem. Budete-li při tomto vyšetřování plně spolupracovat, ujišťuji vás, že budete odměněni a vám ani vaší pospolitosti se nic nestane.“ 
 
-If the players reveal their identities and confront him, Escher stumbles from them in fear. “You can’t touch me," he stammers. “I’m here on official business from the Count himself. I-if you hurt me, he’ll crush you, and everyone here." 
+Pokud hráči odhalí svou totožnost a postaví se mu, Escher před nimi vystrašeně klopýtavě couvne. „Nesmíte se mě ani dotknout,“ koktá. „Jsem tu v úředním poslání od samotného hraběte. P-pokud mi ublížíte, rozdrtí vás – i všechny tady.“ 
 
-Escher fears Strahd more than he fears the players. If the players attempt to intimidate or attack him, Escher commands his two **vampire spawn** to attack, then retreats out of the players’ reach. If the players defeat his two vampire spawn, reduce him to 41 hit points or fewer, or ignite the *Sunsword*, Escher uses his ***shapechange*** to assume the form of a bat, then flees for Castle Ravenloft to the east. (If unable to do so because he’s in the sunlight created by the *Sunsword*, Escher flees first on foot instead, sobbing in terror and pain.)
+Escher se bojí Strahda víc než hráčů. Pokud se ho hráči pokusí zastrašit nebo na něj zaútočí, Escher přikáže svým dvěma upířím zplozencům (**vampire spawn**), aby zaútočili, a sám se stáhne z dosahu hráčů. Pokud hráči porazí oba jeho upíří zplozence, sníží mu HP na 41 nebo méně nebo zažehnou *Sluneční meč*, Escher použije svou schopnost ***shapechange***, přijme podobu netopýra a uprchne na východ k hradu Ravenloft. (Pokud to nemůže udělat, protože je ve slunečním světle vytvořeném *Slunečním mečem*, Escher nejprve uprchne pěšky, vzlykaje hrůzou a bolestí.)
 
-> [!abstract]+ **Hiding Arturi**
-> Players who depart the tent alone in search of Arturi can attempt to convince a nearby Vistani to show them Arturi’s hiding place by succeeding on a DC 12 Charisma (Persuasion) check. On a success, the Vistani silently points them toward <span class="citation">N9i. Vistani Treasure Wagon (p. 123)</span>.
+> [!abstract]+ **Ukrývání Arturiho**
+> Hráči, kteří ze stanu odejdou sami, aby Arturiho našli, se mohou pokusit přesvědčit některého z okolních Vistani, aby jim ukázal Arturiho úkryt; musí přitom uspět v ověření Charisma (Persuasion) se DC 12. Při úspěchu je Vistana mlčky nasměruje k <span class="citation">N9i. Vistani Treasure Wagon (p. 123)</span>.
 >
-> If the players enter <span class="citation">N9i. Vistani Treasure Wagon (p. 123)</span>, read:
->
-> ---
->
-> *This wagon contains a pair of chests, an onyx jewelry box, a rolled-up rug, and a wooden throne with gold inlay and decorative stones. Upon the throne sits a man, his head bowed. His hair is dark, with small streaks of gray beginning to touch his temples. His right torso is wrapped heavily with blood-stained bandages, and more bandages wrap around the top of his head.*
+> Pokud hráči vstoupí do <span class="citation">N9i. Vistani Treasure Wagon (p. 123)</span>, přečtěte:
 >
 > ---
-> 
-> If the players make themselves known, add:
+>
+> *V tomto voze jsou dvě truhly, onyxová šperkovnice, srolovaný koberec a dřevěný trůn se zlatou intarzií a ozdobnými kameny. Na trůnu sedí muž se skloněnou hlavou. Vlasy má tmavé a na spáncích mu začínají prokvétat první šedé pramínky. Pravou stranu trupu má hustě ovinutou krví nasáklými obvazy a další obvazy mu ovíjejí temeno hlavy.*
 >
 > ---
 > 
-> *Arturi Radanavich looks up at you, his olive-green eyes cutting through the wagon’s dim interior. “You came," he croaks. “Thank you."*
+> Pokud se hráči dají poznat, doplňte:
+>
+> ---
+> 
+> *Arturi Radanavich k vám vzhlédne a jeho olivově zelené oči proniknou šerem vozu. „Přišli jste,“ zachraptí. „Děkuji vám.“*
 >
 > ---
 >
-> If informed of Escher’s presence, Arturi is glad to accompany the players away from Escher’s sight. To do so, Arturi and any players accompanying him must succeed on a DC 14 Dexterity (Stealth) check, succeeding automatically if the players disguise him, conceal him (e.g., by making him invisible), or create a sufficient distraction.
+> Dozví-li se Arturi o Escherově přítomnosti, rád s hráči odejde z Escherova dohledu. K tomu musí Arturi i všichni hráči, kteří ho doprovázejí, uspět v ověření Dexterity (Stealth) se DC 14; uspějí automaticky, pokud ho hráči přestrojí, skryjí (např. tím, že ho učiní neviditelným) nebo vytvoří dostatečné rozptýlení.
 >
-> If Escher notices Arturi, he demands that Arturi surrender and return with him to Castle Ravenloft. Escher otherwise acts as described above.
-### Luvash’s Guest
-Once Escher has been dispatched or driven away, or otherwise departed, Luvash and Arrigal thank the players for answering their summons and ask to know their recent activities across the valley. “It seems the world has gone mad," Arrigal hisses. “Rumors of the Count’s brides, dead; of the castle, raided; and of the Count himself visiting his wrath upon the denizens of the valley. I do not wish to know more than I need to, but tell us—are we in danger? Are our people in danger?"
+> Pokud si Escher Arturiho všimne, požaduje, aby se Arturi vzdal a vrátil se s ním na hrad Ravenloft. Jinak Escher jedná tak, jak je popsáno výše.
+### Luvashův host
+Jakmile je Escher zneškodněn, zahnán nebo jinak odejde, Luvash a Arrigal hráčům poděkují, že vyslyšeli jejich volání, a chtějí vědět, co v poslední době v údolí podnikali. „Zdá se, že svět zešílel,“ sykne Arrigal. „Šíří se zvěsti, že hraběcí nevěsty jsou mrtvé, že hrad byl vyloupen a že sám hrabě vylévá svůj hněv na obyvatele údolí. Nechci vědět víc, než musím, ale řekněte nám – hrozí nám nebezpečí? Hrozí nebezpečí našemu lidu?“
 
-Luvash and Arrigal won’t share information regarding Arturi’s presence in the open. Instead, when the players have answered his questions to his satisfaction, Arrigal conceals himself beneath his hooded cloak and instructs the players to do the same, so that he may lead them to their “guest." “He has asked for you anxiously since he arrived," Arrigal says quietly. “I know not why the Count seeks him, but he seems to believe you may hold the key to his freedom."
+Luvash ani Arrigal nebudou o Arturiho přítomnosti mluvit otevřeně. Jakmile hráči Arrigalovy otázky zodpovědí k jeho spokojenosti, Arrigal se místo toho zahalí do pláště s kápí a vyzve hráče, aby udělali totéž, aby je mohl zavést k jejich „hostovi“. „Od svého příchodu se po vás úzkostně vyptává,“ řekne Arrigal tiše. „Nevím, proč ho hrabě hledá, ale zdá se, že věří, že vy možná držíte klíč k jeho svobodě.“
 
-Arrigal guides the players to <span class="citation">N9i. Vistani Treasure Wagon (p. 123)</span>. After carefully checking that he is not being watched, Arrigal carefully unlocks the door to the wagon and gestures for the players to enter. He then swiftly departs.
+Arrigal dovede hráče k <span class="citation">N9i. Vistani Treasure Wagon (p. 123)</span>. Poté, co se pečlivě ujistí, že ho nikdo nesleduje, opatrně odemkne dveře vozu a pokyne hráčům, aby vstoupili. Pak rychle odejde.
 
-If the players enter the treasure wagon, read:
+Pokud hráči vstoupí do vozu s pokladem, přečtěte:
 
 <div class="description">
-<p>This wagon contains a pair of chests, an onyx jewelry box, a rolled-up rug, and a wooden throne with gold inlay and decorative stones. Upon the throne sits a man, his head bowed. His hair is dark, with small streaks of gray beginning to touch his temples. His right torso is wrapped heavily with blood-stained bandages, and more bandages wrap around the top of his head.</p>
+<p>V tomto voze jsou dvě truhly, onyxová šperkovnice, srolovaný koberec a dřevěný trůn se zlatou intarzií a ozdobnými kameny. Na trůnu sedí muž se skloněnou hlavou. Vlasy má tmavé a na spáncích mu začínají prokvétat první šedé pramínky. Pravou stranu trupu má hustě ovinutou krví nasáklými obvazy a další obvazy mu ovíjejí temeno hlavy.</p>
 </div>
 
-If the players make themselves known, add:
+Pokud se hráči dají poznat, doplňte:
 
 <div class="description">
-<p>Arturi Radanavich looks up at you, his olive-green eyes cutting through the wagon’s dim interior. “You came," he croaks. “Thank you."</p>
+<p>Arturi Radanavich k vám vzhlédne a jeho olivově zelené oči proniknou šerem vozu. „Přišli jste,“ zachraptí. „Děkuji vám.“</p>
 </div>
 
-Arturi is deeply grateful for the players’ presence. He can share the following information:
+Arturi je za přítomnost hráčů hluboce vděčný. Může prozradit následující informace:
 
-* Since he and the players first met in [[Arc C - Into the Valley#C4c. Vistani Hospitality|C4c. Vistani Hospitality]], he has continued his efforts to search the valley for Dr. Rudolph van Richten, hoping that "the good doctor" may hold the secret to curing what ails him. (Arturi’s mouth twists as he says the phrase “the good doctor.")
-* If asked, Arturi shares that his "ailment" is a curse: that the undead pursue him wherever he goes, and that they have haunted him each night for the past eighteen years. "Luvash and Arrigal have taken on a terrible danger in sheltering me," he says, wincing. “No matter the outcome of our meeting, I must be gone from their wagons before nightfall."
-* Arturi prefers not to share the cause of his "ailment" before meeting Dr. Van Richten. However, a player who succeeds on a DC 12 Charisma (Persuasion) check can convince Arturi to share that "a man once vowed that undead shall take me." Arturi chuckles weakly. "Although they have not yet succeeded, they have never failed to try." He then coughs, adding, "Please, I must see Dr. Van Richten. His life may be in urgent danger, as well as mine."
+* Od chvíle, kdy se s hráči poprvé setkal v [[Arc C - Into the Valley#C4c. Vistani Hospitality|C4c. Pohostinnost Vistani]], dál pátral v údolí po dr. Rudolphu van Richtenovi v naději, že „dobrý doktor“ možná zná tajemství, jak vyléčit to, co ho sužuje. (Když Arturi vyslovuje slova „dobrý doktor“, zkřiví se mu ústa.)
+* Pokud se ho hráči zeptají, Arturi prozradí, že jeho „neduh“ je kletba: nemrtví ho pronásledují, kamkoli jde, a už osmnáct let ho každou noc straší. „Luvash a Arrigal na sebe vzali strašlivé nebezpečí, když mi poskytli úkryt,“ řekne a bolestně se zašklebí. „Ať naše setkání dopadne jakkoli, musím z jejich vozů zmizet dřív, než se setmí.“
+* Arturi nerad prozrazuje příčinu svého „neduhu“ dřív, než se setká s dr. Van Richtenem. Hráč, který uspěje v ověření Charisma (Persuasion) se DC 12, však může Arturiho přesvědčit, aby prozradil, že „jeden muž kdysi přísahal, že si mě vezmou nemrtví“. Arturi se slabě uchechtne. „Ačkoli se jim to zatím nepodařilo, nikdy se o to nepřestali pokoušet.“ Pak zakašle a dodá: „Prosím, musím se setkat s doktorem Van Richtenem. Jeho život může být ve vážném nebezpečí, stejně jako ten můj.“
 
-A player can convince Arturi to share the cause of his “ailment" or the reason for his unique interest in Dr. Van Richten by succeeding on a DC 18 Charisma (Persuasion) check, succeeding automatically if they threaten to withhold knowledge of Van Richten’s location or otherwise make a reasonable argument. If they do, Arturi can share the following additional information:
+Hráč může Arturiho přesvědčit, aby prozradil příčinu svého „neduhu“ nebo důvod svého zvláštního zájmu o dr. Van Richtena, pokud uspěje v ověření Charisma (Persuasion) se DC 18; uspěje automaticky, pokud pohrozí, že mu zamlčí, kde se Van Richten nachází, nebo jinak předloží rozumný argument. V takovém případě může Arturi prozradit následující dodatečné informace:
 
-* Twenty years ago, when Arturi was only seventeen, several members of his extended family amongst the Radanavich caravan invited him on a “hunting trip." Awkward, lonesome, and desperate for connection, Arturi accepted their invitation gratefully.
-* It wasn’t long, however, before Arturi learned the true nature of their hunt. His aunt, Madame Irene Radanavich and the leader of the caravan, had recently seen her son, Radu, gravely injured in a fight with bandits on the road. When the Vistani’s treatments proved fruitless, Madame Radanavich had taken Radu to a healer in a nearby village—a doctor named Rudolph van Richten. Radu died under Van Richten’s care, and a vengeful and grieving Madame Radanavich sought to visit this pain upon Van Richten in turn.
-* Arturi felt bewildered and afraid—but each time he thought to open his mouth, he imagined the insults and jeers of his cousins or “Auntie Irene’s" smoldering glare. And so, Arturi watched silently as his family kidnapped Van Richten’s fourteen-year-old son, Erasmus, spirited him away to a darkened keep, and sold him to the vampire lord Baron Metus. The Radanaviches then fled through the Mists, to Barovia, hoping to escape the reach of Van Richten and Metus alike. In doing so, they parted ways with the d’Avenirs—a Vistani husband and wife who had accompanied the Radanaviches with their young daughter, Ezmerelda. (Arturi doesn’t know what became of the Radanaviches, nor does he recognize Ezmerelda unless reintroduced.)
-* Three years later, Van Richten returned, grim-faced and surrounded by a swarm of ravenous undead. He declared that his son Erasmus had died—transformed by Baron Metus into a vampire spawn and killed by Van Richten’s own hand. Torn by fury and grief, Van Richten released the undead horde upon the Radanavich caravan, howling, “Undead take you as you have taken my son!"
-* Arturi alone survived the assault, hiding himself away in his grandmother’s magical trunk. When he finally emerged, hours later, he found the encampment shattered and his family slaughtered—and Van Richten nowhere to be found.
-* Arturi soon learned, however, that Van Richten’s vengeful words had taken on a life of their own, haunting him like a curse. “Undead take you," Van Richten had promised—and so they did, pursuing Arturi wherever he went. The Vistani banished him from their camps after dusk, naming him *mortu*, or “outcast," a word that can also be more directly translated as “living dead." No village gave Arturi sanctuary, and no town’s walls would protect him; no matter where he slept, the dead would rise and find him.
-* For eighteen years, Arturi evaded his eternal pursuers, even as he desperately searched for a way to escape the clutches of his curse. Finally, three months ago, he returned to Barovia to seek the counsel of the Vistana seer Madam Eva. "The past must burn," she told him. “Find the man who forged your fetters. His final breath will set you free."
-* Arturi has ranged across Barovia several times since then in search of Van Richten. On one occasion, he even recovered a supply cache hidden in a hollow near Lake Baratok, which contained a half-written manuscript on werewolves and a small assortment of weapons. He has been unable, however, to locate the doctor himself.
-* Two days ago, Strahd kidnapped Arturi and brought him to Castle Ravenloft. Strahd appeared intrigued by the nature of Arturi’s curse, studying its magic and extracting his blood for his own experimentation. Strahd appears to believe that Arturi's curse, which binds him to Dr. Van Richten, will allow him to finally hunt Van Richten down—and so end the tale that began with Barovia’s recent rebellion. “Should that happen," Arturi says, “I fear I will never be rid of this curse—or that it shall eventually grow to consume and swallow me, leaving nothing left." He adds: “But if my curse is lifted, I shall be useless to him—and he will have no means to track Doctor Van Richten through me."
+* Před dvaceti lety, když bylo Arturimu teprve sedmnáct, ho několik členů jeho širšího příbuzenstva z karavany Radanavichů pozvalo na „lov“. Neohrabaný, osamělý a zoufale toužící někam patřit přijal Arturi jejich pozvání s vděčností.
+* Netrvalo však dlouho a Arturi poznal pravou povahu jejich lovu. Jeho teta, madame Irene Radanavich, vůdkyně karavany, nedávno přihlížela, jak byl její syn Radu těžce zraněn v potyčce s bandity na cestě. Když léčba Vistani nepřinesla žádný výsledek, odvezla madame Radanavich svého syna k léčiteli v nedaleké vesnici – k lékaři jménem Rudolph van Richten. Radu ve Van Richtenově péči zemřel a pomstychtivá, žalem zdrcená madame Radanavich se rozhodla způsobit Van Richtenovi tutéž bolest.
+* Arturi byl zmatený a vyděšený – ale pokaždé, když se chystal otevřít ústa, představil si urážky a posměšky svých bratranců nebo doutnající pohled „tety Irene“. A tak Arturi mlčky přihlížel, jak jeho rodina unesla Van Richtenova čtrnáctiletého syna Erasma, odvlekla ho do temné tvrze a prodala ho upířímu pánovi baronu Metusovi. Radanavichové pak uprchli mlhami do Barovie v naději, že uniknou z dosahu Van Richtena i Metuse. Přitom se rozešli s d’Avenirovými – vistanskými manželi, kteří Radanaviche doprovázeli se svou malou dcerou Ezmereldou. (Arturi neví, co se s Radanavichi stalo, a Ezmereldu nepozná, pokud mu ji někdo znovu nepředstaví.)
+* O tři roky později se Van Richten vrátil, se zachmuřenou tváří a obklopený rojem hladových nemrtvých. Prohlásil, že jeho syn Erasmus zemřel – baron Metus ho proměnil v upířího zplozence a Van Richten ho zabil vlastní rukou. Rozervaný zuřivostí a žalem vypustil Van Richten hordu nemrtvých na karavanu Radanavichů a vyl: „Ať si vás vezmou nemrtví, jako jste vy vzali mého syna!“
+* Útok přežil jen Arturi, který se ukryl v kouzelné truhle své babičky. Když po několika hodinách konečně vylezl, našel tábor rozmetaný, svou rodinu povražděnou – a po Van Richtenovi ani stopy.
+* Arturi však brzy zjistil, že Van Richtenova pomstychtivá slova začala žít vlastním životem a pronásledovala ho jako kletba. „Ať si vás vezmou nemrtví,“ sliboval Van Richten – a tak se i stalo; nemrtví Arturiho pronásledovali, kamkoli šel. Vistani ho po soumraku vyháněli ze svých táborů a nazvali ho *mortu* neboli „vyvrhel“ – slovem, které lze přeložit i doslovněji jako „živý mrtvý“. Žádná vesnice Arturimu neposkytla útočiště a žádné městské hradby ho neochránily; ať spal kdekoli, mrtví povstali a našli ho.
+* Osmnáct let Arturi unikal svým věčným pronásledovatelům a přitom zoufale hledal způsob, jak se vymanit ze spárů své kletby. Konečně se před třemi měsíci vrátil do Barovie, aby vyhledal radu vistanské věštkyně madam Evy. „Minulost musí shořet,“ řekla mu. „Najdi muže, který ukul tvá pouta. Jeho poslední dech tě osvobodí.“
+* Arturi od té doby několikrát prošel Barovii křížem krážem a pátral po Van Richtenovi. Jednou dokonce našel skrýš se zásobami ukrytou v dutině nedaleko jezera Baratok, v níž byl napůl dopsaný rukopis o vlkodlacích a malá sbírka zbraní. Samotného doktora však najít nedokázal.
+* Před dvěma dny Strahd Arturiho unesl a přivedl na hrad Ravenloft. Zdálo se, že Strahda povaha Arturiho kletby zaujala; zkoumal její magii a odebíral Arturimu krev pro své vlastní pokusy. Strahd zřejmě věří, že Arturiho kletba, která ho poutá k dr. Van Richtenovi, mu konečně umožní Van Richtena vystopovat – a tak uzavřít příběh, který začal nedávnou barovskou vzpourou. „Pokud se to stane,“ říká Arturi, „obávám se, že se této kletby nikdy nezbavím – nebo že nakonec zesílí, pohltí mě a nezbude ze mě nic.“ A dodá: „Pokud však bude má kletba zrušena, budu pro něj k ničemu – a nebude mít jak skrze mě vystopovat doktora Van Richtena.“
 
-Arturi believes it clear that Madam Eva’s first words —the “man who forged his fetters"—refer to Dr. Van Richten. He isn’t sure how to interpret “His final breath will set you free," but—although he conceals this from the players—grimly believes that he may need to personally kill Van Richten to free himself of his curse.
+Arturi považuje za jasné, že první slova madam Evy – „muž, který ukul jeho pouta“ – se týkají dr. Van Richtena. Není si jistý, jak vyložit slova „Jeho poslední dech tě osvobodí“, ale – ačkoli to před hráči tají – zachmuřeně věří, že možná bude muset Van Richtena osobně zabít, aby se své kletby zbavil.
 
-Arturi asks the players to take him to Van Richten, believing that they, following their travels through the valley, may have knowledge of his location. "I heard what you did at the vampire's castle," he adds, a touch of desperation to his voice. “No others in this valley have the strength or courage to defy him. Please help me—I beg of you."
+Arturi hráče požádá, aby ho k Van Richtenovi zavedli, neboť věří, že po svých cestách údolím možná vědí, kde se nachází. „Slyšel jsem, co jste provedli na upírově hradě,“ dodá s nádechem zoufalství v hlase. „Nikdo jiný v tomto údolí nemá sílu ani odvahu se mu vzepřít. Prosím, pomozte mi – zapřísahám vás.“
 
-> [!abstract]+ **The Sparrows and the Fox**
-> If asked, Arturi grimly confirms that his tale of the sparrows and the fox from [[Arc C - Into the Valley#Arturi’s Tale|Arc C - Into the Valley]] was a symbolic retelling of his and Van Richten’s tale, with the Radanaviches as the sparrows, Van Richten as the fox, and the undead as the rats. “All stories have a grain of truth within them," he coughs. “This one simply had more than most."
+> [!abstract]+ **Vrabci a liška**
+> Pokud se ho hráči zeptají, Arturi zachmuřeně potvrdí, že jeho příběh o vrabcích a lišce (viz [[Arc C - Into the Valley#Arturi’s Tale|Oblouk C – Do údolí]]) byl symbolickým převyprávěním jeho a Van Richtenova příběhu: Radanavichové v něm byli vrabci, Van Richten liška a nemrtví krysy. „Každý příběh v sobě nese zrnko pravdy,“ zakašle. „Tento jich prostě měl víc než většina.“
 
-> [!info]+ **Finding Van Richten**
-> Unless the players’ actions have caused him to relocate, Rudolph van Richten remains wherever the players left him at the conclusion of [[Arc E - The Missing Vistana]]. If he’s not in or near Vallaki, the players can convince him to travel to them by sending a message with sufficient details to verify their identity. (If the players don’t think to do so, Ezmerelda urges them to include such details in their letter, preferably in vague or coded form, so that the ever-paranoid Van Richten knows to trust their words.)
+> [!info]+ **Hledání Van Richtena**
+> Pokud ho jednání hráčů nepřimělo přesunout se jinam, zůstává Rudolph van Richten tam, kde ho hráči zanechali na konci [[Arc E - The Missing Vistana|Oblouk E – Pohřešovaná Vistanka]]. Pokud není ve Vallaki ani poblíž, mohou ho hráči přimět, aby za nimi přicestoval, tím, že mu pošlou zprávu s dostatkem podrobností, které ověří jejich totožnost. (Pokud hráče nenapadne to udělat, Ezmerelda je naléhavě vyzve, aby takové podrobnosti do dopisu zahrnuli, nejlépe v nejasné nebo zašifrované podobě, aby věčně paranoidní Van Richten věděl, že jejich slovům může věřit.)
 >
-> If the players send such a message to Van Richten, Arturi asks them not to mention his identity. Arturi fears that Strahd or his minions may intercept the message, and, more significantly, that Van Richten may not come if he knows Arturi’s identity. (Arturi is reluctant to disclose the latter reason, but does so if pressed.)
+> Pokud hráči takovou zprávu Van Richtenovi pošlou, Arturi je požádá, aby se o jeho totožnosti nezmiňovali. Arturi se obává, že by zprávu mohl zachytit Strahd nebo jeho přisluhovači, a co je důležitější, že Van Richten by možná nepřišel, kdyby věděl, o koho jde. (Arturi tento druhý důvod prozrazuje nerad, ale pokud na něj hráči naléhají, učiní tak.)
 
-> [!abstract]+ **Ezmerelda’s Response**
-> If Ezmerelda hears Arturi’s accusations against Van Richten, a player with a passive Wisdom (Insight) score of 13 or greater notices her stiffen at Arturi’s words, her hands curling into fists. While Ezmerelda won’t discuss the matter further in Arturi’s presence, a player who later approaches her can convince her to share her disbelief that Dr. Rudolph van Richten—"a man of science, her mentor, and the man who spared her parents"—could commit such a terrible crime. 
+> [!abstract]+ **Ezmereldina reakce**
+> Pokud Ezmerelda uslyší Arturiho obvinění proti Van Richtenovi, hráč s pasivní hodnotou Wisdom (Insight) 13 nebo vyšší si všimne, že při Arturiho slovech ztuhne a ruce sevře v pěst. Ezmerelda sice v Arturiho přítomnosti nebude o věci dál mluvit, ale hráč, který za ní později přijde, ji může přimět, aby se svěřila, že nedokáže uvěřit, že by dr. Rudolph van Richten – „muž vědy, její učitel a muž, který ušetřil její rodiče“ – mohl spáchat tak strašlivý zločin. 
 >
-> “I know that Dr. Van Richten has suffered great tragedies in his life," Ezmerelda says soberly, "but there must be some explanation for what became of the Radanaviches. Perhaps Van Richten suffered some curse or enchantment, or was controlled by a demon. Perhaps his presence was simply an illusion, and he was never there at all. Or perhaps—" (Ezmerelda abruptly falls silent, but, if pushed, reluctantly suggests that Arturi may be lying.)
+> „Vím, že doktor Van Richten ve svém životě prožil velké tragédie,“ řekne Ezmerelda vážně, „ale musí existovat nějaké vysvětlení toho, co se stalo s Radanavichi. Možná Van Richten trpěl nějakou kletbou nebo očarováním, nebo ho ovládal démon. Možná byla jeho přítomnost jen přelud a on tam vůbec nebyl. Anebo možná –“ (Ezmerelda náhle zmlkne, ale pokud na ni hráči naléhají, neochotně naznačí, že Arturi možná lže.)
 >
-> Unless she hears it from Van Richten directly, Ezmerelda won’t entertain the notion that Van Richten may have willingly murdered the Radanavich clan, and grows angry if the players press the issue.
-### The Hunter & the Hunted
-If the players reunite with Van Richten, he notes that he has heard talk of their exploits across the valley. Upon hearing Arturi’s surname, “Radanavich," read:
+> Pokud to neuslyší přímo od Van Richtena, Ezmerelda nepřipustí myšlenku, že by Van Richten mohl klan Radanavichů povraždit dobrovolně, a pokud hráči na věc naléhají, rozzlobí se.
+### Lovec a štvaný
+Pokud se hráči s Van Richtenem znovu shledají, poznamená, že slyšel vyprávět o jejich skutcích po celém údolí. Když uslyší Arturiho příjmení, „Radanavich“, přečtěte:
 
 <div class="description">
-<p>Van Richten's jaw drops, and he staggers a half-step backward. His face pales as though he had seen a ghost.</p>
+<p>Van Richtenovi poklesne čelist a zavrávorá o půl kroku vzad. Tvář mu zbledne, jako by spatřil ducha.</p>
 </div>
 
-If Arturi is present, their conversation unfolds as follows unless the players intervene:
+Je-li Arturi přítomen, proběhne jejich rozhovor takto, pokud hráči nezasáhnou:
 
-* "Yes," Arturi says gravely, "the same. I am the sole survivor of that terrible night so long ago, when you gave my people to the undead, though I was only a child then."
-* Van Richten draws a sharp breath, his eyes widening. "I thought no one had survived."
-* Arturi shakes his head. "I hid in my Nana's *vardo*, in a chest of magical clothing. The monsters would not touch it."
-* Van Richten's grip stiffens around the head of his cane, and he turns to the players. "Have you brought this man here to kill me, then?"
+* „Ano,“ řekne Arturi vážně, „tentýž. Jsem jediný, kdo přežil onu strašlivou noc před tolika lety, kdy jste můj lid vydal nemrtvým, ačkoli jsem tehdy byl ještě dítě.“
+* Van Richten se prudce nadechne a rozšíří se mu oči. „Myslel jsem, že nikdo nepřežil.“
+* Arturi zavrtí hlavou. „Schoval jsem se v babiččině *vardu*, v truhle s kouzelnými šaty. Nestvůry se jí nedotkly.“
+* Van Richten pevněji sevře hlavici své hole a obrátí se k hráčům. „Přivedli jste sem tedy tohoto muže, aby mě zabil?“
 
-Regardless of the players’ response, the conversation continues as follows, unless the players intervene:
+Bez ohledu na odpověď hráčů pokračuje rozhovor takto, pokud hráči nezasáhnou:
 
-* Arturi meets Van Richten’s gaze. "You are cursed by my tribe, Dr. Rudolph van Richten—to live forever among monsters and see all whom you love die by them."
-* "Yes," Van Richten replies through clenched teeth. "I know." (If she is present, a player with a passive Wisdom (Perception) score of 14 or greater notices Ezmerelda’s eyes widen in shock.)
-* Arturi continues: "But I, too, am cursed—by you."
-* Van Richten winces, as though struck. "By . . . *me*?"
-* "Do you not recall?" Arturi says softly. "No sooner did Nana lay her curse upon you than you returned a deadly curse of your own. I will never forget the sound of your voice as you cried: '*Undead take you as you have taken my son!*'"
-* Arturi continues: "Yes, I have been pursued these eighteen years by the walking dead. They follow me wherever I go, like a golem tracking its creator, and they make me an outcast. No tribe will grant me asylum. No Vistana or *giorgio* will take pity upon me. Nothing removes the taint you have put upon the name of Radanavich."
-* Van Richten's lip curls into a sudden snarl. "Can you blame me?" he says, incensed. "You stole my child, and sold him to a vampire!" 
-* Arturi nods, his face grave. "Yes. We are linked, in this way, by the sins of our pasts. And that is why I have come—to lift the curse you placed upon me, as the seer Madam Eva bade me."
-* Van Richten's eyes widen. "Madam Eva?"
-* Arturi nods. "Indeed. She spake thus: *The past must burn. Find the man who forged your fetters. His final breath shall set you free.*"
-* "'Then you *have* come to kill me," Van Richten growls, his hand stiffening around his cane.
-* Arturi regards him steadily. "Perhaps," he says. "Unless you or your friends know another way to decipher the words of prophecy."
+* Arturi pohlédne Van Richtenovi do očí. „Můj kmen vás proklel, doktore Rudolphe van Richtene – abyste navěky žil mezi nestvůrami a viděl všechny, které milujete, hynout jejich rukou.“
+* „Ano,“ odpoví Van Richten přes zaťaté zuby. „Já vím.“ (Je-li přítomna Ezmerelda, hráč s pasivní hodnotou Wisdom (Perception) 14 nebo vyšší si všimne, že Ezmerelda šokem vytřeští oči.)
+* Arturi pokračuje: „Ale i já jsem proklet – vámi.“
+* Van Richten sebou trhne, jako by ho někdo udeřil. „Že . . . *já*?“
+* „Copak si nevzpomínáte?“ řekne Arturi tiše. „Sotva na vás babička uvalila svou kletbu, oplatil jste jí vlastní smrtící kletbou. Nikdy nezapomenu na zvuk vašeho hlasu, když jste křičel: ‚*Ať si vás vezmou nemrtví, jako jste vy vzali mého syna!*‘“
+* Arturi pokračuje: „Ano, celých těch osmnáct let mě pronásledují chodící mrtví. Následují mě, kamkoli jdu, jako golem, který stopuje svého tvůrce, a činí ze mě vyvrhele. Žádný kmen mi neposkytne azyl. Žádný Vistana ani *giorgio* se nade mnou neslituje. Nic nesmyje poskvrnu, kterou jste uvrhl na jméno Radanavich.“
+* Van Richtenovi se ret náhle zkřiví ve zlostném zavrčení. „Můžete mi to snad vyčítat?“ řekne pobouřeně. „Ukradli jste mi dítě a prodali ho upírovi!“ 
+* Arturi vážně přikývne. „Ano. Takto jsme spojeni hříchy své minulosti. A proto jsem přišel – abych zrušil kletbu, kterou jste na mě uvalil, jak mi přikázala věštkyně madam Eva.“
+* Van Richten vytřeští oči. „Madam Eva?“
+* Arturi přikývne. „Vskutku. Pravila takto: *Minulost musí shořet. Najdi muže, který ukul tvá pouta. Jeho poslední dech tě osvobodí.*“
+* „Pak jste mě tedy *opravdu* přišel zabít,“ zavrčí Van Richten a jeho ruka se pevněji sevře kolem hole.
+* Arturi si ho klidně měří pohledem. „Možná,“ řekne. „Pokud vy nebo vaši přátelé neznáte jiný způsob, jak rozluštit slova proroctví.“
 
-> [!info]+ **Madam Eva’s Prophecy**
-> To fulfill Madam Eva’s prophecy, Arturi must find Dr. Rudolph van Richten and either kill him or convince him to leave his past behind, thereby “dying" and becoming a new man. To abandon his past, Dr. Van Richten must forgive himself for the Radanavich’s deaths, complete a Vistani blood rite to become a member of the Radanavich clan, and join Arturi in burning the wreckage of the Radanavich caravan.
+> [!info]+ **Proroctví madam Evy**
+> Aby se naplnilo proroctví madam Evy, musí Arturi najít dr. Rudolpha van Richtena a buď ho zabít, nebo ho přesvědčit, aby nechal svou minulost za sebou, a tím „zemřel“ a stal se novým člověkem. Aby se dr. Van Richten své minulosti zřekl, musí si odpustit smrt Radanavichů, podstoupit krevní obřad Vistani, aby se stal členem klanu Radanavichů, a spolu s Arturim spálit trosky karavany Radanavichů.
 
-If the players suggest that Van Richten, the “fox," become a second “sparrow," as depicted by the Ladies in [[#T1c. The Cavern of Lights]], Arturi replies—looking surprised, yet thoughtful, that “there is a ritual: the blood rite—a mingling of blood that joins the two whose blood intermixes." Arturi explains that a *giorgio*—a non-Vistani—who completes the blood rite becomes *giogoto*—a friend to the Vistani—and a member of the tribe to which they joined, leaving their old life behind.
+Pokud hráči navrhnou, aby se Van Richten, „liška“, stal druhým „vrabcem“, jak to Paní znázornily v [[#T1c. Jeskyně světel|T1c. Jeskyně světel]], Arturi – překvapeně, a přece zamyšleně – odpoví, že „existuje rituál: krevní obřad – smísení krve, které spojí ty dva, jejichž krev se smísí“. Arturi vysvětlí, že *giorgio* – ten, kdo nepatří k Vistani –, jenž krevní obřad podstoupí, se stává *giogoto* – přítelem Vistani – a členem kmene, k němuž se připojil, a svůj starý život nechává za sebou.
 
-If the players suggest that Arturi and Van Richten carry out the blood rite, so that Van Richten becomes a member of the Radanavich clan, both men object as follows:
+Pokud hráči navrhnou, aby Arturi a Van Richten podstoupili krevní obřad, a Van Richten se tak stal členem klanu Radanavichů, oba muži vznesou následující námitky:
 
-* Arturi protests that Van Richten killed his family. "How can I accept him as one of our own?" he asks.
-* Van Richten scowls. "Become a Radanavich?" he asks. "Take the name of those who delivered my son into death, and whose crimes led my wife to follow him into the grave? How can I dishonor their memories so?"
+* Arturi namítne, že Van Richten zabil jeho rodinu. „Jak ho mohu přijmout za jednoho z nás?“ zeptá se.
+* Van Richten se zamračí. „Stát se Radanavichem?“ zeptá se. „Přijmout jméno těch, kteří mého syna vydali smrti a jejichž zločiny dohnaly mou ženu k tomu, aby ho následovala do hrobu? Jak bych mohl takto zneuctít jejich památku?“
 
-Arturi and Van Richten can be convinced by any reasonable argument. (For example, the players might argue that completing the blood rite will allow them to dictate a new chapter of their lives, or redeem the Radanavich legacy.)
+Arturiho i Van Richtena lze přesvědčit jakýmkoli rozumným argumentem. (Hráči mohou například namítnout, že podstoupení krevního obřadu jim umožní napsat novou kapitolu jejich životů nebo vykoupit odkaz Radanavichů.)
 
-If the players convince Arturi and Van Richten to complete the blood rite, Arturi softly insists that they do so at his family’s encampment, “where it all began." “The wreck of the Radanavich caravan is not far from here," he adds, telling Van Richten: “Look upon the graves of my family, and I will do this with you, beneath their eyes. And then, we will burn the husks that lie there, and put their old ghosts to rest."
-### Ezmerelda’s Revelation
-If she hears Van Richten confirm his murder of the Radanaviches, a player with a passive Wisdom (Perception) score of 13 or higher notices Ezmerelda quietly slip away on her own. A player who follows Ezmerelda finds her nearby. Read:
+Pokud hráči Arturiho a Van Richtena přesvědčí, aby krevní obřad podstoupili, Arturi tiše trvá na tom, aby se tak stalo v táboře jeho rodiny, „kde to všechno začalo“. „Trosky karavany Radanavichů nejsou odsud daleko,“ dodá a řekne Van Richtenovi: „Pohlédněte na hroby mé rodiny a já to s vámi vykonám před jejich očima. A pak spálíme vraky, které tam leží, a uložíme jejich staré duchy k odpočinku.“
+### Ezmereldino odhalení
+Pokud Ezmerelda uslyší, jak Van Richten potvrzuje, že Radanaviche zavraždil, hráč s pasivní hodnotou Wisdom (Perception) 13 nebo vyšší si všimne, že Ezmerelda potichu sama odejde. Hráč, který Ezmereldu následuje, ji najde nedaleko. Přečtěte:
 
 <div class="description">
-<p>Ezmerelda sits on the ground, her knees hugged to her chest. Her face is flushed, and tears bead at the corners of her eyes.</p>
+<p>Ezmerelda sedí na zemi a objímá si kolena přitažená k hrudi. Tvář má zrudlou a v koutcích očí se jí perlí slzy.</p>
 </div>
 
-If approached, Ezmerelda can share or recount the following information:
+Pokud za ní hráči přijdou, Ezmerelda může prozradit nebo vylíčit následující:
 
-* Years ago, when she was a young girl, she saw her parents, joined by members of the Radanavich clan, bring a struggling teenage boy to their camp. Not long after, the caravan visited a tall, foreboding castle, where her parents helped the same Radanaviches force the boy inside. Ezmerelda never saw the boy again. Ezmerelda’s parents split from the caravan soon afterward. 
-* Days later, Dr. Rudolph van Richten found Ezmerelda’s parents and trapped them in a snare. He demanded to know what they had done to his son, Erasmus, and Ezmerelda was horrified to overhear that her parents had helped the Radanaviches sell him to the vampire lord Baron Metus. Although Ezmerelda feared Van Richten would kill her parents in vengeance, he spared them and allowed them to go free upon seeing their daughter.
-* "That sign of mercy stayed with me," Ezmerelda says quietly. "My parents . . . well, they struggled to stay on the right path. But I held onto that spark of goodness he had showed me, and as soon as I was old enough, I left to go find him and see if he needed my help. When I found him, he told me that his son had been killed by the vampire lord—but offered to accept me as his student."
-* Ezmerelda’s hands curl into fists. "When I crept up to his camp that night, he put a blade to my throat and demanded to know if I had come to kill him. I thought he was paranoid of monsters, or perhaps fearful of the vampire's servants—but I suppose he thought I was an ally of the Radanaviches, come to avenge them." She clenches her jaw. "He *knew* what he had done. He *knew* that they were all dead—not just the ones who had harmed him, but innocents and children. And he never told me. He just let me go on believing that they were still alive, somewhere in the world — and I never bothered. I all but _worshipped_ him. And he—he never _told_ me what he had done?"
-* Her shoulders tremble, and angry tears streak down her cheeks. "All this time, the man I thought I knew was nothing more than a shadow—a *lie*. I thought that, by following him, I could be better than my parents—but even the man I *chose* to follow turned out to be a murderer." She laughs bitterly, shaking her head.
-* "How do I go forward like this?" Ezmerelda asks the player. "How can I even *look* at him after this, let alone forgive him? How can I claim any right to stand against Strahd, knowing my skills, my training—all of it came from a man who murdered the children of my people?"
+* Před lety, když byla malá holka, viděla, jak její rodiče spolu s členy klanu Radanavichů přivedli do svého tábora vzpírajícího se dospívajícího chlapce. Nedlouho poté karavana navštívila vysoký, hrozivý hrad, kde její rodiče pomohli týmž Radanavichům dostat chlapce násilím dovnitř. Ezmerelda toho chlapce už nikdy neviděla. Ezmereldini rodiče se krátce nato od karavany oddělili. 
+* O několik dní později dr. Rudolph van Richten Ezmereldiny rodiče našel a chytil je do léčky. Chtěl vědět, co udělali s jeho synem Erasmem, a Ezmerelda s hrůzou zaslechla, že její rodiče pomohli Radanavichům prodat ho upířímu pánovi baronu Metusovi. Přestože se Ezmerelda bála, že Van Richten její rodiče z pomsty zabije, když spatřil jejich dceru, ušetřil je a nechal je jít.
+* „To gesto milosrdenství ve mně zůstalo,“ řekne Ezmerelda tiše. „Moji rodiče . . . no, nedařilo se jim držet se správné cesty. Ale já jsem se upínala k té jiskře dobra, kterou mi ukázal, a jakmile jsem byla dost stará, odešla jsem ho najít a zjistit, jestli nepotřebuje mou pomoc. Když jsem ho našla, řekl mi, že jeho syna zabil upíří pán – ale nabídl mi, že mě přijme za svou učednici.“
+* Ezmerelda sevře ruce v pěst. „Když jsem se té noci připlížila k jeho táboru, přiložil mi čepel ke krku a chtěl vědět, jestli jsem ho přišla zabít. Myslela jsem si, že je paranoidní kvůli nestvůrám nebo že se možná bojí upírových služebníků – ale nejspíš si myslel, že jsem spojenkyně Radanavichů, která je přišla pomstít.“ Zatne zuby. „*Věděl*, co udělal. *Věděl*, že jsou všichni mrtví – nejen ti, kdo mu ublížili, ale i nevinní a děti. A nikdy mi to neřekl. Prostě mě nechal dál věřit, že jsou pořád naživu, někde ve světě – a já jsem se nikdy nenamáhala pátrat. Skoro jsem ho _zbožňovala_. A on – on mi nikdy _neřekl_, co udělal?“
+* Ramena se jí roztřesou a po tvářích jí stékají slzy vzteku. „Celou tu dobu nebyl muž, o kterém jsem si myslela, že ho znám, ničím víc než stínem – *lží*. Myslela jsem, že když ho budu následovat, můžu být lepší než moji rodiče – ale i muž, kterého jsem si *sama vybrala* následovat, se ukázal jako vrah.“ Hořce se zasměje a vrtí hlavou.
+* „Jak mám takhle jít dál?“ zeptá se Ezmerelda hráče. „Jak se na něj po tomhle vůbec můžu *podívat*, natož mu odpustit? Jakým právem se můžu stavět proti Strahdovi, když vím, že mé dovednosti, můj výcvik – to všechno pochází od muže, který vraždil děti mého lidu?“
 
-Ezmerelda is grateful for any counsel the players might provide.
+Ezmerelda je vděčná za jakoukoli radu, kterou jí hráči mohou dát.
 
-> [!abstract]+ **Van Richten’s Response**
-> If Ezmerelda departs from his presence, Van Richten approaches the players to ask their counsel after speaking with Arturi. “I’ve hurt her," he says, his eyes tired. “I never meant to lie to her, but a lie by omission is a lie all the same. I could not blame her if she never trusted me again; I do not need her forgiveness, nor do I deserve it. But please—you’ve come to know her as a friend. Is there anything I can do to make this right?"
+> [!abstract]+ **Van Richtenova reakce**
+> Pokud Ezmerelda z jeho přítomnosti odejde, přistoupí Van Richten po rozhovoru s Arturim k hráčům a požádá je o radu. „Ublížil jsem jí,“ řekne s unavenýma očima. „Nikdy jsem jí nechtěl lhát, ale lež zamlčením je stejně lží. Nemohl bych jí vyčítat, kdyby mi už nikdy nevěřila; nepotřebuji její odpuštění a ani si ho nezasloužím. Ale prosím – poznali jste ji jako přítelkyni. Mohu udělat něco, abych to napravil?“
 >
-> Van Richten is grateful for any counsel the players might provide.
+> Van Richten je vděčný za jakoukoli radu, kterou mu hráči mohou dát.
 
-> [!abstract]+ **Van Richten’s Curse**
-> If the players ask Van Richten about his curse and family, he can share the following information:
+> [!abstract]+ **Van Richtenova kletba**
+> Pokud se hráči Van Richtena zeptají na jeho kletbu a rodinu, může prozradit následující informace:
 > 
-> * When he was twenty-eight, he was a successful doctor and husband, married to his childhood sweetheart, Ingrid. Six years later, their son, Erasmus, was born. “Erasmus was a sweet and gentle boy," Van Richten recalls, his voice ragged with memories.
-> * When Erasmus was fourteen, the Radanavich caravan, led by Madam Irene Radanavich, brought Irene’s son, Radu, to Van Richten’s medical practice. Radu was badly wounded, and Van Richten was unable to save him. 
-> * When Radovan died, Madame Radanavich kidnapped Erasmus, then sold him to the vampire Baron Metus.
-> * Rudolph tracked down and interrogated Ezmerelda's parents before departing to find his son, but was too late, losing not only Erasmus, but his wife Ingrid as well. (See <span class="citation">Ezmerelda d'Avenir (p. 231)</span> and <span class="citation">Rictavio (p. 238)</span>.) Rudolph destroyed Metus in fury, and took up a life of hunting monsters—and vengeance against the Vistani. (See <span class="citation">Journal of Rudolph van Richten (p. 254)</span>.
-> * For three years, Rudolph traveled in search of the Vistani who had wronged him. Having learned the Radanaviches' location from the d'Avenirs, Rudolph sought in vain for a means to traverse the Mists to Barovia. After obtaining a *mist talisman*—a platinum ring that had reportedly once belonged to a powerful wizard—from a fortuneteller, however, Rudolph followed the ring's pull to a mountain cave deep in the wilderness.
-> * The cave proved to be a portal to Barovia, leading to an underground catacomb beneath Mount Baratok built by the long-dead wizard. There, Rudolph used the wizard’s platinum ring to rouse the undead army to aid him in his quest for vengeance. When Rudolph finally came upon the Radanavich clan, he released the undead swarm upon them, declaring, "Undead take you as you have taken my son!"
-> * The leader of the Radanavich clan, the Vistana seer Madam Irene Radanavich, cursed Rudolph as she died, as described in <span class="citation">Journal of Rudolph van Richten (p. 254)</span>. His vengeance complete, Rudolph contemplated taking his own life and following his family into death—until the Vistani seer Madam Eva gave him a new mist talisman capable of leading him out of the Mists once more.
+> * Když mu bylo dvacet osm, byl úspěšným lékařem a manželem; oženil se se svou láskou z dětství, Ingrid. O šest let později se jim narodil syn Erasmus. „Erasmus byl milý a jemný chlapec,“ vzpomíná Van Richten hlasem rozedřeným vzpomínkami.
+> * Když bylo Erasmovi čtrnáct, přivezla karavana Radanavichů pod vedením madam Irene Radanavich do Van Richtenovy ordinace Irenina syna jménem Radu. Radu byl těžce zraněn a Van Richten ho nedokázal zachránit. 
+> * Když Radovan zemřel, madame Radanavich unesla Erasma a prodala ho upírovi baronu Metusovi.
+> * Rudolph vystopoval a vyslechl Ezmereldiny rodiče, než se vydal hledat svého syna, ale přišel pozdě a ztratil nejen Erasma, ale i svou ženu Ingrid. (Viz <span class="citation">Ezmerelda d'Avenir (p. 231)</span> a <span class="citation">Rictavio (p. 238)</span>.) Rudolph v zuřivosti zničil Metuse a zasvětil svůj život lovu nestvůr – a pomstě na Vistani. (Viz <span class="citation">Journal of Rudolph van Richten (p. 254)</span>.)
+> * Tři roky Rudolph cestoval a hledal Vistani, kteří mu ublížili. Poté, co se od d'Avenirových dozvěděl, kde se Radanavichové nacházejí, hledal Rudolph marně způsob, jak projít mlhami do Barovie. Když však od jedné věštkyně získal *mlžný talisman* (*mist talisman*) – platinový prsten, který prý kdysi patřil mocnému čaroději –, následoval Rudolph tah prstenu k horské jeskyni hluboko v divočině.
+> * Jeskyně se ukázala být portálem do Barovie, který vedl do podzemních katakomb pod horou Baratok, jež vybudoval dávno mrtvý čaroděj. Tam Rudolph pomocí čarodějova platinového prstenu probudil nemrtvé vojsko, aby mu pomohlo v jeho touze po pomstě. Když Rudolph konečně narazil na klan Radanavichů, vypustil na ně roj nemrtvých a zvolal: „Ať si vás vezmou nemrtví, jako jste vy vzali mého syna!“
+> * Vůdkyně klanu Radanavichů, vistanská věštkyně madam Irene Radanavich, Rudolpha v umírání proklela, jak je popsáno v <span class="citation">Journal of Rudolph van Richten (p. 254)</span>. Když byla jeho pomsta dokonána, uvažoval Rudolph, že si vezme život a následuje svou rodinu do smrti – dokud mu vistanská věštkyně madam Eva nedala nový *mlžný talisman*, který ho dokázal znovu vyvést z mlh.
 
-> [!abstract]+ **Mist Talismans**
-> If asked, Van Richten can share that a *mist talisman* is a special item from another world that, when carried, allows its carrier to traverse the Mists to the world where that item originated. (“Such an item is separate and apart from the power of the Vistani," Van Richten adds, clearing his throat, “who hold Strahd’s own blessing to come and go as they please.")
+> [!abstract]+ **Mlžné talismany**
+> Pokud se ho hráči zeptají, Van Richten může prozradit, že *mlžný talisman* je zvláštní předmět z jiného světa, který svému nositeli umožňuje projít mlhami do světa, z něhož předmět pochází. („Takový předmět nemá s mocí Vistani nic společného,“ dodá Van Richten a odkašle si, „neboť ti mají Strahdovo vlastní požehnání přicházet a odcházet, jak se jim zlíbí.“)
 >
-> Van Richten can further share that, according to Madam Eva, *mist talismans* function only when Strahd is dormant. “Since awakening," Van Richten says, “he has closed the borders. None can escape now without his say."
-## T4c. The Radanavich Caravan
-Arturi and Van Richten can guide the players to the wreckage of the Radanavich caravan, which lies in a woodland clearing a mile southwest of the village of Krezk, along the banks of the Raven River. The journey from the Vistani encampment to the Radanavich caravan is seven miles long and takes two hours and twenty minutes.
+> Van Richten může dále prozradit, že podle madam Evy fungují *mlžné talismany* jen tehdy, když Strahd spí. „Od svého probuzení,“ říká Van Richten, „uzavřel hranice. Teď nikdo nemůže uniknout bez jeho svolení.“
+## T4c. Karavana Radanavichů
+Arturi a Van Richten mohou hráče dovést k troskám karavany Radanavichů, které leží na lesní mýtině míli jihozápadně od vesnice Krezk, na břehu Havraní řeky. Cesta z tábora Vistani ke karavaně Radanavichů je sedm mil dlouhá a trvá dvě hodiny a dvacet minut.
 
-When the players arrive, read:
-
-<div class="description">
-<p>The trees part to reveal a small, wooded hollow along the rush of the Raven River. The broken remains of an old Vistani caravan lie here: a half-dozen barrel-topped wagons listing over rotted axles, their rounded roofs fallen in long ago. Once-bright coats of red and yellow paint slough off the spongy wood below, and stained-glass windows lie in tiny shards upon the ground. Those few windows that remain cling hopelessly to weather-worn sills, their glass caked with filth. Nearby, the barest remnants of an old campfire lie sunken amidst the sandy soil, shrouded by a thick layer of mist that crawls across the earth.</p>
-</div>
-
-Upon arriving, Arturi and Van Richten gaze silently at the encampment: Arturi’s face solemn, and Van Richten’s shadowed. (A DC 13 Wisdom (Insight) check reveals that Van Richten’s expression is one of grief and regret.)
-
-Soon after arriving, Arturi softly shares that he “still remembers" the camp as it was on that night long ago. If the players express an interest in Arturi’s memories, read:
+Když hráči dorazí, přečtěte:
 
 <div class="description">
-<p>Arturi closes his eyes, then takes a slow, deep breath.</p>
-<p>A wind whips through the air and, for a moment, the crawling mists seem to take forms amidst the wreckage—a merry fire flickering within the stones; a raven-haired girl gamboling to a spirited violin; a throng of Vistani clapping and singing, unmindful of their approaching doom—and then the wind blows again, and the fog recedes to crawl once more upon the ground.</p>
-<p>Arturi’s eyes open again. “It was home," he says, his voice ragged.</p>
+<p>Stromy se rozestoupí a odhalí malou zalesněnou úžlabinu u hučící Havraní řeky. Leží tu rozbité pozůstatky staré vistanské karavany: půltuctu vozů s valenými střechami, nakloněných nad shnilými nápravami; jejich oblé střechy se už dávno propadly. Kdysi zářivé nátěry červené a žluté barvy se loupou ze zetlelého dřeva pod nimi a vitrážová okna leží v drobných střepech na zemi. Těch několik oken, která zůstala, se beznadějně drží zvětralých rámů a jejich sklo pokrývají nánosy špíny. Nedaleko leží v písčité půdě zapadlé poslední zbytky starého ohniště, zahalené hustou vrstvou mlhy, která se plíží po zemi.</p>
 </div>
 
-> [!info]+ **Completing the Blood Rite**
-> The blood rite requires two willing individuals—a Vistani and a non-Vistani—to cut open their palms, clasp their hands, and wrap a strip of cloth around their hands. It succeeds if the participants’ wounds fully heal upon its completion.
+Po příchodu Arturi a Van Richten mlčky hledí na tábořiště: Arturiho tvář je vážná, Van Richtenova zastřená stínem. (Ověření Wisdom (Insight) se DC 13 odhalí, že z Van Richtenova výrazu čiší žal a lítost.)
+
+Brzy po příchodu Arturi tiše prozradí, že si tábor „stále pamatuje“ takový, jaký byl oné dávné noci. Pokud hráči projeví zájem o Arturiho vzpomínky, přečtěte:
+
+<div class="description">
+<p>Arturi zavře oči a pak se pomalu, zhluboka nadechne.</p>
+<p>Vzduchem se prožene vítr a na okamžik se zdá, že plíživé mlhy mezi troskami nabývají podob – veselý oheň plápolající mezi kameny; dívka s havraními vlasy, která skotačí při divoké hře houslí; zástup Vistani, kteří tleskají a zpívají, netušíce nic o blížící se zkáze – a pak vítr zavane znovu, mlha ustoupí a opět se plíží po zemi.</p>
+<p>Arturi znovu otevře oči. „Byl to domov,“ řekne zlomeným hlasem.</p>
+</div>
+
+> [!info]+ **Dokončení krevního obřadu**
+> Krevní obřad vyžaduje dva ochotné jedince – Vistanu a někoho, kdo k Vistani nepatří –, kteří si rozříznou dlaně, sevřou si ruce a ovinou je pruhem látky. Obřad uspěje, pokud se rány účastníků po jeho dokončení zcela zahojí.
 >
-> To be “willing," a participant in the blood rite must be wholly willing—mind, heart, and soul—to undergo the rite. In particular, the Vistani participant must be wholly willing to adopt the recipient into their clan, while the non-Vistani participant must be wholly willing to adopt the clan’s name as their own. If a participant is unwilling, the blood rite fails. When this happens, the participants’ cut palms burn and cauterize when they come into contact, rather than heal. This process is painful, and produces black smoke.
+> Aby byl účastník krevního obřadu „ochotný“, musí být k jeho podstoupení zcela ochoten – myslí, srdcem i duší. Zejména účastník z řad Vistani musí být zcela ochoten přijmout druhého do svého klanu, zatímco účastník, který k Vistani nepatří, musí být zcela ochoten přijmout jméno klanu za své. Pokud některý z účastníků ochoten není, krevní obřad selže. V takovém případě se rozříznuté dlaně účastníků při vzájemném dotyku místo zhojení spálí a rány se vypálí. Je to bolestivé a z ran přitom stoupá černý dým.
 >
-> ***Arturi.*** Arturi is not a willing participant in the blood rite. Even though he wants to complete the blood rite in order to lift his curse, he has not yet forgiven Van Richten for his crimes against the Radanaviches. The players can convince Arturi to forgive Van Richten by succeeding on a DC 20 Charisma (Persuasion) check, succeeding automatically if they provide helpful words of guidance and comfort to help him do so.
+> ***Arturi.*** Arturi není ochotným účastníkem krevního obřadu. Ačkoli chce krevní obřad dokončit, aby zrušil svou kletbu, dosud Van Richtenovi neodpustil jeho zločiny proti Radanavichům. Hráči mohou Arturiho přesvědčit, aby Van Richtenovi odpustil, pokud uspějí v ověření Charisma (Persuasion) se DC 20; uspějí automaticky, pokud mu k tomu pomohou užitečnými slovy rady a útěchy.
 >
-> ***Van Richten.*** Van Richten is, similarly, an unwilling participant in the blood rite. Even though he wants to complete the blood rite in order to lift Arturi’s curse, he has not forgiven himself for his crimes against the Radanaviches, his failure to tell Ezmerelda of those crimes, or his failures to defend others from his curse. As such, he does not believe he deserves to join the Radanavich clan, or for his own curse to be lifted.
+> ***Van Richten.*** Ani Van Richten není ochotným účastníkem krevního obřadu. Ačkoli chce krevní obřad dokončit, aby zrušil Arturiho kletbu, neodpustil sám sobě své zločiny proti Radanavichům, to, že o nich Ezmereldě neřekl, ani to, že před svou kletbou nedokázal ochránit druhé. Proto nevěří, že si zaslouží stát se členem klanu Radanavichů ani že by měla být zrušena jeho vlastní kletba.
 >
-> The players can convince Van Richten to forgive himself by succeeding on a DC 25 Charisma (Persuasion) check, made with advantage if they remind him that Erasmus’s spirit still loves him. The check succeeds automatically if the players help Ezmerelda reconcile with and forgive Van Richten, or if they otherwise provide helpful words of guidance and comfort to help Van Richten come to terms with his past.
+> Hráči mohou Van Richtena přesvědčit, aby si odpustil, pokud uspějí v ověření Charisma (Persuasion) se DC 25, které provádějí s výhodou, pokud mu připomenou, že ho Erasmův duch stále miluje. Ověření uspěje automaticky, pokud hráči pomohou Ezmereldě usmířit se s Van Richtenem a odpustit mu, nebo pokud mu jinak pomohou užitečnými slovy rady a útěchy vyrovnat se s minulostí.
 >
-> See below for an example of how this sequence might unfold.
-### The Blood Rite
-When the players are ready to begin, Arturi and Van Richten begin the blood rite. Read:
+> Příklad toho, jak by tato sekvence mohla proběhnout, najdete níže.
+### Krevní obřad
+Když jsou hráči připraveni začít, Arturi a Van Richten zahájí krevní obřad. Přečtěte:
 
 <div class="description">
-<p>Arturi draws a knife from his boot, an obsidian-black blade glinting dully in the light. He seizes Van Richten’s left wrist and shakes his hand until the fingers open—then exposes his own palm and opens it as well.</p>
-<p>With a sound clap, their hands clasp, Van Richten’s swinging to meet his. A heartbeat passes—and then both men pull away, hissing in pain as smoke billows from their hands.</p>
+<p>Arturi vytáhne z boty nůž s obsidiánově černou čepelí, která ve světle matně zazáří. Uchopí Van Richtena za levé zápěstí a třese mu rukou, dokud se jeho prsty nerozevřou – pak obnaží svou vlastní dlaň a rozevře i ji ostřím.</p>
+<p>S hlasitým plesknutím se jejich ruce sevřou, Van Richtenova se rozmáchne vstříc té Arturiho. Uplyne jediný úder srdce – a pak oba muži ucuknou a syčí bolestí, zatímco z jejich rukou se valí dým.</p>
 </div>
 
-Players who inspect either man’s hand find that the cut has cauterized to an angry burn. Shortly after the blood rite fails, Van Richten turns and stomps away, hoping to sit down and find refuge behind a nearby tree. (If asked why he’s departing, Van Richten growls: “To think.")
-#### Arturi’s Hatred
-Arturi, who is in shocked disbelief at the blood rite’s violent failure, can share the following reasons for the blood rite’s failure:
+Hráči, kteří prohlédnou ruku kteréhokoli z mužů, zjistí, že řez se vypálil v zanícenou spáleninu. Krátce poté, co krevní obřad selže, se Van Richten otočí a dupavě odkráčí pryč v naději, že si sedne a najde útočiště za nedalekým stromem. (Pokud se ho hráči zeptají, proč odchází, Van Richten zavrčí: „Přemýšlet.“)
+#### Arturiho nenávist
+Arturi, který v šoku nemůže uvěřit, jak prudce krevní obřad selhal, může prozradit následující důvody jeho selhání:
 
-* The Vistani blood rite is more than merely symbolic; an individual adopted into a Vistani clan through the rite becomes Vistani, in a way.
-* For this reason, the blood rite cannot adopt an unwilling heart. The recipient must be wholly willing to adopt the clan’s name—mind, heart, and soul. If they are not, the blood rite rejects them, just as they have rejected it.
+* Krevní obřad Vistani je víc než jen symbolický; jedinec, který je obřadem přijat do vistanského klanu, se svým způsobem stává Vistanou.
+* Z toho důvodu krevní obřad nemůže přijmout neochotné srdce. Ten, kdo je přijímán, musí být zcela ochoten přijmout jméno klanu – myslí, srdcem i duší. Pokud není, krevní obřad ho odvrhne, stejně jako on odvrhl obřad.
 
-A player with a passive Wisdom (Insight) score of 10 or greater notices that Arturi also appears to be holding something back. If pressed, Arturi reluctantly shares the following additional information:
+Hráč s pasivní hodnotou Wisdom (Insight) 10 nebo vyšší si všimne, že se zdá, že Arturi také něco zamlčuje. Pokud na něj hráči naléhají, Arturi neochotně prozradí následující dodatečné informace:
 
-* Just as the blood rite cannot adopt an unwilling heart, nor can it be given by one. The Vistani who performs the blood rite must be wholly willing to adopt the recipient into their clan—with all their heart.
-* Arturi had thought himself able to look past his old hatreds, but now questions whether he was right to do so. “I have spent half my life hating this man," he says somberly. “How can I forgive him now, when he took my family from me?"
+* Stejně jako krevní obřad nemůže přijmout neochotné srdce, nemůže ho ani udělit neochotné srdce. Vistana, který krevní obřad vykonává, musí být zcela ochoten přijmout druhého do svého klanu – celým svým srdcem.
+* Arturi si myslel, že dokáže nechat své staré nenávisti za sebou, ale teď pochybuje, zda měl pravdu. „Polovinu života jsem tohoto muže nenáviděl,“ řekne zachmuřeně. „Jak mu mohu odpustit teď, když mi vzal rodinu?“
 
-The players can convince Arturi to forgive Van Richten by succeeding on a DC 20 Charisma (Persuasion) check, succeeding automatically if they provide helpful words of guidance and comfort to help him do so.
-#### Van Richten’s Guilt
-If a player subsequently attempts to speak with Van Richten, he can share the following information through gritted teeth:
+Hráči mohou Arturiho přesvědčit, aby Van Richtenovi odpustil, pokud uspějí v ověření Charisma (Persuasion) se DC 20; uspějí automaticky, pokud mu k tomu pomohou užitečnými slovy rady a útěchy.
+#### Van Richtenova vina
+Pokud se pak některý hráč pokusí s Van Richtenem promluvit, může mu Van Richten přes zaťaté zuby prozradit následující informace:
 
-* It is “easier said than done" for him to accept the name of those who kidnapped and sold his son. “Not only because the Radanaviches brought evil upon my family," he says. “When I first departed Barovia, I thought all Vistani to be evil. Ezmerelda lifted the veil from my eyes, and showed me the shame of the hatred I felt. I have not hated the Radanaviches in many years; in truth, there is little left to forgive."
-* He shakes his head. “No. It is not because of what the Radanaviches did, but because I . . . “ His voice trails off, uncertainly. If asked, Van Richten can confirm that it is difficult for him to accept the Radanavich name because he “brought evil upon them," and that he holds no ill will against Arturi, who Van Richten recognizes was “but a child at the time."
-* Van Richten’s students have often viewed him as a hero—but only he recognizes that he is no hero, but a failure. “I failed to control myself at the Radanavich caravan," he says, tiredly. “I failed to save my son, or my wife. I failed to recognize the curse upon myself before it had already taken several of those precious to me. I tried to save Ezmerelda, but I failed her as well." (Van Richten is referring to his decision to drive Ezmerelda away by manufacturing a rift between the two of them, so that she would be spared the consequences of his curse.)
-* Van Richten does not believe that he is worthy to complete the blood rite, because he is not worthy of forgiveness. “My soul is stained," he rasps, “black with hatred, and red with others’ blood. The Radanavich seer cursed me to walk always among monsters, but now I see how—for I am the one monster I can never escape."
+* Přijmout jméno těch, kteří unesli a prodali jeho syna, se „snáz řekne, než udělá“. „Nejen proto, že Radanavichové přivedli na mou rodinu zlo,“ řekne. „Když jsem poprvé odešel z Barovie, považoval jsem všechny Vistani za zlé. Ezmerelda mi strhla závoj z očí a ukázala mi, jak hanebná byla nenávist, kterou jsem cítil. K Radanavichům už mnoho let necítím nenávist; po pravdě mi zbývá jen málo, co bych měl odpouštět.“
+* Zavrtí hlavou. „Ne. Není to kvůli tomu, co udělali Radanavichové, ale proto, že já . . .“ Hlas se mu nejistě vytratí. Pokud se ho hráči zeptají, Van Richten může potvrdit, že je pro něj těžké přijmout jméno Radanavich, protože „na ně přivedl zlo“, a že k Arturimu nechová žádnou zášť, neboť uznává, že Arturi byl „tehdy ještě dítě“.
+* Van Richtenovi studenti v něm často viděli hrdinu – ale jen on sám ví, že není hrdina, nýbrž ztroskotanec. „U karavany Radanavichů jsem se neovládl,“ řekne unaveně. „Nezachránil jsem svého syna ani svou ženu. Nepoznal jsem kletbu, která na mně spočívá, dokud si už nevzala několik lidí, kteří mi byli drazí. Snažil jsem se zachránit Ezmereldu, ale i ji jsem zklamal.“ (Van Richten mluví o svém rozhodnutí odehnat Ezmereldu tím, že mezi nimi uměle vyvolal roztržku, aby ji ušetřil následků své kletby.)
+* Van Richten nevěří, že je hoden krevní obřad dokončit, protože není hoden odpuštění. „Má duše je poskvrněná,“ zachraptí, „černá nenávistí a rudá krví druhých. Věštkyně Radanavichů mě proklela, abych navěky kráčel mezi nestvůrami, ale teprve teď vidím jak – neboť já sám jsem jedinou nestvůrou, které nikdy neuniknu.“
 
-The players can convince Van Richten to forgive himself by succeeding on a DC 25 Charisma (Persuasion) check, made with advantage if they remind him that Erasmus’s spirit still loves him. The check succeeds automatically if the players help Ezmerelda reconcile with and forgive Van Richten, or if they otherwise provide helpful words of guidance and comfort to help Van Richten come to terms with his past.
+Hráči mohou Van Richtena přesvědčit, aby si odpustil, pokud uspějí v ověření Charisma (Persuasion) se DC 25, které provádějí s výhodou, pokud mu připomenou, že ho Erasmův duch stále miluje. Ověření uspěje automaticky, pokud hráči pomohou Ezmereldě usmířit se s Van Richtenem a odpustit mu, nebo pokud mu jinak pomohou užitečnými slovy rady a útěchy vyrovnat se s minulostí.
 
-If the players successfully help Van Richten forgive himself for his past failures and crimes, he asks how he can complete the blood rite with Arturi, whose family he murdered. “Surely he cannot have forgiven me, either," he murmurs—"I, who brought such evil upon him and his family." 
-#### The Final Rite
-If the players convince Van Richten to forgive himself, and Arturi to forgive Van Richten, the two men are willing to attempt the blood rite again. If they do, read:
+Pokud hráči Van Richtenovi úspěšně pomohou odpustit si dřívější selhání a zločiny, zeptá se, jak může dokončit krevní obřad s Arturim, jehož rodinu zavraždil. „Ani on mi přece nemohl odpustit,“ zamumlá, „mně, který na něj a jeho rodinu přivedl takové zlo.“ 
+#### Poslední obřad
+Pokud hráči přesvědčí Van Richtena, aby si odpustil, a Arturiho, aby Van Richtenovi odpustil, jsou oba muži ochotni pokusit se o krevní obřad znovu. Pokud tak učiní, přečtěte:
 
 <div class="description">
-<p>Arturi and Van Richten face each other, their eyes meeting steadily.</p>
-<p>"Rudolph van Richten," Arturi says solemnly, his face holding both terror and apprehension, “do you forgive my people the wrongs they have done you?"</p>
-<p>"Master Radanavich," Van Richten says, bowing his head. “There is nothing to forgive—for I forgave those wrongs long ago." He releases a shuddering breath. “Can you forgive my crimes against the Radanavich family?"</p>
-<p>Arturi hesitates—then slowly nods. "We have allowed these ghosts to haunt us long enough," he says. “It is long past time we put them to rest."</p>
-<p>Van Richten nods, his face and voice determined. “Then let us try again."</p>
+<p>Arturi a Van Richten stojí proti sobě a pevně si hledí do očí.</p>
+<p>„Rudolphe van Richtene,“ řekne Arturi slavnostně a v tváři se mu zračí hrůza i úzkost, „odpouštíte mému lidu křivdy, které vám způsobil?“</p>
+<p>„Pane Radanaviche,“ řekne Van Richten a skloní hlavu. „Není co odpouštět – neboť ty křivdy jsem odpustil už dávno.“ Roztřeseně vydechne. „Dokážete vy odpustit mé zločiny proti rodině Radanavichů?“</p>
+<p>Arturi zaváhá – a pak pomalu přikývne. „Dovolili jsme těm duchům strašit nás dost dlouho,“ řekne. „Už dávno nastal čas uložit je k odpočinku.“</p>
+<p>Van Richten přikývne s odhodláním v tváři i hlase. „Pak to zkusme znovu.“</p>
 </div>
 
-When the players are ready to begin, Arturi and Van Richten attempt to complete the blood rite a second time. Read:
+Když jsou hráči připraveni začít, pokusí se Arturi a Van Richten dokončit krevní obřad podruhé. Přečtěte:
 
 <div class="description">
-<p>Once again, Arturi draws the obsidian-black blade and opens their palms—first Van Richten’s, then his own. Their hands clasp together—and although both men flinch, no smoke rises from their hands.</p>
-<p>Arturi sheaths the knife, pulls a clean, white scarf from his pocket, and turns to face you. “Will you do us the honor?" he asks, proffering the scarf. “Our flesh must be bound, if our blood is to mix."</p>
+<p>Arturi znovu vytáhne obsidiánově černou čepel a rozřízne jim dlaně – nejprve Van Richtenovu, pak svou. Jejich ruce se sevřou – a přestože oba muži ucuknou, z jejich rukou nestoupá žádný dým.</p>
+<p>Arturi zasune nůž do pochvy, vytáhne z kapsy čistý bílý šátek a otočí se k vám. „Prokážete nám tu čest?“ zeptá se a podává vám šátek. „Naše těla musí být spoutána, má-li se naše krev smísit.“</p>
 </div>
 
-If a player does so, continue:
+Pokud to některý hráč udělá, pokračujte:
 
 <div class="description">
-<p>Van Richten staggers, even as Arturi sways unsteadily—yet no drop of blood stains the scarf. Their eyes meet, and the sound of twin beating hearts, pounding in unison, seems to echo distantly through the hollow. Their eyes brim and spill over with tears, until smiles touch their faces, and they both nod together a single time.</p>
-<p>A single drop of blood, fused, falls between them, hissing as it strikes the dirt, like cold water upon a hot griddle. Dense mist billows up around it, the fog swirling around the hollow like a mob of voiceless ghosts; for a moment, as the fog blots out the surrounding landscape, time itself seems to hold its breath.</p>
-<p>And then—slowly, the mists begin to thin and blow away. Twin silhouettes flicker in the fog, and then resolve, as Arturi and Van Richten's forms return to view. Arturi slowly unwraps the scarf and releases Van Richten's hand.</p>
-<p>Van Richten holds his palm to the air, smeared and stained a deep red—but not a drop of blood falls from his flesh. "The cut has healed," he says gruffly. Tears spill from the corners of his eyes.</p>
-<p>"So it has," Arturi says in wonderment. "Then there remains one last thing to do." His gaze lands upon the old encampment, and he remains silent for a while.</p>
+<p>Van Richten zavrávorá a i Arturi se nejistě zakymácí – přesto šátek neposkvrní ani kapka krve. Jejich pohledy se setkají a zdá se, že úžlabinou v dálce zní tlukot dvou srdcí, bušících v jednotném rytmu. Oči se jim zalijí slzami, které přetečou, až se jim na tvářích objeví úsměv a oba jednou společně přikývnou.</p>
+<p>Mezi nimi dopadne jediná kapka krve, spojená v jedno, a zasyčí, když udeří o hlínu, jako studená voda na rozpálené plotně. Kolem ní se vyvalí hustá mlha a víří úžlabinou jako zástup bezhlasých přízraků; na okamžik, zatímco mlha zahaluje okolní krajinu, se zdá, že sám čas zadržel dech.</p>
+<p>A pak se mlhy pomalu začnou trhat a odvanou. V mlze se zachvějí dvě siluety, pak se vyjasní a Arturiho a Van Richtenova postava se znovu objeví. Arturi pomalu odmotá šátek a pustí Van Richtenovu ruku.</p>
+<p>Van Richten zvedne dlaň do vzduchu, umazanou a zbarvenou do sytě ruda – ale z jeho kůže nekápne ani kapka krve. „Řez se zahojil,“ řekne drsně. Z koutků očí mu stékají slzy.</p>
+<p>„Vskutku,“ řekne Arturi užasle. „Pak zbývá vykonat poslední věc.“ Jeho pohled spočine na starém tábořišti a chvíli mlčí.</p>
 </div>
 
-As Arturi regards the wreckage, he shares that, as Madam Eva foretold, they must “burn it. Burn it to ashes."[^Sequence inspired by *Van Richten’s Guide to the Vistani* (TSR, Inc., 1995).]
+Zatímco Arturi hledí na trosky, prozradí, že jak předpověděla madam Eva, musí je „spálit. Spálit na popel.“[^Sequence inspired by *Van Richten’s Guide to the Vistani* (TSR, Inc., 1995).]
 
-The wagons readily ignite if lit aflame, and soon blaze fiercely, with inky plumes of soot streaking the sky above. When they do, read:
+Vozy se po zapálení snadno vznítí a brzy zuřivě hoří; inkoustově černé chocholy sazí brázdí oblohu nad nimi. Když se tak stane, přečtěte:
 
 <div class="description">
-<p>Arturi’s gaze snaps toward the dark woods, his eyes widening.</p>
-<p>"The dead are coming," he says. "We must hold them off until we are done."</p>
+<p>Arturi prudce obrátí pohled k temným lesům a rozšíří se mu oči.</p>
+<p>„Mrtví přicházejí,“ řekne. „Musíme je zadržet, dokud neskončíme.“</p>
 </div>
 
-It takes one minute, or ten rounds, for the wagons to be fully consumed in flame. At the beginning of the third round, the first of the undead arrive. Read:
+Trvá jednu minutu, tedy deset kol, než vozy plameny zcela pohltí. Na začátku třetího kola dorazí první nemrtví. Přečtěte:
 
 <div class="description">
-<p>The woods rustle with approaching footsteps. Slowly, hunched, shambling shapes emerge from the darkness.</p>
+<p>Lesy zašustí blížícími se kroky. Z temnoty se pomalu vynořují shrbené, šouravé postavy.</p>
 </div>
 
-A new wave of undead appears at the beginning of the third round of combat, and at the beginning of each round thereafter, as follows:
+Nová vlna nemrtvých se objeví na začátku třetího kola boje a poté na začátku každého dalšího kola, a to takto:
 
-* **Round 3.** Thirteen **zombies**
-* **Round 4.** Six **ghouls**
-* **Round 5.** Eight **undead wolves** (use the statistics of a **wolf**, but with a **zombie**’s resistances and immunities)
-* **Round 6.** Four **ghasts**
-* **Round 7.** Six **wights**
-* **Round 8.** Thirteen **zombies**
-* **Round 9.** Thirteen **zombies**
-* **Round 10.** Thirteen **zombies**
+* **3. kolo.** Třináct zombie (**zombies**)
+* **4. kolo.** Šest ghúlů (**ghouls**)
+* **5. kolo.** Osm nemrtvých vlků (**undead wolves**) (použijte statistiky vlka (**wolf**), ale s odolnostmi a imunitami zombie (**zombie**))
+* **6. kolo.** Čtyři ghastové (**ghasts**)
+* **7. kolo.** Šest mátoh (**wights**)
+* **8. kolo.** Třináct zombie (**zombies**)
+* **9. kolo.** Třináct zombie (**zombies**)
+* **10. kolo.** Třináct zombie (**zombies**)
 
-The undead focus their attacks on Arturi and Van Richten, attacking the players only if they have no other targets.
+Nemrtví soustředí své útoky na Arturiho a Van Richtena a na hráče útočí, jen pokud nemají jiné cíle.
 
 <div class="statblock">
 <h2>Rudolph Van Richten</h2>
@@ -1794,9 +1794,9 @@ The undead focus their attacks on Arturi and Van Richten, attacking the players 
 <p><strong><em>Uncanny Dodge.</em></strong> <em>Trigger:</em> An attacker hits Van Richten with an attack roll. <Em>Effect:</em> Van Richten halves the attack’s damage against him (rounding down).</p>
 </div>
 
-> [!item]+ **Lucid Lens**
-> *Wondrous item, uncommon*
-> While wearing this monocle, you can use your action to cast *detect magic* or *detect evil and good*. (The spell ends if the monocle is removed.) Once you cast a spell in this way, you can’t cast that spell again until the next dawn.
+> [!item]+ **Jasnozřivá čočka (Lucid Lens)**
+> *Zázračný předmět, neobvyklý (wondrous item, uncommon)*
+> Dokud nosíte tento monokl, můžete svou akcí seslat *detect magic* nebo *detect evil and good*. (Kouzlo skončí, pokud monokl sundáte.) Jakmile takto sešlete některé z těchto kouzel, nemůžete ho znovu seslat až do dalšího úsvitu.
 
 <div class="statblock">
 <h2>Arturi Radanavich</h2>
@@ -1844,276 +1844,275 @@ The undead focus their attacks on Arturi and Van Richten, attacking the players 
 <h3>Reactions</h3>
 <p><strong><em>Parry.</em></strong> When Arturi is hit by a melee attack while wielding a weapon, he adds 2 to his AC against that attack, potentially causing it to miss.</p>
 </div>
-
-### After the Storm
-At initiative count 0 of the tenth round of combat, read:
-
-<div class="description">
-<p>Consumed by fire, the final wagon of the caravan collapses, their burning debris sending smoke and embers into the air.</p>
-<p>“Go back!" Van Richten shouts at the dead, his voice hoarse. “There is nothing here for you anymore! <em>Go back!</em>"</p>
-<p>The forest seems to wait with bated breath—and then, the horde stills. One by one, the undead halt their advance, turn, and shuffle back to the cover of the deep forest beyond, where they vanish into the darkness and mist.</p>
-</div>
-
-Shortly after the fight ends, read:
+### Po bouři
+Na iniciativě 0 desátého kola boje přečtěte:
 
 <div class="description">
-<p>Somewhere nearby, a mourning dove coos heartily amidst the chill forest air—and Arturi and Van Richten begin to laugh, roaring like children until the woods fill with glee.</p>
+<p>Poslední vůz karavany, pohlcený ohněm, se zřítí a jeho hořící trosky vymrští do vzduchu kouř a jiskry.</p>
+<p>„Vraťte se!“ křičí Van Richten ochraptěle na mrtvé. „Tady už pro vás nic není! <em>Vraťte se!</em>“</p>
+<p>Les jako by se zatajeným dechem čekal – a pak se horda zastaví. Jeden po druhém zastavují nemrtví svůj postup, otáčejí se a šourají se zpět do úkrytu hlubokého lesa, kde mizí ve tmě a mlze.</p>
 </div>
 
-When their mirth has quelled, Arturi and Van Richten thank the players for their kindness and aid. “We owe you a debt that can never be repaid," Van Richten says. A player with a passive Wisdom (Insight) score of 12 or higher notices that his eyes are smiling, as though a great weight has been lifted off of his shoulders.
-
-If asked about his next intentions, Van Richten considers the eastern mountains thoughtfully. “Ravenloft looms ever closer," he says at last. “I feel that your accomplishments are rapidly pushing Von Zarovich to act. Arabelle’s prophecy still rings in my ears, as do Madam Eva’s final words to me. If they're right, I will be needed in the village of Barovia imminently."
-### Erasmus’ Return
-With Van Richten’s curse lifted, Erasmus van Richten’s ghost is finally able to cross over into the Material Plane. Shortly after the undead horde retreats, read:
+Krátce po skončení boje přečtěte:
 
 <div class="description">
-<p>A pale, silvery light fills the hollow. A wisp of pearlescent mist shimmers through the air—then slowly takes the form of a ghostly young man no older than fourteen years of age, his unkempt hair drifting lazily amidst the gloom. His eyes fall on Van Richten, and he swallows, his hands fidgeting with the translucent buttons on his ghostly coat.</p>
-<p>"Father?" he says, hesitantly.</p>
+<p>Kdesi poblíž v chladném lesním vzduchu srdečně zavrká hrdlička – a Arturi s Van Richtenem se začnou smát a hulákají jako děti, až se lesem nese veselí.</p>
 </div>
 
-Unless the players intervene, the conversation continues as follows:
+Když jejich veselí utichne, Arturi a Van Richten hráčům poděkují za jejich laskavost a pomoc. „Dlužíme vám dluh, který nikdy nelze splatit,“ řekne Van Richten. Hráč s pasivní hodnotou Wisdom (Insight) 12 či vyšší si všimne, že se mu oči usmívají, jako by mu z ramen spadlo veliké břemeno.
 
-* Van Richten turns—then freezes, his eyes widening. As if spellbound, he takes a slow step toward the ghost—then another, and another, until they stand barely a foot away. 
-* “Is it you?" Van Richten whispers, reaching out a hesitant hand. “Can it really be you?"
-* Erasmus looks up at him, and nods shyly. Van Richten drops to his knees, sobbing as tears run down his cheeks.
-* "Erasmus," Van Richten chokes out. “My son, my *boy*. I am so sorry for what I let them do to you—for what *I* did. I failed you, and your mother. I beg your forgiveness."
-* Erasmus’s eyes swell with ghostly tears, his face flushing. “Father, please," he says. “There is nothing to forgive. Please, stand up."
-* Van Richten slowly stands, wiping his eyes—and Erasmus takes him in a ghostly embrace, Van Richten’s arms tenderly wrapping around his son’s ethereal form.
-
-Van Richten is eternally grateful to the players for reuniting him and Erasmus, and thanks them profusely for doing so.
-
-> [!abstract]+ **Erasmus’s Unfinished Business**
-> If asked why his ghost persists, Erasmus shares that—beyond his entrapment in Barovia’s mists—he feels he cannot depart his father’s side until Van Richten has resolved his own unfinished business. “He has one more battle to fight," Erasmus says softly. “I need to be there by his side when he does."
-## T4d. The Forest Fane
-The Forest Fane is located at the grove of the Gulthias Tree at Yester Hill. This area is largely as described in <span class="citation">Y4. Gulthias Tree (p. 198)</span>. However, replace the last two sentences of the area description with the following text:
+Pokud se ho hráči zeptají na jeho další záměry, Van Richten zamyšleně pohlédne k východním horám. „Ravenloft se tyčí čím dál blíž,“ řekne nakonec. „Cítím, že vaše činy rychle nutí von Zarovich jednat. Arabellino proroctví mi stále zní v uších, stejně jako poslední slova, která mi řekla madam Eva. Pokud mají pravdu, budu brzy zapotřebí ve vesnici Barovie.“
+### Erasmův návrat
+Jelikož byla Van Richtenova kletba zrušena, může duch Erasma van Richtena konečně přejít na Materiální rovinu. Krátce poté, co horda nemrtvých ustoupí, přečtěte:
 
 <div class="description">
-<p>A circle of craggy, jagged megaliths stands hunkered down among the undergrowth, draped with rotted vines and overgrown by large brambles and dead shrubs. Each megalith bears a carving of a different animal. The air here is thick and unseasonably warm, and a sickly, putrid smell chokes the air.</p>
+<p>Prohlubeň zaplní bledé, stříbřité světlo. Vzduchem se zatřpytí pramínek perleťové mlhy – a pak pomalu přijme podobu přízračného mladíka, kterému nemůže být víc než čtrnáct let a jehož rozcuchané vlasy líně plují v šeru. Jeho oči padnou na Van Richtena; polkne a prsty si pohrává s průsvitnými knoflíky na svém přízračném kabátě.</p>
+<p>„Otče?“ řekne váhavě.</p>
 </div>
 
-A character who inspects the eight carved megaliths finds the following animals’ images carved into their stone surfaces, moving clockwise from the north: bear, owl, goat, wolf, hawk, elk, panther, and raven.
+Pokud hráči nezasáhnou, rozhovor pokračuje takto:
 
-If the players approach the Gulthias Tree, their presence draws the attention of four needle blights, which emerge from the undergrowth around the tree. The following round, the needle blights are joined by four additional needle blights, four vine blights, and four swarms of twig blights. If the players remain within the grove, all of the blights attack the following round.
+* Van Richten se otočí – a pak ztuhne a rozšíří se mu oči. Jako by byl očarován, udělá pomalý krok k duchovi – pak další a další, až stojí sotva stopu od sebe. 
+* „Jsi to ty?“ zašeptá Van Richten a váhavě natáhne ruku. „Můžeš to opravdu být ty?“
+* Erasmus k němu vzhlédne a nesměle přikývne. Van Richten padne na kolena a vzlyká, zatímco mu po tvářích stékají slzy.
+* „Erasme,“ vyrazí ze sebe Van Richten přidušeně. „Můj synu, můj *chlapče*. Je mi tak líto, co jsem jim dovolil ti udělat – co jsem udělal *já*. Zklamal jsem tebe i tvou matku. Prosím tě o odpuštění.“
+* Erasmovi se oči zalijí přízračnými slzami a zrudne v obličeji. „Otče, prosím,“ řekne. „Není co odpouštět. Prosím, vstaň.“
+* Van Richten pomalu vstane a otře si oči – a Erasmus ho přízračně obejme, zatímco Van Richtenovy paže něžně obemknou synovu éterickou podobu.
 
-> [!info]+ **Fear of Sunlight**
-> The blights that guard the Gulthias Tree fear sunlight, and won’t attack if they fall into the *Sunsword*’s light. The blights die if the Gulthias Tree dies.
+Van Richten je hráčům navěky vděčný, že ho s Erasmem znovu shledali, a hojně jim za to děkuje.
 
-If Van Richten and Ezmerelda bury the Huntress’s emerald gem within the circle after lifting Van Richten’s curse, read:
+> [!abstract]+ **Erasmovy nedokončené záležitosti**
+> Pokud se ho hráči zeptají, proč jeho duch přetrvává, Erasmus sdělí, že – kromě svého uvěznění v mlhách Barovie – cítí, že nemůže opustit otcův bok, dokud Van Richten nevyřeší své vlastní nedokončené záležitosti. „Čeká ho ještě jeden boj,“ řekne Erasmus tiše. „Musím u toho být po jeho boku.“
+## T4d. Lesní svatyně
+Lesní svatyně se nachází v háji stromu Gulthias na Yesterském vrchu. Tato oblast do značné míry odpovídá popisu v <span class="citation">Y4. Gulthias Tree (p. 198)</span>. Poslední dvě věty popisu oblasti však nahraďte následujícím textem:
 
 <div class="description">
-<p>White mists rise from the edges of the circle, forming a thick cloud that rings the putrid grove. As the mist settles, eight ethereal beasts step forth from the clean, white fog. A sharp-eyed hawk perches atop a brawny cave bear’s back, joined by a majestic-looking elk, a watchful owl, a scruffy mountain goat, a dignified panther, a savage-looking wolf, and a dark-feathered raven with a glint in its eye. Each beast bears a striking resemblance to the stone carving it stands beside.</p>
-<p>One by one, each spirit lifts its head to the sky and lets out a cry of defiance: a mournful howl; a raging bellow; a piercing shriek. Though they speak no words, their meaning is unmistakable: <em>Long have we waited, our homes darkened and our children fearful, as the False Beast hunted from his den of stone.</em></p>
-<p>Inky black slime begins to well up from the earth, its mass twisting and bubbling with aberrant, misshapen forms—a twisted muzzle; a bleeding eye; a serpentine tongue. The slime seems to writhe with pain beneath the pure, echoing sound of the spirits’ cries.</p>
-<p><em>Today,</em> the spirits seem to say, <em>his hunt has ended—and through you, ours begins.</em></p>
-<p>Walls of emerald fire burst from the circle’s edges, incinerating the gnarled, twisted flora that stands there. The spirits’ forms meld into the twisting flames; as the inferno rises, you can see within it the flash of a wing, the snarl of a muzzle, and the twist of a shining claw.</p>
-<p>The black slime rears up against it, forming the shape of a terrible, monstrous beast of leathery wings, elongated spines, and blood-red eyes. It shrieks in rage, its twisted, humanlike sound a mockery of the beasts around it. Through its voice, you can hear a familiar and malevolent intent; through its scarlet eyes, you see a vampiric fury and never-ending hunger.</p>
-<p>The burning emerald tide rises to a peak—and then crashes down with the sound of booming thunder. The abomination screams as the purifying flames devour its form—then, at long last, falls mercifully silent.</p>
-<p>The flames wreathe the Gulthias Tree’s massive trunk, then flare even brighter until the tree’s bark is entirely concealed beneath tongues of emerald flame. When the pillar of flame recedes, the black tree has vanished, with nothing left but ash and smoke—and a small sapling rising from the soil.</p>
-<p>Slowly, the flames fall to the earth, the twisting inferno losing momentum until only dancing embers line the edges of the stone ring—and then, even those vanish into the soil.</p>
-<p>A woman’s voice, fierce and strong, echoes in your ear: <em>The False Beast’s pride is the hunter’s prize. Accept my boon, champions of the Forest Fane.</em>.</p>
-<p>Several spheres of glittering emerald light rise from the earth, then hang patiently in the air before you—as if waiting to be claimed.</p>
+<p>Mezi podrostem se krčí kruh rozeklaných, zubatých megalitů, ověšený shnilými úponky a zarostlý velkým ostružiním a mrtvými keři. Na každém megalitu je vytesáno jiné zvíře. Vzduch je tu hustý a na tuto roční dobu nepatřičně teplý a dusí ho chorobný, hnilobný zápach.</p>
 </div>
 
-Each sphere of light is a *boon of the Huntress.* There are enough boons for each character that helped lift Van Richten’s curse, including the players and their companions.
+Postava, která osm vytesaných megalitů prozkoumá, najde na jejich kamenném povrchu vytesané podoby následujících zvířat, po směru hodinových ručiček od severu: medvěd, sova, koza, vlk, jestřáb, los, panter a havran.
 
-A player can claim their *boon of the Huntress* by grasping or touching it. If they do, read:
+Pokud se hráči přiblíží ke stromu Gulthias, jejich přítomnost upoutá pozornost čtyř jehličnatých zhoubců, kteří vylezou z podrostu kolem stromu. V následujícím kole se k jehličnatým zhoubcům přidají další čtyři jehličnatí zhoubci, čtyři popínaví zhoubci a čtyři roje větvičkových zhoubců. Pokud hráči v háji zůstanou, všichni zhoubci v následujícím kole zaútočí.
+
+> [!info]+ **Strach ze slunečního světla**
+> Zhoubci, kteří střeží strom Gulthias, se bojí slunečního světla a nezaútočí, pokud se ocitnou ve světle *Slunečního meče*. Zhoubci zemřou, pokud zemře strom Gulthias.
+
+Pokud Van Richten a Ezmerelda po zrušení Van Richtenovy kletby zakopou Lovkynin smaragdový drahokam uvnitř kruhu, přečtěte:
 
 <div class="description">
-<p>A small, black tattoo in the shape of a wolf's head appears in the palm of your hand.</p>
+<p>Z okrajů kruhu stoupají bílé mlhy a tvoří hustý oblak, který obepíná páchnoucí háj. Jak se mlha usazuje, vystoupí z čisté bílé mlhy osm éterických zvířat. Na hřbetě mohutného jeskynního medvěda sedí bystrooký jestřáb a přidává se k nim majestátní los, ostražitá sova, rozcuchaná horská koza, důstojný panter, divoce vyhlížející vlk a havran s tmavým peřím a jiskrou v oku. Každé zvíře se nápadně podobá kamenné řezbě, vedle níž stojí.</p>
+<p>Jeden duch po druhém zvedá hlavu k nebi a vydává vzdorný výkřik: truchlivé zavytí, zuřivé zařvání, pronikavé zaječení. Ačkoli nemluví slovy, jejich význam je nezaměnitelný: <em>Dlouho jsme čekali, naše domovy potemnělé a naše mláďata ustrašená, zatímco Falešná šelma lovila ze svého kamenného doupěte.</em></p>
+<p>Ze země začne prosakovat inkoustově černý sliz a jeho hmota se svíjí a bublá nepřirozenými, znetvořenými tvary – pokroucená tlama, krvácející oko, hadí jazyk. Zdá se, že se sliz pod čistým, rozléhajícím se zvukem výkřiků duchů svíjí bolestí.</p>
+<p><em>Dnes,</em> jako by říkali duchové, <em>jeho lov skončil – a skrze vás začíná ten náš.</em></p>
+<p>Z okrajů kruhu vyšlehnou stěny smaragdového ohně a spálí pokroucenou, zkřivenou vegetaci, která tam roste. Podoby duchů splynou se svíjejícími se plameny; jak se peklo zvedá, vidíte v něm záblesk křídla, vycenění tlamy a zkroucení zářícího drápu.</p>
+<p>Černý sliz se proti němu vzepne a zformuje se v podobu strašlivé, obludné šelmy s koženými křídly, protáhlými ostny a krvavě rudýma očima. Zaječí vztekem a její zkroucený, lidský zvuk je výsměchem zvířatům kolem ní. Skrze její hlas slyšíte povědomý a zlovolný záměr; skrze její šarlatové oči vidíte upíří zuřivost a nekonečný hlad.</p>
+<p>Hořící smaragdový příboj se zvedne k vrcholu – a pak se zřítí se zvukem burácejícího hromu. Ohavnost ječí, zatímco očistné plameny pohlcují její podobu – a pak konečně milosrdně utichne.</p>
+<p>Plameny ovinou mohutný kmen stromu Gulthias a pak vzplanou ještě jasněji, až kůru stromu docela zakryjí jazyky smaragdového plamene. Když sloup plamenů ustoupí, černý strom zmizel a nezůstalo nic než popel a kouř – a malý stromek, který vyrůstá z půdy.</p>
+<p>Plameny pomalu klesají k zemi a svíjející se peklo ztrácí sílu, až po okrajích kamenného kruhu zůstanou jen tančící jiskry – a pak i ty zmizí v půdě.</p>
+<p>V uchu vám zazní ženský hlas, divoký a silný: <em>Pýcha Falešné šelmy je kořistí lovce. Přijměte můj dar, šampioni Lesní svatyně.</em></p>
+<p>Ze země se vznese několik koulí třpytivého smaragdového světla a trpělivě se vznášejí ve vzduchu před vámi – jako by čekaly, až si je někdo vezme.</p>
 </div>
 
-> [!item]+ **Boon of the Huntress**
-> A character who claims the *boon of the Huntress* immediately regains all of their hit points and maximum hit points. In addition, while in Barovia, each time a character who possesses the *boon of the Huntress* deals damage to an undead creature, they can reroll the lowest die rolled.
+Každá koule světla je *požehnání Lovkyně* (*boon of the Huntress*). Požehnání je dost pro každou postavu, která pomohla zrušit Van Richtenovu kletbu, včetně hráčů a jejich společníků.
 
-> [!info]+ **The Sapling**
-> A player who succeeds on a DC 10 Intelligence (Nature) check identifies the sapling as an oak tree.
+Hráč si může své *požehnání Lovkyně* vzít tím, že ho uchopí nebo se ho dotkne. Pokud tak učiní, přečtěte:
 
-> [!abstract]+ **The Spear of the Huntress**
-> If the players possess the *spear of the Huntress*, but failed to present it to her spirit in [[#T1c. The Cavern of Lights]], the Huntress’s power purifies the spear immediately after the Forest Fane is reconsecrated. Read:
+<div class="description">
+<p>Na dlani se vám objeví malé černé tetování v podobě vlčí hlavy.</p>
+</div>
+
+> [!item]+ **Požehnání Lovkyně (Boon of the Huntress)**
+> Postava, která si vezme *požehnání Lovkyně*, okamžitě obnoví všechny své hit pointy a maximum hit pointů. Navíc, dokud je v Barovii, může postava, která má *požehnání Lovkyně*, pokaždé, když způsobí zranění nemrtvému tvoru, přehodit nejnižší hozenou kostku.
+
+> [!info]+ **Stromek**
+> Hráč, který uspěje v ověření Intelligence (Nature) se DC 10, pozná, že stromek je dub.
+
+> [!abstract]+ **Kopí Lovkyně**
+> Pokud mají hráči *Kopí Lovkyně*, ale nepředložili ho jejímu duchu v [[#T1c. Jeskyně světel|T1c. Jeskyně světel]], Lovkynina moc kopí očistí ihned po znovuvysvěcení Lesní svatyně. Přečtěte:
 >
 > ---
 >
-> Green flames burst across the spear’s shaft and blade, though the wood and stone remain untouched. The megaliths hum in warm recognition, and the air fills with a sense of fierce, triumphant joy. Slowly, the flames recede, then eventually vanish—but the spear remains warm to the touch.
+> Ratiště i hrot kopí zachvátí zelené plameny, avšak dřevo a kámen zůstanou nedotčené. Megality vřele a s poznáním zabzučí a vzduch naplní pocit divoké, vítězné radosti. Plameny pomalu ustoupí, až nakonec zmizí – kopí však zůstane na dotek teplé.
 >
 > ---
 >
-> The spear then loses the properties of a *blood spear* and becomes a +2 *spear of warning* with the following additional properties:
-> * If you throw this spear as a ranged attack, it flies back to your hand at the end of your turn. 
-> * You can use a bonus action to cause harmless emerald-green flames to wreathe the spear’s blade, or to extinguish those flames. While aflame, the spear sheds bright light in a 20-foot radius and dim light for an additional 20 feet.
-> * When you ignite the spear’s blade, or as a bonus action while the spear’s blade is aflame, you can cast *hunter’s mark*. When cast in this way, the spell doesn’t require your concentration. You can cast this spell a number of times equal to your Wisdom modifier, and the spear regains all expended uses at dawn.
+> Kopí pak ztratí vlastnosti *blood spear* a stane se +2 *spear of warning* s následujícími dodatečnými vlastnostmi:
+> * Pokud toto kopí hodíte jako útok na dálku, na konci vašeho tahu vám přiletí zpět do ruky. 
+> * Bonusovou akcí můžete hrot kopí ovinout neškodnými smaragdově zelenými plameny, nebo tyto plameny uhasit. Dokud kopí hoří, vydává jasné světlo v okruhu 20 stop a slabé světlo v dalších 20 stopách.
+> * Když hrot kopí zapálíte, nebo bonusovou akcí, dokud hrot kopí hoří, můžete seslat *hunter’s mark*. Takto seslané kouzlo nevyžaduje vaše soustředění. Toto kouzlo můžete seslat tolikrát, kolik činí váš modifikátor Wisdom, a kopí za úsvitu obnoví všechna vyčerpaná použití.
 
-***Milestone.*** Reconsecrating the Forest Fane completes a story milestone. When the players claim the *boon of the Huntress*, award each player 5,500 XP.
-# T5. A Light in the Dark
-> [!info]+ **Where’s Lucian?**
-> After arresting Father Lucian at the command of Strahd’s emissary, Lady Wachter shackled and imprisoned him in <span class="citation">N4t. Cult Headquarters (p. 114)</span>, which is as described in [[Arc H - The Lost Soul#H8. The Ritual]]. (Although Strahd’s emissary would prefer to drink his blood, Lady Wachter has done her best to keep Lucian alive, insisting that she may need to show him in public to “pacify the faithful" and forestall thoughts of revolt.)
+***Milník.*** Znovuvysvěcení Lesní svatyně završuje milník příběhu. Když si hráči vezmou *požehnání Lovkyně*, udělte každému hráči 5 500 XP.
+# T5. Světlo ve tmě
+> [!info]+ **Kde je Lucian?**
+> Poté, co lady Wachter na příkaz Strahdova vyslance zatkla otce Luciana, dala ho spoutat a uvěznit v <span class="citation">N4t. Cult Headquarters (p. 114)</span>, které odpovídá popisu v [[Arc H - The Lost Soul#H8. The Ritual|H8. The Ritual]]. (Ačkoli by se Strahdův vyslanec rád napil jeho krve, lady Wachter dělá, co může, aby Luciana udržela naživu, a trvá na tom, že ho možná bude muset ukázat na veřejnosti, aby „uklidnila věřící“ a předešla myšlenkám na vzpouru.)
 
-> [!info]+ **The Bats**
-> Strahd sent six **swarms of bats** to Wachterhaus to help his emissary corral Lady Wachter and instill fear into Vallaki’s people. Those bats sleep on the ceiling of the warehouse of <span class="citation">N5. Arasek Stockyard (p. 115)</span> during the day, and fill the skies over Vallaki at night.
-## T5a. Lady Wachter’s Dilemma
-### Arrival at Wachterhaus
-If the players visit Wachterhaus after completing [[Arc S - A Sword of Sunlight]], they are answered at the door by Haliq, Lady Wachter’s manservant. Haliq is joined by a pair of white cats from <span class="citation">N4p. Library (p. 113)</span>, who he hurriedly attempts to block from escaping through the front door. (The cats respond to Haliq and the players as described in <span class="citation">N4p. Library (p. 113)</span>.)
+> [!info]+ **Netopýři**
+> Strahd poslal do Wachterhausu šest rojů netopýrů (**swarms of bats**), aby pomohly jeho vyslanci držet lady Wachter v šachu a naplnit lid Vallaki strachem. Tito netopýři přes den spí na stropě skladiště v <span class="citation">N5. Arasek Stockyard (p. 115)</span> a v noci zaplňují oblohu nad Vallaki.
+## T5a. Dilema lady Wachter
+### Příchod do Wachterhausu
+Pokud hráči navštíví Wachterhaus po dokončení [[Arc S - A Sword of Sunlight|Oblouk S – Meč slunečního světla]], otevře jim dveře Haliq, sluha lady Wachter. Haliqa doprovází dvojice bílých koček z <span class="citation">N4p. Library (p. 113)</span>, kterým se spěšně snaží zabránit, aby utekly předními dveřmi. (Kočky na Haliqa a hráče reagují, jak je popsáno v <span class="citation">N4p. Library (p. 113)</span>.)
 
-> [!info]+ **The Cats**
-> Strahd’s emissary has taken up residence in <span class="citation">N4p. Library (p. 113)</span>, forcing Lady Wachter to allow her eight cats free reign of Wachterhaus. As a result, much of Haliq’s time over the past few days has been dominated by preventing the cats from damaging furniture, escaping the house, or otherwise causing trouble, leaving him several scratches along his face and arms to show for it.
+> [!info]+ **Kočky**
+> Strahdův vyslanec se usídlil v <span class="citation">N4p. Library (p. 113)</span>, a lady Wachter tak musela svým osmi kočkám dovolit volně se pohybovat po Wachterhausu. Haliq proto většinu času v posledních dnech trávil tím, že kočkám bránil ničit nábytek, utíkat z domu nebo jinak dělat potíže, a odnesl si z toho několik škrábanců na tváři a pažích.
 
-If he recognizes the players, Haliq is visibly uncomfortable at their presence and insists that Lady Wachter is unavailable. If asked the reason for his discomfort, Haliq merely claims that he has been “very busy" aiding Lady Wachter in her duties as Burgomaster, and that he has little time to entertain guests.
+Pokud hráče pozná, je Haliqovi jejich přítomnost viditelně nepříjemná a trvá na tom, že lady Wachter není k zastižení. Pokud se ho hráči zeptají na důvod jeho rozpaků, Haliq jen tvrdí, že byl „velmi zaneprázdněn“ pomocí lady Wachter s jejími povinnostmi purkmistrové a že má jen málo času bavit hosty.
 
-The players can convince Haliq to allow them entry or share what he knows by succeeding on a DC 20 Charisma (Persuasion or Intimidation) check. On a failure, Haliq bids them “good day" and attempts to close the door on them. On a success, Haliq can share the following information in hushed, fearful tones if asked:
+Hráči mohou Haliqa přesvědčit, aby je pustil dovnitř nebo jim sdělil, co ví, pokud uspějí v ověření Charisma (Persuasion nebo Intimidation) se DC 20. Při neúspěchu jim Haliq popřeje „dobrý den“ a pokusí se jim zavřít dveře před nosem. Při úspěchu jim Haliq na požádání může tichým, ustrašeným hlasem sdělit následující:
 
-* Two days after the “silver beacon" lit in the west, “Count von Zarovich" sent an emissary from Castle Ravenloft to “advise" Lady Wachter in her duties. That emissary, a vampire spawn, has taken up residence in <span class="citation">N4p. Library (p. 113)</span>, with their coffin placed in <span class="citation">N4q. Storage Room (p. 114)</span>. (Haliq can share the emissary’s name if asked.)
-* Shortly after the emissary’s arrival, Lady Wachter began issuing strange, severe edicts—including a prohibition on the players’ entry into Vallaki or Wachterhaus. Haliq doesn’t know why she’s done so, and Lady Wachter won’t tell him.
-* The night of the emissary’s arrival, Karl, Nikolai, and Stella disappeared from Wachterhaus. Lady Wachter won’t tell him where they’ve gone. 
-* Haliq has served Lady Wachter for the past seventeen years. “In that time," Haliq says mournfully, “I have come to know my lady well. Right now, I know that she is greatly distressed—yet she will not even confide in me."
+* Dva dny poté, co se na západě rozzářil „stříbrný maják“, poslal „hrabě von Zarovich“ z hradu Ravenloft vyslance, aby lady Wachter „radil“ v jejích povinnostech. Tento vyslanec, upíří zplozenec, se usídlil v <span class="citation">N4p. Library (p. 113)</span> a jeho rakev byla umístěna do <span class="citation">N4q. Storage Room (p. 114)</span>. (Na požádání může Haliq prozradit vyslancovo jméno.)
+* Krátce po vyslancově příjezdu začala lady Wachter vydávat podivné, přísné výnosy – včetně zákazu vstupu hráčů do Vallaki či do Wachterhausu. Haliq neví, proč to udělala, a lady Wachter mu to neřekne.
+* V noci, kdy vyslanec přijel, zmizeli z Wachterhausu Karl, Nikolaj a Stella. Lady Wachter mu neřekne, kam odešli. 
+* Haliq slouží lady Wachter posledních sedmnáct let. „Za tu dobu,“ řekne Haliq smutně, „jsem svou paní dobře poznal. Právě teď vím, že je velmi zoufalá – a přesto se nesvěří ani mně.“
 
-Once persuaded or intimidated, Haliq can lead the players to Lady Wachter in <span class="citation">N4k. Den (p. 112)</span>.
-### Meeting Lady Wachter
-When the players first enter Wachterhaus after completing [[Arc S - A Sword of Sunlight]], Lady Wachter is in <span class="citation">N4k. Den (p. 112)</span> communing with the goddess Ezra. If the players enter this area while Lady Wachter is communing, revise the final sentence of this area’s description to read as follows:
-
-<div class="description">
-<p>Across from the hearth, curtains have been drawn across this room’s tall, slender windows, plunging it into a quiet, shadowed darkness. Thirteen candles flicker in a line across the base of the cold hearth, which is filled not by flames, but a thick cloud of mist. The mist flows outward from the hearth, forming a shallow carpet of low, drifting grey that covers the floor around it.</p>
-<p>Lady Fiona Wachter kneels on the floor before the hearth, her eyes closed, holding a silver medallion to her forehead. Her lips move in silent prayer.</p>
-</div>
-
-> [!info]+ **Lady Wachter’s Medallion**
-> Lady Wachter’s silver medallion is a holy symbol of the goddess Ezra, and is as described in <span class="citation">Ezra, God of the Mists (Van Richten's Guide to Ravenloft, p. 64)</span>.
-
-Lady Wachter is deep in prayer, and doesn’t notice the players’ entry unless they speak to her, approach her, or make significant amounts of noise. If the players don’t disturb her, and if any player has a passive Wisdom (Perception) score of 13 or greater, add:
+Jakmile ho hráči přesvědčí nebo zastraší, může je Haliq zavést k lady Wachter do <span class="citation">N4k. Den (p. 112)</span>.
+### Setkání s lady Wachter
+Když hráči po dokončení [[Arc S - A Sword of Sunlight|Oblouk S – Meč slunečního světla]] poprvé vstoupí do Wachterhausu, je lady Wachter v <span class="citation">N4k. Den (p. 112)</span> a rozmlouvá s bohyní Ezrou. Pokud hráči vstoupí do této oblasti, zatímco lady Wachter rozmlouvá s bohyní, upravte poslední větu popisu této oblasti takto:
 
 <div class="description">
-<p>An assembly of shadows stirs across the mist within the hearth. The sound of a woman’s voice whispers faintly from the mist, though her voice lies over a cacophony of cold, hollow voices that echo every word.</p>
+<p>Naproti krbu jsou přes vysoká, štíhlá okna této místnosti zatažené závěsy, které ji noří do tiché, stinné tmy. Na úpatí studeného krbu bliká v řadě třináct svíček; krb nevyplňují plameny, ale hustý oblak mlhy. Mlha z krbu vytéká a tvoří mělký koberec nízké, plující šedi, který pokrývá podlahu kolem.</p>
+<p>Před krbem klečí na podlaze lady Fiona Wachter se zavřenýma očima a k čelu si tiskne stříbrný medailon. Její rty se pohybují v tiché modlitbě.</p>
 </div>
 
-The players can approach Lady Wachter without disturbing her by succeeding on a DC 9 Dexterity (Stealth) check. A player who does so, or who succeeds on a DC 15 Wisdom (Perception) check, can make out a few words and phrases from the woman’s whispers:
+> [!info]+ **Medailon lady Wachter**
+> Stříbrný medailon lady Wachter je svatým symbolem bohyně Ezry a odpovídá popisu v <span class="citation">Ezra, God of the Mists (Van Richten's Guide to Ravenloft, p. 64)</span>.
 
-* “They are lost to you for now. Struggle cannot bring them home."
-* “Your fear and anger shall destroy them. Only your faith may save their lives."
-* “The oak breaks, but the willow bends, and so survives."
-
-If Lady Wachter becomes aware of the players’ presence, she pales and coldly commands them to “depart her home at once." A player who succeeds on a DC 13 Wisdom (Insight) check discerns that Lady Wachter is terrified, and that her gaze frequently darts up to the second floor in evident anxiety.
-
-The players can calm Lady Wachter by succeeding on a DC 20 Charisma (Persuasion) check, made with advantage if they invoke their friendship with her, and succeeding automatically if they ignite the *Sunsword* or make any other reasonable argument. If calmed, or if the players confront her or ask where her children are, Lady Wachter can share or confirm the following information, respectively:
-
-* She was communing with Ezra, the Goddess of the Mists.
-* Two days after the “silver beacon" lit in the west, “Count von Zarovich" sent an emissary from Castle Ravenloft to “advise" Lady Wachter in her duties. That emissary, a vampire spawn, has taken up residence in <span class="citation">N4p. Library (p. 113)</span>, with their coffin placed in <span class="citation">N4q. Storage Room (p. 114)</span>. (Lady Wachter can share the emissary’s name if asked.)
-* That night, Lady Wachter’s children vanished from Wachterhaus. When Lady Wachter confronted the emissary the following morning, the emissary informed her that her children were “in a safe place"—and would remain so during her “good behavior." 
-* Lady Wachter doesn’t know where her children have gone. Although she sent Ernst Larnak to investigate their disappearance as soon as Strahd’s emissary retired to her coffin, the emissary returned Ernst’s corpse to her the following morning—accompanied by Nikolai’s severed ear—and warned her against “meddling in Ravenloft’s affairs." 
-* Lady Wachter knows that her children are now hostages. Accordingly, each time the emissary has provided her a new edict to issue, Lady Wachter has done so obediently, fearful that disobedience will lead to her children’s deaths—or worse. (“He has my sons," Lady Wachter says, her voice cracking as she puts her head in her hands. “He has my *daughter*.")
-
-Lady Wachter believes that no person can defeat Strahd’s forces, and believes that any attempt to defy the emissary will lead to her children’s deaths. As such, if the players suggest that she or they defy or attack the emissary, she pleads with them not to do so—threatening to obstruct them by force if need be. (“I would do *anything* for my children," she says, swallowing. “Do you think I would fear death if mine prevented theirs?")
-
-The players can convince Lady Wachter to defy Strahd and his emissary—such as by driving the emissary from Wachterhaus or burying the Seeker’s sage-green gem at the Mountain Fane—by succeeding on a DC 25 Charisma (Persuasion) check, succeeding automatically if they ignite the *Sunsword*. 
-
-The first time Lady Wachter sees the *Sunsword*, read:
+Lady Wachter je hluboce ponořena do modlitby a vstupu hráčů si nevšimne, pokud na ni nepromluví, nepřiblíží se k ní nebo nenadělají značný hluk. Pokud ji hráči nevyruší a pokud má některý hráč pasivní hodnotu Wisdom (Perception) 13 či vyšší, doplňte:
 
 <div class="description">
-<p>Lady Wachter’s eyes well with tears, her lower lip wobbling. She reaches a slow, hesitant hand toward it, as if scared it might burn her.</p>
-<p>"Is it . . . real?" she whispers. “It’s . . . beautiful."</p>
+<p>Mlhou v krbu se pohne shromáždění stínů. Z mlhy slabě šeptá ženský hlas, ale jeho slova překrývá kakofonie chladných, dutých hlasů, které opakují každé slovo.</p>
 </div>
 
-> [!abstract]+ **The *Sunsword* and the Mists**
-> The first time the players ignite the *Sunsword* while the mists remain in Lady Wachter’s hearth, read:
+Hráči se mohou k lady Wachter přiblížit, aniž by ji vyrušili, pokud uspějí v ověření Dexterity (Stealth) se DC 9. Hráč, který tak učiní nebo který uspěje v ověření Wisdom (Perception) se DC 15, dokáže z ženina šepotu rozeznat několik slov a vět:
+
+* „Prozatím jsou ti ztraceny. Boj je domů nepřivede.“
+* „Tvůj strach a hněv je zničí. Jen tvá víra může zachránit jejich životy.“
+* „Dub se zlomí, ale vrba se ohne, a tak přežije.“
+
+Pokud si lady Wachter přítomnosti hráčů všimne, zbledne a chladně jim přikáže, aby „okamžitě opustili její dům“. Hráč, který uspěje v ověření Wisdom (Insight) se DC 13, rozpozná, že lady Wachter je k smrti vyděšená a že její pohled zjevně úzkostlivě často zalétá do druhého patra.
+
+Hráči mohou lady Wachter uklidnit, pokud uspějí v ověření Charisma (Persuasion) se DC 20, které se provádí s výhodou (advantage), pokud se odvolají na své přátelství s ní, a uspěje automaticky, pokud zažehnou *Sluneční meč* nebo předloží jakýkoli jiný rozumný argument. Pokud se uklidní, nebo pokud ji hráči konfrontují či se zeptají, kde jsou její děti, může lady Wachter sdělit, případně potvrdit následující:
+
+* Rozmlouvala s Ezrou, bohyní Mlh.
+* Dva dny poté, co se na západě rozzářil „stříbrný maják“, poslal „hrabě von Zarovich“ z hradu Ravenloft vyslance, aby lady Wachter „radil“ v jejích povinnostech. Tento vyslanec, upíří zplozenec, se usídlil v <span class="citation">N4p. Library (p. 113)</span> a jeho rakev byla umístěna do <span class="citation">N4q. Storage Room (p. 114)</span>. (Na požádání může lady Wachter prozradit vyslancovo jméno.)
+* Té noci zmizely děti lady Wachter z Wachterhausu. Když se lady Wachter následujícího rána vyslanci postavila, vyslanec jí oznámil, že její děti jsou „na bezpečném místě“ – a zůstanou tam po dobu jejího „dobrého chování“. 
+* Lady Wachter neví, kam se její děti poděly. Ačkoli poslala Ernsta Larnaka, aby jejich zmizení vyšetřil, jakmile se Strahdův vyslanec uložil do rakve, vyslanec jí následujícího rána vrátil Ernstovu mrtvolu – spolu s Nikolajovým uříznutým uchem – a varoval ji, aby se „nepletla do záležitostí Ravenloftu“. 
+* Lady Wachter ví, že její děti jsou nyní rukojmí. Proto pokaždé, když jí vyslanec předložil nový výnos k vyhlášení, lady Wachter ho poslušně vyhlásila ze strachu, že neposlušnost povede ke smrti jejích dětí – nebo k něčemu horšímu. („Má mé syny,“ řekne lady Wachter a hlas se jí zlomí, když si složí hlavu do dlaní. „Má mou *dceru*.“)
+
+Lady Wachter věří, že nikdo nedokáže porazit Strahdovy síly, a věří, že jakýkoli pokus postavit se vyslanci povede ke smrti jejích dětí. Pokud jí proto hráči navrhnou, aby se ona nebo oni vyslanci vzepřeli či na něj zaútočili, prosí je, aby to nedělali – a v případě potřeby hrozí, že jim v tom zabrání silou. („Pro své děti bych udělala *cokoli*,“ řekne a polkne. „Myslíte si, že bych se bála smrti, kdyby ta má zabránila té jejich?“)
+
+Hráči mohou lady Wachter přesvědčit, aby se vzepřela Strahdovi a jeho vyslanci – například tím, že vyslance vyženou z Wachterhausu nebo zakopou Hledaččin šalvějově zelený drahokam v Horské svatyni –, pokud uspějí v ověření Charisma (Persuasion) se DC 25; uspějí automaticky, pokud zažehnou *Sluneční meč*. 
+
+Když lady Wachter poprvé uvidí *Sluneční meč*, přečtěte:
+
+<div class="description">
+<p>Lady Wachter se oči zalijí slzami a spodní ret se jí roztřese. Pomalu a váhavě k němu natáhne ruku, jako by se bála, že ji spálí.</p>
+<p>„Je… skutečný?“ zašeptá. „Je… nádherný.“</p>
+</div>
+
+> [!abstract]+ ***Sluneční meč* a Mlhy**
+> Když hráči poprvé zažehnou *Sluneční meč*, zatímco jsou mlhy stále v krbu lady Wachter, přečtěte:
 >
 > ---
 >
-> The mists writhe beneath the radiant light—then, with barely a whisper, burn and dissipate away.
+> Mlhy se pod zářivým světlem svíjejí – a pak se sotva slyšitelným šepotem shoří a rozplynou se.
 
-> [!abstract]+ **Lady Wachter’s Faith**
-> The players can convince Lady Wachter that “Ezra" is the Dark Powers or some other malevolent entity by succeeding on a DC 20 Charisma (Persuasion) check, made with advantage if they share a tale of Varushka, the Abbot, Sergei, or Burgomaster Lazlo Ulrich, and succeeding automatically if they share tales of three or more. 
+> [!abstract]+ **Víra lady Wachter**
+> Hráči mohou lady Wachter přesvědčit, že „Ezra“ jsou Temné mocnosti nebo jiná zlovolná bytost, pokud uspějí v ověření Charisma (Persuasion) se DC 20, které se provádí s výhodou (advantage), pokud jí vypoví příběh Varushky, opata, Sergeie nebo purkmistra Lazla Ulricha, a uspěje automaticky, pokud jí vypoví tři či více z nich. 
 >
-> If she loses her faith in Ezra, Lady Wachter laughs bitterly and asks “what god she can place her faith in, if not the only one she has ever known." If the players encourage her to follow the Morninglord, Lady Wachter seeks Father Lucian’s counsel after freeing him and seeking his forgiveness, and adopts the faith of the Morninglord thereafter. If the players encourage her to follow the Ladies Three, or if they make no suggestion, Lady Wachter retrieves the *stone crest* of the Ladies Three described in [[Arc P - Ravenloft Heist#P2a. Cesta k rozcestí]], seeking faith in the “old gods" that the Vistana Stanimir spoke of.
+> Pokud ztratí víru v Ezru, lady Wachter se hořce zasměje a zeptá se, „v jakého boha má vložit svou víru, když ne v jediného, kterého kdy znala“. Pokud ji hráči povzbudí, aby následovala Jitřního pána, lady Wachter poté, co otce Luciana osvobodí a požádá ho o odpuštění, vyhledá jeho radu a od té doby přijme víru Jitřního pána. Pokud ji hráči povzbudí, aby následovala Tři paní, nebo pokud nic nenavrhnou, lady Wachter si vyzvedne *kamenný erb* Tří paní popsaný v [[Arc P - Ravenloft Heist#P2a. Cesta k rozcestí|P2a. Cesta k rozcestí]] a hledá víru ve „staré bohy“, o nichž mluvil Vistana Stanimir.
 >
-> Lady Wachter’s *spirit guardians* spell subsequently takes the following forms, depending on which faith she adopts:
+> Kouzlo *spirit guardians* lady Wachter pak podle toho, jakou víru přijme, nabývá následujících podob:
 >
-> * **The Morninglord.** Rays of sunlight, reminiscent of the dawn.
-> * **The Ladies Three.** A dire wolf, a giant spider, and a giant raven.
-## T5b. Lady Wachter’s Vizier
-During daylight hours, Castle Ravenloft’s emissary sleeps in a coffin in <span class="citation">N4q. Storage Room (p. 114)</span>. During nighttime hours, the emissary murmurs directions and listens to reports from the six **swarms of bats** that haunt Vallaki’s nighttime skies.
+> * **Jitřní pán.** Paprsky slunečního světla připomínající úsvit.
+> * **Tři paní.** Obří vlk, obří pavouk a obří havran.
+## T5b. Vezír lady Wachter
+Za denního světla spí vyslanec hradu Ravenloft v rakvi v <span class="citation">N4q. Storage Room (p. 114)</span>. V nočních hodinách vyslanec šeptem udílí pokyny šesti rojům netopýrů (**swarms of bats**), které strašidelně krouží nad nočním Vallaki, a naslouchá jejich hlášením.
 
-If confronted, Strahd’s emissary hisses that Lady Wachter and the players have made a “grave mistake," and attacks. If bloodied, or if caught in the light of the *Sunsword*, the emissary instead attempts to flee Wachterhaus for [[#T5c. Arasek Stockyard]].
+Pokud se mu hráči postaví, Strahdův vyslanec sykne, že lady Wachter i hráči udělali „osudnou chybu“, a zaútočí. Pokud je zkrvavený (bloodied) nebo zastižený ve světle *Slunečního meče*, pokusí se místo toho uprchnout z Wachterhausu do [[#T5c. Arasekův dvůr|T5c. Arasekův dvůr]].
 
-If the players capture the emissary, they can convince her to share the hostages’ location by burning her with the *Sunsword* and succeeding on a DC 15 Charisma (Intimidation) check. On a success, she can share the following information if asked:
+Pokud hráči vyslankyni zajmou, mohou ji přimět, aby prozradila, kde jsou rukojmí, tím, že ji popálí *Slunečním mečem* a uspějí v ověření Charisma (Intimidation) se DC 15. Při úspěchu může na požádání sdělit následující:
 
-* Suspecting Lady Wachter’s sympathies might lie with the players, Strahd ordered the emissary to take command in Vallaki and “sow discord and fear" throughout the populace.
-* The emissary did so by taking Lady Wachter’s children hostage, whom she lured out of Wachterhaus using a potion brewed by the witch coven of Castle Ravenloft, which she fed to them while they slept.
-* Lady Wachter’s children are being kept in the back office of the warehouse at <span class="citation">N5. Arasek Stockyard (p. 115)</span>, guarded by two **vampire spawn** and Strahd’s six **swarms of bats**. (A player who succeeds on a DC 12 Wisdom (Insight) check discerns that this is a half-truth. If pressed, the emissary confesses that the warehouse is guarded by three **vampire spawn** and two sleepless **wights**.)
-* The spawn have orders to kill Lady Wachter’s children if necessary to secure her compliance.
+* Strahd, který tušil, že sympatie lady Wachter mohou stát na straně hráčů, nařídil vyslankyni, aby ve Vallaki převzala velení a „zasela mezi obyvatelstvo svár a strach“.
+* Vyslankyně toho dosáhla tím, že vzala děti lady Wachter jako rukojmí; vylákala je z Wachterhausu pomocí lektvaru, který uvařil čarodějnický covin z hradu Ravenloft a který jim podala, zatímco spaly.
+* Děti lady Wachter jsou drženy v zadní kanceláři skladiště v <span class="citation">N5. Arasek Stockyard (p. 115)</span> a střeží je dva upíří zplozenci (**vampire spawn**) a Strahdových šest rojů netopýrů (**swarms of bats**). (Hráč, který uspěje v ověření Wisdom (Insight) se DC 12, rozpozná, že je to polopravda. Pokud na ni hráči naléhají, vyslankyně přizná, že skladiště střeží tři upíří zplozenci (**vampire spawn**) a dvě nespící mátohy (**wights**).)
+* Zplozenci mají rozkaz zabít děti lady Wachter, bude-li to nutné k zajištění její poslušnosti.
 
-If asked, the emissary denies trapping the warehouse. However, a player who succeeds on a DC 12 Wisdom (Insight) check discerns that this is a lie. If pressed, the emissary angrily confesses that the two doors into the warehouse have been trapped with bells, alerting the vampire spawn and wights when opened.
+Na požádání vyslankyně popírá, že by skladiště opatřila pastmi. Hráč, který uspěje v ověření Wisdom (Insight) se DC 12, však rozpozná, že je to lež. Pokud na ni hráči naléhají, vyslankyně rozzlobeně přizná, že dvoje dveře do skladiště jsou opatřeny zvonci, které při otevření upozorní upíří zplozence a mátohy.
 
-A player who succeeds on a DC 12 Wisdom (Insight) check discerns that the emissary hasn’t revealed all she knows. If further pressed, the emissary spitefully (but reluctantly) shares the following additional information:
+Hráč, který uspěje v ověření Wisdom (Insight) se DC 12, rozpozná, že vyslankyně neprozradila vše, co ví. Pokud na ni hráči dále naléhají, vyslankyně zlomyslně (ale neochotně) sdělí následující doplňující informace:
 
-* The vampire spawn and wights have dug pit traps just past both doors leading into the warehouse.
-* The warehouse office’s door is trapped with tripwires; if triggered, the tripwires activate snare traps tied to the warehouse’s central pulley mechanism.
-## T5c. Arasek Stockyard
-This area is largely as described in <span class="citation">N5. Arasek Stockyard (p. 115)</span>. The stockyard’s warehouse, which is forty feet long, sixty feet wide, and twenty feet tall, stands directly to the left of <span class="citation">N6. Coffin Maker’s Shop (p. 116)</span>. It has the following features:
+* Upíří zplozenci a mátohy vykopali hned za oběma dveřmi vedoucími do skladiště jámové pasti.
+* Dveře do kanceláře skladiště jsou opatřeny nástražnými dráty; pokud se spustí, aktivují oprátkové pasti přivázané k ústřednímu kladkostroji skladiště.
+## T5c. Arasekův dvůr
+Tato oblast do značné míry odpovídá popisu v <span class="citation">N5. Arasek Stockyard (p. 115)</span>. Skladiště dvora, které je čtyřicet stop dlouhé, šedesát stop široké a dvacet stop vysoké, stojí hned vlevo od <span class="citation">N6. Coffin Maker’s Shop (p. 116)</span>. Má následující prvky:
 
-* **Front Doors.** A set of tall double wooden doors at the front. An iron chain (AC 19, 10 hit points, and immunity to poison, psychic, and piercing damage) is tied and padlocked around the doors from the inside. In addition, wires tied to either door are connected to bells on the left and right side of the doors, which ring if the doors are opened. (A successful DC 10 Intelligence (Investigation) check reveals the bells, which can be disabled with a successful DC 12 Dexterity (Thieves’ Tools) check.)
-* **Back Door.** A single wooden door at the back. The door is locked, requiring a successful DC 15 Dexterity (Thieves’ Tools) check to open. In addition, a wire tied to the door is connected to a bell just above the doors, which rings if the door is opened. (A successful DC 10 Intelligence (Investigation) check reveals the bell, which can be disabled with a successful DC 12 Dexterity (Thieves’ Tools) check.)
-* **Boarded Windows.** Two boarded exterior windows looking into the warehouse’s back-right corner. The windows once looked into the warehouse’s back office.
-* **Pit Traps.** Just past the front and back doors, the vampire spawn have dug two ten-foot-wide <span class="citation">Pit Traps (Xanathar’s Guide to Everything, p. 114)</span> 10-foot-deep pits beneath the floor, covered with weak, half-rotted floorboards that collapse beneath 100 pounds of weight or more. Each pit contains two <span class="citation">hunting traps (Player’s Handbook, p. 152)</span>.
-* **Crates.** The warehouse is lined with rows of crates and barrels stacked five to fifteen feet high. The exsanguinated corpse of Gunther Arasek lies between the two westernmost rows.
-* **Pulley Crane.** A pulley system at the center of the warehouse, currently holding a heavy crate as a counterweight.
-* **Snare Traps.** Two tripwires running from a wooden pillar to either side of the back office’s wooden door. Each trip wire is three inches off the ground, and can be spotted with a successful DC 10 Wisdom (Perception) check, made with disadvantage in dim light and automatically failing in darkness. Each trip wire can be disabled with a successful DC 15 Dexterity (Thieves’ Tools) check, triggering the trap on a failure. Otherwise, if a creature triggers a trip wire, each creature within five feet of the trip wires must succeed on a DC 15 Dexterity saving throw or be hoisted into the air by a thick rope (AC 11, 5 hit points, immunity to poison and psychic damage), leaving it hanging upside down 10 feet above the floor. A creature is restrained while hoisted in this way.
-* **Back Office Door.** A single wooden door. The door has been boarded up from the inside. A creature can break through the door by succeeding on a DC 25 Strength check, or by destroying the door (AC 15, 15 hit points, immunity to poison, psychic, and piercing damage).
-* **Back Office.** A small, fifteen-by-ten-foot office in the warehouse’s back corner containing a wooden desk and chair, three coffins, and a filing cabinet containing an assortment of parchment scrolls. The exsanguinated corpse of Yelena Arasek lies slumped against the right-side wall.
-* **Crawl Holes.** Three five-foot-wide holes cut into the left and front walls of the back office, as well as the rear exterior wall of the warehouse, placed fifteen feet above the ground. (The vampire spawn use the holes to exit the back office into the main warehouse, and to exit the main warehouse onto the roof.)
+* **Přední dveře.** Vpředu vysoké dvoukřídlé dřevěné dveře. Kolem dveří je zevnitř omotaný a visacím zámkem zamčený železný řetěz (AC 19, 10 hit pointů a imunita vůči poison, psychic a piercing damage). Navíc jsou k oběma křídlům přivázány dráty spojené se zvonci na levé a pravé straně dveří, které při otevření dveří zazvoní. (Úspěšné ověření Intelligence (Investigation) se DC 10 zvonce odhalí; lze je vyřadit úspěšným ověřením Dexterity (Thieves’ Tools) se DC 12.)
+* **Zadní dveře.** Vzadu jedny dřevěné dveře. Dveře jsou zamčené a k jejich otevření je třeba úspěšné ověření Dexterity (Thieves’ Tools) se DC 15. Navíc je ke dveřím přivázaný drát spojený se zvoncem těsně nade dveřmi, který při otevření dveří zazvoní. (Úspěšné ověření Intelligence (Investigation) se DC 10 zvonec odhalí; lze ho vyřadit úspěšným ověřením Dexterity (Thieves’ Tools) se DC 12.)
+* **Zatlučená okna.** Dvě zatlučená vnější okna, která hledí do zadního pravého rohu skladiště. Okna kdysi vedla do zadní kanceláře skladiště.
+* **Jámové pasti.** Hned za předními i zadními dveřmi vykopali upíří zplozenci pod podlahou dvě deset stop široké <span class="citation">Pit Traps (Xanathar’s Guide to Everything, p. 114)</span> jámy hluboké 10 stop, zakryté slabými, napůl shnilými prkny, která se propadnou pod váhou 100 liber či více. V každé jámě jsou dvě <span class="citation">hunting traps (Player’s Handbook, p. 152)</span>.
+* **Bedny.** Skladiště je lemováno řadami beden a sudů naskládaných pět až patnáct stop vysoko. Mezi dvěma nejzápadnějšími řadami leží vykrvácená mrtvola Gunthera Araseka.
+* **Kladkový jeřáb.** Uprostřed skladiště kladkostroj, na němž momentálně visí jako protiváha těžká bedna.
+* **Oprátkové pasti.** Dva nástražné dráty natažené od dřevěného sloupu k oběma stranám dřevěných dveří zadní kanceláře. Každý nástražný drát je tři palce nad zemí a lze ho spatřit úspěšným ověřením Wisdom (Perception) se DC 10, které se v slabém světle provádí s nevýhodou (disadvantage) a ve tmě automaticky selže. Každý nástražný drát lze vyřadit úspěšným ověřením Dexterity (Thieves’ Tools) se DC 15; při neúspěchu se past spustí. Jinak, pokud tvor nástražný drát spustí, musí každý tvor do pěti stop od drátů uspět v záchranném hodu na Dexterity se DC 15, jinak ho silné lano (AC 11, 5 hit pointů, imunita vůči poison a psychic damage) vytáhne do vzduchu, kde zůstane viset hlavou dolů 10 stop nad podlahou. Takto vytažený tvor je zadržený (restrained).
+* **Dveře zadní kanceláře.** Jedny dřevěné dveře. Dveře jsou zevnitř zatlučené prkny. Tvor může dveře prorazit, pokud uspěje v ověření Strength se DC 25, nebo je zničit (AC 15, 15 hit pointů, imunita vůči poison, psychic a piercing damage).
+* **Zadní kancelář.** Malá kancelář o rozměrech patnáct na deset stop v zadním rohu skladiště, v níž je dřevěný stůl a židle, tři rakve a kartotéka se sbírkou pergamenových svitků. U pravé stěny leží zhroucená vykrvácená mrtvola Jeleny Arasekové.
+* **Průlezy.** Tři pět stop široké otvory vyříznuté do levé a přední stěny zadní kanceláře a do zadní vnější stěny skladiště, umístěné patnáct stop nad zemí. (Upíří zplozenci otvory používají, aby se ze zadní kanceláře dostali do hlavního skladiště a z hlavního skladiště na střechu.)
 
-When the players arrive at the warehouse, two **wights** are patrolling the warehouse interior, while Karl, Nikolai, and Stella Wachter are gagged, blindfolded, and restrained by rope in the center of the back office. If the players arrive during the day, six **swarms of bats** slumber on the ceiling and three **vampire spawn** sleep in the coffins in the back office. If the players arrive at night, no swarms of bats remain within the warehouse, two of the vampire spawn patrol the ceilings of the main warehouse, and the third vampire spawn guards the Wachter children in the back office.
+Když hráči ke skladišti dorazí, hlídkují uvnitř skladiště dvě mátohy (**wights**), zatímco Karl, Nikolaj a Stella Wachterovi jsou s roubíkem v ústech, zavázanýma očima a svázaní provazem uprostřed zadní kanceláře. Pokud hráči dorazí za dne, spí na stropě šest rojů netopýrů (**swarms of bats**) a v rakvích v zadní kanceláři spí tři upíří zplozenci (**vampire spawn**). Pokud hráči dorazí v noci, nezůstal ve skladišti žádný roj netopýrů, dva z upířích zplozenců hlídkují na stropech hlavního skladiště a třetí upíří zplozenec střeží děti Wachterových v zadní kanceláři.
 
-> [!abstract]+ **The Emissary’s Warning**
-> If Strahd’s emissary successfully escapes Wachterhaus, she returns to the warehouse and awakens the bats and vampire spawn to guard the warehouse as described above.
+> [!abstract]+ **Vyslankynino varování**
+> Pokud Strahdova vyslankyně úspěšně z Wachterhausu unikne, vrátí se do skladiště a probudí netopýry a upíří zplozence, aby skladiště střežili, jak je popsáno výše.
 
-The bats and vampires awaken if the bell traps ring, if combat erupts, or if the players otherwise fail to conceal their presence. If combat breaks out, two vampire spawn engage the players in the main warehouse while the third guards the Wachter children. If the players successfully breach the back office, the third vampire spawn takes Stella Wachter hostage and readies an action to use its ***claws*** multiattack against her if the players attack. (The vampire intends to use Stella’s life to bargain for its own, hoping to escape through the crawl holes with Stella to safety, bringing her to the Svalich Woods before draining her blood and fleeing on foot.)
+Netopýři a upíři se probudí, pokud zazvoní pasti se zvonci, pokud propukne boj nebo pokud hráči jinak nedokážou svou přítomnost utajit. Pokud propukne boj, dva upíří zplozenci se s hráči utkají v hlavním skladišti, zatímco třetí střeží děti Wachterových. Pokud hráči úspěšně proniknou do zadní kanceláře, třetí upíří zplozenec vezme Stellu Wachter jako rukojmí a připraví si akci, aby proti ní použil svůj vícenásobný útok ***claws***, pokud hráči zaútočí. (Upír chce Stellin život vyměnit za svůj; doufá, že se Stellou unikne průlezy do bezpečí, odnese ji do Svalichského lesa, tam z ní vysaje krev a uprchne po svých.)
 
-> [!abstract]+ **Lady Wachter’s Stand**
-> If the vampire spawn recognize Lady Wachter with the players, they command her to “stand down, unless she wants her children’s corpses to be laid at her feet." If confident in the players’ capabilities, Lady Wachter retorts that, “since she became head of House Wachter, she has lived in one, long night, and never the future." “For most of my life," she adds, her voice steely with quiet determination, “I felt the best I could do was survive until dawn, and then do it all again. But now I have *seen* the dawn, and I know for certain—your master’s night will last no longer."
+> [!abstract]+ **Odpor lady Wachter**
+> Pokud upíří zplozenci poznají lady Wachter mezi hráči, přikážou jí, aby „ustoupila, pokud nechce, aby jí mrtvoly jejích dětí složili k nohám“. Pokud lady Wachter důvěřuje schopnostem hráčů, odsekne, že „od chvíle, kdy se stala hlavou rodu Wachterů, žila v jediné dlouhé noci a nikdy v budoucnosti“. „Po většinu svého života,“ dodá a v hlase jí zní ocelové, tiché odhodlání, „jsem měla pocit, že to nejlepší, co můžu udělat, je přežít do úsvitu a pak to celé zopakovat. Ale teď jsem úsvit *viděla* a vím s jistotou – noc vašeho pána už nepotrvá.“
 
-If reunited with her children, Lady Wachter is deeply grateful to the players, and vows to repeal every edict Strahd’s emissary made her sign. “Vallaki is forever in your debt," she says, bowing deeply before them.
-## T5d. The Mountain Fane
-As the players approach <span class="citation">The Megaliths (p. 128)</span>, read:
+Pokud se lady Wachter shledá se svými dětmi, je hráčům hluboce vděčná a přísahá, že zruší každý výnos, který ji Strahdův vyslanec donutil podepsat. „Vallaki je vám navěky zavázáno,“ řekne a hluboce se před nimi ukloní.
+## T5d. Horská svatyně
+Když se hráči přiblíží k <span class="citation">The Megaliths (p. 128)</span>, přečtěte:
 
 <div class="description">
-<p>A circle of tall, slender megaliths stands shrouded amidst thick clouds of fog at the forest's edge below, with only the stones’ jagged tops visible as they poke through the mist.</p>
+<p>Dole na okraji lesa stojí kruh vysokých, štíhlých megalitů, zahalený hustými oblaky mlhy; vidět jsou jen zubaté vrcholky kamenů, které z mlhy vyčnívají.</p>
 </div>
 
-The area within the cloud of fog is has limited visibility, with players only being able to see 10ft from them. If the players enter the fog, their presence draws the attention of four **vampiric mists** (<span class="citation">Mordenkainen Presents: Monsters of the Multiverse, p. 250</span>). The mists swirl about the players lazily for three rounds, after which one mist attempts to use a single life drain attack on the nearest player, like a shark inquisitively nipping its prey. If the players remain within the fog, all of the vampiric mists attack the following round.
+V prostoru uvnitř oblaku mlhy je omezená viditelnost a hráči vidí jen 10 stop od sebe. Pokud hráči vstoupí do mlhy, jejich přítomnost upoutá pozornost čtyř upířích mlh (**vampiric mists**) (<span class="citation">Mordenkainen Presents: Monsters of the Multiverse, p. 250</span>). Mlhy kolem hráčů tři kola líně krouží a pak se jedna z nich pokusí použít na nejbližšího hráče jediný útok life drain, jako když žralok zvídavě kousne svou kořist. Pokud hráči v mlze zůstanou, všechny upíří mlhy v následujícím kole zaútočí.
 
-> [!info]+ **Fear of Sunlight**
-> The **vampiric mists** that haunt the Mountain Fane fear sunlight, and flee permanently into the Ethereal Plane if they fall into the *Sunsword*’s light.
-### Rahadin’s Vengeance
-When the players enter the center of the circle, if Rahadin is still alive, read:
+> [!info]+ **Strach ze slunečního světla**
+> Upíří mlhy (**vampiric mists**), které obývají Horskou svatyni, se bojí slunečního světla a natrvalo uprchnou do Éterické roviny, pokud se ocitnou ve světle *Slunečního meče*.
+### Rahadinova pomsta
+Když hráči vstoupí do středu kruhu a Rahadin je stále naživu, přečtěte:
 
 <div class="description">
-<p>A cloaked man sits cross-legged at the circle’s center—but his body is twisted and warped, his ashen skin seeming more shadow than flesh. A line of jagged black spikes grows along his spine, and two skeletal wings of pale, white bone sprout from his shoulder blades. As his eyes slowly open, they glow a bright, sickly yellow that illuminates the fog around him. Above them, three shards of amber stone sit embedded in the flesh of his forehead, glinting eerily in the dim light.</p>
+<p>Uprostřed kruhu sedí se zkříženýma nohama muž v plášti – jeho tělo je však zkroucené a znetvořené a jeho popelavá kůže se zdá být spíš stínem než masem. Podél páteře mu vyrůstá řada zubatých černých ostnů a z lopatek mu raší dvě kostlivá křídla z bledé, bílé kosti. Když pomalu otevře oči, září jasnou, chorobně žlutou barvou, která osvětluje mlhu kolem něj. Nad nimi má v mase čela zasazené tři střepy jantaru, které se v šeru přízračně lesknou.</p>
 </div>
 
-After a moment, the players recognize the man as Rahadin, Strahd’s chamberlain.
+Po chvíli hráči v muži poznají Rahadina, Strahdova komorníka.
 
-If the players approach him or otherwise make themselves known, Rahadin stands and greets them coldly, noting that he “expected them to come here, sooner or later." He can share the following information if asked:
+Pokud se k němu hráči přiblíží nebo se jinak dají poznat, Rahadin vstane a chladně je pozdraví s poznámkou, že „čekal, že sem dřív nebo později přijdou“. Na požádání může sdělit následující:
 
-* Following his “disgrace" in [[Arc P - Ravenloft Heist]] (i.e., his failure to capture or defeat the players), his “master" was “gracious enough" to permit him a second chance to prove himself.
-* Rahadin realized that, unlike his “lord," Strahd, his flesh was weak—even as an elf, he had _aged_ across the past four centuries, growing old and feeble. He resolved to address his “weakness"—and did so by visiting the Amber Temple, where he claimed the vestiges’ gifts for his own.
+* Po své „hanbě“ v [[Arc P - Ravenloft Heist|Oblouk P – Loupež v Ravenloftu]] (tj. po tom, co nedokázal hráče zajmout nebo porazit) byl jeho „pán“ „tak milostivý“, že mu dovolil druhou šanci, aby se osvědčil.
+* Rahadin si uvědomil, že na rozdíl od jeho „pána“ Strahda je jeho maso slabé – i jako elf za poslední čtyři staletí _zestárl_ a sešel věkem. Rozhodl se se svou „slabostí“ vypořádat – a učinil tak návštěvou Jantarového chrámu, kde si dary pozůstatků vzal pro sebe.
 
-Rahadin has little interest in conversation, and attacks the players in self-defense, if the players reveal the sage-green gem of the Seeker, or at another time of his choosing. If he recognizes Lady Wachter, he promises to make her watch the players’ “slow and painful deaths" before executing her as a traitor himself.
+Rahadin nemá o rozhovor velký zájem a zaútočí na hráče v sebeobraně, pokud hráči ukážou Hledaččin šalvějově zelený drahokam, nebo v jinou chvíli, kterou si sám zvolí. Pokud pozná lady Wachter, slíbí, že ji donutí přihlížet „pomalé a bolestivé smrti“ hráčů, než ji sám popraví jako zrádkyni.
 
 ![[Corrupted_Rahadin_transparent.png]]
-* Amended various typos, broken links, and errors in formatting
+* Opraveny různé překlepy, nefunkční odkazy a chyby ve formátování
 
 
-> [!combat]- **Combat - Rahadin's Vengeance**  
-> **Combat Level**: Bloody (phase one), Bloody (phase two)
-> **Expected Character Level**: 9
-> **Allies:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
-> **Expected HP Consumption:** 51% (phase one), 51% (phase two), for a total of 102%
+> [!combat]- **Boj – Rahadinova pomsta**  
+> **Úroveň boje**: Krvavý (první fáze), Krvavý (druhá fáze)
+> **Očekávaná úroveň postav**: 9
+> **Spojenci:** Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Očekávaná ztráta HP:** 51 % (první fáze), 51 % (druhá fáze), celkem 102 %
 > 
-> ### **Balancing:**
-> If you have fewer or more than 5 players, modify the encounter in the following ways:
+> ### **Vyvážení:**
+> Pokud máte méně nebo více než 5 hráčů, upravte střetnutí následovně:
 >
-> | Number of Players | Modification |
+> | Počet hráčů | Úprava |
 > |-|-|
-> | 3 | Reduce **Rahadin's** hit points in his first phase to 136 and in his second phase to 170. Reduce his ***multiattack*** in his first phase to two attacks. In his second phase, reduce his ***multiattack*** to only have one ***claw*** attack, and reduce his number of reactions to 3. |
-> | 4 | Reduce **Rahadin's** hit points in his first phase to 158 and in his second phase to 198. Reduce his ***multiattack*** in his first phase to two attacks. In his second phase, reduce his ***multiattack*** to have no ***tail*** attack. |
-> | 6 | Increase **Rahadin's** hit points in his first phase to 202 and in his second phase to 264. Increase his ***deathly choir*** in his first phase to 6d6 damage. In his second phase, increase his ***multiattack*** to have two ***tail*** attacks. |
+> | 3 | Snižte **Rahadinovi** hit pointy v první fázi na 136 a ve druhé fázi na 170. V první fázi snižte jeho ***multiattack*** na dva útoky. Ve druhé fázi snižte jeho ***multiattack*** tak, aby měl jen jeden útok ***claw***, a snižte počet jeho reakcí na 3. |
+> | 4 | Snižte **Rahadinovi** hit pointy v první fázi na 158 a ve druhé fázi na 198. V první fázi snižte jeho ***multiattack*** na dva útoky. Ve druhé fázi snižte jeho ***multiattack*** tak, aby neměl útok ***tail***. |
+> | 6 | Zvyšte **Rahadinovi** hit pointy v první fázi na 202 a ve druhé fázi na 264. V první fázi zvyšte jeho ***deathly choir*** na 6d6 damage. Ve druhé fázi zvyšte jeho ***multiattack*** tak, aby měl dva útoky ***tail***. |
 
 <div class="statblock">
 <h2>Rahadin, Amber-Touched</h2>
@@ -2236,32 +2235,32 @@ Rahadin has little interest in conversation, and attacks the players in self-def
 <p><strong><em>Claws.</em></strong> <strong>Trigger:</strong> A hostile creature ends its turn within 5 feet of Rahadin. <strong>Effect:</strong> Rahadin attacks that creature with his claws.</p>
 <p><strong><em>Rampage.</em></strong> <strong>Trigger:</strong> Rahadin reduces a creature to 0 hit points with a melee attack. <strong>Effect:</strong> Rahadin can move up to half his speed and make one attack.</p></strong>
 
-### Reconsecrating the Fane
-If Lady Wachter buries the Seeker’s sage-green gem within the circle after defying Strahd’s emissary, read:
+### Znovuvysvěcení svatyně
+Pokud lady Wachter poté, co se vzepřela Strahdovu vyslanci, zakope Hledaččin šalvějově zelený drahokam uvnitř kruhu, přečtěte:
 
 <div class="description">
-<p>A pale green light glimmers within the fog, then deepens. The earth itself seems to thrum beneath your feet, even as a sliver of green light stretches across the circle from one side to the other.</p>
-<p>Slowly, trembling, the sliver begins to widen along its narrowest axis, spiralling patterns filling the space between its ends. It’s an eye—a Titan’s eye, widening and searing with unbridled power.</p>
-<p>The mists dance and swirl as the eye reaches its widest point. From its edges bursts a pillar of viridian luminescence, shimmering with light and stretching into the heavens.</p>
-<p>Beneath its light, you can see the roots of the mountains—of Mount Ghakis to the South and Mount Baratok to the north—entwining leagues beneath the soil, choked with darkness and ichor. You can feel the dark, hateful thing constricting them: an ash-grey root forged of corruption and baleful pride, now writhing beneath the light of the eye and bleeding black, poisonous ichor as it dies.</p>
-<p>The root runs through the earth for miles and miles—until it reaches a mighty fortress of black stone, of tower spires that pierce the stormy sky, and a pair of familiar burning crimson eyes that bore into your soul. And then—the eye blinks, and the root is severed from the mountains. A distant cry of rage and fury echoes in your ears, and the roots of the mountain breathe like a living thing, the miasma within their veins burning away beneath the eye’s unblinking gaze.</p>
-<p>Overhead, the sky crackles with thunder, and a clean, cool rain begins to fall upon the hilltop. As the fog melts away, small, colorful stems and petals push from the ash-grey muck: wildflowers, colored purple and yellow and blue and red, taking their first breaths from between the cracks of the ancient stone circle. For a moment, in the sky far above, the clouds pull back like a veil, the rain pausing as a sky of purest blue gazes down at the hilltop below.</p>
-<p>With a thunderclap, the rain stops, and the grey sky returns. But the air is cool and clean, and a gentle breeze whispers across the hilltop. The standing stones glint with an ethereal, mineral shine, and a sense of warmth and peace pervades the circle. At its center, a small sapling grows, its thin branches swaying in the wind.</p>
-<p>You hear the sound of a distant cackle—an old woman’s voice, gleeful and joyous—and several spheres of glittering pale-green light rise from the earth, then hang patiently in the air before you—as if waiting to be claimed.</p>
+<p>V mlze zatřpytí bledé zelené světlo a pak zesílí. Samotná země jako by vám pod nohama zabrněla, zatímco se přes kruh z jedné strany na druhou natáhne štěrbina zeleného světla.</p>
+<p>Pomalu a chvějivě se štěrbina začne rozšiřovat podél své nejužší osy a prostor mezi jejími konci zaplňují spirálovité vzory. Je to oko – oko Titána, které se otevírá a sálá nespoutanou mocí.</p>
+<p>Mlhy tančí a víří, jak se oko otevře do své největší šíře. Z jeho okrajů vyrazí sloup viridiánové záře, třpytí se světlem a táhne se až k nebesům.</p>
+<p>V jeho světle vidíte kořeny hor – hory Ghakis na jihu a hory Baratok na severu –, jak se míle hluboko pod půdou proplétají, zadušené temnotou a hnisem. Cítíte tu temnou, nenávistnou věc, která je svírá: popelavě šedý kořen ukutý ze zkaženosti a zlovolné pýchy, který se nyní svíjí pod světlem oka a krvácí černým, jedovatým hnisem, zatímco umírá.</p>
+<p>Kořen se táhne zemí míle a míle – až dosáhne mohutné pevnosti z černého kamene, věžových špičatých střech, které probodávají bouřlivé nebe, a dvojice povědomých, planoucích karmínových očí, které se vám vrtají do duše. A pak – oko mrkne a kořen je od hor odťat. V uších vám zazní vzdálený výkřik vzteku a zuřivosti a kořeny hory se nadechnou jako živá bytost a miasma v jejich žilách vyhořívá pod nemrkavým pohledem oka.</p>
+<p>Nad hlavou zapraská hrom a na vrchol kopce začne padat čistý, chladný déšť. Jak mlha taje, z popelavě šedého bláta se derou malé, pestrobarevné stonky a okvětní lístky: polní květiny, fialové, žluté, modré a červené, které se poprvé nadechují mezi puklinami prastarého kamenného kruhu. Na okamžik se vysoko na nebi mraky odhrnou jako závoj, déšť ustane a na vrchol kopce pod sebou shlíží nebe té nejčistší modři.</p>
+<p>S úderem hromu déšť ustane a šedé nebe se vrátí. Vzduch je však chladný a čistý a nad vrcholem kopce šeptá jemný vánek. Vztyčené kameny se lesknou éterickým, minerálním leskem a kruhem se rozlévá pocit tepla a míru. Uprostřed roste malý stromek a jeho tenké větve se pohupují ve větru.</p>
+<p>Uslyšíte zvuk vzdáleného chechotu – hlas staré ženy, rozjařený a radostný – a ze země se vznese několik koulí třpytivého bledě zeleného světla a trpělivě se vznášejí ve vzduchu před vámi – jako by čekaly, až si je někdo vezme.</p>
 </div>
 
-Each sphere of light is a *boon of the Seeker.* There are enough boons for each character that helped defeat Rahadin, including the players and their companions.
+Každá koule světla je *požehnání Hledačky* (*boon of the Seeker*). Požehnání je dost pro každou postavu, která pomohla porazit Rahadina, včetně hráčů a jejich společníků.
 
-A player can claim their *boon of the Seeker* by grasping or touching it. If they do, read:
+Hráč si může své *požehnání Hledačky* vzít tím, že ho uchopí nebo se ho dotkne. Pokud tak učiní, přečtěte:
 
 <div class="description">
-<p>A small, black tattoo in the shape of a raven’s eye appears in the palm of your hand.</p>
+<p>Na dlani se vám objeví malé černé tetování v podobě havranního oka.</p>
 </div>
 
-> [!item]+ **Boon of the Seeker**
-> A character who claims the *boon of the Seeker* immediately regains all of their hit points and maximum hit points. In addition, while in Barovia, a character who possesses the *boon of the Seeker* can use their reaction to reroll an attack roll, saving throw, or skill check. Once a character has used this boon three times, it vanishes.
+> [!item]+ **Požehnání Hledačky (Boon of the Seeker)**
+> Postava, která si vezme *požehnání Hledačky*, okamžitě obnoví všechny své hit pointy a maximum hit pointů. Navíc, dokud je v Barovii, může postava, která má *požehnání Hledačky*, použít svou reakci, aby přehodila hod na útok, záchranný hod nebo ověření dovednosti. Jakmile postava toto požehnání použije třikrát, zmizí.
 
-> [!info]+ **The Sapling**
-> A player who succeeds on a DC 10 Intelligence (Nature) check identifies the sapling as an ash tree.
+> [!info]+ **Stromek**
+> Hráč, který uspěje v ověření Intelligence (Nature) se DC 10, pozná, že stromek je jasan.
 
-***Milestone.*** Reconsecrating the Mountain Fane completes a story milestone. When the players claim the *boon of the Seeker*, award each player 5,500 XP.
+***Milník.*** Znovuvysvěcení Horské svatyně završuje milník příběhu. Když si hráči vezmou *požehnání Hledačky*, udělte každému hráči 5 500 XP.
